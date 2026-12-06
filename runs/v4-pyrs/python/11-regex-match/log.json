@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "11-regex-match",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.04462,
+ "solved_round": 0
+}

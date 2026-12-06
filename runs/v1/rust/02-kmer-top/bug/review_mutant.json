@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "02-kmer-top",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 50,
+   "explanation": "The tie-break compares k-mer codes in descending order (`b.1.cmp(&a.1)`). The task requires ascending k-mer order among equal counts. The 2-bit encoding A<C<G<T preserves ASCII order, so this should be `a.1.cmp(&b.1)`. As written, Example 1 would print `CG` before `AA`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 50, \"explanation\": \"The tie-break compares k-mer codes in descending order (`b.1.cmp(&a.1)`). The task requires ascending k-mer order among equal counts. The 2-bit encoding A<C<G<T preserves ASCII order, so this should be `a.1.cmp(&b.1)`. As written, Example 1 would print `CG` before `AA`.\"}]}\n```",
+ "cost": 0.013566,
+ "found": true
+}

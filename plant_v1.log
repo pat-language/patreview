@@ -1,0 +1,60 @@
+{"lang": "pat", "task": "01-revcomp", "class": "boundary", "tries": [{"compiled": true, "passed": 2, "total": 10, "cost": 0.30166600000000005}], "ok": true, "lines": [29]}
+{"lang": "pat", "task": "02-kmer-top", "class": "order", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.308128}], "ok": true, "lines": [66, 72]}
+{"lang": "pat", "task": "03-gc-window", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.299572}], "ok": true, "lines": [31]}
+{"lang": "pat", "task": "04-csv-groupby", "class": "error", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.312234}], "ok": true, "lines": [91]}
+{"lang": "pat", "task": "05-fastq-filter", "class": "error", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.306924}], "ok": true, "lines": [54]}
+{"lang": "pat", "task": "06-matmul", "class": "error", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.31319400000000003}], "ok": true, "lines": [138]}
+{"lang": "pat", "task": "07-bed-merge", "class": "boundary", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.0240101}], "ok": true, "lines": [57]}
+{"lang": "pat", "task": "08-edit-align", "class": "order", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.0293481}], "ok": true, "lines": [31]}
+{"lang": "pat", "task": "09-newick-stats", "class": "edge", "tries": [{"compiled": true, "passed": 2, "total": 10, "cost": 0.0384061}], "ok": true, "lines": [145]}
+{"lang": "pat", "task": "10-toposort", "class": "order", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.028732100000000003}], "ok": true, "lines": [24]}
+{"lang": "pat", "task": "11-shortest-path", "class": "order", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.0325041}], "ok": true, "lines": [126]}
+{"lang": "pat", "task": "12-rpn-calc", "class": "arith", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.033320100000000005}], "ok": true, "lines": [89]}
+{"lang": "pat", "task": "13-ini-config", "class": "state", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.0327101}], "ok": true, "lines": [78]}
+{"lang": "pat", "task": "14-histogram", "class": "arith", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.0257521}], "ok": true, "lines": [59]}
+{"lang": "pat", "task": "15-rle", "class": "edge", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.027402100000000006}], "ok": true, "lines": [45]}
+{"lang": "pat", "task": "16-components", "class": "order", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.023980099999999997}], "ok": true, "lines": [48, 54]}
+{"lang": "pat", "task": "17-flagstat", "class": "arith", "tries": [{"compiled": true, "passed": 8, "total": 10, "cost": 0.0323701}], "ok": true, "lines": [87]}
+{"lang": "pat", "task": "18-longest-orf", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.0282521}], "ok": true, "lines": [42]}
+{"lang": "pat", "task": "19-ledger", "class": "state", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.040692099999999995}], "ok": true, "lines": [112]}
+{"lang": "pat", "task": "20-running-stats", "class": "state", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.0363541}], "ok": true, "lines": [109]}
+{"lang": "python", "task": "01-revcomp", "class": "boundary", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.009358}], "ok": true, "lines": [16]}
+{"lang": "python", "task": "02-kmer-top", "class": "order", "tries": [{"compiled": true, "passed": 2, "total": 10, "cost": 0.010748}], "ok": true, "lines": [23, 24]}
+{"lang": "python", "task": "03-gc-window", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.00933}], "ok": true, "lines": [13]}
+{"lang": "python", "task": "04-csv-groupby", "class": "error", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.013655999999999998}], "ok": true, "lines": [21]}
+{"lang": "python", "task": "05-fastq-filter", "class": "error", "tries": [{"compiled": true, "passed": 10, "total": 10, "cost": 0.014648}, {"compiled": true, "passed": 9, "total": 10, "cost": 0.0268831}], "ok": true, "lines": [13]}
+{"lang": "python", "task": "06-matmul", "class": "error", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.016158}], "ok": true, "lines": [39]}
+{"lang": "python", "task": "07-bed-merge", "class": "boundary", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.014384000000000001}], "ok": true, "lines": [30]}
+{"lang": "python", "task": "08-edit-align", "class": "order", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.016936}], "ok": true, "lines": [33, 34, 35, 36, 37, 38, 45]}
+{"lang": "python", "task": "09-newick-stats", "class": "edge", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.017464}], "ok": true, "lines": [38]}
+{"lang": "python", "task": "10-toposort", "class": "order", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.016288}], "ok": true, "lines": [27]}
+{"lang": "python", "task": "11-shortest-path", "class": "order", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.014154}], "ok": true, "lines": [38]}
+{"lang": "python", "task": "12-rpn-calc", "class": "arith", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.017276}], "ok": true, "lines": [31]}
+{"lang": "python", "task": "13-ini-config", "class": "state", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.021498}], "ok": true, "lines": [46]}
+{"lang": "python", "task": "14-histogram", "class": "arith", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.012076}], "ok": true, "lines": [17]}
+{"lang": "python", "task": "15-rle", "class": "edge", "tries": [{"compiled": true, "passed": 8, "total": 10, "cost": 0.013595999999999999}], "ok": true, "lines": [6]}
+{"lang": "python", "task": "16-components", "class": "order", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.010428}], "ok": true, "lines": [34, 38]}
+{"lang": "python", "task": "17-flagstat", "class": "arith", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.01802}], "ok": true, "lines": [27]}
+{"lang": "python", "task": "18-longest-orf", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.018084000000000003}], "ok": true, "lines": [28]}
+{"lang": "python", "task": "19-ledger", "class": "state", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.027334}], "ok": true, "lines": [69, 76]}
+{"lang": "python", "task": "20-running-stats", "class": "state", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.01882}], "ok": true, "lines": [35]}
+{"lang": "rust", "task": "01-revcomp", "class": "boundary", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.014235999999999999}], "ok": true, "lines": [22]}
+{"lang": "rust", "task": "02-kmer-top", "class": "order", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.017792000000000002}], "ok": true, "lines": [50]}
+{"lang": "rust", "task": "03-gc-window", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.012951999999999998}], "ok": true, "lines": [27]}
+{"lang": "rust", "task": "04-csv-groupby", "class": "error", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.020766}], "ok": true, "lines": [33]}
+{"lang": "rust", "task": "05-fastq-filter", "class": "error", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.020139999999999998}], "ok": true, "lines": [40]}
+{"lang": "rust", "task": "06-matmul", "class": "error", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.024572}], "ok": true, "lines": [60]}
+{"lang": "rust", "task": "07-bed-merge", "class": "boundary", "tries": [{"compiled": true, "passed": 6, "total": 10, "cost": 0.01885}], "ok": true, "lines": [46]}
+{"lang": "rust", "task": "08-edit-align", "class": "order", "tries": [{"compiled": true, "passed": 8, "total": 10, "cost": 0.023494}], "ok": true, "lines": [44]}
+{"lang": "rust", "task": "09-newick-stats", "class": "edge", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.027514}], "ok": true, "lines": [48]}
+{"lang": "rust", "task": "10-toposort", "class": "order", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.018498}], "ok": true, "lines": [49, 54, 61]}
+{"lang": "rust", "task": "11-shortest-path", "class": "order", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.018602}], "ok": true, "lines": [49, 51]}
+{"lang": "rust", "task": "12-rpn-calc", "class": "arith", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.024058}], "ok": true, "lines": [47]}
+{"lang": "rust", "task": "13-ini-config", "class": "state", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.028802}], "ok": true, "lines": [73, 93]}
+{"lang": "rust", "task": "14-histogram", "class": "arith", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.016536000000000002}], "ok": true, "lines": [28]}
+{"lang": "rust", "task": "15-rle", "class": "edge", "tries": [{"compiled": true, "passed": 9, "total": 10, "cost": 0.020442000000000002}], "ok": true, "lines": [29]}
+{"lang": "rust", "task": "16-components", "class": "order", "tries": [{"compiled": true, "passed": 3, "total": 10, "cost": 0.01404}], "ok": true, "lines": [45]}
+{"lang": "rust", "task": "17-flagstat", "class": "arith", "tries": [{"compiled": true, "passed": 4, "total": 10, "cost": 0.027448}], "ok": true, "lines": [53]}
+{"lang": "rust", "task": "18-longest-orf", "class": "boundary", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.022242}], "ok": true, "lines": [35]}
+{"lang": "rust", "task": "19-ledger", "class": "state", "tries": [{"compiled": true, "passed": 7, "total": 10, "cost": 0.031484}], "ok": true, "lines": [110]}
+{"lang": "rust", "task": "20-running-stats", "class": "state", "tries": [{"compiled": true, "passed": 5, "total": 10, "cost": 0.024188}], "ok": true, "lines": [50, 52]}

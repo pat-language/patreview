@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 53,
+   "explanation": "The PATIENCE check rejects patience values of 1 (`p.unwrap() <= 1`), but the task allows any PATIENCE \u2265 1. Example 1 contains `eve 6 reg 1` and expects it to be accepted, so this program wrongly reports `error line 5: bad fields` for a valid input. The check should be `p.unwrap() < 1`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 53, \"explanation\": \"The PATIENCE check rejects patience values of 1 (`p.unwrap() <= 1`), but the task allows any PATIENCE \u2265 1. Example 1 contains `eve 6 reg 1` and expects it to be accepted, so this program wrongly reports `error line 5: bad fields` for a valid input. The check should be `p.unwrap() < 1`.\"}]}",
+ "cost": 0.0020188000000000003,
+ "found": true
+}

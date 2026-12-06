@@ -1,0 +1,69 @@
+// only comments first
+/* b */ /* c */
+/* multi
+line */ // after
+struct s {
+    int a;
+};
+f(function() {
+    g();
+}, 1);
+h({
+    1, 2
+}, {
+});
+a = {
+};
+if (x) {
+} else {
+}
+if (y) {
+    a;
+} else if (z) {
+    b;
+} else {
+    c;
+}
+do {
+    i++;
+}
+while (i < 3);
+for (;;) {
+}
+for (i = 0; i < n; i++) x++;
+{
+    {
+        {
+            deep;
+        }
+    }
+}
+{
+}
+if (a) {
+    b;
+} // why
+else {
+    c;
+}
+if (a) {
+    b;
+} /* inline */
+else {
+    c;
+}
+f(a, // first
+b /* second */ , c
+/* own */
+, d);
+x = 1; /* trailing block */
+y = 2;
+z = 3;
+w = (a + b);
+q = 1 /* spans
+  two lines */ + 2;
+r = 3;
+/* own line
+   block */
+s = 4;
+t = g("}", x == 0);

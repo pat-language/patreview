@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 356,
+   "explanation": "`depth` is incremented before the arguments are evaluated. Calls nested in the arguments, as in `f(g(1))`, are counted one level too deep. The overflow check on line 358 is also off by one: it uses `>= 50` after the increment, so it fires when only 49 calls are active instead of 50. The increment should come after the argument evaluation, and the check should be `depth >= 50` before it."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 356, \"explanation\": \"`depth` is incremented before the arguments are evaluated. Calls nested in the arguments, as in `f(g(1))`, are counted one level too deep. The overflow check on line 358 is also off by one: it uses `>= 50` after the increment, so it fires when only 49 calls are active instead of 50. The increment should come after the argument evaluation, and the check should be `depth >= 50` before it.\"}]}\n```",
+ "cost": 0.041794,
+ "found": true
+}

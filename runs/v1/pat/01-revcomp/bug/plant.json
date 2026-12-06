@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "01-revcomp",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.30166600000000005
+  }
+ ],
+ "ok": true,
+ "lines": [
+  29
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "15-rle",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 45,
+   "explanation": "The first byte of a count is accepted if it is any digit, including '0', and nothing later rejects it. '0A' decodes to an empty string and '03A' decodes to 'AAA', but both must produce `error`. The first digit has to be 1-9."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 45, \"explanation\": \"The first byte of a count is accepted if it is any digit, including '0', and nothing later rejects it. '0A' decodes to an empty string and '03A' decodes to 'AAA', but both must produce `error`. The first digit has to be 1-9.\"}]}\n```",
+ "cost": 0.022796900000000002,
+ "found": true
+}

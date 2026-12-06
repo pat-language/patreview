@@ -1,0 +1,21 @@
+{"lang": "pat", "task": "01-revcomp", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.096776, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "02-kmer-top", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.100758, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.09382199999999999, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "04-csv-groupby", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.103464, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "05-fastq-filter", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0225647, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "06-matmul", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.029422700000000003, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "07-bed-merge", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0225747, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "08-edit-align", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0226047, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "09-newick-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0309787, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "10-toposort", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.026738699999999997, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "11-shortest-path", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.030910700000000003, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0270887, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0324107, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "14-histogram", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0202187, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "15-rle", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.023750700000000003, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "16-components", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0183267, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "17-flagstat", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0232447, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "18-longest-orf", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.029714699999999997, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "19-ledger", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0335207, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "20-running-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0298747, "pat_context": "guide+examples", "solved_round": 0}
+{"lang": "pat", "task": "__pycache__", "error": "[Errno 2] No such file or directory: 'tasks/__pycache__/task.md'"}

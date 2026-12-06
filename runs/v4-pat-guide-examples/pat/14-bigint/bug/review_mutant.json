@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 240,
+   "explanation": "When both values are negative, cmp_big returns the raw magnitude comparison. For negative numbers the order must be reversed, so `-5 < -3` gives `false` instead of `true`, and `-3 > -5` gives `false` instead of `true`. The fix is to return `-c` when `a.neg` is true."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 240, \"explanation\": \"When both values are negative, cmp_big returns the raw magnitude comparison. For negative numbers the order must be reversed, so `-5 < -3` gives `false` instead of `true`, and `-3 > -5` gives `false` instead of `true`. The fix is to return `-c` when `a.neg` is true.\"}]}\n```",
+ "cost": 0.0341739,
+ "found": true
+}

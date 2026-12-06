@@ -1,0 +1,57 @@
+line 5: mv: zz: No such file or directory
+line 6: mv: d1/zz/q: No such file or directory
+line 7: mv: zz/q: No such file or directory
+line 8: mv: d1/f/q: Not a directory
+line 9: mv: d1: Invalid argument
+line 10: mv: d1/d2: Invalid argument
+line 11: mv: d1/new: Invalid argument
+line 12: mv: d1: Invalid argument
+line 14: mv: /: Invalid argument
+
+g
+line 19: mkdir: d1/d2/f: No such file or directory
+line 22: mv: e: Is a directory
+line 25: mv: e: Not a directory
+line 26: mv: e/x: Not a directory
+line 27: mv: e/x/: Not a directory
+line 29: cp: d1: Is a directory
+line 30: cp: e/x: No such file or directory
+line 31: cp: e/x: No such file or directory
+line 32: cp: e: Invalid argument
+line 33: cp: e/d2: Invalid argument
+line 34: cp: e/new: Invalid argument
+
+line 41: cp: /root2: Invalid argument
+line 42: cp: /: Is a directory
+line 44: mv: d1/x/y: No such file or directory
+line 46: mv: /e: Device or resource busy
+line 47: mv: .: Device or resource busy
+line 48: mv: ..: Device or resource busy
+line 49: mv: /: Device or resource busy
+line 50: cp: copy: Invalid argument
+line 51: cp: copy: Invalid argument
+/
+  d2/
+  e/
+  f/
+    d1/
+      d2
+      g
+      x/
+        x
+    sub/
+      d1/
+        d2
+        g
+        x/
+          x
+      d2
+      f
+      renamed
+      x/
+        d1/
+          d2
+          g
+          x/
+            x
+        x

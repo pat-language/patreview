@@ -1,0 +1,10 @@
+workers 004
+Z 1 b
+b 1 q c
+c 1 e d
+d 1 c
+e 2 b
+q 2 b
+B 1 Z
+x 1 y
+y 1 x

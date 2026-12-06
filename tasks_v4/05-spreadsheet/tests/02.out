@@ -1,0 +1,11 @@
+A1 empty
+A1 #PARSE
+A1 empty
+line 10: bad command
+B2 #PARSE
+C3 5
+---
+A1 0
+B2 #PARSE
+C3 #PARSE
+Z99 7

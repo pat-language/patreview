@@ -1,0 +1,27 @@
+{
+ "lang": "pat",
+ "task": "06-matmul",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.24341509999999994,
+ "solved_round": 2
+}

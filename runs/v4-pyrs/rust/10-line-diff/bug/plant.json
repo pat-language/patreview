@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "10-line-diff",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 1,
+   "total": 10,
+   "cost": 0.045270000000000005
+  }
+ ],
+ "ok": true,
+ "lines": [
+  156
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/pilot/pat/13-ini-config/round0/sol.pat: error: 53:16: `Result[str, IoError]` has no attribute or method `unwrap_or`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/13-ini-config"
+}

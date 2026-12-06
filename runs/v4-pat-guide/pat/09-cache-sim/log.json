@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.0563669,
+ "pat_context": "guide",
+ "solved_round": 0
+}

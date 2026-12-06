@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "17-flagstat",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 87,
+   "explanation": "`int(...)` truncates toward zero, but `mapped_pct` must be rounded to 2 decimals. In Example 1, 2/3 gives 6666.67, which truncates to 6666 and prints `66.66` instead of the expected `66.67`. Any percentage whose third decimal is 5 or more comes out one hundredth too low. The value needs rounding (e.g. `round(...)`) before the integer split into whole and fractional parts."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 87, \"explanation\": \"`int(...)` truncates toward zero, but `mapped_pct` must be rounded to 2 decimals. In Example 1, 2/3 gives 6666.67, which truncates to 6666 and prints `66.66` instead of the expected `66.67`. Any percentage whose third decimal is 5 or more comes out one hundredth too low. The value needs rounding (e.g. `round(...)`) before the integer split into whole and fractional parts.\"}]}\n```",
+ "cost": 0.0247069,
+ "found": true
+}

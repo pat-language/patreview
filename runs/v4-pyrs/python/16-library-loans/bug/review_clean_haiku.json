@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "16-library-loans",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0084616
+}

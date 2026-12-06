@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "12-rpn-calc",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 89,
+   "explanation": "Subtraction is computed as b - a, but `b` is the top of the stack and `a` is the value below it. The task requires a - b. Example: `10 3 -` gives -7 instead of 7, and `4 2 swap -` gives 2 instead of -2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 89, \"explanation\": \"Subtraction is computed as b - a, but `b` is the top of the stack and `a` is the value below it. The task requires a - b. Example: `10 3 -` gives -7 instead of 7, and `4 2 swap -` gives 2 instead of -2.\"}]}\n```",
+ "cost": 0.023608900000000002,
+ "found": true
+}

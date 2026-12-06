@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 243,
+   "explanation": "The flag check accepts `-r` for `rmdir`, but the spec gives `rmdir` no flag, so `rmdir -r PATH` must be rejected with `bad command`. This code instead runs the removal (`rec` is only consulted by rm/cp, so `rmdir -r` behaves like plain `rmdir`)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 243, \"explanation\": \"The flag check accepts `-r` for `rmdir`, but the spec gives `rmdir` no flag, so `rmdir -r PATH` must be rejected with `bad command`. This code instead runs the removal (`rec` is only consulted by rm/cp, so `rmdir -r` behaves like plain `rmdir`).\"}]}",
+ "cost": 0.007199189999999999,
+ "found": true
+}

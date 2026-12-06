@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 37,
+   "explanation": "The unsorted-arrival check uses `T <= prevT`, which also rejects equal arrival times. The task says equal times are allowed, so it should be `T < prevT`. Input with two customers at the same time is wrongly reported as `unsorted arrival`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 37, \"explanation\": \"The unsorted-arrival check uses `T <= prevT`, which also rejects equal arrival times. The task says equal times are allowed, so it should be `T < prevT`. Input with two customers at the same time is wrongly reported as `unsorted arrival`.\"}]}",
+ "cost": 0.0021062999999999998,
+ "found": true
+}

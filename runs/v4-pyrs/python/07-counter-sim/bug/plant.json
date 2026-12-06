@@ -1,0 +1,23 @@
+{
+ "lang": "python",
+ "task": "07-counter-sim",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 10,
+   "total": 10,
+   "cost": 0.034314
+  },
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.0618751
+  }
+ ],
+ "ok": true,
+ "lines": [
+  37
+ ]
+}

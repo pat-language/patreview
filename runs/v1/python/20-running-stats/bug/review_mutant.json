@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "20-running-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 35,
+   "explanation": "`stats.setdefault(k, (0, 0, 0))` inserts the queried key into `stats` with n=0. The final loop then prints a line for every key in `stats`, so a key that was only queried (e.g. `zz` in Example 1) appears as `zz\t0\tNA\tNA` after `== final`. The task says to print only keys with at least one value. Use `stats.get(k, (0, 0, 0))` instead."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 35, \"explanation\": \"`stats.setdefault(k, (0, 0, 0))` inserts the queried key into `stats` with n=0. The final loop then prints a line for every key in `stats`, so a key that was only queried (e.g. `zz` in Example 1) appears as `zz\\t0\\tNA\\tNA` after `== final`. The task says to print only keys with at least one value. Use `stats.get(k, (0, 0, 0))` instead.\"}]}\n```",
+ "cost": 0.014221999999999999,
+ "found": true
+}

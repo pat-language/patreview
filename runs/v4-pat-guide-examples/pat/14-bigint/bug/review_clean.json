@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "14-bigint",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0381559
+}

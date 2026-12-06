@@ -1,0 +1,39 @@
+line 5: mkdir: p/f: File exists
+line 6: mkdir: p/f/g: Not a directory
+line 7: mkdir: p/n1/n2/../n3/../../f/x: Not a directory
+line 13: mkdir: /: File exists
+line 14: mkdir: ..: File exists
+line 15: mkdir: p/q: File exists
+one two
+
+a b c
+line 22: write: p/q: Is a directory
+line 23: write: p/q/: Is a directory
+a b c
+line 27: write: p/zz/w: No such file or directory
+line 28: touch: p/f/x: Not a directory
+line 29: cat: p: Is a directory
+line 30: cat: /: Is a directory
+''"x" $A
+f
+m1/
+n1/
+new
+q/
+q2/
+f
+/
+  p/
+    f
+    m1/
+      m2/
+        f/
+          x
+    n1/
+      n2/
+      n3/
+    new
+    q/
+      r/
+    q2/
+  w

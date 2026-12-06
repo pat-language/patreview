@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "03-gc-window",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 31,
+   "explanation": "The loop condition `p + w < n` is off by one. The task reports every window with `p + W <= L`, so the condition must be `p + w <= n`. As written, a window that ends exactly at the last base is skipped. Example 1 shows this: L=10, W=4, S=2, and the window at p=6 (`7 10 0.5000`) is never printed."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 31, \"explanation\": \"The loop condition `p + w < n` is off by one. The task reports every window with `p + W <= L`, so the condition must be `p + w <= n`. As written, a window that ends exactly at the last base is skipped. Example 1 shows this: L=10, W=4, S=2, and the window at p=6 (`7 10 0.5000`) is never printed.\"}]}\n```",
+ "cost": 0.299292,
+ "found": true
+}

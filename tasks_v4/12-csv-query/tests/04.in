@@ -1,0 +1,46 @@
+k,name,v,w
+1,apple,10,3
+2,pear,-4,0
+3,"a,b",7,-2
+4,fig,10,
+5,,0,8
+---
+SELECT
+SELECT k,
+SELECT k v
+select k from t
+SELECT COUNT(k)
+SELECT SUM(*)
+SELECT k WHERE
+SELECT k WHERE v
+SELECT k WHERE v = = 1
+SELECT k WHERE (v = 1
+SELECT k WHERE v = 1) 
+SELECT k WHERE NOT
+SELECT k GROUP k
+SELECT k ORDER BY
+SELECT k ORDER BY v ASC DESC
+SELECT k LIMIT
+SELECT k LIMIT -0
+SELECT k LIMIT 1 2
+SELECT k LIMIT x
+SELECT k WHERE v == 1
+SELECT k WHERE v <> 1
+SELECT k WHERE v = - 1
+SELECT k WHERE name = 'abc
+SELECT k WHERE name = 'it''s' AND ;
+SELECT k; 
+SELECT k WHERE v=1#
+SELECT 1
+SELECT 'x'
+SELECT k WHERE 1 = 1 ORDER BY k LIMIT 3
+SELECT k WHERE NOT NOT (v > 0 AND (w < 5 OR k = 5)) ORDER BY w DESC
+SELECT k,k,k LIMIT 2
+SELECT k WHERE v >= -4 AND v<=7
+SELECT max(k), Min(k), count(*) WHERE k!=3
+SELECT k WHERE name = '' OR name = 'a,b'
+SELECT k WHERE (v = 10) WHERE w = 1
+SELECT k ORDER BY v, k DESC
+SELECT k WHERE v = 10 OR v = 7 AND k = 1
+SELECT k WHERE (v = 10 OR v = 7) AND k = 1
+SELECT k WHERE 'b' > 'a,b'

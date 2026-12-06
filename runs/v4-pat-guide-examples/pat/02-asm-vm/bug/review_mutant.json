@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 257,
+   "explanation": "When assembly errors are found, the spec requires exit code 2, but the program calls exit(1). Exit code 1 is reserved for runtime errors, so every erroneous program gets the wrong exit status (Example 2 expects 2)."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 257, \"explanation\": \"When assembly errors are found, the spec requires exit code 2, but the program calls exit(1). Exit code 1 is reserved for runtime errors, so every erroneous program gets the wrong exit status (Example 2 expects 2).\"}]}\n```",
+ "cost": 0.11412800000000001,
+ "found": true
+}

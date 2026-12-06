@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "02-asm-vm",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 94,
+   "explanation": "When assembly errors are found, the task requires exit code 2, but this calls `std::process::exit(1)`. The error output itself is correct, so only the exit code is wrong."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 94, \"explanation\": \"When assembly errors are found, the task requires exit code 2, but this calls `std::process::exit(1)`. The error output itself is correct, so only the exit code is wrong.\"}]}",
+ "cost": 0.0029801999999999997,
+ "found": true
+}

@@ -1,0 +1,34 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-04-json-pretty-vpy9bvqv/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat && cat guide.md && ls examples\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-04-json-pretty-vpy9bvqv && cat > sol.pat <<'EOF'\\n\\\"\\\"\\\"JSON subset validator and pretty-printer.\\\"\\\"\\\"\\n\\ndef enc(s:"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i 's/^    id = p.value()/    var id = p.value()/; s/^    \\\"\\\"\\\"Read stdin and process each document.\\\"\\\"\\\"/    \\\"\\\"\\\"Read stdin and process each document.\\\\n\\\\n    throws IoError: st"
+ ],
+ [
+  "Edit",
+  "{\"replace_all\": false, \"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-04-json-pretty-vpy9bvqv/sol.pat\", \"old_string\": \"    id = p.value()\", \"new_string\": \"    var id "
+ ],
+ [
+  "Edit",
+  "{\"replace_all\": false, \"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-04-json-pretty-vpy9bvqv/sol.pat\", \"old_string\": \"    \\\"\\\"\\\"Read stdin and process each document."
+ ],
+ [
+  "Bash",
+  "{\"command\": \"patc sol.pat -o sol --release 2>&1 | head -40; ./sol<e1.in; echo $?; ./sol<e2.in; echo $?; printf '' | ./sol; echo $?\"}"
+ ]
+]

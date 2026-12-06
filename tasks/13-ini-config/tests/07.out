@@ -1,0 +1,8 @@
+line 3: duplicate key k
+line 7: duplicate key k
+[s]
+j== =
+k=1
+[s.t]
+[t]
+k=3

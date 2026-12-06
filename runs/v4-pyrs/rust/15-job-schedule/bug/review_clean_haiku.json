@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "15-job-schedule",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.010411300000000002
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "04-json-pretty",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 67,
+   "explanation": "After a leading `0` the code only rejects `. e E`, not a following digit. In `[01, 2]` or `01`, the number `0` is accepted and the `1` is then reported as `expected ',' or ']'` or `trailing content`. The spec requires `invalid number` at the `1`, so the check should also include the digits 0-9."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 67, \"explanation\": \"After a leading `0` the code only rejects `. e E`, not a following digit. In `[01, 2]` or `01`, the number `0` is accepted and the `1` is then reported as `expected ',' or ']'` or `trailing content`. The spec requires `invalid number` at the `1`, so the check should also include the digits 0-9.\"}]}\n```",
+ "cost": 0.033114000000000005,
+ "found": true
+}

@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "01-tiny-interp",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.06032799999999999
+}

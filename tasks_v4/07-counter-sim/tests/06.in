@@ -1,0 +1,26 @@
+counters VV
+2  c0  2  vip  5
+2 c1 2 vip 6
+4 c2 3 reg 5
+4  c3  5  reg  3
+4 c4 2 reg 3
+4 c5 4 vip 4
+5 c6 1 reg 2
+5  c7  5  vip  6
+5 c8 4 reg 5
+7 c9 4 reg 3
+ 8  c10  1  vip  4 
+ 8 c11 3 vip 1 
+10 c12 2 vip 2
+12 c13 1 reg 5
+13  c14  4  vip  5
+13  c15  3  reg  5
+15  c16  5  reg  4
+15 c17 5 reg 3
+ 15 c18 4 reg 4 
+16 c19 1 reg 2
+16 c20 3 reg 1
+16 c21 4 reg 5
+17 c22 4 vip 6
+17 c23 2 vip 6
+19 c24 1 reg 3

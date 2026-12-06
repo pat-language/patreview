@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 86,
+   "explanation": "In add(), `nested[t]` is reset to false before finalize_item() runs. When the previous item of this list already has nested lists (nested[t] is true), finalize_item() then emits the item again as `<li>pend</li>` instead of closing it with `</li>`. Example 1 shows this: the second `nested *a*` item is printed twice. The reset must come after finalize_item()."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 86, \"explanation\": \"In add(), `nested[t]` is reset to false before finalize_item() runs. When the previous item of this list already has nested lists (nested[t] is true), finalize_item() then emits the item again as `<li>pend</li>` instead of closing it with `</li>`. Example 1 shows this: the second `nested *a*` item is printed twice. The reset must come after finalize_item().\"}]}",
+ "cost": 0.00902829,
+ "found": true
+}

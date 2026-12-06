@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "17-flagstat",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 53,
+   "explanation": "The task requires mapq30 to count mapped records with MAPQ >= 30, but the code uses `mapq > 30`, so records with MAPQ exactly 30 are not counted. Example 2's r9 has MAPQ 30 and must be counted, so the expected mapq30 of 3 would come out as 2."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 53, \"explanation\": \"The task requires mapq30 to count mapped records with MAPQ >= 30, but the code uses `mapq > 30`, so records with MAPQ exactly 30 are not counted. Example 2's r9 has MAPQ 30 and must be counted, so the expected mapq30 of 3 would come out as 2.\"}]}",
+ "cost": 0.016046,
+ "found": true
+}

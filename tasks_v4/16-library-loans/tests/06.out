@@ -1,0 +1,342 @@
+added B1 copies 1
+added B2 copies 2
+added C-3 copies 2
+added 9 copies 2
+joined ann limit 1
+joined bob limit 4
+joined cy limit 4
+joined dee limit 2
+joined ed limit 4
+line 10: exceeds balance 0.00
+line 11: not borrowed
+line 12: exceeds balance 0.00
+line 13: not borrowed
+line 14: not borrowed
+borrowed bob B2 due 18
+borrowed dee B2 due 19
+returned bob B2
+line 18: available
+line 19: exceeds balance 0.00
+borrowed cy 9 due 21
+report day 7
+member ann owes 0.00 loans 0
+member bob owes 0.00 loans 0
+member cy owes 0.00 loans 1
+loan cy 9 due 21 renewals 0
+member dee owes 0.00 loans 1
+loan dee B2 due 19 renewals 0
+member ed owes 0.00 loans 0
+book 9 total 2 shelf 1 loaned 1 aside 0 queue 0
+book B1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book B2 total 2 shelf 1 loaned 1 aside 0 queue 0
+book C-3 total 2 shelf 2 loaned 0 aside 0 queue 0
+borrowed bob B1 due 21
+line 24: already borrowed
+returned cy 9
+returned bob B1
+line 27: available
+borrowed ed B2 due 24
+borrowed ed C-3 due 24
+returned ed C-3
+line 31: bad command
+reserved cy B2 position 1
+returned dee B2
+hold B2 for cy until 14
+line 34: day out of order
+line 35: exceeds balance 0.00
+borrowed cy B2 due 26
+borrowed cy 9 due 28
+returned ed B2
+line 39: available
+line 40: available
+added B1 copies 2
+borrowed bob C-3 due 29
+line 43: exceeds balance 0.00
+returned bob C-3
+borrowed cy C-3 due 31
+renewed cy B2 due 33
+returned cy C-3
+line 48: exceeds balance 0.00
+line 49: exceeds balance 0.00
+line 50: exceeds balance 0.00
+borrowed ed B1 due 36
+line 52: available
+line 53: exceeds balance 0.00
+line 54: available
+line 55: exceeds balance 0.00
+borrowed dee 9 due 39
+returned cy 9
+returned cy B2
+renewed ed B1 due 39
+line 60: day out of order
+renewed ed B1 due 41
+line 62: day out of order
+line 63: member exists bob
+borrowed cy B2 due 42
+borrowed ann B1 due 42
+line 67: exceeds balance 0.00
+reserved dee B1 position 1
+returned ann B1
+hold B1 for dee until 36
+borrowed dee C-3 due 48
+line 72: already reserved
+returned dee C-3
+returned dee 9
+reserved bob B1 position 1
+returned cy B2
+returned ed B1
+hold B1 for bob until 38
+reserved cy B1 position 1
+borrowed bob B1 due 50
+expired B1 for dee
+hold B1 for cy until 40
+line 81: available
+renewed bob B1 due 52
+line 83: not borrowed
+added B1 copies 3
+added B1 copies 4
+line 86: already borrowed
+borrowed cy B1 due 52
+added N9 copies 1
+borrowed ann C-3 due 53
+renewed cy B1 due 53
+returned cy B1
+line 92: available
+returned ann C-3
+line 94: bad command
+renewed bob B1 due 55
+line 96: available
+line 97: available
+returned bob B1
+line 99: not borrowed
+borrowed dee 9 due 57
+added B2 copies 3
+line 102: available
+line 103: available
+line 104: already borrowed
+returned dee 9
+line 106: not borrowed
+line 107: exceeds balance 0.00
+line 108: not borrowed
+line 109: exceeds balance 0.00
+line 110: bad command
+borrowed cy 9 due 61
+returned cy 9
+borrowed ann B2 due 61
+line 114: exceeds balance 0.00
+renewed ann B2 due 62
+borrowed bob C-3 due 62
+line 117: exceeds balance 0.00
+line 118: already borrowed
+returned bob C-3
+renewed ann B2 due 65
+line 121: limit reached
+line 122: exceeds balance 0.00
+line 123: available
+borrowed cy 9 due 67
+borrowed bob 9 due 67
+line 126: already borrowed
+joined deex limit 3
+renewed bob 9 due 67
+line 129: already borrowed
+reserved ed 9 position 1
+added NC-3 copies 1
+returned ann B2
+borrowed ann B2 due 67
+returned bob 9
+hold 9 for ed until 56
+renewed ann B2 due 67
+returned ann B2
+borrowed ed 9 due 67
+borrowed dee B1 due 68
+borrowed dee C-3 due 68
+returned dee C-3
+line 142: unavailable
+borrowed ed B2 due 68
+borrowed ann C-3 due 69
+renewed ed B2 due 69
+returned ed 9
+added C-3 copies 3
+line 148: already borrowed
+line 149: already borrowed
+line 150: not borrowed
+line 151: available
+borrowed ed C-3 due 70
+renewed dee B1 due 72
+borrowed dee B2 due 73
+joined bobx limit 3
+line 156: already borrowed
+line 157: member exists bob
+line 158: exceeds balance 0.00
+line 159: member exists bob
+borrowed cy B2 due 73
+reserved ann B2 position 1
+line 163: member exists cy
+line 164: exceeds balance 0.00
+line 165: exceeds balance 0.00
+borrowed bob C-3 due 74
+line 167: exceeds balance 0.00
+line 168: limit reached
+renewed bob C-3 due 74
+line 170: already borrowed
+borrowed cy B1 due 75
+returned dee B1
+line 173: already borrowed
+line 174: exceeds balance 0.00
+borrowed dee B1 due 75
+line 176: day out of order
+line 177: day out of order
+reserved cy C-3 position 1
+line 179: already borrowed
+line 180: exceeds balance 0.00
+renewed dee B1 due 80
+borrowed ed B1 due 80
+line 183: already borrowed
+line 184: holds pending
+line 185: already borrowed
+line 186: member exists dee
+line 187: exceeds balance 0.00
+added NB2 copies 1
+returned ann C-3 fee 0.50
+hold C-3 for cy until 74
+reserved dee C-3 position 1
+line 191: overdue loan
+added N9 copies 2
+line 193: already borrowed
+line 194: already borrowed
+line 195: already borrowed
+line 196: not borrowed
+line 197: exceeds balance 0.50
+returned dee B1
+line 199: exceeds balance 0.50
+expired C-3 for cy
+hold C-3 for dee until 78
+expired C-3 for dee
+line 200: overdue loan
+line 201: already borrowed
+line 202: already borrowed
+returned ed C-3 fee 4.50
+paid ed 2.25 balance 2.25
+paid ann 0.25 balance 0.25
+line 206: overdue loan
+returned cy 9 fee 5.00
+returned dee B2 fee 3.75
+hold B2 for ann until 91
+returned cy B2 fee 3.75
+added C-3 copies 4
+line 211: bad command
+expired B2 for ann
+line 212: available
+line 213: fees owed 8.75
+line 214: fees owed 3.75
+line 215: available
+line 216: fees owed 3.75
+line 217: fees owed 3.75
+report day 96
+member ann owes 0.25 loans 0
+member bob owes 0.00 loans 1
+loan bob C-3 due 74 renewals 1
+member bobx owes 0.00 loans 0
+member cy owes 8.75 loans 1
+loan cy B1 due 75 renewals 0
+member dee owes 3.75 loans 0
+member deex owes 0.00 loans 0
+member ed owes 2.25 loans 2
+loan ed B1 due 80 renewals 0
+loan ed B2 due 69 renewals 1
+book 9 total 2 shelf 2 loaned 0 aside 0 queue 0
+book B1 total 4 shelf 2 loaned 2 aside 0 queue 0
+book B2 total 3 shelf 2 loaned 1 aside 0 queue 0
+book C-3 total 4 shelf 3 loaned 1 aside 0 queue 0
+book N9 total 2 shelf 2 loaned 0 aside 0 queue 0
+book NB2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NC-3 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 219: fees owed 8.75
+line 220: fees owed 8.75
+returned bob C-3 fee 5.00
+returned ed B1 fee 4.50
+added 9 copies 3
+paid ann 0.25 balance 0.00
+line 225: fees owed 8.75
+line 226: fees owed 3.75
+returned cy B1 fee 5.00
+line 228: available
+line 229: bad command
+line 230: fees owed 6.75
+added NB1 copies 1
+returned ed B2 fee 5.00
+line 233: fees owed 3.75
+line 234: not borrowed
+line 235: not borrowed
+line 236: not borrowed
+line 237: fees owed 11.75
+line 238: day out of order
+line 239: fees owed 3.75
+line 240: not borrowed
+line 241: fees owed 13.75
+line 242: not borrowed
+line 243: bad command
+line 244: fees owed 3.75
+line 245: fees owed 13.75
+paid bob 5.00 balance 0.00
+line 247: fees owed 11.75
+line 248: bad command
+borrowed ann 9 due 145
+line 250: limit reached
+line 251: fees owed 11.75
+line 252: not borrowed
+line 253: exceeds balance 13.75
+renewed ann 9 due 147
+returned ann 9
+borrowed ann 9 due 148
+line 257: limit reached
+line 258: member exists bob
+line 259: fees owed 3.75
+renewed ann 9 due 148
+line 261: day out of order
+line 262: fees owed 3.75
+borrowed bob B1 due 148
+renewed bob B1 due 148
+returned bob B1
+line 266: fees owed 13.75
+line 267: exceeds balance 11.75
+line 268: fees owed 3.75
+returned ann 9
+line 270: member exists ed
+added C-3 copies 5
+line 272: fees owed 3.75
+line 273: not borrowed
+line 274: not borrowed
+line 275: not borrowed
+line 276: fees owed 3.75
+line 277: not borrowed
+line 278: available
+added 9 copies 4
+added C-3 copies 6
+line 282: not borrowed
+added NC-3 copies 2
+line 284: not borrowed
+paid ed 11.75 balance 0.00
+borrowed ann 9 due 153
+line 288: fees owed 13.75
+returned ann 9
+line 290: fees owed 13.75
+line 291: not borrowed
+line 292: not borrowed
+line 293: available
+line 294: available
+line 295: not borrowed
+line 296: available
+line 297: not borrowed
+added NC-3 copies 3
+line 299: not borrowed
+borrowed ed C-3 due 155
+added NB1 copies 2
+paid cy 3.02 balance 10.73
+added 9 copies 5
+line 304: available
+renewed ed C-3 due 157
+line 306: fees owed 10.73
+renewed ed C-3 due 157
+paid cy 5.36 balance 5.37
+borrowed ann B1 due 157

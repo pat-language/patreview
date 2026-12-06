@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "03-expr-parser",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 176,
+   "explanation": "The exponent loop is capped at 63 iterations (`b.min(63)`), but exponents up to 64 are allowed. For a = -1 and b = 64 the correct result is 1 (which fits in i64), but this loop computes (-1)^63 = -1. The cap should be `b` (or the loop should run b times), not `b.min(63)`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 176, \"explanation\": \"The exponent loop is capped at 63 iterations (`b.min(63)`), but exponents up to 64 are allowed. For a = -1 and b = 64 the correct result is 1 (which fits in i64), but this loop computes (-1)^63 = -1. The cap should be `b` (or the loop should run b times), not `b.min(63)`.\"}]}",
+ "cost": 0.0038275,
+ "found": true
+}

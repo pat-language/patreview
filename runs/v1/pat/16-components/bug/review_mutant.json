@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "16-components",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 48,
+   "explanation": "The sort key uses (n + 1 - v) as its tiebreak, so components of equal size are ordered by min vertex descending. The spec wants min ascending. In Example 2 the size-1 components come out as 5, 3, 1 instead of 1, 3, 5. The tiebreak should be v itself, and the decode on line 54 should then use m directly rather than n + 1 - m."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 48, \"explanation\": \"The sort key uses (n + 1 - v) as its tiebreak, so components of equal size are ordered by min vertex descending. The spec wants min ascending. In Example 2 the size-1 components come out as 5, 3, 1 instead of 1, 3, 5. The tiebreak should be v itself, and the decode on line 54 should then use m directly rather than n + 1 - m.\"}]}\n```",
+ "cost": 0.0190709,
+ "found": true
+}

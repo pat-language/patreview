@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "11-regex-match",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 194,
+   "explanation": "The match end is chosen with min(e), which gives the shortest match. The task requires the longest, so this should be max(e). For example, `/(a|ab)(c|bcd)/` on `abcd` and `/x*/` on `xxx` report the wrong end."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 194, \"explanation\": \"The match end is chosen with min(e), which gives the shortest match. The task requires the longest, so this should be max(e). For example, `/(a|ab)(c|bcd)/` on `abcd` and `/x*/` on `xxx` report the wrong end.\"}]}\n```",
+ "cost": 0.027972,
+ "found": true
+}

@@ -1,0 +1,10 @@
+{
+ "lang": "python",
+ "task": "12-csv-query",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.058812,
+ "found": false
+}

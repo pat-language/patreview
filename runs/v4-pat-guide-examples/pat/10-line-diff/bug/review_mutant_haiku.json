@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 135,
+   "explanation": "The grouping test uses `< 2 * c`, but two changes separated by exactly 2c keeps must join the same hunk (`<=`). With c=0 this also splits adjacent changes, e.g. the `-z` `+x` `+` run in example 2 should be one hunk but comes out as several. Example 1 (c=1, gap of 2 keeps) is affected the same way."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 135, \"explanation\": \"The grouping test uses `< 2 * c`, but two changes separated by exactly 2c keeps must join the same hunk (`<=`). With c=0 this also splits adjacent changes, e.g. the `-z` `+x` `+` run in example 2 should be one hunk but comes out as several. Example 1 (c=1, gap of 2 keeps) is affected the same way.\"}]}",
+ "cost": 0.00403359,
+ "found": true
+}

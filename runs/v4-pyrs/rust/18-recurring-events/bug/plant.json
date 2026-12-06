@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "18-recurring-events",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.09249399999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  320
+ ]
+}

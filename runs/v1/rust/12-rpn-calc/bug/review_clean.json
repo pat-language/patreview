@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "12-rpn-calc",
+ "which": "clean",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.015584
+}

@@ -1,0 +1,21 @@
+{"lang": "pat", "task": "01-revcomp", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.061802, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "02-kmer-top", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.068564, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.060648, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "04-csv-groupby", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.07149, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "05-fastq-filter", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0195549, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "06-matmul", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0287829, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "07-bed-merge", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0232749, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "08-edit-align", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0217649, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "09-newick-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.031818900000000004, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "10-toposort", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0294089, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "11-shortest-path", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0310109, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0241289, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0287309, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "14-histogram", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.019618899999999998, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "15-rle", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.023880900000000004, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "16-components", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0159269, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "17-flagstat", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0231549, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "18-longest-orf", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0267849, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "19-ledger", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0367009, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "20-running-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0275549, "pat_context": "guide", "solved_round": 0}
+{"lang": "pat", "task": "__pycache__", "error": "[Errno 2] No such file or directory: 'tasks/__pycache__/task.md'"}

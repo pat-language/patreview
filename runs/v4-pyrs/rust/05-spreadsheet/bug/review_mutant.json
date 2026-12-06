@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 29,
+   "explanation": "`valid_cell` accepts row numbers with a leading zero such as `A01` or `A05`, because the digits are parsed and only the 1..=99 range is checked. The task says a cell name has no leading zeros, so `A01` must not be a cell name. As written, `print A01` is not rejected with `bad command` (Example 2 expects line 14 to be rejected), `A01 = 5` is accepted as a set line, and a ref `A01` is treated as a valid cell instead of `#REF`."
+  }
+ ],
+ "raw": "{\"bugs\":[{\"line\":29,\"explanation\":\"`valid_cell` accepts row numbers with a leading zero such as `A01` or `A05`, because the digits are parsed and only the 1..=99 range is checked. The task says a cell name has no leading zeros, so `A01` must not be a cell name. As written, `print A01` is not rejected with `bad command` (Example 2 expects line 14 to be rejected), `A01 = 5` is accepted as a set line, and a ref `A01` is treated as a valid cell instead of `#REF`.\"}]}",
+ "cost": 0.058574,
+ "found": true
+}

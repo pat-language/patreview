@@ -1,0 +1,37 @@
+event a 2023-02-29 10:00 30
+event a 2024-02-29 24:00 30
+event a 2024-02-29 10:00 0
+event a 2024-02-29 10:00 010
+event a 2024-02-29 10:00 10081
+event a 2024-02-29 10:00 10080 weekly MO,MO count 2
+event a 2024-02-29 10:00 30 weekly mo count 2
+event a 2024-02-29 10:00 30 daily count 0
+event a 2024-02-29 10:00 30 daily count 10000
+event a 2024-02-29 10:00 30 daily until 2024-02-28
+event a 2024-02-29 10:00 30 daily until 2024-02-30
+event a 2024-02-29 10:00 30 daily
+event a 2024-02-29 10:00 30 count 3
+event a 2024-02-29 10:00 30 weekly count 3
+event a 2024-02-29 10:00 30 daily MO count 3
+event a 2024-02-29 10:00 30 hourly count 3
+event a-b 2023-02-29 24:00 0
+event a 2023-02-29 24:00 0
+event a 2024-02-29 24:00 0
+event a 2024-02-29 10:00 30 daily until 2024-02-29
+event a 1999-01-01 10:00 30
+cancel b 2024-02-29
+cancel a 2023-02-29
+cancel a 2024-03-01
+cancel a-b 2024-03-01
+cancel a 2024-02-29
+cancel a 2024-02-29
+agenda 2024-03-01 2024-02-29
+agenda 2024-02-29 2024-02-29
+agenda 2024-02-29 2024-02-30
+conflicts 2024-02-29 2024-03-01
+cancel a
+list
+
+   agenda    1999-01-01   1999-01-01   
+event b 1901-01-01 00:00 1 weekly SU,SA,FR,TH,WE,TU,MO count 9999
+agenda 1901-01-01 1901-01-02

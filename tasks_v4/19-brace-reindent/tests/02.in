@@ -1,0 +1,4 @@
+// odd characters are fine in comments: @ # $ ` ' \
+s = "@#$`'\\"; /* @ ' */ t = s;
+c = 'x';
+d = @;

@@ -1,0 +1,28 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 6,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 7,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.8180423,
+ "pat_context": "guide+examples",
+ "solved_round": 2
+}

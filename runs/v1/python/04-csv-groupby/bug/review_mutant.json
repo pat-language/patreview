@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "04-csv-groupby",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 21,
+   "explanation": "`pat.match` only anchors at the start of the line, so trailing text is ignored. Malformed lines such as `_x,-3,4` (a second comma) or `a,1234567890` (10 digits) are accepted as `_x,-3` and `a,123456789` instead of being skipped. This gives wrong statistics and a wrong `skipped` count; Example 2 fails. Use `pat.fullmatch(line)` instead."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 21, \"explanation\": \"`pat.match` only anchors at the start of the line, so trailing text is ignored. Malformed lines such as `_x,-3,4` (a second comma) or `a,1234567890` (10 digits) are accepted as `_x,-3` and `a,123456789` instead of being skipped. This gives wrong statistics and a wrong `skipped` count; Example 2 fails. Use `pat.fullmatch(line)` instead.\"}]}",
+ "cost": 0.01309,
+ "found": true
+}

@@ -1,0 +1,514 @@
+ENCODE 1
+aaaaaaaaaaaaabaaa
+DECODE
+symbols 9
+104 4
+111 3
+32 4
+10 4
+100 3
+119 3
+114 3
+108 2
+101 4
+bits 193
+data 91708ba5feb5acbe4e1fcd6f3f3404acab4e7027c18c4bde0
+DECODE
+symbols 7
+32 3
+100 3
+101 3
+114 3
+108 3
+111 1
+10 3
+bits 82
+data d750f1a31cc8201ec70e8
+DECODE
+symbols 14
+50 5
+40 4
+35 5
+44 5
+41 4
+38 5
+32 2
+10 4
+39 5
+34 3
+36 4
+42 4
+33 3
+48 5
+bits 152
+data 36d68a66102c1dedd5caebf481f499c88d3998
+ENCODE 6
+o 
+woelholhloleelelr llllohleohlo
+h
+llhoeh hwdl eeo o 
+wheoehrohelewhhlwhohhheoo
+e w
+DECODE
+symbols 3
+98 2
+97 1
+10 2
+bits 48
+data f3330d07b792
+ENCODE 1
+heeheeelhl
+DECODE
+symbols 7
+99 3
+32 3
+97 3
+98 3
+10 2
+92 2
+34 3
+bits 261
+data 9e2f4dfeef9db3d2ce72d7a2b376696ca698a3145cd605939426766e3d57676c10
+DECODE
+symbols 7
+92 5
+97 1
+34 5
+99 4
+32 4
+98 2
+10 4
+bits 276
+data d3971e0b7fef95c2cfb5978b5cadea776b1010f0b10e49bc216f0b6622b6e3441dcfe
+DECODE
+symbols 22
+68 5
+44 5
+42 5
+47 5
+115 4
+94 4
+116 4
+61 5
+120 4
+121 4
+71 5
+105 4
+91 5
+33 5
+119 4
+57 5
+10 4
+96 4
+111 4
+59 5
+85 5
+32 5
+bits 108
+data a81f4b74b2e5c710c9fbf9f93a0
+ENCODE 0
+ENCODE 5
+bbbabbbaabbabbaaaaa
+bbaaabaababababababaaaab
+bbbba
+babbabbababbbbaab
+abbbbbaaaabbabaabbaba
+ENCODE 0
+DECODE
+symbols 0
+bits 0
+data -
+DECODE
+symbols 7
+34 3
+92 3
+98 2
+32 3
+97 3
+99 3
+10 3
+bits 146
+data 8ff94d7ed4e0b766ae8cf26235dcc0060e5e8
+DECODE
+symbols 0
+bits 0
+data -
+ENCODE 5
+le
+lhh  oll  elherehee
+ehheoehellwlle
+wlodh llo wheoe 
+olloohlwloledrodhdloohl  roehe
+ENCODE 6
+looollehhhoeel
+lw hwehwllohlorlhelw
+whowlhelol
+oohll
+eorhlewhllh
+w ooheo lelll ol hhe
+ENCODE 3
+babbaaa
+abbababaababaaaaaaaaaaaaaabaab
+aaabaaaaabaaaabbaaaaabab
+DECODE
+symbols 7
+98 3
+32 4
+34 3
+10 4
+97 2
+99 2
+92 3
+bits 73
+data b2567d17f6d0728780f0
+ENCODE 0
+DECODE
+symbols 56
+65 6
+52 6
+37 6
+126 6
+121 6
+41 6
+66 6
+33 6
+118 6
+42 6
+112 6
+50 6
+67 6
+61 6
+45 6
+77 6
+122 6
+72 6
+100 6
+91 6
+125 6
+59 6
+110 6
+92 5
+54 6
+106 6
+63 6
+49 5
+58 6
+78 6
+103 6
+32 6
+56 6
+53 6
+82 6
+109 6
+79 6
+73 6
+83 6
+62 6
+57 6
+97 6
+10 4
+119 6
+120 6
+89 6
+102 6
+70 6
+94 6
+39 6
+116 5
+108 6
+99 6
+71 6
+90 5
+111 5
+bits 414
+data c68f9e96d812e61d5a4eb073fa6f106724d870c9c7aa58ccb3e13952159e820f3068bb1ae5941a1644ab6eb776e448a683f1bacf
+ENCODE 5
+aabbaabaaabbaabaabaaaa
+aab
+aba
+aaabbabaaabaabbbaaaaabbaaaaa
+aabbabaaabaabbaabbbaaabaabaaa
+ENCODE 5
+bcaaaabc 
+aba
+aacacaaaa\\aacabaaaa  \aaaaab
+acaab
+cabaaaaacaa"baa
+DECODE
+symbols 0
+bits 0
+data -
+ENCODE 6
+bb""c\
+ a\ bb
+"\ cabbaa\"
+ 
+" b"cca
+ "  ba" b aa b"\c\b" bba
+DECODE
+symbols 8
+104 2
+108 2
+111 3
+100 5
+119 5
+10 4
+101 3
+32 3
+bits 191
+data cb6de118593cd0f82bd45de58b1cf2ca4badc7fc5373749c
+DECODE
+symbols 0
+bits 0
+data -
+ENCODE 6
+abbbbbab
+b
+aaaabaabaaa
+baabaa
+aabbaaaaabbabaabbaaaaba
+babbbbabbbaaaa
+ENCODE 6
+%#!!   ! #!)!$%/  !
+   $     !! "" $  "   " !  !
+$    !!" " ! % !  !#!#! 
+  #! !  "! #!   !  ! 
+# !!    
+! 
+DECODE
+symbols 2
+98 1
+10 2
+bits 61
+data 37fbc6fbd98d8df0
+ENCODE 0
+ENCODE 0
+DECODE
+symbols 3
+97 1
+98 2
+10 2
+bits 81
+data 19edbcf16fccc479eec38
+DECODE
+symbols 8
+10 4
+32 4
+111 3
+119 4
+108 2
+100 4
+104 2
+101 3
+bits 140
+data 94c71dd0f46ab873bb16bd24e40df2e014c
+DECODE
+symbols 6
+35 4
+36 4
+33 2
+34 4
+32 1
+10 4
+bits 79
+data 7520a4759a0144d89f18
+ENCODE 4
+l hollhrh 
+h oeoeeho 
+eo
+roeldeooelrl hlwwwoh
+DECODE
+symbols 3
+10 2
+97 1
+98 2
+bits 57
+data f3ff6d863704670
+DECODE
+symbols 6
+98 2
+99 3
+10 5
+34 5
+32 4
+97 1
+bits 120
+data a419935edfee01bd613c71dc81249e
+DECODE
+symbols 3
+10 2
+97 1
+98 2
+bits 128
+data c030f0778c981f82f3c7e06db837bc2
+DECODE
+symbols 5
+97 2
+99 2
+98 2
+10 3
+92 2
+bits 33
+data f17a10630
+DECODE
+symbols 7
+97 2
+10 4
+99 3
+98 2
+34 3
+92 4
+32 3
+bits 295
+data f4acd9a7d544e0d0bf0f6a429ac84dfb93e7c803f301c46c2e9ba5034442bfc0b32d46829c
+DECODE
+symbols 7
+32 3
+92 3
+97 3
+99 2
+34 3
+10 3
+98 3
+bits 182
+data bad99def8ac90f3d7bcbe0e5717768d99d4f6000531588
+DECODE
+symbols 9
+114 3
+101 3
+111 2
+100 3
+104 4
+119 4
+108 3
+32 4
+10 4
+bits 223
+data 910fbf94ea5200e6177e3bf304aef13dabcc2b144851e57033745618
+DECODE
+symbols 0
+bits 0
+data -
+ENCODE 0
+DECODE
+symbols 5
+10 3
+101 1
+108 3
+104 2
+108 3
+bits 13
+data 8f30
+DECODE
+symbols 44
+87 6
+123 5
+116 6
+46 6
+61 4
+44 5
+120 5
+124 5
+58 6
+56 6
+126 5
+10 4
+107 6
+49 6
+36 6
+45 6
+88 6
+60 6
+41 5
+64 5
+94 6
+67 6
+59 6
+97 5
+62 6
+80 6
+92 6
+86 6
+55 6
+81 6
+109 6
+51 5
+74 5
+102 6
+37 5
+121 6
+50 5
+99 6
+69 6
+111 6
+100 5
+40 6
+83 5
+93 6
+bits 322
+data 67b9b55f469aad44eee589ef201e8e681c9fd103485b037d36f2e2709bd62a95ae7a31c2b59475980
+ENCODE 0
+DECODE
+symbols 3
+10 2
+98 2
+97 1
+bits 131
+data fff36181bd3cdd9b1db367c3c7ecff30f
+DECODE
+symbols 3
+97 1
+10 2
+98 2
+bits 15
+data 6004
+DECODE
+symbols 9
+10 4
+119 4
+108 2
+111 3
+114 4
+32 3
+104 3
+101 3
+100 4
+bits 216
+data 576244c0e414a583f183bcb2003347bfe6421f46159174fee841dc
+ENCODE 0
+ENCODE 0
+DECODE
+symbols 10
+119 4
+104 4
+114 5
+100 3
+101 4
+32 3
+108 2
+10 5
+111 2
+111 2
+bits 134
+data 64aa7605bdde1c27da15dcd6498b69c8f8
+ENCODE 4
+"\\\ c
+cabcbcc"" cbb\c
+ bcab"acba bac aa 
+ cbcba \
+ENCODE 1
+"($!""# %!!)'! 
+DECODE
+symbols 5
+99 1
+98 3
+10 2
+97 3
+97 3
+bits 15
+data 583c
+ENCODE 3
+wldrlrllhwoew   ohoo erlool
+ellwww
+wdd
+ENCODE 0

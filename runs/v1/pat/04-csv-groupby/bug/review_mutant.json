@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "04-csv-groupby",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 91,
+   "explanation": "The check `len(parts) >= 2` accepts lines with more than one comma. A valid line has exactly one comma, so this must be `len(parts) == 2`. For example, `_x,-3,4` splits into three parts and is wrongly accepted with value -3 instead of being skipped. This gives wrong counts and statistics, and a wrong `skipped` count."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 91, \"explanation\": \"The check `len(parts) >= 2` accepts lines with more than one comma. A valid line has exactly one comma, so this must be `len(parts) == 2`. For example, `_x,-3,4` splits into three parts and is wrongly accepted with value -3 instead of being skipped. This gives wrong counts and statistics, and a wrong `skipped` count.\"}]}\n```",
+ "cost": 0.30468799999999996,
+ "found": true
+}

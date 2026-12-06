@@ -1,0 +1,1971 @@
+added K0 copies 1
+added K1 copies 1
+added K2 copies 2
+added K3 copies 2
+added K4 copies 2
+added K5 copies 2
+added K6 copies 2
+added K7 copies 1
+added K8 copies 2
+added K9 copies 1
+joined ma limit 5
+joined mb limit 3
+joined mc limit 2
+joined md limit 3
+joined me limit 3
+joined mf limit 5
+joined mg limit 3
+joined mh limit 3
+joined mi limit 5
+joined mj limit 1
+joined mk limit 1
+joined ml limit 5
+added K7 copies 2
+line 24: available
+borrowed mk K6 due 14
+line 26: not borrowed
+returned mk K6
+line 28: available
+line 29: exceeds balance 0.00
+line 30: not borrowed
+line 31: member exists mj
+line 32: not borrowed
+line 33: not borrowed
+line 34: not borrowed
+borrowed mc K1 due 17
+line 36: available
+line 37: exceeds balance 0.00
+borrowed md K7 due 19
+line 39: exceeds balance 0.00
+borrowed ml K5 due 20
+reserved mf K1 position 1
+returned ml K5
+line 43: day out of order
+borrowed ml K6 due 32
+added NK2 copies 1
+line 46: exceeds balance 0.00
+returned md K7
+line 48: exceeds balance 0.00
+borrowed mb K5 due 35
+joined mbx limit 3
+line 51: exceeds balance 0.00
+line 52: available
+borrowed mi K2 due 35
+returned mb K5 fee 2.00
+line 55: not borrowed
+line 56: overdue loan
+borrowed mf K7 due 58
+reserved mb K1 position 2
+returned mc K1 fee 5.00
+hold K1 for mf until 47
+line 60: day out of order
+borrowed mf K1 due 58
+line 62: exceeds balance 5.00
+line 63: already borrowed
+line 64: fees owed 5.00
+line 65: available
+paid mc 5.00 balance 0.00
+line 67: day out of order
+paid mb 2.00 balance 0.00
+line 69: exceeds balance 0.00
+reserved mg K1 position 2
+returned mf K1
+hold K1 for mb until 51
+reserved mc K1 position 2
+returned mf K7
+reserved mf K1 position 3
+reserved mk K1 position 4
+line 76: exceeds balance 0.00
+borrowed mb K1 due 64
+borrowed mg K9 due 64
+borrowed md K4 due 64
+borrowed md K2 due 64
+renewed md K4 due 66
+added K9 copies 2
+borrowed mh K9 due 66
+renewed mg K9 due 67
+returned mb K1
+hold K1 for mg until 56
+line 86: already borrowed
+returned md K4
+line 88: bad command
+renewed mh K9 due 69
+renewed mg K9 due 69
+borrowed mg K1 due 69
+line 92: renewal limit
+reserved mg K2 position 1
+borrowed mh K7 due 69
+reserved me K2 position 2
+borrowed md K3 due 70
+borrowed ma K5 due 70
+line 98: overdue loan
+line 99: day out of order
+added NK1 copies 1
+borrowed mk K4 due 71
+renewed mh K9 due 71
+line 103: exceeds balance 0.00
+returned mg K9
+borrowed mb K9 due 71
+borrowed md K4 due 71
+borrowed mf K8 due 72
+returned mh K9
+line 109: already borrowed
+returned mi K2 fee 5.00
+hold K2 for mg until 74
+returned mk K4
+returned md K3 fee 0.25
+paid mi 1.15 balance 3.85
+paid md 0.25 balance 0.00
+expired K2 for mg
+hold K2 for me until 78
+expired K2 for me
+returned ma K5 fee 5.00
+added K0 copies 2
+borrowed mc K8 due 107
+added K1 copies 2
+hold K1 for mc until 96
+line 119: already reserved
+returned md K4 fee 5.00
+borrowed mc K1 due 107
+paid ma 2.50 balance 2.50
+line 123: available
+line 124: overdue loan
+reserved mg K8 position 1
+paid ma 2.50 balance 0.00
+line 127: not borrowed
+returned mc K8
+hold K8 for mg until 98
+line 129: available
+paid md 2.50 balance 2.50
+returned md K2 fee 5.00
+line 132: overdue loan
+line 133: holds pending
+line 134: overdue loan
+line 135: overdue loan
+returned mf K8 fee 5.00
+line 137: not borrowed
+expired K8 for mg
+line 138: overdue loan
+borrowed mk K4 due 113
+line 140: limit reached
+line 141: member exists mh
+borrowed ma K5 due 113
+line 143: overdue loan
+reserved mb K1 position 3
+line 145: already borrowed
+line 146: member exists mc
+line 147: holds pending
+line 148: fees owed 5.00
+returned mc K1
+hold K1 for mf until 103
+line 150: fees owed 5.00
+line 151: overdue loan
+returned ma K5
+reserved me K1 position 3
+returned mg K1 fee 5.00
+hold K1 for mk until 105
+added K8 copies 3
+returned mk K4
+line 157: exceeds balance 5.00
+line 158: fees owed 3.85
+expired K1 for mf
+hold K1 for mb until 107
+expired K1 for mk
+hold K1 for me until 109
+expired K1 for mb
+expired K1 for me
+line 159: overdue loan
+borrowed mk K6 due 137
+paid mg 5.00 balance 0.00
+reserved mb K6 position 1
+line 163: overdue loan
+returned mb K9 fee 5.00
+line 165: exceeds balance 7.50
+returned ml K6 fee 5.00
+hold K6 for mb until 126
+returned mk K6
+line 168: fees owed 5.00
+returned mh K7 fee 5.00
+expired K6 for mb
+line 170: not borrowed
+line 171: not borrowed
+line 172: not borrowed
+line 173: fees owed 5.00
+line 174: not borrowed
+line 175: fees owed 5.00
+line 176: not borrowed
+line 177: not borrowed
+line 178: bad command
+report day 139
+member ma owes 0.00 loans 0
+member mb owes 5.00 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member md owes 7.50 loans 0
+member me owes 0.00 loans 0
+member mf owes 5.00 loans 0
+member mg owes 0.00 loans 0
+member mh owes 5.00 loans 0
+member mi owes 3.85 loans 0
+member mj owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 5.00 loans 0
+book K0 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K1 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K2 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K3 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K4 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K5 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K6 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K7 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K8 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K9 total 2 shelf 2 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 180: fees owed 5.00
+borrowed mc K7 due 154
+line 182: exceeds balance 5.00
+returned mc K7
+added NK5 copies 1
+report day 142
+member ma owes 0.00 loans 0
+member mb owes 5.00 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member md owes 7.50 loans 0
+member me owes 0.00 loans 0
+member mf owes 5.00 loans 0
+member mg owes 0.00 loans 0
+member mh owes 5.00 loans 0
+member mi owes 3.85 loans 0
+member mj owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 5.00 loans 0
+book K0 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K1 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K2 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K3 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K4 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K5 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K6 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K7 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K8 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K9 total 2 shelf 2 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+borrowed mc K1 due 157
+borrowed me K3 due 157
+returned mc K1
+returned me K3
+line 190: not borrowed
+added K4 copies 3
+line 192: available
+borrowed me K6 due 159
+line 195: fees owed 5.00
+line 196: fees owed 5.00
+line 197: fees owed 5.00
+joined mex limit 3
+returned me K6
+line 200: available
+borrowed ma K0 due 159
+line 202: fees owed 7.50
+returned ma K0
+line 204: not borrowed
+line 205: day out of order
+line 206: exceeds balance 5.00
+line 207: not borrowed
+line 208: available
+paid mb 2.55 balance 2.45
+borrowed ma K0 due 162
+line 211: exceeds balance 0.00
+returned ma K0
+line 213: bad command
+line 214: fees owed 7.50
+line 215: day out of order
+line 216: exceeds balance 5.00
+line 217: not borrowed
+line 218: fees owed 5.00
+line 219: available
+line 220: fees owed 7.50
+line 221: not borrowed
+report day 149
+member ma owes 0.00 loans 0
+member mb owes 2.45 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member md owes 7.50 loans 0
+member me owes 0.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 5.00 loans 0
+member mg owes 0.00 loans 0
+member mh owes 5.00 loans 0
+member mi owes 3.85 loans 0
+member mj owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 5.00 loans 0
+book K0 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K1 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K2 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K3 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K4 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K5 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K6 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K7 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K8 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K9 total 2 shelf 2 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 223: not borrowed
+line 224: not borrowed
+line 225: fees owed 5.00
+borrowed mb K1 due 163
+line 227: available
+line 228: fees owed 5.00
+returned mb K1
+borrowed mj K1 due 164
+returned mj K1
+line 232: not borrowed
+line 233: exceeds balance 3.85
+line 234: not borrowed
+paid ml 5.00 balance 0.00
+paid mf 5.00 balance 0.00
+line 237: exceeds balance 0.00
+borrowed mb K6 due 168
+line 239: exceeds balance 0.00
+borrowed mg K6 due 168
+reserved ml K6 position 1
+borrowed mg K7 due 168
+reserved ma K6 position 2
+line 244: already borrowed
+paid md 4.06 balance 3.44
+returned mg K7
+returned mg K6
+hold K6 for ml until 160
+reserved me K6 position 2
+returned mb K6
+hold K6 for ma until 160
+line 250: fees owed 3.44
+paid mi 1.92 balance 1.93
+line 252: not borrowed
+borrowed mf K5 due 173
+line 254: already reserved
+borrowed ma K6 due 173
+borrowed ml K6 due 173
+line 257: member exists ma
+paid mh 0.65 balance 4.35
+line 260: already borrowed
+returned ma K6
+hold K6 for me until 162
+borrowed me K6 due 173
+borrowed ml K5 due 173
+renewed ml K5 due 174
+line 265: unavailable
+borrowed mi K8 due 174
+returned me K6
+renewed mi K8 due 174
+returned mf K5
+borrowed mi K5 due 174
+reserved mg K5 position 1
+returned mi K5
+hold K5 for mg until 163
+renewed mi K8 due 174
+reserved mc K5 position 1
+returned mi K8
+line 276: not borrowed
+added K7 copies 3
+returned ml K5
+hold K5 for mc until 166
+paid mb 2.45 balance 0.00
+borrowed mg K5 due 177
+borrowed mf K0 due 178
+line 283: exceeds balance 3.44
+reserved me K5 position 1
+returned mg K5
+hold K5 for me until 167
+line 286: fees owed 3.44
+borrowed mc K5 due 178
+returned mc K5
+returned ml K6
+borrowed me K5 due 178
+returned mf K0
+line 292: member exists mg
+paid mi 1.93 balance 0.00
+returned me K5
+line 295: available
+line 296: fees owed 4.35
+line 297: not borrowed
+paid mh 4.35 balance 0.00
+line 299: not borrowed
+borrowed mk K8 due 179
+returned mk K8
+line 302: not borrowed
+borrowed mc K9 due 179
+returned mc K9
+line 305: not borrowed
+borrowed mi K4 due 179
+borrowed ma K4 due 179
+line 308: not borrowed
+line 310: available
+returned mi K4
+line 312: fees owed 3.44
+line 313: exceeds balance 0.00
+borrowed me K0 due 180
+line 315: not borrowed
+borrowed mh K5 due 180
+line 317: bad command
+line 318: available
+line 319: not borrowed
+line 320: available
+returned me K0
+paid md 1.72 balance 1.72
+paid md 1.72 balance 0.00
+line 324: exceeds balance 0.00
+returned ma K4
+borrowed mb K0 due 182
+line 327: member exists mex
+line 328: exceeds balance 0.00
+borrowed mj K7 due 183
+borrowed mi K1 due 183
+line 331: available
+line 332: exceeds balance 0.00
+borrowed me K7 due 183
+line 334: available
+line 335: exceeds balance 0.00
+returned mi K1
+line 337: exceeds balance 0.00
+line 338: exceeds balance 0.00
+borrowed mi K1 due 185
+line 340: available
+returned mj K7
+added K1 copies 3
+line 343: overdue loan
+line 344: overdue loan
+line 345: exceeds balance 0.00
+line 346: available
+line 347: available
+line 348: not borrowed
+line 349: available
+borrowed md K1 due 208
+line 351: exceeds balance 0.00
+line 352: overdue loan
+line 353: exceeds balance 0.00
+line 354: bad command
+returned mi K1 fee 2.50
+returned mh K5 fee 3.75
+returned md K1
+returned me K7 fee 3.25
+returned mb K0 fee 3.50
+line 360: available
+added K9 copies 3
+line 362: fees owed 3.25
+line 363: fees owed 3.25
+borrowed ml K7 due 212
+line 365: not borrowed
+renewed ml K7 due 212
+borrowed mj K7 due 212
+returned ml K7
+borrowed mg K4 due 212
+line 370: exceeds balance 0.00
+line 372: available
+line 373: available
+renewed mj K7 due 215
+returned mj K7
+returned mg K4
+borrowed ml K3 due 216
+returned ml K3
+line 379: not borrowed
+line 380: not borrowed
+added K2 copies 3
+line 382: not borrowed
+line 383: not borrowed
+borrowed mg K9 due 216
+renewed mg K9 due 217
+joined max limit 3
+paid mh 3.05 balance 0.70
+line 389: available
+returned mg K9
+line 391: not borrowed
+line 392: available
+line 393: bad command
+line 394: exceeds balance 0.00
+line 395: not borrowed
+added K2 copies 4
+line 397: exceeds balance 0.00
+borrowed mf K0 due 220
+returned mf K0
+line 400: available
+line 401: not borrowed
+borrowed mg K6 due 221
+line 404: fees owed 3.25
+renewed mg K6 due 221
+borrowed mh K6 due 221
+reserved ml K6 position 1
+reserved mj K6 position 2
+line 409: not borrowed
+returned mg K6
+hold K6 for ml until 210
+line 411: member exists me
+borrowed ml K6 due 221
+line 413: exceeds balance 0.00
+report day 207
+member ma owes 0.00 loans 0
+member max owes 0.00 loans 0
+member mb owes 3.50 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member md owes 0.00 loans 0
+member me owes 3.25 loans 0
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 0
+member mg owes 0.00 loans 0
+member mh owes 0.70 loans 1
+loan mh K6 due 221 renewals 0
+member mi owes 2.50 loans 0
+member mj owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 0.00 loans 1
+loan ml K6 due 221 renewals 0
+book K0 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K1 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K2 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K3 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K4 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K5 total 2 shelf 2 loaned 0 aside 0 queue 0
+book K6 total 2 shelf 0 loaned 2 aside 0 queue 1
+book K7 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K8 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K9 total 3 shelf 3 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+added K2 copies 5
+line 416: holds pending
+paid me 3.25 balance 0.00
+line 418: holds pending
+line 419: holds pending
+line 420: fees owed 3.50
+returned ml K6
+hold K6 for mj until 214
+line 422: exceeds balance 0.70
+line 423: available
+borrowed mj K6 due 228
+renewed mh K6 due 230
+paid mh 0.35 balance 0.35
+line 427: unavailable
+borrowed mg K4 due 233
+returned mg K4
+borrowed mf K2 due 235
+line 431: not borrowed
+returned mf K2
+line 433: not borrowed
+borrowed me K0 due 236
+line 435: bad command
+paid mi 1.25 balance 1.25
+borrowed mh K9 due 238
+renewed mj K6 due 240
+line 439: exceeds balance 0.35
+line 440: bad command
+returned mh K9
+line 442: member exists mb
+added K5 copies 3
+line 445: bad command
+reserved ma K6 position 1
+paid mh 0.35 balance 0.00
+line 448: not borrowed
+returned me K0
+line 450: exceeds balance 0.00
+line 451: fees owed 3.50
+returned mh K6
+hold K6 for ma until 231
+borrowed mk K2 due 242
+borrowed ma K6 due 242
+line 455: already borrowed
+renewed mj K6 due 242
+line 457: limit reached
+borrowed mi K5 due 242
+line 459: member exists md
+renewed mk K2 due 242
+renewed ma K6 due 242
+paid mi 0.26 balance 0.99
+reserved mi K6 position 1
+line 464: already borrowed
+paid mi 0.99 balance 0.00
+borrowed mg K0 due 244
+line 468: already reserved
+line 469: exceeds balance 3.50
+returned mi K5
+returned mg K0
+line 472: holds pending
+borrowed mf K9 due 247
+line 475: limit reached
+borrowed md K4 due 247
+line 477: fees owed 3.50
+line 478: holds pending
+renewed md K4 due 249
+line 481: already borrowed
+line 482: limit reached
+line 483: fees owed 3.50
+renewed mf K9 due 251
+borrowed mc K2 due 251
+borrowed md K3 due 252
+reserved ml K6 position 2
+line 489: available
+returned mk K2
+paid mb 3.50 balance 0.00
+returned mj K6
+hold K6 for mi until 243
+borrowed mj K5 due 254
+borrowed mi K6 due 256
+returned md K3
+returned ma K6
+hold K6 for ml until 245
+borrowed ml K6 due 256
+added K6 copies 3
+borrowed ml K7 due 256
+line 502: available
+line 503: available
+line 504: available
+added K3 copies 3
+line 506: available
+renewed ml K6 due 257
+borrowed me K1 due 257
+line 509: bad command
+line 510: already borrowed
+borrowed ml K9 due 259
+returned ml K7
+line 513: available
+renewed me K1 due 260
+renewed mj K5 due 261
+returned me K1
+added K0 copies 3
+line 518: available
+line 519: available
+borrowed mk K7 due 261
+borrowed mc K0 due 261
+line 522: exceeds balance 0.00
+line 523: available
+line 524: exceeds balance 0.00
+borrowed mg K8 due 261
+line 526: exceeds balance 0.00
+line 527: available
+line 528: available
+returned mc K2
+borrowed mc K5 due 262
+renewed md K4 due 262
+returned ml K6
+line 533: member exists max
+line 534: exceeds balance 0.00
+borrowed mh K2 due 262
+returned mj K5
+returned ml K9
+renewed mi K6 due 262
+line 539: available
+line 540: not borrowed
+line 541: day out of order
+renewed mc K5 due 262
+returned mi K6
+renewed mh K2 due 262
+borrowed mh K7 due 262
+renewed mh K2 due 262
+line 548: limit reached
+renewed mf K9 due 264
+returned md K4
+renewed mc K0 due 264
+borrowed ma K4 due 264
+line 553: renewal limit
+line 554: exceeds balance 0.00
+returned mf K9
+line 556: exceeds balance 0.00
+renewed mh K7 due 264
+returned ma K4
+borrowed mi K5 due 264
+renewed mc K0 due 264
+joined mfx limit 3
+line 562: available
+line 563: day out of order
+line 564: exceeds balance 0.00
+renewed mi K5 due 264
+line 566: bad command
+line 567: limit reached
+line 568: not borrowed
+line 569: exceeds balance 0.00
+line 570: exceeds balance 0.00
+line 572: member exists mc
+borrowed ml K5 due 265
+line 574: already borrowed
+line 575: already borrowed
+returned mc K0
+reserved mg K5 position 1
+returned mc K5
+hold K5 for mg until 256
+reserved ma K5 position 1
+borrowed mc K7 due 268
+borrowed ml K4 due 268
+borrowed mg K5 due 268
+reserved mc K5 position 2
+reserved mf K5 position 3
+borrowed mj K3 due 270
+line 586: not borrowed
+line 587: already borrowed
+added K8 copies 4
+returned ml K5
+hold K5 for ma until 259
+reserved mg K7 position 1
+line 591: bad command
+returned mi K5
+hold K5 for mc until 260
+line 593: exceeds balance 0.00
+returned mh K2
+borrowed mc K5 due 271
+line 596: already borrowed
+line 597: day out of order
+returned mh K7
+hold K7 for mg until 261
+borrowed mg K7 due 272
+reserved mh K5 position 2
+line 601: holds pending
+line 602: exceeds balance 0.00
+renewed mk K7 due 273
+returned mc K5
+hold K5 for mf until 262
+line 605: exceeds balance 0.00
+line 606: member exists me
+added K8 copies 5
+expired K5 for ma
+hold K5 for mh until 263
+report day 260
+member ma owes 0.00 loans 0
+member max owes 0.00 loans 0
+member mb owes 0.00 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 1
+loan mc K7 due 268 renewals 0
+member md owes 0.00 loans 0
+member me owes 0.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 3
+loan mg K5 due 268 renewals 0
+loan mg K7 due 272 renewals 0
+loan mg K8 due 261 renewals 0
+member mh owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mj owes 0.00 loans 1
+loan mj K3 due 270 renewals 0
+member mk owes 0.00 loans 1
+loan mk K7 due 273 renewals 1
+member ml owes 0.00 loans 1
+loan ml K4 due 268 renewals 0
+book K0 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K1 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K2 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K3 total 3 shelf 2 loaned 1 aside 0 queue 0
+book K4 total 3 shelf 2 loaned 1 aside 0 queue 0
+book K5 total 3 shelf 0 loaned 1 aside 2 queue 0
+book K6 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K7 total 3 shelf 0 loaned 3 aside 0 queue 0
+book K8 total 5 shelf 4 loaned 1 aside 0 queue 0
+book K9 total 3 shelf 3 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+returned mg K5
+returned mk K7
+line 611: exceeds balance 0.00
+added K9 copies 4
+borrowed mf K5 due 274
+renewed mc K7 due 274
+borrowed mh K5 due 274
+renewed ml K4 due 274
+returned mc K7
+line 618: available
+returned mh K5
+renewed mg K8 due 275
+line 621: available
+returned mg K8
+borrowed mg K9 due 275
+renewed mg K9 due 275
+line 625: member exists ml
+line 626: available
+line 627: available
+added K0 copies 4
+line 629: bad command
+added K7 copies 4
+line 631: day out of order
+renewed mj K3 due 277
+borrowed mh K3 due 277
+renewed mg K7 due 277
+line 635: available
+returned mj K3
+line 637: available
+line 638: not borrowed
+returned mf K5
+line 640: available
+line 641: available
+returned ml K4
+borrowed md K3 due 277
+line 644: available
+borrowed me K6 due 277
+line 646: exceeds balance 0.00
+returned mg K9
+renewed mh K3 due 277
+borrowed ml K2 due 279
+borrowed mc K8 due 279
+borrowed mf K2 due 279
+renewed mg K7 due 279
+line 653: available
+line 654: exceeds balance 0.00
+borrowed ml K7 due 279
+added K8 copies 6
+line 657: renewal limit
+borrowed mj K3 due 279
+renewed mf K2 due 279
+reserved mk K3 position 1
+returned mh K3
+hold K3 for mk until 269
+returned mg K7
+returned mj K3
+renewed mf K2 due 280
+added K5 copies 4
+borrowed mk K3 due 280
+borrowed mc K7 due 282
+line 668: exceeds balance 0.00
+added NK7 copies 1
+renewed mk K3 due 284
+returned mf K2
+returned md K3
+added K4 copies 4
+borrowed mg K8 due 284
+returned ml K7
+borrowed mh K9 due 284
+line 677: limit reached
+borrowed mh K1 due 284
+returned mc K7
+borrowed mf K3 due 284
+line 681: bad command
+returned mh K1
+returned mk K3
+borrowed mk K8 due 284
+line 685: already borrowed
+line 686: exceeds balance 0.00
+line 687: not borrowed
+line 688: exceeds balance 0.00
+line 689: exceeds balance 0.00
+renewed mh K9 due 285
+line 691: available
+line 692: member exists mb
+line 693: not borrowed
+returned me K6
+borrowed mg K0 due 287
+renewed mk K8 due 287
+line 698: exceeds balance 0.00
+line 699: exceeds balance 0.00
+line 700: available
+renewed mf K3 due 287
+returned mc K8
+returned mg K0
+borrowed me K4 due 287
+returned mk K8
+borrowed ma K7 due 287
+added K6 copies 4
+returned ml K2
+line 709: available
+added K0 copies 5
+line 711: exceeds balance 0.00
+renewed mg K8 due 288
+returned mf K3
+line 714: day out of order
+line 715: available
+line 716: available
+line 717: available
+returned mh K9
+line 719: available
+line 720: exceeds balance 0.00
+added K0 copies 6
+returned mg K8
+returned me K4
+returned ma K7
+line 725: bad command
+added K4 copies 5
+line 727: not borrowed
+line 728: available
+line 729: available
+line 730: available
+borrowed ml K3 due 290
+borrowed mi K9 due 290
+line 733: available
+borrowed mc K2 due 290
+borrowed mj K4 due 290
+line 736: limit reached
+line 737: limit reached
+joined mlx limit 3
+returned mc K2
+joined mix limit 3
+joined mjx limit 3
+borrowed mf K7 due 301
+renewed mi K9 due 301
+line 744: available
+line 745: exceeds balance 0.00
+line 746: available
+line 747: exceeds balance 0.00
+returned ml K3
+borrowed mb K1 due 304
+borrowed mg K3 due 328
+added K8 copies 7
+borrowed mc K4 due 329
+renewed mg K3 due 331
+line 755: available
+line 756: overdue loan
+returned mf K7 fee 4.25
+line 758: fees owed 4.25
+line 759: overdue loan
+returned mb K1 fee 3.75
+borrowed mc K7 due 335
+borrowed ml K0 due 335
+line 763: fees owed 4.25
+line 764: limit reached
+line 765: fees owed 3.75
+paid mf 4.25 balance 0.00
+returned mc K7
+line 768: available
+line 769: available
+line 770: available
+borrowed mf K5 due 336
+renewed mf K5 due 338
+paid mb 3.75 balance 0.00
+borrowed mf K3 due 339
+borrowed mc K9 due 339
+line 777: available
+line 778: bad command
+returned mf K5
+added K8 copies 8
+line 781: available
+renewed ml K0 due 339
+line 783: exceeds balance 0.00
+line 784: available
+returned ml K0
+returned mc K4
+borrowed ma K3 due 339
+line 788: available
+returned mf K3
+line 790: exceeds balance 0.00
+line 791: available
+added K4 copies 6
+line 793: bad command
+line 794: bad command
+line 795: available
+borrowed ml K1 due 339
+returned ma K3
+line 798: available
+returned mg K3 fee 4.75
+borrowed mf K9 due 365
+borrowed mf K6 due 365
+line 802: exceeds balance 4.75
+line 803: overdue loan
+borrowed mf K0 due 367
+added K7 copies 5
+line 806: available
+added K0 copies 7
+line 808: not borrowed
+line 809: available
+borrowed md K0 due 369
+borrowed me K5 due 369
+line 812: overdue loan
+renewed mf K0 due 369
+borrowed md K6 due 369
+renewed mf K6 due 369
+returned mf K0
+line 817: available
+borrowed me K9 due 371
+paid mg 0.62 balance 4.13
+line 820: already borrowed
+returned md K0
+line 822: member exists mbx
+paid mg 4.13 balance 0.00
+line 824: overdue loan
+line 825: overdue loan
+reserved mb K9 position 1
+borrowed md K8 due 372
+line 828: exceeds balance 0.00
+renewed md K8 due 372
+line 830: overdue loan
+line 831: overdue loan
+borrowed mh K0 due 400
+returned mh K0
+line 834: overdue loan
+line 835: overdue loan
+line 836: overdue loan
+line 837: overdue loan
+line 838: exceeds balance 0.00
+returned me K9 fee 4.25
+hold K9 for mb until 391
+line 840: available
+line 841: available
+line 842: exceeds balance 4.25
+borrowed mb K9 due 404
+line 844: overdue loan
+line 845: overdue loan
+line 846: exceeds balance 4.25
+line 847: available
+line 848: member exists mc
+borrowed mh K0 due 406
+line 850: day out of order
+returned me K5 fee 5.00
+borrowed mk K6 due 406
+returned mf K6 fee 5.00
+line 854: unavailable
+line 855: already borrowed
+line 856: overdue loan
+line 857: overdue loan
+line 858: overdue loan
+reserved mj K9 position 1
+line 860: already reserved
+borrowed mb K4 due 407
+returned mc K9 fee 5.00
+hold K9 for mj until 398
+line 863: overdue loan
+returned mb K4
+line 865: overdue loan
+line 866: bad command
+line 867: overdue loan
+returned mb K9
+line 869: overdue loan
+paid mf 5.00 balance 0.00
+returned md K6 fee 5.00
+renewed mk K6 due 411
+renewed mk K6 due 411
+line 874: available
+line 875: exceeds balance 9.25
+paid me 9.25 balance 0.00
+expired K9 for mj
+line 877: overdue loan
+returned mh K0
+paid md 2.50 balance 2.50
+line 880: overdue loan
+joined mcx limit 3
+paid md 1.25 balance 1.25
+line 883: overdue loan
+returned mj K4 fee 5.00
+line 885: already borrowed
+returned md K8 fee 5.00
+borrowed mg K5 due 413
+line 888: overdue loan
+line 889: member exists max
+borrowed mb K5 due 413
+returned ml K1 fee 5.00
+returned mk K6
+returned mg K5
+line 894: fees owed 5.00
+returned mf K9 fee 5.00
+added K3 copies 4
+line 897: not borrowed
+line 898: fees owed 5.00
+paid mj 5.00 balance 0.00
+line 900: day out of order
+returned mi K9 fee 5.00
+renewed mb K5 due 418
+line 903: fees owed 5.00
+line 904: available
+line 905: bad command
+line 906: fees owed 5.00
+returned mb K5
+line 908: not borrowed
+line 909: available
+line 910: not borrowed
+line 911: member exists mf
+borrowed me K1 due 418
+returned me K1
+paid md 6.25 balance 0.00
+line 915: fees owed 5.00
+borrowed ma K4 due 418
+borrowed mj K7 due 418
+line 918: available
+line 919: exceeds balance 5.00
+paid mi 5.00 balance 0.00
+paid mc 1.60 balance 3.40
+borrowed ma K6 due 418
+renewed ma K4 due 418
+paid mf 5.00 balance 0.00
+returned mj K7
+renewed ma K4 due 418
+line 927: available
+returned ma K6
+returned ma K4
+borrowed mf K4 due 420
+line 931: available
+renewed mf K4 due 420
+line 933: fees owed 3.40
+returned mf K4
+line 935: member exists ma
+line 936: not borrowed
+borrowed md K6 due 420
+borrowed ma K9 due 420
+line 939: not borrowed
+borrowed me K7 due 421
+borrowed mh K6 due 421
+paid ml 5.00 balance 0.00
+returned ma K9
+paid mc 1.70 balance 1.70
+borrowed mb K9 due 430
+line 946: member exists mb
+line 947: available
+borrowed mc K9 due 432
+paid mc 1.70 balance 0.00
+line 950: exceeds balance 0.00
+line 951: available
+line 952: available
+borrowed ml K7 due 432
+line 954: member exists ma
+renewed mb K9 due 432
+line 956: member exists mex
+returned mc K9
+added K2 copies 6
+line 959: already borrowed
+added K8 copies 9
+returned ml K7
+line 962: available
+borrowed mi K7 due 435
+borrowed ma K2 due 435
+returned me K7
+renewed mb K9 due 435
+returned ma K2
+line 968: available
+borrowed mh K2 due 435
+line 970: exceeds balance 0.00
+joined mhx limit 3
+returned md K6 fee 0.25
+borrowed mj K8 due 436
+line 974: available
+returned mh K2
+added K4 copies 7
+borrowed mb K0 due 437
+borrowed mc K8 due 438
+line 979: renewal limit
+added NK0 copies 1
+line 981: available
+report day 425
+member ma owes 0.00 loans 0
+member max owes 0.00 loans 0
+member mb owes 0.00 loans 2
+loan mb K0 due 437 renewals 0
+loan mb K9 due 435 renewals 2
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 1
+loan mc K8 due 438 renewals 0
+member mcx owes 0.00 loans 0
+member md owes 0.25 loans 0
+member me owes 0.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 0
+member mh owes 0.00 loans 1
+loan mh K6 due 421 renewals 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 1
+loan mi K7 due 435 renewals 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 1
+loan mj K8 due 436 renewals 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 0.00 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 7 shelf 6 loaned 1 aside 0 queue 0
+book K1 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K2 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K3 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K4 total 7 shelf 7 loaned 0 aside 0 queue 0
+book K5 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K6 total 4 shelf 3 loaned 1 aside 0 queue 0
+book K7 total 5 shelf 4 loaned 1 aside 0 queue 0
+book K8 total 9 shelf 7 loaned 2 aside 0 queue 0
+book K9 total 4 shelf 3 loaned 1 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 983: available
+line 984: available
+paid md 0.12 balance 0.13
+returned mh K6 fee 5.00
+line 987: available
+paid mh 5.00 balance 0.00
+returned mb K9 fee 3.50
+borrowed me K9 due 464
+added K8 copies 10
+line 994: member exists mk
+paid md 0.06 balance 0.07
+returned mj K8 fee 3.50
+line 997: member exists ma
+borrowed mg K0 due 464
+line 999: available
+returned me K9
+borrowed ml K8 due 465
+line 1002: fees owed 3.50
+borrowed me K0 due 465
+returned mg K0
+borrowed mh K4 due 465
+borrowed mk K8 due 465
+renewed me K0 due 465
+added K7 copies 6
+line 1009: overdue loan
+line 1010: overdue loan
+line 1011: fees owed 3.50
+borrowed mf K9 due 465
+returned mf K9
+line 1014: member exists md
+line 1015: fees owed 3.50
+added NK3 copies 1
+line 1017: available
+renewed mh K4 due 467
+renewed mk K8 due 468
+line 1020: available
+line 1021: exceeds balance 0.07
+line 1022: member exists mc
+line 1023: available
+returned mk K8
+line 1025: overdue loan
+paid mb 1.75 balance 1.75
+borrowed mf K7 due 472
+line 1028: available
+line 1030: available
+borrowed mg K3 due 472
+line 1032: overdue loan
+returned mh K4
+borrowed ma K4 due 472
+borrowed md K7 due 472
+returned me K0
+line 1037: available
+returned mc K8 fee 5.00
+borrowed ma K2 due 472
+returned mb K0 fee 5.00
+line 1041: fees owed 6.75
+borrowed mg K4 due 472
+returned mg K4
+renewed ma K4 due 472
+returned ma K2
+line 1046: available
+line 1047: available
+returned ma K4
+borrowed mg K0 due 472
+renewed mf K7 due 474
+returned mi K7 fee 5.00
+added K5 copies 5
+line 1053: fees owed 6.75
+line 1054: member exists ml
+paid mi 5.00 balance 0.00
+added K9 copies 5
+borrowed mi K6 due 476
+borrowed ml K5 due 476
+borrowed mi K0 due 476
+borrowed ma K7 due 476
+line 1062: member exists mlx
+line 1063: available
+renewed mf K7 due 477
+added K3 copies 5
+returned mi K0
+renewed mi K6 due 477
+line 1068: already borrowed
+returned ml K5
+line 1070: available
+paid md 0.07 balance 0.00
+returned mg K3
+line 1073: fees owed 3.50
+returned mf K7
+line 1075: available
+borrowed md K0 due 479
+line 1077: fees owed 3.50
+borrowed md K6 due 479
+added K2 copies 7
+renewed md K6 due 479
+returned ml K8
+line 1082: limit reached
+paid mc 5.00 balance 0.00
+borrowed me K6 due 481
+paid mb 6.75 balance 0.00
+borrowed mg K7 due 482
+line 1087: available
+returned md K0
+borrowed mk K1 due 482
+renewed ma K7 due 482
+returned md K7
+renewed me K6 due 482
+borrowed mb K6 due 482
+line 1094: exceeds balance 0.00
+renewed mg K7 due 482
+returned mk K1
+renewed mb K6 due 482
+line 1098: already borrowed
+returned mi K6
+line 1100: available
+renewed md K6 due 484
+report day 470
+member ma owes 0.00 loans 1
+loan ma K7 due 482 renewals 1
+member max owes 0.00 loans 0
+member mb owes 0.00 loans 1
+loan mb K6 due 482 renewals 1
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member mcx owes 0.00 loans 0
+member md owes 0.00 loans 1
+loan md K6 due 484 renewals 2
+member me owes 0.00 loans 1
+loan me K6 due 482 renewals 1
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 2
+loan mg K0 due 472 renewals 0
+loan mg K7 due 482 renewals 1
+member mh owes 0.00 loans 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mix owes 0.00 loans 0
+member mj owes 3.50 loans 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member ml owes 0.00 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 7 shelf 6 loaned 1 aside 0 queue 0
+book K1 total 3 shelf 3 loaned 0 aside 0 queue 0
+book K2 total 7 shelf 7 loaned 0 aside 0 queue 0
+book K3 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K4 total 7 shelf 7 loaned 0 aside 0 queue 0
+book K5 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K6 total 4 shelf 1 loaned 3 aside 0 queue 0
+book K7 total 6 shelf 4 loaned 2 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 5 shelf 5 loaned 0 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+borrowed mb K8 due 484
+renewed mg K0 due 484
+returned me K6
+returned md K6
+borrowed mk K1 due 484
+line 1109: available
+line 1110: available
+line 1111: available
+returned mb K8
+line 1113: available
+line 1114: available
+borrowed ml K9 due 486
+borrowed mg K4 due 487
+paid mj 3.50 balance 0.00
+returned mk K1
+borrowed ma K3 due 487
+line 1121: available
+borrowed me K5 due 488
+borrowed mc K9 due 488
+line 1124: available
+joined mkx limit 3
+borrowed md K5 due 488
+borrowed mb K0 due 488
+returned mc K9
+renewed me K5 due 488
+line 1130: exceeds balance 0.00
+borrowed mf K0 due 488
+line 1132: not borrowed
+renewed ml K9 due 488
+line 1134: exceeds balance 0.00
+added K1 copies 4
+line 1136: exceeds balance 0.00
+line 1137: member exists mkx
+line 1138: available
+line 1140: available
+renewed ml K9 due 489
+returned md K5
+line 1143: available
+borrowed mk K1 due 491
+line 1145: available
+borrowed md K5 due 491
+line 1147: available
+returned mk K1
+borrowed mj K2 due 491
+borrowed ma K2 due 491
+line 1151: exceeds balance 0.00
+renewed ma K2 due 491
+line 1153: limit reached
+returned ma K7
+line 1155: day out of order
+line 1156: exceeds balance 0.00
+borrowed mf K4 due 491
+renewed ma K2 due 491
+line 1159: exceeds balance 0.00
+borrowed mh K0 due 491
+report day 477
+member ma owes 0.00 loans 2
+loan ma K2 due 491 renewals 2
+loan ma K3 due 487 renewals 0
+member max owes 0.00 loans 0
+member mb owes 0.00 loans 2
+loan mb K0 due 488 renewals 0
+loan mb K6 due 482 renewals 1
+member mbx owes 0.00 loans 0
+member mc owes 0.00 loans 0
+member mcx owes 0.00 loans 0
+member md owes 0.00 loans 1
+loan md K5 due 491 renewals 0
+member me owes 0.00 loans 1
+loan me K5 due 488 renewals 1
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 2
+loan mf K0 due 488 renewals 0
+loan mf K4 due 491 renewals 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 3
+loan mg K0 due 484 renewals 1
+loan mg K4 due 487 renewals 0
+loan mg K7 due 482 renewals 1
+member mh owes 0.00 loans 1
+loan mh K0 due 491 renewals 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 1
+loan mj K2 due 491 renewals 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member mkx owes 0.00 loans 0
+member ml owes 0.00 loans 1
+loan ml K9 due 489 renewals 2
+member mlx owes 0.00 loans 0
+book K0 total 7 shelf 3 loaned 4 aside 0 queue 0
+book K1 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K2 total 7 shelf 5 loaned 2 aside 0 queue 0
+book K3 total 5 shelf 4 loaned 1 aside 0 queue 0
+book K4 total 7 shelf 5 loaned 2 aside 0 queue 0
+book K5 total 5 shelf 3 loaned 2 aside 0 queue 0
+book K6 total 4 shelf 3 loaned 1 aside 0 queue 0
+book K7 total 6 shelf 5 loaned 1 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 5 shelf 4 loaned 1 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+returned ml K9
+returned mh K0
+borrowed mi K3 due 491
+line 1165: not borrowed
+line 1166: exceeds balance 0.00
+renewed mj K2 due 491
+borrowed mc K7 due 491
+returned mf K0
+line 1170: member exists max
+line 1171: exceeds balance 0.00
+returned md K5
+renewed mj K2 due 495
+borrowed mk K6 due 495
+added K5 copies 6
+returned ma K3
+line 1177: limit reached
+line 1178: bad command
+line 1179: exceeds balance 0.00
+borrowed mf K3 due 496
+borrowed mh K8 due 496
+borrowed ml K0 due 496
+added K2 copies 8
+borrowed mf K9 due 496
+line 1185: exceeds balance 0.00
+returned mi K3
+line 1187: already borrowed
+borrowed me K7 due 496
+renewed me K7 due 496
+borrowed md K5 due 496
+line 1191: available
+line 1192: already borrowed
+line 1193: exceeds balance 0.00
+borrowed me K2 due 496
+returned mf K4
+borrowed md K1 due 496
+borrowed mi K7 due 498
+line 1198: already borrowed
+renewed ml K0 due 498
+returned me K7
+line 1202: limit reached
+line 1203: available
+line 1204: bad command
+line 1205: already borrowed
+line 1206: limit reached
+line 1207: exceeds balance 0.00
+line 1208: limit reached
+returned mk K6
+line 1210: exceeds balance 0.00
+borrowed mc K1 due 502
+line 1212: member exists mhx
+returned mj K2
+returned mb K6 fee 1.50
+borrowed ml K3 due 504
+returned me K5 fee 0.50
+added K0 copies 8
+paid mb 1.50 balance 0.00
+paid me 0.25 balance 0.25
+returned mi K7
+line 1221: bad command
+line 1223: available
+paid me 0.25 balance 0.00
+line 1225: available
+returned md K5
+line 1227: exceeds balance 0.00
+line 1228: overdue loan
+line 1229: exceeds balance 0.00
+line 1230: overdue loan
+line 1231: exceeds balance 0.00
+line 1232: member exists mb
+returned md K1
+line 1234: overdue loan
+line 1235: overdue loan
+line 1236: day out of order
+line 1237: overdue loan
+returned ml K0
+line 1239: overdue loan
+returned mf K3 fee 0.25
+line 1241: overdue loan
+line 1242: available
+line 1243: overdue loan
+line 1244: overdue loan
+line 1245: bad command
+returned ml K3 fee 1.50
+line 1247: already borrowed
+returned mb K0 fee 5.00
+line 1249: available
+line 1250: overdue loan
+line 1251: bad command
+line 1252: overdue loan
+line 1253: fees owed 5.00
+paid mb 2.50 balance 2.50
+line 1255: overdue loan
+line 1256: bad command
+returned mg K0 fee 5.00
+borrowed md K2 due 549
+line 1259: overdue loan
+added K4 copies 8
+line 1261: available
+line 1262: not borrowed
+line 1263: available
+returned ma K2 fee 5.00
+line 1265: exceeds balance 2.50
+borrowed md K6 due 551
+line 1267: already borrowed
+line 1268: member exists mix
+line 1269: overdue loan
+borrowed mi K3 due 551
+renewed md K6 due 551
+added K0 copies 9
+borrowed md K9 due 551
+line 1274: available
+returned mg K7 fee 5.00
+returned mh K8 fee 5.00
+added K4 copies 9
+returned mf K9 fee 5.00
+joined mgx limit 3
+borrowed mi K1 due 554
+line 1281: available
+line 1282: bad command
+paid mg 5.00 balance 5.00
+line 1284: day out of order
+line 1285: fees owed 5.00
+returned md K6
+renewed mi K3 due 555
+line 1288: fees owed 5.00
+line 1289: fees owed 5.00
+paid mh 3.84 balance 1.16
+returned mi K1
+returned mc K7 fee 5.00
+line 1294: not borrowed
+returned mc K1 fee 5.00
+line 1296: fees owed 5.25
+returned me K2 fee 5.00
+line 1298: available
+renewed mi K3 due 558
+line 1300: available
+line 1301: overdue loan
+line 1302: member exists mjx
+added K6 copies 5
+line 1304: available
+line 1305: bad command
+line 1306: fees owed 5.00
+returned mg K4 fee 5.00
+paid mc 5.63 balance 4.37
+returned md K9 fee 4.00
+paid mc 0.67 balance 3.70
+line 1311: fees owed 10.00
+line 1312: exceeds balance 1.50
+line 1313: overdue loan
+returned mi K3 fee 2.25
+paid ma 5.00 balance 0.00
+line 1316: fees owed 4.00
+borrowed mb K9 due 595
+borrowed mh K3 due 595
+returned mb K9
+line 1320: day out of order
+line 1321: member exists me
+line 1322: fees owed 5.25
+returned md K2 fee 5.00
+borrowed mh K8 due 598
+returned mh K3
+renewed mh K8 due 599
+paid mg 10.00 balance 0.00
+line 1328: member exists mh
+line 1329: available
+returned mh K8
+line 1331: available
+line 1332: not borrowed
+line 1333: fees owed 5.25
+borrowed ma K0 due 602
+returned ma K0
+line 1336: available
+line 1337: fees owed 5.25
+borrowed mb K7 due 605
+line 1339: exceeds balance 0.00
+line 1340: exceeds balance 1.50
+line 1341: fees owed 5.00
+returned mb K7
+line 1344: fees owed 9.00
+borrowed mb K8 due 605
+paid md 0.77 balance 8.23
+line 1347: available
+renewed mb K8 due 607
+line 1349: not borrowed
+returned mb K8
+line 1351: not borrowed
+borrowed mg K3 due 609
+returned mg K3
+line 1354: fees owed 5.25
+line 1355: bad command
+report day 596
+member ma owes 0.00 loans 0
+member max owes 0.00 loans 0
+member mb owes 2.50 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 3.70 loans 0
+member mcx owes 0.00 loans 0
+member md owes 8.23 loans 0
+member me owes 5.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 5.25 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 0
+member mgx owes 0.00 loans 0
+member mh owes 1.16 loans 0
+member mhx owes 0.00 loans 0
+member mi owes 2.25 loans 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member mkx owes 0.00 loans 0
+member ml owes 1.50 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K1 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K2 total 8 shelf 8 loaned 0 aside 0 queue 0
+book K3 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K4 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K5 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K6 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K7 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 5 shelf 5 loaned 0 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 1357: fees owed 8.23
+line 1358: bad command
+paid mi 2.25 balance 0.00
+line 1360: fees owed 5.25
+borrowed mh K1 due 610
+line 1362: fees owed 5.25
+returned mh K1
+line 1364: fees owed 5.25
+line 1365: not borrowed
+line 1366: available
+borrowed ml K7 due 611
+line 1368: fees owed 8.23
+returned ml K7
+paid md 5.80 balance 2.43
+report day 597
+member ma owes 0.00 loans 0
+member max owes 0.00 loans 0
+member mb owes 2.50 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 3.70 loans 0
+member mcx owes 0.00 loans 0
+member md owes 2.43 loans 0
+member me owes 5.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 5.25 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 0
+member mgx owes 0.00 loans 0
+member mh owes 1.16 loans 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member mkx owes 0.00 loans 0
+member ml owes 1.50 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K1 total 4 shelf 4 loaned 0 aside 0 queue 0
+book K2 total 8 shelf 8 loaned 0 aside 0 queue 0
+book K3 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K4 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K5 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K6 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K7 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 5 shelf 5 loaned 0 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+borrowed mi K4 due 611
+paid me 2.50 balance 2.50
+borrowed ma K1 due 611
+line 1375: exceeds balance 3.70
+borrowed mh K7 due 611
+returned mi K4
+renewed ma K1 due 611
+line 1379: bad command
+returned mh K7
+report day 597
+member ma owes 0.00 loans 1
+loan ma K1 due 611 renewals 1
+member max owes 0.00 loans 0
+member mb owes 2.50 loans 0
+member mbx owes 0.00 loans 0
+member mc owes 3.70 loans 0
+member mcx owes 0.00 loans 0
+member md owes 2.43 loans 0
+member me owes 2.50 loans 0
+member mex owes 0.00 loans 0
+member mf owes 5.25 loans 0
+member mfx owes 0.00 loans 0
+member mg owes 0.00 loans 0
+member mgx owes 0.00 loans 0
+member mh owes 1.16 loans 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 0
+member mjx owes 0.00 loans 0
+member mk owes 0.00 loans 0
+member mkx owes 0.00 loans 0
+member ml owes 1.50 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K1 total 4 shelf 3 loaned 1 aside 0 queue 0
+book K2 total 8 shelf 8 loaned 0 aside 0 queue 0
+book K3 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K4 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K5 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K6 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K7 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 5 shelf 5 loaned 0 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+line 1382: available
+returned ma K1
+line 1384: not borrowed
+line 1385: not borrowed
+line 1386: not borrowed
+line 1387: not borrowed
+line 1388: not borrowed
+added K2 copies 9
+borrowed mh K2 due 614
+line 1391: fees owed 5.25
+borrowed me K9 due 616
+renewed me K9 due 617
+borrowed md K5 due 617
+line 1395: fees owed 5.25
+renewed mh K2 due 617
+line 1397: not borrowed
+renewed me K9 due 617
+renewed mh K2 due 617
+returned mh K2
+borrowed mk K4 due 618
+borrowed md K4 due 618
+line 1403: already borrowed
+borrowed mj K4 due 618
+returned mj K4
+line 1406: not borrowed
+line 1407: available
+returned md K4
+line 1409: available
+borrowed ml K1 due 618
+borrowed me K8 due 618
+added K1 copies 5
+borrowed mj K4 due 618
+paid mf 5.25 balance 0.00
+returned me K9
+line 1416: available
+borrowed mi K3 due 621
+returned ml K1
+returned md K5
+paid mb 1.25 balance 1.25
+line 1421: exceeds balance 0.00
+line 1422: available
+line 1423: overdue loan
+returned mk K4 fee 2.00
+paid md 2.43 balance 0.00
+returned mj K4 fee 2.00
+returned mi K3 fee 1.50
+returned me K8 fee 2.25
+borrowed mg K8 due 641
+returned mg K8
+line 1431: not borrowed
+line 1432: available
+borrowed mb K5 due 642
+returned mb K5
+line 1435: not borrowed
+line 1436: available
+paid mj 2.00 balance 0.00
+line 1438: day out of order
+borrowed ma K6 due 644
+borrowed mi K9 due 644
+line 1441: exceeds balance 0.00
+borrowed md K3 due 644
+borrowed mk K0 due 644
+borrowed mg K6 due 644
+line 1446: available
+line 1447: overdue loan
+returned md K3 fee 2.75
+returned mg K6 fee 2.75
+returned mk K0 fee 2.75
+line 1451: fees owed 4.75
+borrowed mj K0 due 669
+renewed mj K0 due 669
+renewed mj K0 due 669
+returned ma K6 fee 2.75
+paid ml 1.50 balance 0.00
+line 1457: fees owed 3.70
+returned mi K9 fee 3.00
+returned mj K0
+line 1460: available
+line 1462: available
+line 1463: exceeds balance 4.75
+line 1464: fees owed 3.70
+borrowed md K9 due 671
+returned md K9
+borrowed mb K0 due 672
+added K9 copies 6
+renewed mb K0 due 673
+returned mb K0
+line 1472: not borrowed
+paid me 4.75 balance 0.00
+borrowed md K5 due 673
+borrowed mf K3 due 673
+returned md K5
+added K3 copies 6
+paid md 1.37 balance 1.38
+returned mf K3
+line 1480: not borrowed
+borrowed mg K1 due 674
+borrowed mj K1 due 675
+renewed mj K1 due 676
+borrowed mf K4 due 676
+line 1485: available
+line 1486: exceeds balance 4.50
+returned mj K1
+borrowed ma K1 due 677
+line 1489: available
+returned ma K1
+line 1491: fees owed 4.75
+line 1492: exceeds balance 1.16
+renewed mf K4 due 679
+line 1495: available
+line 1496: available
+line 1497: bad command
+returned mg K1
+borrowed mb K5 due 680
+line 1500: member exists mjx
+line 1502: available
+borrowed ma K2 due 680
+renewed mb K5 due 680
+line 1505: fees owed 4.50
+paid mi 4.50 balance 0.00
+borrowed mf K7 due 681
+report day 667
+member ma owes 2.75 loans 1
+loan ma K2 due 680 renewals 0
+member max owes 0.00 loans 0
+member mb owes 1.25 loans 1
+loan mb K5 due 680 renewals 1
+member mbx owes 0.00 loans 0
+member mc owes 3.70 loans 0
+member mcx owes 0.00 loans 0
+member md owes 1.38 loans 0
+member me owes 0.00 loans 0
+member mex owes 0.00 loans 0
+member mf owes 0.00 loans 2
+loan mf K4 due 679 renewals 1
+loan mf K7 due 681 renewals 0
+member mfx owes 0.00 loans 0
+member mg owes 2.75 loans 0
+member mgx owes 0.00 loans 0
+member mh owes 1.16 loans 0
+member mhx owes 0.00 loans 0
+member mi owes 0.00 loans 0
+member mix owes 0.00 loans 0
+member mj owes 0.00 loans 0
+member mjx owes 0.00 loans 0
+member mk owes 4.75 loans 0
+member mkx owes 0.00 loans 0
+member ml owes 0.00 loans 0
+member mlx owes 0.00 loans 0
+book K0 total 9 shelf 9 loaned 0 aside 0 queue 0
+book K1 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K2 total 9 shelf 8 loaned 1 aside 0 queue 0
+book K3 total 6 shelf 6 loaned 0 aside 0 queue 0
+book K4 total 9 shelf 8 loaned 1 aside 0 queue 0
+book K5 total 6 shelf 5 loaned 1 aside 0 queue 0
+book K6 total 5 shelf 5 loaned 0 aside 0 queue 0
+book K7 total 6 shelf 5 loaned 1 aside 0 queue 0
+book K8 total 10 shelf 10 loaned 0 aside 0 queue 0
+book K9 total 6 shelf 6 loaned 0 aside 0 queue 0
+book NK0 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK1 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK2 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK3 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK5 total 1 shelf 1 loaned 0 aside 0 queue 0
+book NK7 total 1 shelf 1 loaned 0 aside 0 queue 0
+paid ma 2.75 balance 0.00
+line 1510: available
+borrowed mj K3 due 682
+borrowed mg K9 due 682
+returned mf K4
+renewed mg K9 due 682
+line 1515: fees owed 3.70
+added K4 copies 10
+borrowed mb K2 due 683
+borrowed mf K8 due 683
+line 1519: available
+line 1520: already borrowed
+paid mk 2.37 balance 2.38
+line 1522: available

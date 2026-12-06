@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "05-fastq-filter",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 54,
+   "explanation": "The truncation check is off by one. A record starting at index `start` needs `lines[start+3]` to exist, so the check must be `start + 3 >= n` (or `start + 3 > n - 1`). With exactly 3 lines left, `start + 3 == n`, the check passes, and `lines[start + 3]` at line 60 is out of bounds. That panics with IndexError instead of printing `error: malformed record R` and exiting with code 2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 54, \"explanation\": \"The truncation check is off by one. A record starting at index `start` needs `lines[start+3]` to exist, so the check must be `start + 3 >= n` (or `start + 3 > n - 1`). With exactly 3 lines left, `start + 3 == n`, the check passes, and `lines[start + 3]` at line 60 is out of bounds. That panics with IndexError instead of printing `error: malformed record R` and exiting with code 2.\"}]}\n```",
+ "cost": 0.303222,
+ "found": true
+}

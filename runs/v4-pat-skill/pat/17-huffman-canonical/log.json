@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "17-huffman-canonical",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.21453860000000002,
+ "turns": 7,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

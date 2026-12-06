@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "07-counter-sim",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.18434799999999998,
+ "turns": 9,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

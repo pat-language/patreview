@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "09-newick-stats",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.0384061
+  }
+ ],
+ "ok": true,
+ "lines": [
+  145
+ ]
+}

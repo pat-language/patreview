@@ -1,0 +1,18 @@
+{
+ "lang": "pat",
+ "task": "16-library-loans",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.050758199999999996
+  }
+ ],
+ "ok": true,
+ "lines": [
+  95,
+  424
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "lang": "pat",
+ "task": "01-tiny-interp",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.07949440000000002
+  }
+ ],
+ "ok": true,
+ "lines": [
+  445,
+  460
+ ]
+}

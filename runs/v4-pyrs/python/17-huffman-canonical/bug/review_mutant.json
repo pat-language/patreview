@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 8,
+   "explanation": "The canonical sort key uses -x[0], so symbols of equal code length are ordered by descending byte value. The task requires ascending byte value, so the codes assigned (and hence encoded and decoded output) are wrong whenever two symbols share a length. For example, example 1 would give 121 the code 00 where the expected output gives it to 97 for length 2 ties, and so on. The key should be (x[1], x[0])."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 8, \"explanation\": \"The canonical sort key uses -x[0], so symbols of equal code length are ordered by descending byte value. The task requires ascending byte value, so the codes assigned (and hence encoded and decoded output) are wrong whenever two symbols share a length. For example, example 1 would give 121 the code 00 where the expected output gives it to 97 for length 2 ties, and so on. The key should be (x[1], x[0]).\"}]}\n```",
+ "cost": 0.030032,
+ "found": true
+}

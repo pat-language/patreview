@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "06-matmul",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.024572
+  }
+ ],
+ "ok": true,
+ "lines": [
+  60
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "17-huffman-canonical",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.010402900000000001
+}

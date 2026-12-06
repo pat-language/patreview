@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 237,
+   "explanation": "The remainder takes the sign of A, but the code uses (an != bn), which is the sign rule for the quotient. `7 % -2` prints -1 instead of 1, and `-7 % -2` prints 1 instead of -1. The condition should be `an && !r.is_empty()`."
+  }
+ ],
+ "raw": "{\"bugs\":[{\"line\":237,\"explanation\":\"The remainder takes the sign of A, but the code uses (an != bn), which is the sign rule for the quotient. `7 % -2` prints -1 instead of 1, and `-7 % -2` prints 1 instead of -1. The condition should be `an && !r.is_empty()`.\"}]}",
+ "cost": 0.032108,
+ "found": true
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "07-bed-merge",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 46,
+   "explanation": "Merge condition uses `s < cur.1` but the task requires merging when start <= current end (touching intervals merge). Touching intervals like [1,5) and [5,8), or an empty interval at the end of another, are wrongly kept separate. Should be `s <= cur.1`."
+  }
+ ],
+ "raw": "Line 46 uses `s < cur.1`, but the task says to merge when the next start is `<=` the current end, so touching intervals must merge. With `[1,5)` and `[5,8)`, `5 < 5` is false and they are wrongly emitted as separate intervals. Example 1 shows it too: `chr1 250 300` touches `150 250` and should be merged to give `100 300 3`, but this code would output `100 250 2` and `250 300 1`.\n\nAnother input where it matters is an empty interval such as `chr2 9 9` in example 2, which also needs `<=` to merge with `[5,9)`.\n\n```json\n{\"bugs\": [{\"line\": 46, \"explanation\": \"Merge condition uses `s < cur.1` but the task requires merging when start <= current end (touching intervals merge). Touching intervals like [1,5) and [5,8), or an empty interval at the end of another, are wrongly kept separate. Should be `s <= cur.1`.\"}]}\n```",
+ "cost": 0.013344000000000002,
+ "found": true
+}

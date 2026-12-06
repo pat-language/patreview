@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "14-histogram",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.016536000000000002
+  }
+ ],
+ "ok": true,
+ "lines": [
+  28
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 68,
+   "explanation": "The tie-break is reversed. When two nodes have equal weight, `less` returns `o[x] > o[y]`, so the node with the larger order counts as smaller. The spec compares (weight, order) pairs and removes the smaller order first, so this should be `o[x] < o[y]`. As written, equal-weight nodes are merged in the wrong order, which gives wrong code lengths and code tables. Example 1's `abracadabra` / `say \"hi\"` input has many weight-1 ties, so the output differs from the expected one."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 68, \"explanation\": \"The tie-break is reversed. When two nodes have equal weight, `less` returns `o[x] > o[y]`, so the node with the larger order counts as smaller. The spec compares (weight, order) pairs and removes the smaller order first, so this should be `o[x] < o[y]`. As written, equal-weight nodes are merged in the wrong order, which gives wrong code lengths and code tables. Example 1's `abracadabra` / `say \\\"hi\\\"` input has many weight-1 ties, so the output differs from the expected one.\"}]}",
+ "cost": 0.0380859,
+ "found": true
+}

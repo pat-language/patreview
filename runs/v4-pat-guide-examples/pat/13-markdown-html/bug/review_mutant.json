@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 86,
+   "explanation": "`add` sets `self.nested[t] = false` before calling `finalize_item()`, which reads `nested[t]` to decide how to close the previous item. When the previous item had nested lists (e.g. `- two` / `  - nested a` / `    1. deep` / `  - nested b`), it emits `<li>nested a</li>` again instead of `</li>`, which duplicates the item and breaks the nesting. The reset must happen after `finalize_item()`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 86, \"explanation\": \"`add` sets `self.nested[t] = false` before calling `finalize_item()`, which reads `nested[t]` to decide how to close the previous item. When the previous item had nested lists (e.g. `- two` / `  - nested a` / `    1. deep` / `  - nested b`), it emits `<li>nested a</li>` again instead of `</li>`, which duplicates the item and breaks the nesting. The reset must happen after `finalize_item()`.\"}]}\n```",
+ "cost": 0.051143900000000006,
+ "found": true
+}

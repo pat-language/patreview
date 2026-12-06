@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.0608057
+  }
+ ],
+ "ok": true,
+ "lines": [
+  473
+ ]
+}

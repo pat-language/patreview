@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "06-order-book",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 182,
+   "explanation": "modify overwrites self.qty[j] with the new quantity before the check on line 183. With an unchanged price, `qty <= self.qty[j]` is therefore always true. A MODIFY that keeps the price but raises the quantity above the remaining R is just applied in place and keeps its time priority. The spec says the order must instead be removed and reprocessed as a new limit order, so it may trade at once and otherwise rests behind the orders already at that price. The quantity should only be assigned after the check passes."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 182, \"explanation\": \"modify overwrites self.qty[j] with the new quantity before the check on line 183. With an unchanged price, `qty <= self.qty[j]` is therefore always true. A MODIFY that keeps the price but raises the quantity above the remaining R is just applied in place and keeps its time priority. The spec says the order must instead be removed and reprocessed as a new limit order, so it may trade at once and otherwise rests behind the orders already at that price. The quantity should only be assigned after the check passes.\"}]}\n```",
+ "cost": 0.11795,
+ "found": true
+}

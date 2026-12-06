@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "05-fastq-filter",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.306924
+  }
+ ],
+ "ok": true,
+ "lines": [
+  54
+ ]
+}

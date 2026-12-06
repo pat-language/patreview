@@ -1,0 +1,21 @@
+event leap 2000-02-29 12:00 60 yearly until 2100-12-31
+event cent 1900-02-28 23:59 2 daily count 3
+event eom 2023-01-31 10:00 30 monthly count 7
+event d30 2024-01-30 10:00 30 monthly until 2024-12-31
+event wk 2024-12-30 22:00 180 weekly SU,MO count 5
+event last 2100-12-31 23:00 120 daily count 5
+event first 1900-01-01 00:00 10080
+agenda 1900-01-01 1900-03-02
+agenda 2096-01-01 2100-12-31
+agenda 2023-01-01 2024-12-31
+agenda 2025-01-01 2025-01-31
+conflicts 1900-01-07
+conflicts 1900-01-08
+conflicts 2100-12-31
+cancel leap 2004-02-29
+cancel leap 2004-02-29
+cancel leap 2005-02-28
+cancel eom 2023-02-28
+cancel eom 2023-03-31
+agenda 2003-01-01 2008-12-31
+agenda 2023-01-01 2023-06-30

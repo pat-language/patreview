@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "12-csv-query",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.024295989999999996
+}

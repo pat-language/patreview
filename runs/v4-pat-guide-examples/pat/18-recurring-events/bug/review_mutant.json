@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 387,
+   "explanation": "An occurrence ending exactly at 00:00 of DATE must not be active on that day. The condition `o_end[i] >= lo` includes it, but it should be `o_end[i] > lo`. This produces false overlaps and wrong counts in `conflicts`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 387, \"explanation\": \"An occurrence ending exactly at 00:00 of DATE must not be active on that day. The condition `o_end[i] >= lo` includes it, but it should be `o_end[i] > lo`. This produces false overlaps and wrong counts in `conflicts`.\"}]}\n```",
+ "cost": 0.0472519,
+ "found": true
+}

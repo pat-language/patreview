@@ -1,0 +1,22 @@
+TRADE buy=m sell=c qty=5 price=103
+TRADE buy=m sell=d qty=5 price=103
+TRADE buy=m sell=b qty=5 price=104
+TRADE buy=m sell=a qty=5 price=105
+TRADE buy=m sell=e qty=3 price=110
+BOOK
+ASK 110 e:2
+BID 2 t:2
+BID 1 s:1
+TRADE buy=n sell=e qty=2 price=110
+UNFILLED id=n qty=8
+TRADE buy=t sell=o qty=1 price=2
+TRADE buy=t sell=p qty=1 price=2
+TRADE buy=s sell=p qty=1 price=1
+UNFILLED id=p qty=3
+BOOK
+TRADE buy=self sell=self2 qty=3 price=50
+TRADE buy=q2 sell=q qty=7 price=45
+line 18: duplicate id q
+BOOK
+BID 46 q2:3
+TRADES 11 VOLUME 38 NOTIONAL 3095

@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "02-asm-vm",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.006223199999999999
+}

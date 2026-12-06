@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "20-mini-fs",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 263,
+   "explanation": "`line.split()` with no arguments splits on every ASCII whitespace character, including tab, \\v, \\f and \\r, not just spaces. The task says tokens are separated by spaces and that `write` words may contain any non-space character, so a tab inside a `write` word (e.g. `write f a\\tb`) should be stored as `a\\tb` but is stored as `a b`. Splitting only on spaces (e.g. `line.split(' ')` with empty pieces dropped) would match the spec."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 263, \"explanation\": \"`line.split()` with no arguments splits on every ASCII whitespace character, including tab, \\\\v, \\\\f and \\\\r, not just spaces. The task says tokens are separated by spaces and that `write` words may contain any non-space character, so a tab inside a `write` word (e.g. `write f a\\\\tb`) should be stored as `a\\\\tb` but is stored as `a b`. Splitting only on spaces (e.g. `line.split(' ')` with empty pieces dropped) would match the spec.\"}]}",
+ "cost": 0.0108721
+}

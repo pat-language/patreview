@@ -1,0 +1,7 @@
+workers 2
+a 1
+b 2 a
+a 3
+c 1 b
+d x1 a
+e 1 zz

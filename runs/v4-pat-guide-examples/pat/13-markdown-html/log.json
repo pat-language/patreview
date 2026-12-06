@@ -1,0 +1,22 @@
+{
+ "lang": "pat",
+ "task": "13-markdown-html",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.3020114,
+ "pat_context": "guide+examples",
+ "solved_round": 1
+}

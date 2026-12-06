@@ -1,0 +1,22 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cat task.md; ls\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat; cat guide.md; ls examples; wc -l examples/*.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cat > /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-10-line-diff-g1x6ojxt/sol.pat <<'EOF'\\n\\\"\\\"\\\"Minimal line diff in unified format.\\\"\\\"\\\"\\n\\ndef squash(s: str) -> s"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-10-line-diff-g1x6ojxt\\nsed -i '' 's|    \\\"\\\"\\\"Read stdin and print the diffs.\\\"\\\"\\\"|    \\\"\\\"\\\"Read stdin and print th"
+ ]
+]

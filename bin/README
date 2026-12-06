@@ -1,0 +1,17 @@
+pat binaries, pinned at pat 204bb40 (2026-11-26) for run v4's review; v4's
+writing and v3 used 870ada2, v1 3dceaec, v2 edd3c75. These commits belong to
+pat's development history before the public repository.
+
+To get them: download pat-204bb40-src.tar.gz from this repository's release
+v1.0 (https://github.com/pat-language/patreview/releases/tag/v1.0), a
+source snapshot of pat at 204bb40, and build it where it will stay:
+
+    tar xzf pat-204bb40-src.tar.gz
+    cd pat-204bb40 && cargo build --release
+    cp target/release/pat target/release/patc target/release/patfmt <patreview>/bin/
+
+The binaries read pat's runtime sources from the directory they were built
+in: keep pat-204bb40/ in place. With them, the 20 v4 pat solutions of the
+review run (runs/v4-pat-guide-examples) pass every hidden test.
+870ada2's programs no longer read /dev/stdin on macOS 27.2 (an empty
+IoError), hence the re-pin for the review.

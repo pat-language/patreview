@@ -1,0 +1,54 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-01-tiny-interp-h5uip85o/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat; cat guide.md; ls examples; wc -l examples/*.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-01-tiny-interp-h5uip85o && cat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Tiny line-based language checker and interpreter.\\\"\\\"\\\"\\n\\nLE"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i 's/^                two = \\\"\\\"/                var two = \\\"\\\"/' sol.pat && patc sol.pat -o sol --release 2>&1 | head -50\"}"
+ ],
+ [
+  "Edit",
+  "{\"replace_all\": false, \"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-01-tiny-interp-h5uip85o/sol.pat\", \"old_string\": \"                two = \\\"\\\"\", \"new_string\": \"   "
+ ],
+ [
+  "Bash",
+  "{\"command\": \"patc sol.pat -o sol --release 2>&1 | head -50\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\np='sol.pat'\\ns=open(p).read()\\ns=s.replace(\\\"            code = 30\\\\n\\\",\\\"            var code = 30\\\\n\\\")\\nopen(p,'w').write(s)\\nEOF\\npatc sol.pat -o sol --release 2>&1"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -n 420,430p sol.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\np='sol.pat'\\ns=open(p).read()\\ns=s.replace(\\\"\\\"\\\"        if k == 3:\\n            v = self.eval(self.na[n], sc)\\n            return -v\\n        if k == 4:\\n            v"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\nimport re\\np='sol.pat'\\ns=open(p).read()\\ns=s.replace(\\\"a = self.eval(self.na[n], sc)\\\",\\\"la = self.na[n]\\\\n        a = self.eval(la, sc)\\\")\\ns=s.replace(\\\"            "
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -n 515,523p sol.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\np='sol.pat'\\ns=open(p).read()\\ns=s.replace(\\\"        r = self.run(idx + 1, self.send[idx], ns)\\\",\\\"        stop = self.send[idx]\\\\n        r = self.run(idx + 1, stop, n"
+ ]
+]

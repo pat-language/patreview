@@ -1,0 +1,10 @@
+push 16666
+store r0
+top: load r0
+push 1
+sub
+dup
+store r0
+jnz top
+push 1
+pop

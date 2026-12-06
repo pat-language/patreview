@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "10-line-diff",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.0315939
+}

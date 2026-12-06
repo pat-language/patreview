@@ -1,0 +1,49 @@
+DECODE
+symbols 3
+98 2
+97 1
+10 2
+bits 6
+data 6c
+DECODE
+symbols 0
+bits 0
+data -
+DECODE
+symbols 1
+120 1
+bits 3
+data 0
+DECODE
+symbols 4
+34 2
+92 2
+10 3
+32 3
+bits 10
+data 2b0
+DECODE
+symbols 2
+65 1
+66 2
+bits 5
+data 50
+DECODE
+symbols 3
+67 32
+68 1
+69 32
+bits 33
+data 800000000
+DECODE
+symbols 3
+97 2
+98 2
+99 2
+bits 6
+data 1a
+DECODE
+symbols 1
+9 1
+bits 1
+data 0

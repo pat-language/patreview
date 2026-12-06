@@ -1,0 +1,8 @@
+a,b
+---
+SELECT a, b
+SELECT SUM(a), AVG(b), COUNT(*), MAX(a)
+SELECT a WHERE b = 'x'
+SELECT a GROUP BY b
+
+SELECT a WHERE a > 0 ORDER BY b

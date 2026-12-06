@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "19-ledger",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.040692099999999995
+  }
+ ],
+ "ok": true,
+ "lines": [
+  112
+ ]
+}

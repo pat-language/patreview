@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 136,
+   "explanation": "`prev` only tracks the last non-comment token, so the trailing check ignores a comment that sits between the code token and this comment. For `x;\\n/* a */ /* b */`, `/* b */` is compared with `x` on line 1 instead of `/* a */` on line 2. It is then treated as non-trailing, put on its own line, and sets break. The same happens when the first token is a comment, because `prev < 0` makes the next comment non-trailing. The check should use the immediately preceding token, comments included."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 136, \"explanation\": \"`prev` only tracks the last non-comment token, so the trailing check ignores a comment that sits between the code token and this comment. For `x;\\\\n/* a */ /* b */`, `/* b */` is compared with `x` on line 1 instead of `/* a */` on line 2. It is then treated as non-trailing, put on its own line, and sets break. The same happens when the first token is a comment, because `prev < 0` makes the next comment non-trailing. The check should use the immediately preceding token, comments included.\"}]}",
+ "cost": 0.031016,
+ "found": false
+}

@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "07-bed-merge",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.014384000000000001
+  }
+ ],
+ "ok": true,
+ "lines": [
+  30
+ ]
+}

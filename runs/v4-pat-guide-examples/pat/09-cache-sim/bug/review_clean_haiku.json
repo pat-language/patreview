@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.006955289999999999
+}

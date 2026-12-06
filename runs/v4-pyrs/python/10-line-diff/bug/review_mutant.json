@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 59,
+   "explanation": "Changes separated by at most 2c keeps belong to the same group, so the condition should be `k - groups[-1][1] - 1 <= 2 * c`. With `< 2c`, two changes exactly 2c keeps apart are split into separate hunks that touch each other. With c=0, adjacent changes are never merged, so the second example prints separate hunks instead of one."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 59, \"explanation\": \"Changes separated by at most 2c keeps belong to the same group, so the condition should be `k - groups[-1][1] - 1 <= 2 * c`. With `< 2c`, two changes exactly 2c keeps apart are split into separate hunks that touch each other. With c=0, adjacent changes are never merged, so the second example prints separate hunks instead of one.\"}]}\n```",
+ "cost": 0.022638000000000002,
+ "found": true
+}

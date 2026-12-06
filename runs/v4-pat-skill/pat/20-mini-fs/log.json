@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "20-mini-fs",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.26723480000000005,
+ "turns": 11,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

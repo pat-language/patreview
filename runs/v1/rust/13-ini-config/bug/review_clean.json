@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "13-ini-config",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.018728
+}

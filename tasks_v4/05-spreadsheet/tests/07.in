@@ -1,0 +1,60 @@
+ print  C8 
+E6  = MAX (  A8: A7 , B7: B8 , C4  :B5 ) +A100
+ A6=-MAX (D3: E6 , A6 :A6)*  14
+  print  A8 
+print a1
+ A8=  17
+ A3=  COUNT(A1:A2) +
+A3 = (  755 + A2) + 5
+print
+print E4
+  B4= 1835
+ C2=  454253
+ E6  = COUNT(C6 )  + MAX (C5,43  )+ C4
+  print C8  
+ E3 = 8
+A2=086
+ A1  =7
+  E6 = MIN (  D3:  B2 ,  E8 : C8  )
+clear C1
+B4  =COUNT (  9  *78017,SUM  (  B5  ,C6 : E8  ,A5 :  A8 ))
+ C4 = 10
+ print E1
+ A4  =  -11
+C3 =  (  6 )/ SUM( E4  ,8  ,A1: A1)  + SUM( C4:  E7)
+ D4 =  A4
+ B8 =(16+E3 *D1+13  )  +  B000
+  A2= 466
+ B3  = 11
+ B5  = SUM (58)
+B8 =056-(B8 )  --3 + B8
+ E5=  B8
+E2 =18
+ E5 = ( 73 + SUM  ( B4 :  D1, 9  ) )
+print a1
+D2 =-  ( 394 /D1  )
+C7  = C8
+ print A8
+ C8  =-1
+ E6 =( (15) )
+B4  =D1
+ print  C2 
+B8=  -18
+print B5
+  E2 = 4
+C7 =61
+D7 = 026
+ print D2 
+ print   E1  
+A3=380166
+  D1 = E8
+ A3 =- D7  +  COUNT (  E6)
+C6 = B4
+  print  C4
+C2=D6  /SUM( C5 ) + D6
+  E2 = 11
+ A6= 041
+ E4 = SUM  ( A4 :  A5 ) * 1 + 82 /E1* 79
+  B2=(  MIN(A4:  A7 , B6: A5) ) - A7
+  A7= -COUNT (D8:B8 , C4:A1 , C1 :C5) 1
+  C4 = ,SUM( D4 :E8  , D1  :E1)-MIN (E3  )

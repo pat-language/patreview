@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.09693280000000001,
+ "pat_context": "spec",
+ "solved_round": 0
+}

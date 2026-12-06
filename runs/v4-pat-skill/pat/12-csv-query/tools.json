@@ -1,0 +1,50 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-12-csv-query-7o27i68h/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat; cat guide.md; ls examples\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"mkdir -p /tmp/w && cd /tmp/w && cat > /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-12-csv-query-7o27i68h/sol.pat <<'EOF'\\n\\\"\\\"\\\"Run SQL-like queries on a CSV table r"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i '' 's/it\\\\.fn/it.func/g; s/^    fn: function name/    func: function name/; s/^    fn: str/    func: str/' sol.pat && patc sol.pat -o /tmp/w/sol --release 2>&1 | head -50\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\ns=open('sol.pat').read()\\ns=s.replace(\\\"\\\"\\\"    pos: current token.\\n    \\\\\\\"\\\\\\\"\\\\\\\"\\n    toks: list[Tok]\\\"\\\"\\\",\\\"\\\"\\\"    pos: current token.\\n    probpos: problem tok"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\ns=open('sol.pat').read()\\ns=s.replace(\\\"\\\"\\\"            self.problem(self.pos, f\\\"error: unknown column {name}\\\")\\\"\\\"\\\",\\\"\\\"\\\"            at = self.pos\\n            sel"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i '' 's/t = self.toks\\\\[self.pos\\\\]$/t = self.toks[self.pos].clone()/; s/ct = self.toks\\\\[self.pos\\\\]$/ct = self.toks[self.pos].clone()/' sol.pat && patc sol.pat -o /tmp/w/sol --rele"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i '' 's/^    a = v.i$/    var a = v.i/' sol.pat && patc sol.pat -o /tmp/w/sol --release 2>&1 | head\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i '' 's/^        c = cmp_v(kv/        var c = cmp_v(kv/' sol.pat && patc sol.pat -o /tmp/w/sol --release 2>&1 | head\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"python3 - <<'EOF'\\ns=open('sol.pat').read()\\ns=s.replace(\\\"\\\"\\\"    var p = Parser(list[Tok](), tbl\\\"\\\"\\\",\\\"\\\"\\\"    var empty: list[Tok] = []\\n    var p = Parser(move empty, tbl\\\"\\\"\\\")\\nop"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /tmp/w && cat > e1.in <<'EOF'\\nname,city,qty,price\\napple,Paris,10,3\\npear,\\\"Lyon, FR\\\",4,-5\\nplum,Paris,7,2\\nfig,Nice,10,8\\nkiwi,\\\"say \\\"\\\"hi\\\"\\\"\\\",1,4\\n---\\nSELECT name, qty WHERE qt"
+ ]
+]

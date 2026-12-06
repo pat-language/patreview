@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 263,
+   "explanation": "The tie-break in the ready-job selection is inverted. It replaces the current best with a candidate when the candidate's name is larger (`names[a] > names[b]`), so among equal priorities the larger name wins. The spec says the smallest name wins. On Example 1 at t=0, jobs a and b both have priority 9, and this picks b for worker 1 instead of a, so the schedule output diverges from the expected one."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 263, \"explanation\": \"The tie-break in the ready-job selection is inverted. It replaces the current best with a candidate when the candidate's name is larger (`names[a] > names[b]`), so among equal priorities the larger name wins. The spec says the smallest name wins. On Example 1 at t=0, jobs a and b both have priority 9, and this picks b for worker 1 instead of a, so the schedule output diverges from the expected one.\"}]}",
+ "cost": 0.00580949,
+ "found": true
+}

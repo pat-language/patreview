@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 358,
+   "explanation": "The stack-overflow check is off by one. `depth` is incremented on line 352 before this check, so `depth` already counts the new call. The spec errors only when 50 calls are already active, i.e. when `depth > 50`. With `>= 50`, the 50th nested call (49 active) wrongly fails with \"stack overflow\"."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 358, \"explanation\": \"The stack-overflow check is off by one. `depth` is incremented on line 352 before this check, so `depth` already counts the new call. The spec errors only when 50 calls are already active, i.e. when `depth > 50`. With `>= 50`, the 50th nested call (49 active) wrongly fails with \\\"stack overflow\\\".\"}]}",
+ "cost": 0.010899600000000002,
+ "found": false
+}

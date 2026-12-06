@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "04-csv-groupby",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.014824
+}

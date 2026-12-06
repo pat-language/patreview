@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "14-histogram",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 17,
+   "explanation": "`int(int(s) / B)` uses float division and truncates toward zero, but the task requires floor division. Negative values that aren't exact multiples of B land in the wrong bin. For example, with B=10, -1 gives bin 0 instead of -1, and -11 gives -1 instead of -2. Use `int(s) // B` instead."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 17, \"explanation\": \"`int(int(s) / B)` uses float division and truncates toward zero, but the task requires floor division. Negative values that aren't exact multiples of B land in the wrong bin. For example, with B=10, -1 gives bin 0 instead of -1, and -11 gives -1 instead of -2. Use `int(s) // B` instead.\"}]}\n```",
+ "cost": 0.011196000000000001,
+ "found": true
+}

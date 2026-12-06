@@ -1,0 +1,150 @@
+maze 1: 7 RRRRRUU
+maze 2: ragged rows
+maze 3: 6 DRRRRR
+maze 4: 7 RRRLLLL
+maze 5: no path
+maze 6: no path
+maze 7: 4 RRUU
+maze 8: 10 RRRDRRRRRU
+maze 9: 1 D
+maze 10: 3 LUL
+maze 11: 2 LD
+maze 12: 1 L
+maze 13: no path
+maze 14: no path
+maze 15: 6 DRRRRR
+maze 16: 3 LLL
+maze 17: no path
+maze 18: 1 L
+maze 19: no path
+maze 20: no path
+maze 21: expected one G, found 0
+maze 22: 10 LLLLLLLLLL
+maze 23: expected one G, found 0
+maze 24: 2 DD
+maze 25: 6 RURRRR
+maze 26: 7 DLLUUUR
+maze 27: 5 LLLLU
+maze 28: no path
+maze 29: no path
+maze 30: bad character at row 1, column 1
+maze 31: no path
+maze 32: 7 LLLLLLL
+maze 33: no path
+maze 34: no path
+maze 35: ragged rows
+maze 36: teleport 9 appears 1 times
+maze 37: 4 UDUR
+maze 38: 1 U
+maze 39: 1 R
+maze 40: no path
+maze 41: 7 ULLLLLL
+maze 42: no path
+maze 43: no path
+maze 44: 4 RRRU
+maze 45: 3 LLR
+maze 46: no path
+maze 47: 3 RUU
+maze 48: 12 RRRRRRRRRDRR
+maze 49: no path
+maze 50: 13 DRRRRRRRDRRUR
+maze 51: no path
+maze 52: no path
+maze 53: 1 U
+maze 54: 2 UU
+maze 55: 7 RDRDRRR
+maze 56: 1 L
+maze 57: 1 R
+maze 58: no path
+maze 59: expected one G, found 2
+maze 60: 1 R
+maze 61: 6 DLLLLL
+maze 62: 1 D
+maze 63: teleport 7 appears 1 times
+maze 64: ragged rows
+maze 65: no path
+maze 66: 1 L
+maze 67: ragged rows
+maze 68: teleport 7 appears 1 times
+maze 69: 6 RRRDDD
+maze 70: expected one G, found 0
+maze 71: no path
+maze 72: bad character at row 2, column 1
+maze 73: expected one S, found 2
+maze 74: 1 R
+maze 75: expected one G, found 0
+maze 76: expected one S, found 2
+maze 77: 5 DRDRR
+maze 78: ragged rows
+maze 79: expected one S, found 2
+maze 80: ragged rows
+maze 81: 2 LL
+maze 82: 1 L
+maze 83: 4 UULL
+maze 84: 4 UURL
+maze 85: 4 LLDL
+maze 86: 5 RRLRR
+maze 87: 1 L
+maze 88: 6 DLUUUR
+maze 89: 2 LR
+maze 90: 5 URRDR
+maze 91: 2 DL
+maze 92: 1 U
+maze 93: 3 LRR
+maze 94: 1 R
+maze 95: 2 DR
+maze 96: 2 LU
+maze 97: 4 LUDR
+maze 98: no path
+maze 99: 4 LULU
+maze 100: 1 L
+maze 101: 13 UULLDDLLLLLLL
+maze 102: no path
+maze 103: 1 R
+maze 104: 4 RRUU
+maze 105: no path
+maze 106: 2 RR
+maze 107: 1 R
+maze 108: expected one G, found 2
+maze 109: 1 D
+maze 110: 1 L
+maze 111: bad character at row 2, column 21
+maze 112: 8 RRRRRRUR
+maze 113: bad character at row 1, column 7
+maze 114: 1 R
+maze 115: 3 RUR
+maze 116: no path
+maze 117: 3 LLU
+maze 118: 2 RU
+maze 119: teleport 1 appears 1 times
+maze 120: 2 LL
+maze 121: 6 LLLULL
+maze 122: 1 U
+maze 123: no path
+maze 124: 4 RRRR
+maze 125: 6 LLLLDL
+maze 126: 5 RDDLD
+maze 127: 3 LUU
+maze 128: 1 R
+maze 129: 3 DRR
+maze 130: 1 R
+maze 131: 3 UUU
+maze 132: 3 LLL
+maze 133: 3 DDL
+maze 134: ragged rows
+maze 135: no path
+maze 136: 7 RLLLLLL
+maze 137: no path
+maze 138: teleport 0 appears 1 times
+maze 139: 1 R
+maze 140: 7 ULLLLLL
+maze 141: 2 DR
+maze 142: 2 LL
+maze 143: 2 LL
+maze 144: bad character at row 3, column 7
+maze 145: 7 RRDURDR
+maze 146: 8 RRRRRRRR
+maze 147: 1 D
+maze 148: 12 DLLLLLLLLRRU
+maze 149: 4 RRRR
+maze 150: ragged rows

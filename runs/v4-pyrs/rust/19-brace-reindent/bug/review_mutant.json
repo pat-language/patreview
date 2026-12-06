@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 179,
+   "explanation": "A postfix `++`/`--` is an operand end, but `oe` stays false for it (it is only set for kinds 2/4/5 and for `)` and `]`). So `prev_end` is false after `i++`, and in `i++ - 1` or `a-- * b` the next `+ - * &` is wrongly classified as unary. The output is then `i++ -1` instead of `i++ - 1`. A following `++`/`--` is also misclassified. The fix is to set `oe = true` when `t.post` is set at line 167."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 179, \"explanation\": \"A postfix `++`/`--` is an operand end, but `oe` stays false for it (it is only set for kinds 2/4/5 and for `)` and `]`). So `prev_end` is false after `i++`, and in `i++ - 1` or `a-- * b` the next `+ - * &` is wrongly classified as unary. The output is then `i++ -1` instead of `i++ - 1`. A following `++`/`--` is also misclassified. The fix is to set `oe = true` when `t.post` is set at line 167.\"}]}\n```",
+ "cost": 0.035117999999999996,
+ "found": false
+}

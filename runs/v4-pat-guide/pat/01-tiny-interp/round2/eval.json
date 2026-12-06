@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-guide/pat/01-tiny-interp/round2/sol.pat: error: 558:29: cannot assign to immutable binding `top`\n  help: declare it with `var`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/01-tiny-interp"
+}

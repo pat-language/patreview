@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "20-mini-fs",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.025056989999999998
+}

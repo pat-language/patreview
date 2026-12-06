@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "09-newick-stats",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.017464
+  }
+ ],
+ "ok": true,
+ "lines": [
+  38
+ ]
+}

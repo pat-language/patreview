@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "04-csv-groupby",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 33,
+   "explanation": "The digit-count check uses `0..=9`, so it accepts a value with zero digits. The task requires 1 to 9 digits. A line like `a,` or `a,-` passes validation, then `val.parse().unwrap()` on line 36 panics, giving a non-zero exit code instead of reporting the line as malformed and counting it in `skipped`. The range should be `1..=9`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 33, \"explanation\": \"The digit-count check uses `0..=9`, so it accepts a value with zero digits. The task requires 1 to 9 digits. A line like `a,` or `a,-` passes validation, then `val.parse().unwrap()` on line 36 panics, giving a non-zero exit code instead of reporting the line as malformed and counting it in `skipped`. The range should be `1..=9`.\"}]}",
+ "cost": 0.014824,
+ "found": true
+}

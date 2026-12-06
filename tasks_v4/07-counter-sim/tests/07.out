@@ -1,0 +1,153 @@
+0 arrive c0
+0 start c0 1
+1 arrive c1
+1 arrive c2
+1 arrive c3
+1 arrive c4
+1 arrive c5
+1 start c1 2
+1 start c3 4
+1 start c4 3
+2 depart c1 2
+2 arrive c6
+2 arrive c7
+2 start c6 2
+3 arrive c8
+3 arrive c9
+3 arrive c10
+3 arrive c11
+4 depart c0 1
+4 depart c6 2
+4 depart c3 4
+4 abandon c2
+4 abandon c5
+4 abandon c7
+4 abandon c10
+4 arrive c12
+4 arrive c13
+4 arrive c14
+4 start c8 2
+4 start c9 4
+4 start c12 1
+5 depart c4 3
+5 abandon c11
+5 arrive c15
+5 arrive c16
+5 arrive c17
+5 arrive c18
+5 start c14 3
+6 abandon c13
+6 arrive c19
+6 arrive c20
+6 arrive c21
+6 arrive c22
+6 arrive c23
+7 depart c8 2
+7 abandon c17
+7 abandon c18
+7 abandon c19
+7 arrive c24
+7 arrive c25
+7 arrive c26
+7 arrive c27
+7 arrive c28
+7 arrive c29
+7 arrive c30
+7 arrive c31
+7 arrive c32
+7 start c15 2
+8 depart c12 1
+8 depart c14 3
+8 depart c9 4
+8 abandon c16
+8 abandon c20
+8 abandon c21
+8 abandon c22
+8 abandon c23
+8 abandon c27
+8 arrive c33
+8 start c28 4
+8 start c29 1
+8 start c24 3
+9 depart c15 2
+9 abandon c25
+9 abandon c30
+9 arrive c34
+9 arrive c35
+9 arrive c36
+9 start c34 2
+10 depart c34 2
+10 depart c24 3
+10 abandon c26
+10 abandon c31
+10 abandon c32
+10 abandon c36
+10 arrive c37
+10 arrive c38
+10 arrive c39
+10 arrive c40
+10 arrive c41
+10 arrive c42
+10 arrive c43
+10 arrive c44
+10 arrive c45
+10 start c35 2
+10 start c37 3
+11 depart c28 4
+11 abandon c33
+11 abandon c41
+11 abandon c42
+11 abandon c44
+11 arrive c46
+11 arrive c47
+11 arrive c48
+11 arrive c49
+11 arrive c50
+11 arrive c51
+11 arrive c52
+11 start c38 4
+12 depart c29 1
+12 depart c37 3
+12 depart c38 4
+12 abandon c39
+12 abandon c40
+12 abandon c43
+12 abandon c45
+12 abandon c46
+12 abandon c52
+12 arrive c53
+12 arrive c54
+12 start c48 4
+12 start c47 1
+12 start c49 3
+13 depart c47 1
+13 depart c35 2
+13 depart c48 4
+13 abandon c53
+13 abandon c54
+13 arrive c55
+13 start c50 1
+14 depart c49 3
+14 abandon c51
+14 arrive c56
+14 arrive c57
+14 start c55 3
+15 abandon c56
+15 arrive c58
+15 start c58 2
+16 depart c50 1
+16 depart c58 2
+16 arrive c59
+16 start c57 1
+17 abandon c59
+18 depart c55 3
+20 depart c57 1
+served 24
+abandoned 36
+mean wait 0.75
+max queue 14
+end 20
+counter 1 R served 6 busy 20
+counter 2 V served 7 busy 13
+counter 3 R served 6 busy 17
+counter 4 V served 5 busy 12

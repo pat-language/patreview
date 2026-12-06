@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "14-bigint",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.22117610000000001,
+ "turns": 12,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

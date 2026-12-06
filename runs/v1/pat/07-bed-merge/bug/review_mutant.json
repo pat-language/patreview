@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "07-bed-merge",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 57,
+   "explanation": "The merge condition uses `p[0] < ce`, but the spec merges touching intervals too, so it must be `p[0] <= ce`. In Example 1, `[150,250)` and `[250,300)` stay separate, giving `chr1 100 250 2` and `chr1 250 300 1` instead of `chr1 100 300 3`. Touching empty intervals such as `[9,9)` after `[5,9)` are also not merged."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 57, \"explanation\": \"The merge condition uses `p[0] < ce`, but the spec merges touching intervals too, so it must be `p[0] <= ce`. In Example 1, `[150,250)` and `[250,300)` stay separate, giving `chr1 100 250 2` and `chr1 250 300 1` instead of `chr1 100 300 3`. Touching empty intervals such as `[9,9)` after `[5,9)` are also not merged.\"}]}\n```",
+ "cost": 0.0203749,
+ "found": true
+}

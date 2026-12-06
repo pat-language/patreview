@@ -1,0 +1,174 @@
+miss g
+miss B_2
+miss B_2
+stored A
+stored a
+line 8: bad command
+capacity 15
+miss e
+line 11: bad command
+stored c
+absent e
+updated a
+miss e
+line 16: bad command
+absent f
+hit c
+evict A
+stored b
+absent h
+hit a
+updated c
+evict a
+evict c
+stored g
+updated b
+hit g
+stored B_2
+evict b
+stored d
+miss f
+miss h
+hit B_2
+line 31: bad command
+miss c
+miss h
+hit d
+evict g
+updated B_2
+stored A
+miss h
+miss a
+miss h
+stored e
+capacity 20
+miss g
+stored f
+miss c
+hit f
+hit B_2
+absent g
+absent a
+evict B_2
+updated f
+line 51: bad command
+miss h
+absent c
+miss b
+hit d
+updated d
+line 58: bad command
+line 59: bad command
+line 60: bad command
+line 61: bad command
+hit A
+hit d
+line 65: bad command
+miss g
+evict d
+stored a
+updated a
+miss g
+evict A
+stored d
+evict e
+evict f
+evict a
+stored g
+stored f
+evict d
+stored h
+stored d
+stored c
+hit c
+capacity 22
+line 78: bad command
+updated g
+stats hits 11 misses 18 evictions 12 items 5 bytes 16
+stored a
+stored e
+line 83: bad command
+stats hits 11 misses 18 evictions 12 items 7 bytes 22
+deleted d
+reject b
+line 87: bad command
+evict g
+stored b
+reject c
+hit h
+updated h
+hit h
+hit f
+line 94: bad command
+updated f
+evict f
+stored g
+capacity 24
+hit h
+miss d
+stored c
+miss B_2
+deleted a
+updated h
+miss B_2
+line 105: bad command
+miss f
+hit c
+deleted b
+deleted e
+line 110: bad command
+miss d
+line 112: bad command
+miss B_2
+hit c
+line 115: bad command
+hit g
+miss e
+line 118: bad command
+absent f
+absent A
+miss f
+stored A
+stored B_2
+hit g
+hit c
+stats hits 20 misses 26 evictions 14 items 5 bytes 24
+hit c
+hit A
+hit A
+hit A
+evict h
+stored d
+evict g
+stored b
+deleted A
+hit c
+miss g
+stored e
+evict c
+evict B_2
+capacity 16
+miss B_2
+updated d
+stored a
+line 142: bad command
+miss g
+hit a
+stored h
+evict d
+updated a
+evict b
+updated e
+evict e
+stored f
+hit a
+hit h
+---
+hits 28
+misses 29
+evictions 21
+bytes 14 of 16
+hit ratio 49.12%
+a 7 4
+h 3 2
+f 4 1

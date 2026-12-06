@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 156,
+   "explanation": "The grouping test uses `changes[gi] - last - 1 < 2 * c`, so two changes separated by exactly 2c keeps are split into different hunks. The spec says changes separated by at most 2c keeps belong to the same group, so the comparison should be `<=`. With c=0 this is also wrong: consecutive changes (0 keeps between) are never merged, so each change becomes its own hunk."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 156, \"explanation\": \"The grouping test uses `changes[gi] - last - 1 < 2 * c`, so two changes separated by exactly 2c keeps are split into different hunks. The spec says changes separated by at most 2c keeps belong to the same group, so the comparison should be `<=`. With c=0 this is also wrong: consecutive changes (0 keeps between) are never merged, so each change becomes its own hunk.\"}]}",
+ "cost": 0.0026024,
+ "found": true
+}

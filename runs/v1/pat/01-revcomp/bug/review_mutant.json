@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "01-revcomp",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 29,
+   "explanation": "range(len(line) - 1, 0, -1) stops before index 0, so the first character of every sequence line is dropped from the reverse complement. The stop value must be -1. For example, `ACGTTGCA` loses its leading `A`, so the output lacks the final `T`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 29, \"explanation\": \"range(len(line) - 1, 0, -1) stops before index 0, so the first character of every sequence line is dropped from the reverse complement. The stop value must be -1. For example, `ACGTTGCA` loses its leading `A`, so the output lacks the final `T`.\"}]}\n```",
+ "cost": 0.298734,
+ "found": true
+}

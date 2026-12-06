@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 55,
+   "explanation": "The remainder sign is taken from B instead of A. The spec requires the result to be zero or have the sign of A, so `-7 % 2` gives 1 instead of -1, and `7 % -2` gives -1 instead of 1. It should be `r = -m if x < 0 else m`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 55, \"explanation\": \"The remainder sign is taken from B instead of A. The spec requires the result to be zero or have the sign of A, so `-7 % 2` gives 1 instead of -1, and `7 % -2` gives -1 instead of 1. It should be `r = -m if x < 0 else m`.\"}]}",
+ "cost": 0.001162,
+ "found": true
+}

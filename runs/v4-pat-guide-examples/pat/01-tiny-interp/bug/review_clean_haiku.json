@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "01-tiny-interp",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.019073089999999997
+}

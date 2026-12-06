@@ -1,0 +1,55 @@
+mkdir -p d1/d2
+touch d1/f
+write d1/g g-text
+mkdir e
+mv zz e
+mv d1/zz/q e
+mv d1 zz/q
+mv d1 d1/f/q
+mv d1 d1
+mv d1 d1/d2
+mv d1 d1/new
+mv d1/d2 d1
+mv d1/d2 .
+mv d1 /
+mv d1/f d1/g
+cat d1/g
+ls d1
+touch d1/f
+mkdir d1/d2/f
+mv d1/f d1/d2
+mkdir e/d2
+mv d1/d2 e
+touch e/x
+mkdir d1/x
+mv d1/x e
+mv d1/x e/x
+mv d1/x e/x/
+mv e/x d1/x
+cp d1 e
+cp e/x e/x
+cp e/x e
+cp -r e e
+cp -r e e/d2
+cp -r e e/new
+cp -r d1 e/d2
+cp -r d1 e/d2/sub
+cp -r d1 e/d2/sub
+cp d1/g e/d2/sub
+cp d1/g e/d2/sub/f
+cat e/d2/sub/f
+cp -r / /root2
+cp / x
+mv d1 e/d2/sub/x
+mv d1/x/y z
+cd e/d2
+mv /e /f
+mv . /f
+mv .. /f
+mv / /f
+cp -r . copy
+cp -r .. copy
+cd /
+mv e/d2 f
+mv f/sub/g f/sub/renamed
+tree

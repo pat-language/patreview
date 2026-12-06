@@ -1,0 +1,18 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.03498219999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  189,
+  192
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 473,
+   "explanation": "The `clear` check uses `len(toks) >= 2`, but the spec says a line must be exactly the two tokens `clear CELL`. A line such as `clear A1 B1` or `clear A1 foo` is accepted and clears the cell, when it should be rejected with `bad command` and exit code 1. It must be `len(toks) == 2`, as the `print` branch already does."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 473, \"explanation\": \"The `clear` check uses `len(toks) >= 2`, but the spec says a line must be exactly the two tokens `clear CELL`. A line such as `clear A1 B1` or `clear A1 foo` is accepted and clears the cell, when it should be rejected with `bad command` and exit code 1. It must be `len(toks) == 2`, as the `print` branch already does.\"}]}\n```",
+ "cost": 0.135514,
+ "found": true
+}

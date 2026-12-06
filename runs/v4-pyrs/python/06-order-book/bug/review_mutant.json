@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "06-order-book",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 110,
+   "explanation": "A line rejected for `invalid price` still adds its id to `used`. A rejected line must have no effect. After e.g. `SELL r 5 0`, a later valid `SELL r 5 100` is wrongly rejected as `duplicate id r`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 110, \"explanation\": \"A line rejected for `invalid price` still adds its id to `used`. A rejected line must have no effect. After e.g. `SELL r 5 0`, a later valid `SELL r 5 100` is wrongly rejected as `duplicate id r`.\"}]}",
+ "cost": 0.0267,
+ "found": true
+}

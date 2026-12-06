@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "12-rpn-calc",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.017276
+  }
+ ],
+ "ok": true,
+ "lines": [
+  31
+ ]
+}

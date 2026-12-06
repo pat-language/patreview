@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "03-expr-parser",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0458499
+}

@@ -1,0 +1,32 @@
+2 15
+@read0 len=9
+AAAATATCN
++
+112121231
+@read1 len=8
+ATCTTTAG
++read1
+>>??;;>@
+@read2 len=13
+TTATACGAGTGGG
++read2
+5555555555555
+@read3 len=14
+GATCNGCTCCCGCT
++read3
+7=AA<7A9:>=BA;
+@read4 len=19
+ATTGATAACATAGACTAAT
++
+1F2CBD=+>:5:F2:;1;3
+@read5 len=17
+TACNACGGCTCAGTCGA
++read5
+H?@F@E?<?>@;F<>?B
+@read6 len=10
+TGGCTCCAGC
++
+98>74<>78=
+@trunc
+ACGT
++

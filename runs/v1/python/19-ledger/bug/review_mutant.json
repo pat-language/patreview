@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "19-ledger",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 69,
+   "explanation": "The recipient is credited before the same-account and insufficient-funds checks. A rejected transfer should have no effect, but it still adds AMT to the target, and for FROM == TO it increases the balance. The credit must only happen after the checks pass, alongside the debit."
+  }
+ ],
+ "raw": "Bug in the transfer branch: line 69 does `bal[to] += amt` before checking `f == to` and before the insufficient funds check. On rejection the command must have no effect, but the credit has already been applied.\n\n- Insufficient funds: the recipient is credited even though the transfer is rejected.\n- Same account: the account is credited with `amt` and never debited, so its balance grows.\n\nExample 2, line 7 (`transfer A A 1.00`), would add 1.00 to A, and the later `withdraw A 7.25` would then succeed with the wrong balance. The final `A 0.00` in the expected output would also come out wrong.\n\nThe fix is to credit `to` only in the final else branch, after the debit.\n\nAnother point: `data.split('\\n')` is fine, and a `\\r` can't appear in the input because it is ASCII with `\\n` terminators.\n\n```json\n{\"bugs\": [{\"line\": 69, \"explanation\": \"The recipient is credited before the same-account and insufficient-funds checks. A rejected transfer should have no effect, but it still adds AMT to the target, and for FROM == TO it increases the balance. The credit must only happen after the checks pass, alongside the debit.\"}]}\n```",
+ "cost": 0.016086,
+ "found": true
+}

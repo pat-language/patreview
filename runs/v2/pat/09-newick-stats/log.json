@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "09-newick-stats",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.04320639999999999,
+ "solved_round": 0
+}

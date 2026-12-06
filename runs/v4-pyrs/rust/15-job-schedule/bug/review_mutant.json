@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 265,
+   "explanation": "Tie-break is inverted. Equal priorities should start the job with the smallest name, and indices follow sorted name order, so the condition should be `a < b`. The code uses `a > b`, which picks the largest name and gives a wrong schedule whenever ready jobs have equal priority."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 265, \"explanation\": \"Tie-break is inverted. Equal priorities should start the job with the smallest name, and indices follow sorted name order, so the condition should be `a < b`. The code uses `a > b`, which picks the largest name and gives a wrong schedule whenever ready jobs have equal priority.\"}]}\n```",
+ "cost": 0.038842,
+ "found": true
+}

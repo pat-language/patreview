@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "08-key-maze",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.038684
+  }
+ ],
+ "ok": true,
+ "lines": [
+  101
+ ]
+}

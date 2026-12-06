@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "05-spreadsheet",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.09412999999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  27
+ ]
+}

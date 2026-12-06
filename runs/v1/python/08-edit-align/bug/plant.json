@@ -1,0 +1,23 @@
+{
+ "lang": "python",
+ "task": "08-edit-align",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.016936
+  }
+ ],
+ "ok": true,
+ "lines": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  45
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "04-csv-groupby",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.013655999999999998
+  }
+ ],
+ "ok": true,
+ "lines": [
+  21
+ ]
+}

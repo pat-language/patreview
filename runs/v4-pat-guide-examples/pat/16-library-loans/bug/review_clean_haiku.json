@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "16-library-loans",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.011809490000000002
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 93,
+   "explanation": "LIMIT must be a value of at least 1, but the check uses `v >= 0`, so `join DAY MEMBER 0` is accepted as valid and creates a member with limit 0. It should be rejected as `bad command`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 93, \"explanation\": \"LIMIT must be a value of at least 1, but the check uses `v >= 0`, so `join DAY MEMBER 0` is accepted as valid and creates a member with limit 0. It should be rejected as `bad command`.\"}]}",
+ "cost": 0.003963100000000001,
+ "found": true
+}

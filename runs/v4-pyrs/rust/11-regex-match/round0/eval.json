@@ -1,0 +1,53 @@
+{
+ "compiled": true,
+ "passed": 5,
+ "total": 10,
+ "tests": [
+  {
+   "test": "01",
+   "ok": true
+  },
+  {
+   "test": "02",
+   "ok": true
+  },
+  {
+   "test": "03",
+   "ok": true
+  },
+  {
+   "test": "04",
+   "ok": false,
+   "timeout": true
+  },
+  {
+   "test": "05",
+   "ok": true
+  },
+  {
+   "test": "06",
+   "ok": true
+  },
+  {
+   "test": "07",
+   "ok": false,
+   "timeout": true
+  },
+  {
+   "test": "08",
+   "ok": false,
+   "timeout": true
+  },
+  {
+   "test": "09",
+   "ok": false,
+   "timeout": true
+  },
+  {
+   "test": "10",
+   "ok": false,
+   "timeout": true
+  }
+ ],
+ "_task": "tasks_v4/11-regex-match"
+}

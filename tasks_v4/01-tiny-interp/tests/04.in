@@ -1,0 +1,9 @@
+func outer(a)
+    while a > 0
+        if a == 3
+            print a
+        else
+            a = a - 1
+        end
+    # the while is never closed
+    return a

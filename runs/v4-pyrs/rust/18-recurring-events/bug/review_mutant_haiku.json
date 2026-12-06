@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 320,
+   "explanation": "The lower bound `dn - 6` is too high. A recurring occurrence can start 7 days before DATE and still be active on it: with DURATION 10080 starting at 00:01 on DATE-7, it ends at DATE 00:01, which is after DATE's 00:00. The `partition_point` skips occurrences starting on DATE-7, so they are wrongly left out of the active list and conflict pairs. The bound should be `dn - 7`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 320, \"explanation\": \"The lower bound `dn - 6` is too high. A recurring occurrence can start 7 days before DATE and still be active on it: with DURATION 10080 starting at 00:01 on DATE-7, it ends at DATE 00:01, which is after DATE's 00:00. The `partition_point` skips occurrences starting on DATE-7, so they are wrongly left out of the active list and conflict pairs. The bound should be `dn - 7`.\"}]}",
+ "cost": 0.0051208,
+ "found": true
+}

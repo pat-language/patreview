@@ -1,0 +1,22 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-11-regex-match-k5g5wr4w/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-11-regex-match-k5g5wr4w/.claude/skills/pat; cat guide.md; ls examples\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-11-regex-match-k5g5wr4w && cat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Regular expressions with leftmost-longest matching via an NFA"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"printf '%s\\\\n' '/(a|ab)(c|bcd)/' abcd xxabcdabcd '/x*/' yyy yxxx '/[a-c]+\\\\.(d|e)?$/' 'zz cab.d a.e' 'xcb.' '/^$/' '' nonempty '/[^ab]b*|a/' aabbb bxbbbc > e1; ./sol<e1; printf '%s\\\\n' '/"
+ ]
+]

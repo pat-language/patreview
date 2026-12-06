@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 257,
+   "explanation": "The spec says that when there are assembly errors the program prints the errors and exits with code 2. This code calls exit(1), so every assembly-error run returns the wrong exit code."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 257, \"explanation\": \"The spec says that when there are assembly errors the program prints the errors and exits with code 2. This code calls exit(1), so every assembly-error run returns the wrong exit code.\"}]}",
+ "cost": 0.0073451,
+ "found": true
+}

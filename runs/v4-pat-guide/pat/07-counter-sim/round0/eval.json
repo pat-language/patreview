@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-guide/pat/07-counter-sim/round0/sol.pat:140:13: error: expected an identifier, found keyword 'pass'",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/07-counter-sim"
+}

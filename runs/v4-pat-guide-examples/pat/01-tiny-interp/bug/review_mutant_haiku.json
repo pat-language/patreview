@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 453,
+   "explanation": "The stack-overflow check runs after `self.depth += 1` (line 445), so it fires when 49 calls are already active, not 50. The spec says overflow happens only when 50 calls are already active. The increment also happens before the arguments are evaluated, so calls made inside an argument count as active before their own call starts. A valid recursion of depth 49, or a call like f(g(x)) at depth 49, is wrongly reported as `stack overflow`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 453, \"explanation\": \"The stack-overflow check runs after `self.depth += 1` (line 445), so it fires when 49 calls are already active, not 50. The spec says overflow happens only when 50 calls are already active. The increment also happens before the arguments are evaluated, so calls made inside an argument count as active before their own call starts. A valid recursion of depth 49, or a call like f(g(x)) at depth 49, is wrongly reported as `stack overflow`.\"}]}",
+ "cost": 0.0120841,
+ "found": false
+}

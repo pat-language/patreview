@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "05-fastq-filter",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 40,
+   "explanation": "The quality character range is 32..=126, but the task allows only ASCII 33 to 126. A quality line containing a space (code 32) is wrongly accepted as well-formed, so the record is processed instead of stopping with 'error: malformed record R' and exit code 2. The range should be 33..=126."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 40, \"explanation\": \"The quality character range is 32..=126, but the task allows only ASCII 33 to 126. A quality line containing a space (code 32) is wrongly accepted as well-formed, so the record is processed instead of stopping with 'error: malformed record R' and exit code 2. The range should be 33..=126.\"}]}",
+ "cost": 0.013194,
+ "found": true
+}

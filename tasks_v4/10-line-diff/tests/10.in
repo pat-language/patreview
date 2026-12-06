@@ -1,0 +1,2637 @@
+650 654 3 squash
+    pass
+return 0;
+  pass
++
+  pass
+    pass
+}
+ a b
+{
+end
+-
++
+a  b
+a  b
+int i;
+end
+end
+}
+a b
+a  b
+  pass
+a  b
+-
+a b
+foo(bar);
+end
+1 2 3
+{
+{
+y
+a  b
+x
+ a b
+foo(bar);
+a  b
+a  b
+y
+    pass
+#
+int i;
+ a b
+int i;
+x
+    pass
+a  b
+{
+end
+foo(bar);
+y
+}
+return 0;
+1 2 3
+int i;
+}
+end
+@@ -1 +1 @@
+#
+int i;
+{
+x
+ a b
+end
+ a b
+end
+{
+
+y
+@@ -1 +1 @@
+}
+  i++;
+end
+int i;
+a  b
++
+1 2 3
+a  b
+x
++
+{
+return 0;
+ a b
+#
+    pass
+0 0 0 exact
++
+a b
+    pass
+-
+{
+  pass
+@@ -1 +1 @@
+{
+0 0 0 exact
+return 0;
+@@ -1 +1 @@
+y
++
++
+  i++;
++
+    pass
+#
+x
+}
++
+@@ -1 +1 @@
+end
+@@ -1 +1 @@
+y
+a b
+foo(bar);
+
+return 0;
++
+#
+  pass
+end
++
+y
+a  b
++
+return 0;
+#
+  i++;
+#
+a b
+#
+int i;
+1 2 3
+end
+}
+return 0;
+return 0;
+    pass
+a b
+  pass
+{
+@@ -1 +1 @@
+x
+@@ -1 +1 @@
+ a b
+@@ -1 +1 @@
+y
+  pass
+return 0;
+{
+a b
+x
++
+0 0 0 exact
+{
+#
+end
+int i;
+ a b
++
+a b
+@@ -1 +1 @@
+y
+ a b
+a  b
+}
+x
+int i;
+return 0;
+  i++;
+x
+}
+  pass
+    pass
+    pass
+-
+a  b
+
+a  b
+#
+x
+1 2 3
+#
+
+y
+1 2 3
+}
++
+  pass
+return 0;
+#
+0 0 0 exact
+@@ -1 +1 @@
+a b
+}
+foo(bar);
+    pass
+1 2 3
+{
+0 0 0 exact
+  pass
+end
+  pass
+a b
+int i;
+-
+a  b
+int i;
+a  b
+end
+return 0;
+a  b
+x
+ a b
+1 2 3
+x
+
+}
+a  b
+  pass
+}
+}
+{
+return 0;
+foo(bar);
+1 2 3
+-
+
++
+a b
+end
+}
+  i++;
+end
+a b
+{
++
+@@ -1 +1 @@
+ a b
+a b
+return 0;
+    pass
+  i++;
+foo(bar);
+foo(bar);
+a  b
+#
+{
+a  b
+0 0 0 exact
+{
+int i;
+x
+y
+}
+int i;
+0 0 0 exact
+int i;
+end
+}
+a  b
+ a b
+end
+y
+a  b
+0 0 0 exact
+    pass
+0 0 0 exact
+foo(bar);
++
+    pass
+@@ -1 +1 @@
+int i;
+x
+return 0;
+0 0 0 exact
+  i++;
+
+#
++
+  pass
+  pass
+@@ -1 +1 @@
+{
+y
+#
+    pass
+  i++;
+a b
+{
+
+ a b
+return 0;
+x
+
+
+return 0;
+-
+  pass
+a b
+ a b
+#
+  pass
+
+
+int i;
+int i;
++
+x
+#
+int i;
+ a b
+@@ -1 +1 @@
+  pass
+
+    pass
+ a b
+
+    pass
+{
+}
+y
+
+end
+a b
+#
+0 0 0 exact
+foo(bar);
+foo(bar);
+    pass
+1 2 3
+@@ -1 +1 @@
+int i;
+return 0;
+a  b
+0 0 0 exact
+{
+-
+}
++
+ a b
+0 0 0 exact
+1 2 3
+foo(bar);
+#
+x
+1 2 3
+-
+  i++;
+  pass
+  i++;
+
+{
+int i;
+  i++;
+}
+  i++;
+return 0;
+int i;
+    pass
+{
+    pass
+{
+foo(bar);
+  i++;
+  pass
+  pass
+#
+0 0 0 exact
++
+return 0;
+0 0 0 exact
+ a b
+foo(bar);
+ a b
+a  b
+
++
+y
+{
++
+x
+a b
+    pass
+  i++;
+int i;
+x
+y
+end
+@@ -1 +1 @@
+  i++;
+1 2 3
+a b
+    pass
++
+1 2 3
+    pass
+foo(bar);
+{
+  i++;
+{
+foo(bar);
+{
+    pass
+-
+a b
+}
+1 2 3
+    pass
+    pass
+#
+@@ -1 +1 @@
+y
+int i;
+    pass
+1 2 3
+
+y
+  pass
+}
+    pass
+
+a  b
+
+a b
+x
+ a b
+
+ a b
+0 0 0 exact
+@@ -1 +1 @@
+end
+    pass
+int i;
+#
+  pass
+-
+0 0 0 exact
+a  b
+{
+a  b
+  i++;
+a b
+{
+-
+@@ -1 +1 @@
+@@ -1 +1 @@
+a b
+  pass
+0 0 0 exact
+    pass
+int i;
++
+foo(bar);
+return 0;
+1 2 3
+  pass
+end
+
+@@ -1 +1 @@
+a  b
+{
+1 2 3
+  i++;
+  i++;
+1 2 3
+  i++;
+
+1 2 3
+a b
+@@ -1 +1 @@
++
+foo(bar);
+@@ -1 +1 @@
+@@ -1 +1 @@
+a  b
+  i++;
+x
+y
+@@ -1 +1 @@
+int i;
+ a b
+ a b
+int i;
+  pass
+  i++;
+@@ -1 +1 @@
+-
+-
+
+foo(bar);
+}
+@@ -1 +1 @@
+  pass
+  i++;
+{
+}
+y
+    pass
+y
+a  b
+  pass
+ a b
+return 0;
+foo(bar);
+  pass
+a b
+1 2 3
+int i;
+foo(bar);
+ a b
+0 0 0 exact
+  pass
+}
+@@ -1 +1 @@
+foo(bar);
+
+}
+#
+y
+int i;
+a b
+-
+1 2 3
+    pass
++
+-
+end
+a b
+  i++;
+}
+a b
+-
+ a b
+}
+    pass
+y
+}
+{
+  i++;
++
+{
+y
+0 0 0 exact
+#
++
+ a b
++
+end
+a  b
+ a b
+foo(bar);
+1 2 3
+
+    pass
+x
+  i++;
+ a b
+-
+}
+return 0;
+1 2 3
+foo(bar);
++
+-
+{
+a  b
+0 0 0 exact
+  pass
++
+#
+  pass
+int i;
+-
+  pass
+a b
+int i;
+end
+{
+-
+end
+a  b
+1 2 3
+  i++;
+#
+ a b
+0 0 0 exact
+int i;
+  i++;
+    pass
+@@ -1 +1 @@
+{
+#
+end
+  pass
+0 0 0 exact
++
+return 0;
++
+a b
+1 2 3
+return 0;
+a  b
+a b
+@@ -1 +1 @@
+}
+a  b
+a  b
+}
+int i;
+
+  i++;
+ a b
+-
+  pass
+-
++
+a b
+end
+foo(bar);
++
+return 0;
+
+a  b
+end
++
+{
+a  b
+}
+{
+x
+a b
+-
+ a b
+1 2 3
+1 2 3
+  pass
+{
+#
+return 0;
++
+return 0;
+    pass
+a  b
++
+0 0 0 exact
+ a b
+@@ -1 +1 @@
+x
+@@ -1 +1 @@
+x
++
+a  b
+{
+    pass
+return 0;
+  pass
++
+  pass
+    pass
+}
+ a b
+{
+end
+y
++
+a  b
+a  b
+int i;
+end
+end
+}
+a b
+a  b
+  pass
+a  b
+-
+a b
+a b
+end
+1 2 3
+{
+{
+y
+a  b
+x
+ a b
+foo(bar);
+a  b
+a  b
+y
+    pass
+#
+int i;
+int i;
+x
+    pass
+a  b
+{
++
+end
+foo(bar);
+y
+}
+return 0;
+1 2 3
+int i;
+}
+end
+@@ -1 +1 @@
+#
+int i;
+{
+  i++;
+x
+ a b
+end
+    pass
+ a b
+end
+{
+
+y
+@@ -1 +1 @@
+}
+  i++;
+end
+int i;
+a  b
++
+1 2 3
+a  b
+x
++
+{
+return 0;
+ a b
+#
+    pass
+0 0 0 exact
++
+a b
+    pass
+int i;
+-
+{
+  pass
+@@ -1 +1 @@
+{
+0 0 0 exact
+return 0;
+@@ -1 +1 @@
+y
++
++
+  i++;
++
+    pass
+#
+x
+}
++
+@@ -1 +1 @@
+end
+@@ -1 +1 @@
+y
+a b
+foo(bar);
+
+return 0;
++
++
+#
+  pass
+end
++
+foo(bar);
+y
+a  b
++
+return 0;
+#
+  i++;
+#
+a b
+#
+int i;
+1 2 3
+end
+}
+return 0;
+return 0;
+    pass
+a b
+  pass
+{
+@@ -1 +1 @@
+x
+@@ -1 +1 @@
+ a b
+@@ -1 +1 @@
+y
+  pass
+return 0;
+
+{
+a b
+x
+y
+0 0 0 exact
+{
+#
+end
+int i;
+ a b
++
+a b
+@@ -1 +1 @@
+y
+ a b
+a  b
+}
+x
+int i;
+return 0;
+  i++;
+}
+  pass
+    pass
+    pass
+-
+    pass
+a  b
+a  b
+#
+x
+1 2 3
+#
+
+y
+1 2 3
+}
++
+  pass
+return 0;
+#
+0 0 0 exact
+@@ -1 +1 @@
+a b
+
+foo(bar);
+    pass
+1 2 3
+{
+0 0 0 exact
+  pass
+end
+  pass
+a b
+int i;
+-
+a  b
+int i;
+a  b
+end
+return 0;
+a  b
+x
+ a b
+1 2 3
+x
+
+}
+a  b
+  pass
+}
+}
+{
+return 0;
+a  b
+foo(bar);
+foo(bar);
+
++
+a b
+end
+}
+  i++;
+end
+a b
+{
++
+@@ -1 +1 @@
+ a b
+a b
+return 0;
+    pass
+  i++;
+foo(bar);
+foo(bar);
+a  b
+#
+{
+a  b
+0 0 0 exact
+{
+int i;
+x
+y
+}
+int i;
+0 0 0 exact
+int i;
+end
+}
+a  b
+ a b
+end
+y
+a  b
+0 0 0 exact
+    pass
+0 0 0 exact
+foo(bar);
++
+    pass
+{
+@@ -1 +1 @@
+0 0 0 exact
+x
+return 0;
+0 0 0 exact
+int i;
+
+#
++
+-
+  pass
+  pass
+@@ -1 +1 @@
+{
+y
+#
+    pass
+  i++;
+a b
+{
+
+ a b
+return 0;
+x
+
+
+return 0;
+-
+  pass
+a b
+ a b
+#
+  pass
+
+
+  pass
+int i;
++
+x
+#
+int i;
+ a b
+@@ -1 +1 @@
+  pass
+
+    pass
+ a b
+
+    pass
+{
+}
+y
+
+end
+a b
+#
+0 0 0 exact
+foo(bar);
+foo(bar);
+    pass
+1 2 3
+@@ -1 +1 @@
+int i;
+return 0;
+a  b
+0 0 0 exact
+{
+-
+}
++
+ a b
+0 0 0 exact
+1 2 3
+foo(bar);
+#
+x
+1 2 3
+-
+  i++;
+  pass
+  i++;
+-
+{
+int i;
+  i++;
+}
+return 0;
+int i;
+    pass
+{
+    pass
+{
+foo(bar);
+  pass
+  pass
+#
+0 0 0 exact
++
+return 0;
+#
+0 0 0 exact
+ a b
+foo(bar);
+ a b
+a  b
+
++
+y
+{
+    pass
++
+x
+a b
+    pass
+int i;
+x
+y
+end
+@@ -1 +1 @@
+  i++;
+1 2 3
+foo(bar);
+    pass
++
+1 2 3
+    pass
+foo(bar);
+{
+  i++;
+{
+foo(bar);
+{
+    pass
+-
+a b
+}
+1 2 3
+    pass
+#
+@@ -1 +1 @@
+y
+int i;
+    pass
+1 2 3
+
+y
+  pass
+}
+    pass
+
+a  b
+
+a b
+x
+ a b
+
+ a b
+0 0 0 exact
+@@ -1 +1 @@
+end
+    pass
+int i;
+#
+  pass
+-
+0 0 0 exact
+a  b
+{
+a  b
+  i++;
+a b
+{
+-
+@@ -1 +1 @@
+@@ -1 +1 @@
+a b
+  pass
+0 0 0 exact
+    pass
+
++
+foo(bar);
+return 0;
+1 2 3
+  pass
+end
+@@ -1 +1 @@
+@@ -1 +1 @@
+a  b
+{
+1 2 3
+  i++;
+  i++;
+1 2 3
+  i++;
+
+a b
+@@ -1 +1 @@
++
+foo(bar);
+@@ -1 +1 @@
+@@ -1 +1 @@
+a  b
+  i++;
+x
+y
+@@ -1 +1 @@
+int i;
+ a b
+ a b
+int i;
+  pass
+  i++;
+@@ -1 +1 @@
+-
+-
+
+foo(bar);
+}
+@@ -1 +1 @@
+  pass
+  i++;
+{
+}
+y
+    pass
+y
+a  b
+  pass
+ a b
+return 0;
+foo(bar);
+  pass
+a b
+1 2 3
+int i;
+foo(bar);
+0 0 0 exact
+  pass
+foo(bar);
+}
+@@ -1 +1 @@
+foo(bar);
+
+}
+#
+y
+int i;
+a b
+-
+1 2 3
+y
++
+-
+end
+a b
+a  b
+}
+a b
+-
+ a b
+}
+    pass
+y
+}
+{
+  i++;
++
+{
+y
+0 0 0 exact
+#
++
+ a b
++
+end
+a  b
+ a b
+foo(bar);
+1 2 3
+a  b
+    pass
+x
+  i++;
+ a b
+-
+}
+return 0;
+1 2 3
+foo(bar);
+-
+{
+a  b
+0 0 0 exact
+  pass
+  pass
++
+#
+  pass
+int i;
+-
+  pass
+a b
+int i;
+end
+{
+-
+end
+a  b
+1 2 3
+  i++;
+#
+a b
+0 0 0 exact
+int i;
+  i++;
+    pass
+@@ -1 +1 @@
+{
+#
+end
+  pass
+0 0 0 exact
++
+return 0;
++
+a b
+1 2 3
+return 0;
+a  b
+a b
+@@ -1 +1 @@
+}
+end
+a  b
+}
+int i;
+
+  i++;
+-
+  pass
+-
++
+a b
+end
+foo(bar);
++
+return 0;
+
+a  b
+end
++
+{
+a  b
+}
+{
+x
+a b
+x
+ a b
+1 2 3
+1 2 3
+  pass
+{
+0 0 0 exact
+#
+return 0;
++
+return 0;
+    pass
+a  b
++
+0 0 0 exact
+ a b
+@@ -1 +1 @@
+x
+@@ -1 +1 @@
+x
++
+a  b
+{
+246 247 1 exact
+d
+a
+b
+a
+c
+b
+b
+b
+b
+b
+a
+a
+c
+c
+b
+d
+a
+a
+a
+b
+a
+a
+c
+d
+b
+c
+d
+a
+d
+b
+c
+a
+d
+d
+d
+a
+a
+b
+d
+c
+d
+b
+c
+a
+c
+d
+b
+a
+a
+a
+a
+d
+d
+c
+a
+d
+d
+c
+a
+d
+c
+c
+d
+c
+a
+c
+d
+d
+d
+a
+a
+b
+a
+c
+a
+b
+c
+b
+a
+d
+a
+b
+a
+c
+c
+c
+c
+b
+b
+b
+b
+a
+b
+b
+b
+a
+a
+c
+c
+b
+d
+c
+b
+a
+b
+b
+b
+a
+b
+d
+d
+a
+d
+d
+d
+a
+a
+b
+a
+d
+a
+b
+d
+d
+c
+a
+b
+c
+b
+a
+c
+d
+d
+b
+a
+a
+a
+c
+b
+c
+b
+d
+c
+d
+b
+b
+a
+a
+d
+b
+c
+a
+b
+a
+a
+c
+c
+a
+d
+b
+d
+b
+a
+a
+b
+c
+a
+a
+d
+b
+b
+b
+d
+b
+c
+c
+b
+a
+b
+d
+b
+b
+c
+d
+a
+b
+c
+b
+a
+a
+a
+a
+d
+c
+b
+a
+a
+d
+d
+a
+d
+c
+d
+d
+c
+c
+d
+b
+b
+d
+b
+d
+b
+c
+c
+a
+c
+d
+c
+d
+d
+c
+a
+b
+a
+a
+b
+a
+c
+d
+c
+c
+a
+c
+c
+b
+a
+a
+a
+a
+a
+a
+d
+a
+b
+a
+a
+a
+b
+a
+c
+b
+b
+b
+c
+b
+b
+a
+a
+b
+c
+a
+c
+b
+d
+a
+a
+d
+a
+a
+c
+d
+b
+c
+d
+a
+d
+a
+c
+a
+d
+d
+d
+a
+b
+d
+c
+b
+b
+c
+a
+c
+d
+b
+a
+a
+a
+a
+d
+d
+d
+c
+a
+d
+d
+c
+a
+d
+c
+c
+c
+c
+c
+d
+d
+b
+a
+a
+b
+c
+a
+b
+c
+d
+a
+a
+a
+b
+a
+c
+d
+c
+c
+b
+b
+b
+b
+b
+a
+b
+b
+b
+a
+a
+c
+b
+b
+d
+c
+b
+d
+a
+d
+b
+d
+b
+b
+d
+b
+d
+d
+a
+d
+a
+a
+b
+a
+b
+d
+a
+b
+d
+c
+a
+b
+c
+b
+d
+c
+d
+d
+a
+a
+a
+c
+b
+b
+c
+b
+d
+a
+c
+d
+b
+b
+a
+b
+a
+b
+d
+b
+b
+a
+b
+a
+c
+c
+a
+d
+b
+b
+a
+b
+c
+a
+a
+d
+b
+b
+b
+d
+b
+c
+c
+b
+c
+a
+b
+d
+b
+c
+d
+b
+a
+b
+c
+b
+a
+a
+a
+a
+d
+c
+b
+a
+a
+d
+d
+a
+a
+d
+c
+d
+d
+c
+c
+d
+b
+b
+d
+b
+c
+c
+c
+d
+c
+d
+d
+c
+a
+b
+a
+a
+b
+a
+c
+c
+d
+c
+a
+c
+c
+b
+a
+a
+a
+a
+a
+a
+d
+a
+d
+a
+215 222 0 exact
+b
+c
+b
+a
+d
+d
+b
+a
+d
+a
+d
+d
+c
+d
+b
+a
+c
+a
+c
+a
+a
+d
+a
+b
+d
+b
+c
+a
+a
+d
+a
+a
+d
+b
+a
+a
+d
+d
+d
+b
+d
+d
+d
+b
+d
+b
+a
+d
+b
+c
+d
+c
+a
+b
+c
+c
+c
+c
+a
+c
+b
+a
+c
+b
+d
+c
+a
+d
+a
+c
+b
+b
+c
+d
+d
+c
+a
+a
+c
+d
+b
+d
+b
+d
+c
+a
+a
+d
+d
+a
+a
+b
+d
+d
+b
+d
+b
+c
+d
+d
+b
+d
+d
+a
+c
+b
+c
+c
+a
+b
+b
+b
+a
+c
+d
+a
+a
+b
+a
+c
+c
+c
+d
+b
+b
+a
+a
+b
+a
+b
+d
+c
+d
+b
+c
+d
+c
+c
+d
+a
+d
+d
+c
+a
+b
+c
+a
+d
+a
+d
+d
+a
+d
+a
+c
+a
+b
+d
+a
+b
+c
+a
+c
+c
+d
+a
+c
+b
+d
+c
+d
+d
+a
+d
+a
+a
+a
+c
+b
+a
+b
+d
+b
+a
+c
+c
+d
+d
+c
+b
+a
+b
+b
+d
+a
+a
+d
+d
+a
+b
+d
+a
+a
+c
+c
+b
+c
+b
+c
+b
+c
+c
+c
+c
+c
+b
+c
+b
+a
+d
+d
+b
+a
+d
+a
+d
+c
+c
+d
+b
+c
+c
+a
+c
+b
+a
+a
+a
+c
+d
+a
+b
+c
+a
+d
+a
+a
+d
+d
+b
+a
+a
+d
+d
+d
+c
+b
+d
+d
+d
+d
+b
+d
+b
+a
+d
+b
+c
+d
+a
+c
+b
+c
+c
+a
+d
+a
+a
+d
+b
+b
+a
+d
+b
+d
+d
+d
+a
+c
+b
+b
+c
+d
+d
+c
+a
+a
+c
+d
+b
+a
+b
+c
+c
+a
+a
+a
+d
+d
+a
+d
+b
+d
+d
+b
+d
+d
+b
+c
+d
+d
+b
+d
+c
+a
+c
+b
+c
+a
+c
+a
+b
+b
+b
+a
+c
+c
+d
+a
+b
+a
+c
+c
+c
+d
+c
+b
+c
+a
+a
+a
+b
+b
+c
+d
+b
+c
+c
+c
+a
+d
+d
+c
+a
+b
+c
+a
+d
+c
+d
+d
+c
+d
+a
+b
+a
+b
+d
+a
+b
+c
+a
+c
+c
+c
+d
+a
+b
+d
+c
+d
+d
+c
+a
+d
+a
+c
+a
+a
+c
+b
+c
+d
+d
+b
+a
+c
+c
+d
+d
+c
+b
+d
+a
+a
+b
+d
+a
+a
+d
+d
+a
+d
+d
+a
+a
+d
+c
+b
+c
+b
+c
+b
+c
+c
+c
+c
+200 199 4 exact
+d
+c
+d
+b
+b
+b
+c
+b
+a
+d
+b
+d
+b
+c
+d
+a
+b
+b
+d
+b
+c
+c
+b
+c
+b
+d
+d
+b
+b
+d
+d
+b
+c
+a
+b
+c
+d
+a
+d
+a
+d
+b
+c
+c
+d
+a
+a
+d
+c
+b
+c
+d
+c
+b
+a
+a
+c
+a
+a
+b
+b
+d
+c
+a
+a
+d
+d
+d
+d
+a
+a
+c
+a
+c
+b
+d
+a
+a
+d
+c
+c
+b
+d
+d
+d
+a
+c
+c
+d
+d
+b
+b
+b
+c
+a
+c
+b
+d
+a
+a
+b
+a
+c
+a
+b
+d
+c
+d
+a
+b
+a
+b
+d
+d
+c
+d
+d
+b
+c
+c
+b
+a
+d
+c
+a
+d
+c
+a
+a
+d
+d
+b
+c
+a
+d
+a
+c
+d
+b
+d
+b
+c
+d
+c
+b
+b
+d
+c
+b
+d
+a
+d
+c
+a
+d
+c
+d
+c
+c
+d
+d
+c
+d
+b
+c
+c
+d
+a
+a
+d
+c
+a
+c
+c
+c
+d
+c
+b
+b
+b
+b
+b
+c
+b
+d
+b
+b
+b
+c
+a
+d
+c
+d
+b
+b
+b
+a
+b
+d
+b
+d
+c
+d
+b
+b
+b
+c
+b
+d
+b
+d
+c
+a
+d
+a
+b
+a
+d
+b
+a
+c
+c
+b
+b
+b
+c
+d
+b
+a
+b
+d
+d
+b
+c
+a
+b
+c
+d
+a
+a
+c
+c
+d
+a
+c
+a
+c
+d
+b
+c
+b
+c
+a
+c
+a
+a
+b
+b
+d
+c
+a
+a
+a
+d
+d
+d
+d
+a
+a
+c
+d
+c
+b
+d
+a
+d
+b
+c
+b
+d
+d
+d
+a
+c
+c
+d
+d
+b
+b
+b
+c
+a
+a
+c
+d
+d
+a
+a
+b
+a
+c
+a
+d
+d
+c
+a
+d
+a
+a
+b
+d
+d
+c
+d
+d
+d
+a
+c
+c
+b
+a
+d
+d
+a
+d
+c
+a
+a
+d
+d
+b
+c
+a
+c
+d
+a
+c
+d
+b
+c
+c
+b
+b
+d
+c
+c
+b
+d
+a
+d
+b
+a
+a
+d
+c
+d
+c
+c
+d
+c
+c
+b
+c
+c
+d
+a
+a
+a
+b
+c
+a
+c
+a
+c
+c
+d
+c
+b
+b
+b
+b
+d
+b
+d
+b
+b
+c
+c
+a
+d
+c
+d
+b
+b
+b
+a
+d
+d
+b

@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "03-expr-parser",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.010355000000000001
+}

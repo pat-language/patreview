@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "10-line-diff",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.006734799999999999
+}

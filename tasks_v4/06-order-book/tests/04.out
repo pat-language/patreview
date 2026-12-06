@@ -1,0 +1,27 @@
+BOOK
+BID 101 b4:10
+BID 100 b1:4 b2:10 b3:10
+BOOK
+BID 101 b4:10
+BID 100 b1:4 b2:11 b3:10
+TRADE buy=b4 sell=s1 qty=10 price=101
+TRADE buy=b1 sell=s1 qty=4 price=100
+TRADE buy=b2 sell=s1 qty=11 price=100
+BOOK
+BID 100 b3:10
+TRADE buy=b3 sell=s2 qty=3 price=101
+line 16: unknown order s2
+BOOK
+BID 101 b3:2
+BID 100 b5:1
+TRADE buy=b3 sell=s4 qty=2 price=101
+TRADE buy=b5 sell=s4 qty=1 price=100
+BOOK
+ASK 99 s4:1
+ASK 90 s3:6
+line 25: unknown order b1
+line 26: unknown order b1
+BOOK
+ASK 99 s4:1
+ASK 90 s3:1
+TRADES 6 VOLUME 31 NOTIONAL 3115

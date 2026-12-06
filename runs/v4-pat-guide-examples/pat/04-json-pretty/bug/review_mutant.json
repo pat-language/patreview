@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "04-json-pretty",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 118,
+   "explanation": "The control-character check is `int(c) < 32`, which misses DEL (code 127). The task counts 127 as a control character. A raw DEL inside a string is accepted instead of being reported as `control character in string`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 118, \"explanation\": \"The control-character check is `int(c) < 32`, which misses DEL (code 127). The task counts 127 as a control character. A raw DEL inside a string is accepted instead of being reported as `control character in string`.\"}]}\n```",
+ "cost": 0.118446,
+ "found": true
+}

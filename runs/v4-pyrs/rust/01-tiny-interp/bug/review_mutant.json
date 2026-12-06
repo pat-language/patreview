@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 358,
+   "explanation": "The depth counter is incremented on line 352 before the arguments are evaluated and before the overflow check, and the check uses `>= 50`. With 49 calls active, a 50th call is wrongly reported as `stack overflow` (it should be allowed), so the overflow triggers one call too early. Because the increment happens before the arguments are evaluated, calls nested in the arguments also see a depth that is one too high. The check should reject only when 50 calls were already active before this call, i.e. `depth > 50` after the increment."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 358, \"explanation\": \"The depth counter is incremented on line 352 before the arguments are evaluated and before the overflow check, and the check uses `>= 50`. With 49 calls active, a 50th call is wrongly reported as `stack overflow` (it should be allowed), so the overflow triggers one call too early. Because the increment happens before the arguments are evaluated, calls nested in the arguments also see a depth that is one too high. The check should reject only when 50 calls were already active before this call, i.e. `depth > 50` after the increment.\"}]}\n```",
+ "cost": 0.055628,
+ "found": false
+}

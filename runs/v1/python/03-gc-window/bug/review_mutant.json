@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "03-gc-window",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 13,
+   "explanation": "The loop condition `p + W < L` is off by one. The task says a window is reported when `p + W <= L`, so the last window that ends exactly at the end of the sequence is skipped. In Example 1, L=10 and the window at p=6 (7..10) is dropped. It should be `p + W <= L`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 13, \"explanation\": \"The loop condition `p + W < L` is off by one. The task says a window is reported when `p + W <= L`, so the last window that ends exactly at the end of the sequence is skipped. In Example 1, L=10 and the window at p=6 (7..10) is dropped. It should be `p + W <= L`.\"}]}",
+ "cost": 0.008138000000000001,
+ "found": true
+}

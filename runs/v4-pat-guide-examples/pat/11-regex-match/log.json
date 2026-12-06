@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "11-regex-match",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.11494670000000001,
+ "pat_context": "guide+examples",
+ "solved_round": 0
+}

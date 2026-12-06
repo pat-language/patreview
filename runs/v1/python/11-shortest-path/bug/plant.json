@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "11-shortest-path",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.014154
+  }
+ ],
+ "ok": true,
+ "lines": [
+  38
+ ]
+}

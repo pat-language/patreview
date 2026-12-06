@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 240,
+   "explanation": "cmp_big compares magnitudes without flipping the result when both values are negative. For two negatives, the larger magnitude is the smaller value, so `-5 < -3` prints `false` instead of `true`, and `-5 > -3` prints `true` instead of `false`. The result should be negated when both operands are negative."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 240, \"explanation\": \"cmp_big compares magnitudes without flipping the result when both values are negative. For two negatives, the larger magnitude is the smaller value, so `-5 < -3` prints `false` instead of `true`, and `-5 > -3` prints `true` instead of `false`. The result should be negated when both operands are negative.\"}]}",
+ "cost": 0.0037772900000000004,
+ "found": true
+}

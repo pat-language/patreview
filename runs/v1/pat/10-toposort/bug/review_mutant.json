@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "10-toposort",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 24,
+   "explanation": "The sift-up in `push` swaps when the parent is smaller than the child (`h[par] < h[i]`), which builds a max-heap. `pop_min` sifts down as a min-heap, so the heap order is inconsistent and nodes can be output out of lexicographic order. The comparison should be `h[par] > h[i]`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 24, \"explanation\": \"The sift-up in `push` swaps when the parent is smaller than the child (`h[par] < h[i]`), which builds a max-heap. `pop_min` sifts down as a min-heap, so the heap order is inconsistent and nodes can be output out of lexicographic order. The comparison should be `h[par] > h[i]`.\"}]}\n```",
+ "cost": 0.022140899999999998,
+ "found": true
+}

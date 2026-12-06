@@ -1,0 +1,10 @@
+{
+ "lang": "rust",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.058929999999999996,
+ "found": false
+}

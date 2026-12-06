@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 237,
+   "explanation": "The sign of the `%` result is computed as `(an != bn)`, which is the sign of the quotient. The spec requires the remainder to have the sign of A (or be zero). Examples: `7 % -2` gives `-1` here, but the expected output is `1`. `-7 % -2` gives `1`, but the expected result is `-1`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 237, \"explanation\": \"The sign of the `%` result is computed as `(an != bn)`, which is the sign of the quotient. The spec requires the remainder to have the sign of A (or be zero). Examples: `7 % -2` gives `-1` here, but the expected output is `1`. `-7 % -2` gives `1`, but the expected result is `-1`.\"}]}",
+ "cost": 0.0028166,
+ "found": true
+}

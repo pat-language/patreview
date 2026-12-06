@@ -1,0 +1,57 @@
+line 1: key outside section
+line 2: key outside section
+line 3: key outside section
+line 4: key outside section
+line 5: key outside section
+line 6: key outside section
+line 7: key outside section
+line 8: syntax error
+line 9: key outside section
+line 10: syntax error
+line 11: key outside section
+line 13: key outside section
+line 14: key outside section
+line 16: syntax error
+line 22: invalid port value ''
+line 24: duplicate key host
+line 25: duplicate key name
+line 26: duplicate key Key
+line 27: syntax error
+line 29: syntax error
+line 31: invalid boolean '1'
+line 32: invalid port value '65536'
+line 33: invalid port value '0'
+line 34: invalid boolean '0'
+line 38: duplicate key host
+line 44: duplicate key debug_enabled
+line 45: duplicate key name
+line 46: invalid boolean '8o'
+line 51: duplicate key user
+line 60: duplicate key Key
+[A]
+k_2=a=b
+key488=65535
+user=yes
+x_port_=x y z
+[_x]
+Key=80
+host=00080
+k_2=80
+key202=true
+key393=a=b
+key433=#notcomment
+key51=padded
+name=padded
+user=#notcomment
+x_port_=65535
+[db]
+debug_enabled=true
+enabled=1
+host=-1
+key8=padded
+name=a=b
+path=true
+x_port_=1
+[log]
+Key=a=b
+[server]

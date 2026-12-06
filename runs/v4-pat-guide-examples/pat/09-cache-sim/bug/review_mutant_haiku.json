@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 189,
+   "explanation": "RESIZE stores the parsed capacity before validating it. For an invalid argument such as `RESIZE 0` or `RESIZE abc`, parse_pos returns -1, so the capacity becomes -1 even though the line is reported as a bad command. The spec says a bad command has no effect, so later evictions and the final `bytes ... of -1` line are wrong."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 189, \"explanation\": \"RESIZE stores the parsed capacity before validating it. For an invalid argument such as `RESIZE 0` or `RESIZE abc`, parse_pos returns -1, so the capacity becomes -1 even though the line is reported as a bad command. The spec says a bad command has no effect, so later evictions and the final `bytes ... of -1` line are wrong.\"}]}",
+ "cost": 0.00297079,
+ "found": true
+}

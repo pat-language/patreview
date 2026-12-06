@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 68,
+   "explanation": "The BFS explores neighbours in the order D, R, L, U (dr/dc and letters \"DRLU\"). The tie-break needs ASCII order D, L, R, U. BFS only yields the smallest move string among shortest walks if it expands neighbours in that order. With R before L, a shortest walk containing an L-versus-R tie can come out larger than the required one. The arrays dr, dc and letters on lines 68-70 should be reordered to D, L, R, U."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 68, \"explanation\": \"The BFS explores neighbours in the order D, R, L, U (dr/dc and letters \\\"DRLU\\\"). The tie-break needs ASCII order D, L, R, U. BFS only yields the smallest move string among shortest walks if it expands neighbours in that order. With R before L, a shortest walk containing an L-versus-R tie can come out larger than the required one. The arrays dr, dc and letters on lines 68-70 should be reordered to D, L, R, U.\"}]}\n```",
+ "cost": 0.0261699,
+ "found": true
+}

@@ -1,0 +1,19 @@
+{
+ "lang": "python",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 358,
+   "explanation": "The stack-overflow check uses `>= 50` after incrementing `depth`, so the 50th nested call raises `stack overflow`. The spec allows a call when fewer than 50 calls are already active, so overflow should happen only when the count before the call is already 50 (i.e. the new depth exceeds 50)."
+  },
+  {
+   "line": 356,
+   "explanation": "`depth` is incremented before the arguments are evaluated, but a call is only active once it starts. Any call nested in an argument (e.g. `f(g(1))`) therefore sees an extra active call and can report `stack overflow` too early."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 358, \"explanation\": \"The stack-overflow check uses `>= 50` after incrementing `depth`, so the 50th nested call raises `stack overflow`. The spec allows a call when fewer than 50 calls are already active, so overflow should happen only when the count before the call is already 50 (i.e. the new depth exceeds 50).\"}, {\"line\": 356, \"explanation\": \"`depth` is incremented before the arguments are evaluated, but a call is only active once it starts. Any call nested in an argument (e.g. `f(g(1))`) therefore sees an extra active call and can report `stack overflow` too early.\"}]}",
+ "cost": 0.0045239,
+ "found": true
+}

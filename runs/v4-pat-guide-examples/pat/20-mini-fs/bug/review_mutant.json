@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 243,
+   "explanation": "`rmdir` is accepted with the `-r` flag, but only `rm` and `cp` take `-r`. `rmdir -r PATH` must be rejected with `bad command`, and instead it runs as a normal `rmdir`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 243, \"explanation\": \"`rmdir` is accepted with the `-r` flag, but only `rm` and `cp` take `-r`. `rmdir -r PATH` must be rejected with `bad command`, and instead it runs as a normal `rmdir`.\"}]}\n```",
+ "cost": 0.0523519,
+ "found": true
+}

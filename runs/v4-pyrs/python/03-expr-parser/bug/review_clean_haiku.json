@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "03-expr-parser",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.011370100000000001
+}

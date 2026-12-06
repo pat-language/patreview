@@ -1,0 +1,33 @@
+{
+ "lang": "rust",
+ "task": "11-regex-match",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 5,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 5,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 5,
+   "total": 10
+  },
+  {
+   "round": 3,
+   "compiled": true,
+   "passed": 5,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.6897975999999999,
+ "solved_round": null
+}

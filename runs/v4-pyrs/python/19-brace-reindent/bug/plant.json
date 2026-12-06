@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "19-brace-reindent",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 8,
+   "total": 10,
+   "cost": 0.052192
+  }
+ ],
+ "ok": true,
+ "lines": [
+  170
+ ]
+}

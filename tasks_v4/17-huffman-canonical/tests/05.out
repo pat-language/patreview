@@ -1,0 +1,8 @@
+text "abab"
+text ""
+text "xxx"
+text "\" \\\n"
+text "ABB"
+text "CD"
+error: nonzero padding
+error: malformed line 47

@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "19-brace-reindent",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.070256
+  }
+ ],
+ "ok": true,
+ "lines": [
+  168
+ ]
+}

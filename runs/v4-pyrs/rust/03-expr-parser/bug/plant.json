@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "03-expr-parser",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.058282
+  }
+ ],
+ "ok": true,
+ "lines": [
+  176
+ ]
+}

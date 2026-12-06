@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "04-json-pretty",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.042724000000000005
+}

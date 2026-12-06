@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-guide-examples/pat/13-markdown-html/round0/sol.pat: error: 186:21: cannot assign to immutable binding `top`\n  help: declare it with `var`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/13-markdown-html"
+}

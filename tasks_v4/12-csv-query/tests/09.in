@@ -1,0 +1,703 @@
+c1,c2,c3,c4,c5,c6
+0,-681,10,"abc",1,-413
+1,"508",Zed,MAX,2,-494
+2,20, ,ab,2,0907
+5,1000,abc,"a,b",5,-592
+3,-709,10,abc,5,211
+4,-779,b,zed,0,-734
+"5","-577","say ""hi""",o'neil,4,-525
+"4",683,"MAX",_,2,0401
+1,256,o'neil,a,4,-0948
+2,"148",abc,10,"1",-747
+4,903,fig,,4,"-725"
+3,-739,10,x y,2,186
+5,-989,9,"a,b",4,679
+3,416,ab,o'neil,3,-208
+5,"584",plum,plum,3,-808
+1,-846,x y,"Zed",0,-596
+5,-91,fig,null,4,302
+5,-377,"say ""hi""",kiwi,4,-491
+0,354,_,b,1,901
+5,"587","say ""hi""",9,0,460
+4,743,"10",null,1,22
+2,694,a,9,5,650
+1,-583,a,pear,0,-551
+0,-253,o'neil,_,"1",197
+5,-283,"a,b",ab,2,762
+"2","554",x y,MAX,0,-100
+"1","603",b,MAX,2,"489"
+3,-544,9,o'neil,2,-406
+1,906,MAX,_,0,452
+5,-704,fig,null,4,-386
+2,101,MAX,"a,b",0,-60
+5,-885,10,apple,4,596
+2,-869,"say ""hi""",apple,2,347
+1,-104,"a,b",plum,5,-69
+2,637,10, ,4,486
+3,-204,apple,null,0,528
+3,150,MAX,a,5,439
+3,-418,plum,-3,"4",-86
+4,583,b,a,3,323
+1,532,10,Apple,"1",-944
+3,923,,o'neil,2,517
+3,666,x y,12a,4,549
+"0",-323,b,12a,0,480
+2,-0821,b,_,3,808
+4,-622,10,kiwi,0,-678
+"1",804,"a,b", ,1,"0595"
+4,588,ab,ab,1,-304
+1,"049",x y,o'neil,5,76
+3,-838,Apple,fig,0,-951
+2,-347,-3,null,0,-340
+"2",492,9,Zed,1,855
+2,0339,pear,_,5,749
+5,313,null,zed,4,-950
+3,-0611," ",a,3,-335
+5,93,fig,"null",1,447
+1,60,12a," ",2,"-606"
+4,478,"a",Apple,2,325
+0,435,b,-3,0,-424
+1,50,pear,x y,"0","288"
+"5",-201,abc,pear,0,633
+2,"-285",a,b,4,"44"
+3,0994,apple,plum,4,-357
+0,330,fig,zed,4,-667
+2,-559,"abc",MAX,4,524
+"1",-573, ,10,"0",-349
+5,-762,MAX,fig,1,955
+"5",724,,MAX,0,255
+"0",121,"a,b","a",3,-666
+2,108,plum, ,3,819
+0,-624,"say ""hi""","kiwi",3,265
+5,"-227",b,"x y",5,-740
+1,110,a,apple,5,-243
+1,"-701",b,MAX,0,-19
+4,73,pear,Zed,0,-17
+3,504,abc,_,5,"-829"
+1,-0513, ,"a,b","1",687
+"3",-208,a,a,5,-984
+2,"281",fig,null,3,-24
+1,472,12a,ab,0,-928
+5,-263,10,"Apple",5,825
+4,724,"a,b","a,b",4,"671"
+3,356,"12a",null,2,316
+2,-312,10,"a,b",2,343
+0,"-0493",a,12a,3,-863
+4,-703,"null",-3,3,341
+3,-357,_,,2,-322
+4,829,o'neil,abc,1,-980
+2,-65,ab,x y,1,221
+4,752,,_,0,303
+3,-229,Apple,Zed,5,"550"
+"2",137,"say ""hi""",b,4,518
+4,708,9,-3,"3",284
+0,973,"x y","abc",5,-329
+3,-200,10,10,3,-320
+3,-83,10,pear,2,-549
+3,-684,12a,abc,5,67
+1,464,"Apple",a,3,949
+0,591,x y,9,2,696
+"3",149,pear,plum,"2",-937
+4,356,apple,a,1,0298
+1,-568,x y,,0,-766
+1,-555,apple,b,4,993
+3,-387,plum,10,1,-996
+2,-697,o'neil,"a,b",2,314
+0,-373,_,12a,0,118
+3,-505,Apple,apple,2,-481
+2,318,"","say ""hi""",1,-866
+0,"-789",fig,o'neil,0,774
+3,396,MAX,zed,0,719
+3,-940,x y,null,4,-954
+1,"-498",kiwi,"a,b",0,381
+"2",614,-3,12a,1,-125
+1,463,kiwi,MAX,5,937
+2,125,"say ""hi""","a,b",3,"388"
+4,"-966",x y,-3,2,374
+2,132,o'neil,9,"1",-876
+4,116,"o'neil",10,3,-056
+5,"31",a,"say ""hi""",1,-964
+2,-847,MAX,ab,4,-236
+0,-729,Zed,9,5,-757
+4,-236,abc,10,4,347
+4,-69,Apple,12a,5,750
+4,223,10,apple,0,-606
+5,"232",zed,12a,4,"-917"
+3,911,abc,Apple,2,489
+3,494,kiwi,Zed,3,48
+5,-814,MAX,kiwi,3,-35
+1,-991,_,o'neil,1,158
+3,802,"Apple",-3,3,-67
+0,-956,b, ,2,478
+0,-622,-3,Apple,2,282
+4,-834,a,x y,"0",-678
+1,"867","x y",9,5,365
+"4",-898, ,"",0,-544
+3,-851, ,"a,b",4,281
+2,-183,_,"-3",0,509
+3,-366,apple,pear,1,335
+5,680,_,,1,-37
+4,492,"a,b",kiwi,4,68
+1,-593,_,12a,5,0442
+"2",-722,null,null,1,527
+0,-4,apple,x y,3,-644
+0,-373,null,10,2,965
+0,-891,9,apple,2,309
+0,757,9,"Apple",4,-355
+2,-49,12a,-3,2,968
+3,593,9,abc,5,"268"
+2,732,"say ""hi""","zed",5,-491
+1,-290,apple,"10",3,"-313"
+4,853,"say ""hi""",,2,"525"
+5,653,plum,9,4,-926
+1,-372,a,"null",4,"309"
+2,-705,null,10,0,-453
+"4",-462,zed,"9","0",706
+0,-827, ,ab,"5",-192
+2,913,abc,Zed,0,29
+"3",-331,,ab,0,"539"
+2,378,kiwi,zed,"4",96
+0,337,_,o'neil,3,-345
+5,-923,"apple",ab,5,-833
+4,-749,10,10,3,"936"
+5,185,ab,fig,4,-986
+5,0481,_, ,0,693
+0,814,MAX,"o'neil",3,979
+0,167, , ,5,-1
+1,-900,-3,MAX,5,02
+2,588,kiwi,plum,1,-812
+1,695,MAX,"fig",1,0
+"4",-48,"a,b",ab,2,0608
+0,-23,x y,10,5,344
+"2",-779,-3,null,0,697
+5,-584, ,b,5,152
+2,356,"say ""hi""",pear,2,-851
+5,492,MAX,pear,0,828
+0,903,"a,b",zed,0,-0286
+5,288,"Zed",pear,2,965
+2,-999,fig,"say ""hi""",3,-387
+5,-0420," ",zed,3,812
+"5",-627,Zed,10,4,7
+1,-654,"b",10,3,-509
+0,493,null,x y,1,703
+0,784,b,apple,3,"274"
+1,157,"b","_",2,751
+5,-967,,pear,"3",460
+3,349,"a,b",abc,2,631
+5,288,a, ,1,-519
+2,310,_,MAX,4,451
+"4",573,10,"-3",4,-111
+4,"350",o'neil,"o'neil",3,737
+1,832,"Zed",9,4,-1
+"1",851,"ab",x y,"0",782
+2,736,MAX,MAX,5,459
+"4",283,x y,"a,b","2",574
+5,0401,abc,x y,5,651
+2,324,a,abc,2,-681
+0,-199,b,"",5,548
+1,-202,x y,"Apple",2,900
+4,-246,Zed,_,3,375
+1,"893",Apple,,4,17
+2,559,"say ""hi""","pear",0,-723
+3,"808",null, ,"4",24
+5,0881,Zed,plum,5,460
+1,-847,MAX,pear,"4",510
+1,688,apple,10,5,-852
+2,179,kiwi,null,5,-110
+0,-353,"say ""hi""",12a,3,-423
+1,446,Zed,kiwi,4,0686
+3,-480,,ab,"0",-336
+4,"-960",abc,"-3",4,-685
+1,262,,9,3,979
+2,-547,null,null,2,"-27"
+3,"-0220",zed,10,5,-934
+4,2,"a,b","Apple",3,-100
+0,67,10,10,5,36
+3,217,plum,10,0,-673
+4,271,9,plum,"1",-499
+2,-492,plum,10,2,865
+4,181,Apple,a,1,672
+2,257,12a,o'neil,"3",-284
+4,"-83",apple,o'neil,5,-561
+5,-123,x y,kiwi,3,-418
+3,-755,fig,zed,0,688
+4,-251,null,_,2,231
+2,-101,"a,b",pear,4,718
+5,-598,a,"",5,12
+5,-868,"fig",12a,5,-634
+2,-266,"a,b","say ""hi""",0,113
+4,310,"say ""hi""",12a,4,"-272"
+2,-337,"MAX",9,1,-638
+4,260,ab,"say ""hi""",2,-0670
+4,800,"9",x y,2,-285
+5,849,pear,,"4",-546
+4,-350,plum,x y,1,195
+2,-78,Apple,zed,2,183
+3,-652,10,12a,2,536
+0,157,a,,4,-706
+"0",-939,null,zed,3,930
+0,565,ab,"a,b",5,932
+3,886,fig,pear,"4",-710
+0,723,12a,10,0,-528
+1,"-371",null,zed,3,800
+1,-358, ,apple,2,-933
+0,90,Zed,a,"0",565
+5,-639,abc,x y,5,-108
+1,-139,fig,Zed,1,0400
+0,525,b,9,2,-223
+1,"405",b,,3,94
+3,754,"ab",MAX,0,628
+2,-833,"a,b",Apple,3,-453
+4,"631",o'neil,-3,0,519
+3,563,Apple,b,"3",193
+0,-389,fig,a,4,807
+0,210,"kiwi",b,"5",-452
+5,-629,"a","apple",2,-946
+"3",-557,"12a",,4,145
+0,203,null,b,3,-499
+1,"232",a,12a,2,-956
+1,584,kiwi,x y,3,-119
+3,-329,12a,Apple,3,594
+5,-124,o'neil,o'neil,4,-313
+4,-698,"a,b",-3,1,649
+4,"547",abc,-3,2,-112
+"5","-941",plum,b,3,432
+3,"-494",plum,"kiwi",5,414
+4,"678",zed,a,5,291
+0,-564,"say ""hi""",9,2,-808
+5,-913,plum,x y,3,443
+4,610,"a,b",,1,537
+0,-361,zed,kiwi,3,639
+"0",456, ,10,4,"934"
+4,-107,fig,10,5,-292
+5,989,"say ""hi""",fig,2,-312
+0,788,abc,9,"2","721"
+3,303,apple,pear,2,-578
+4,0513,ab,"-3","5",-527
+2,-0142,plum,MAX,1,0860
+0,-232,null,apple,2,-149
+0,687,"null","10",1,-673
+1,-515,_,9,0,-394
+2,853,fig,Apple,2,-739
+0,777,"a,b","9",2,761
+2,73,MAX,9,3,99
+0,-976,_,pear,"3",-265
+2,-0419,apple,,"0",702
+3,816,null,ab,4,940
+2,648,kiwi,"_",1,-210
+"4",207,-3,MAX,0,654
+"4",440,-3,,"5",976
+2,"-183",pear,b,1,"-128"
+1,-779,abc,a,1,-538
+4,-614,null,"say ""hi""",5,-333
+1,-135,Apple,10,"2",-245
+1,304,-3,"",0,-409
+4,-7,zed,MAX,1,730
+3,-954,"10",o'neil,2,"-680"
+3,656,12a,-3,4,-94
+4,-807,9,_,5,-459
+4,-410,-3,MAX,4,943
+4,-31,12a,"x y",1,826
+0,229,fig,"o'neil",2,871
+4,-883,plum,"plum",3,269
+"0",105, ,o'neil,5,-691
+"1",-126,ab,12a,3,175
+2,818,zed,"zed",4,"150"
+3,20,"b","10",3,306
+4,500,Zed,null,2,287
+0,581,Apple,plum,1,-532
+5,-937,pear,a,0,-274
+4,603,9,12a,2,-840
+0,-401,-3,o'neil,3,460
+2,255, ,"say ""hi""",5,-420
+4,146,"ab",,5,-910
+4,-332,MAX, ,"3",-127
+2,-228,kiwi,"say ""hi""",1,-199
+5,-528,plum,10,"0",-702
+5,49,Zed,-3,3,"62"
+1,586,o'neil,plum,"0",-822
+"2",374,fig,Apple,0,495
+"0",-927,"say ""hi""","a,b",4,986
+1,101,MAX,abc,2,"416"
+4,-608,MAX,"Zed","1",0977
+"3","39",-3,"a,b",0,522
+2,721,"o'neil",MAX,5,952
+1,-881,-3,b,2,-48
+1,93,pear,MAX,2,-231
+4,582,9,10,"2",-683
+5,-649, ,o'neil,0,-862
+4,836,"fig",9,3,487
+"1",781,fig,"b",4,505
+2,854,Zed,abc,4,-830
+2,"-219","a,b","x y",1,-357
+3,"810",pear,abc,0,"-164"
+4,543,"say ""hi""",12a,0,"250"
+1,352,"a,b",o'neil,4,856
+0,585,"_",a,4,-910
+"4",-425,"say ""hi""",_,4,199
+1,196,"say ""hi""",9,2,200
+"1",128,MAX,ab,4,760
+4,-897,a,9,1,-989
+"3",-386,b,_,4,383
+1,-430,a,plum,0,-865
+5,-119,kiwi,kiwi,4,-478
+1,-129,"say ""hi""",fig,3,0727
+3,-24,Zed,MAX,0,935
+5,-327,null,ab,2,-0269
+4,139,x y,a,1,0168
+0,-852,Apple,Zed,5,-579
+1,-704,"10",b,0,-669
+0,-331,b,b,5,-168
+4,"855",x y,"x y",1,69
+"3",688, ,kiwi,4,989
+3,-759,"plum",null,0,943
+"1","127",Zed,o'neil,4,647
+5,-0805,9,pear,1,-331
+5,-102,12a,-3,0,828
+2,-388,null,abc,"4",-765
+2,07,Apple, ,"2",0444
+2,57,"10",10,4,900
+0,"162",a,ab,2,"-639"
+5,163,"apple", ,2,999
+1,348,pear,,1,-620
+2,-544,"abc",plum,"5",-179
+"2",-754,-3,9,"3",-0776
+0,-759,,apple,5,-722
+"4",279,zed,Apple,2,"-914"
+3,-0571,o'neil,12a,3,44
+5,-304,"Zed","a,b",2,330
+3,234,null,12a,5,-403
+3,"-870",x y,x y,2,147
+1,694,o'neil,9,3,"997"
+4,921,x y,x y,0,"-588"
+0,191,9,"a,b",3,646
+0,375,"Zed",fig,0,"-459"
+4,689,9,"zed",4,706
+0,102,x y,kiwi,1,-389
+4,986,o'neil,"-3",5,-347
+"1",620,apple,null,5,-172
+2,953,zed,MAX,2,0834
+1,762,apple,b,0,981
+2,493,zed,pear,1,-202
+1,774,x y,MAX,2,946
+2,-90,b,"a",4,545
+3,93,MAX,"say ""hi""",4,"0919"
+3,"270",null,fig,1,-904
+"5",092,Apple,plum,3,317
+0,-0214,abc,apple,4,-85
+4,806, ,plum,0,683
+3,549,kiwi,a,1,"733"
+2,531,9,apple,4,-800
+5,250,"a,b",Apple,5,"817"
+1,-511,"say ""hi""",,0,277
+1,223,b,-3,0,-762
+5,406,Apple,apple,3,121
+1,335,apple,zed,5,-524
+0,-498,o'neil,o'neil,2,-826
+5,375,MAX,Zed,0,519
+1,-315,9,"_",1,-216
+5,-888,"12a",apple,5,457
+5,55,"a,b",ab,1,-303
+4,0993,9,x y,1,505
+---
+SELECT MIN(c2), c1 GROUP BY c6 ORDER BY Avg(c1) asc, c6, MIN(c2)
+select c3, c5, c3 WHERE c4 > 'b' ORDER By c5, c6 DESC, c6
+select c4,c2 ORDER By c5
+SELECT c4, c5, c4, c6 order BY c4, c3 desc
+SELECT c4, c1, c4 where 20 > c6 ORDER BY c5, c2, c2 DESC
+SELECT c5
+select c6 WHERE NOT c2=683 LIMIT 5
+SELECT c2, AVG(c5) where c3=c4 GROUP BY c2 order BY COUNT(*), c2, SUM(c1) ASC LIMIT 5
+SELECT c2, c6, c1 c5 < '-3' LIMIT 0
+select SUM(c2), c3, SUM(c6) WHERE c1 >= -18 group BY c3 order by c3 LIMIT 1
+SELECT c2, c4 WHERE c2 = -846 ORDER By c4 desc LIMIT 3
+SELECT SUM(c1) WHERE 17>=c1 OR c5 = 12 AND c1=3 GROUP By c1
+SELECT c1, c5, c1, c2 Where c6>=-739 LIMIT 3
+SELECT c4,c2,c4
+SELECT c6, c3 ORDER BY c5
+SELECT c6, SUM(c2), AVG(c1), AVG(c5) WHERE c5 <= -12 GROUP By c6
+SELECT sum(c6),c3,SUM(c6) WHERE ( NOT c5=2 OR c4 <= 'say "hi"') GROUP BY c3
+SELECT SUM(c1), count(*), Sum(c2), SUM(c2) WHERE c5<4 Group BY c4 ORDER BY c4, SUM(c5) ASC
+Select c2,c3,c5,c2 Order BY c5 asc, c3 desc Limit 0
+SELECT c3,c2,c1 WHERE (c2=c1 and c1 > 1 and c3 = 'a,b' )
+Select SUM(c1), avg(c6), AVG(c1) WHERE c4 != 'MAX' GROUP BY c4
+SELECT c5,c2 WHERE -112 != c6 ORDER BY c2 Desc, c5 LIMIT 1
+SELECT SUM(c6),MIN(c3),SUM(c5) GROUP BY c3 order BY SUM(c5), avg(c1), c3
+select c1,c1,c1,c5 order by c5, c1 DESC, c6
+SELECT c4,MIN(c2),c3 WHERE c5<=c2 GROUP BY c3 ORDER BY c3 ASC, AVG(c2) DESC
+select sum(c2),AVG(c2),sum(c3) WHERE -20 < c6 Order By AVG(c6) desc, AVG(c6)
+Select c5, c3, c5 WHERE c1 > 0 ORDER BY c2, c3, c4 LIMIT 3
+SELECT c6,c1,c6,c6 WHERE 1 > c5 ORDER by c6, c2, c4 DESC
+SELECT c4, c5, c2 ORDER BY c4, c5 desc, c6
+Select c3 'open LIMIT 0
+SELECT avg(c1), Min(c4) GROUP BY c3
+SELECT c1 ORDER By c4 desc, c3 LIMIT 3
+SELECT c3, c1, c2
+SELECT c4,c4 WHERE c5<3 ORDER By c6 ASC
+SELECT c1, c3, c4, c3 WHERE c3 != 'apple' ORDER BY c2 DESC
+SELECT AVG(c2), SUM(c2) WHERE c1 >= 5
+SELECT c5 WHERE c1 < 2
+SELECT c1, c1, c2, c5 WHERE NOT c4 <= 'plum' LIMIT 3
+SELECT c4,avg(c2),min(c4),Avg(c6) GROUP by c4 ORDER BY c4, MIN(c5)
+SELECT AVG(c1),SUM(c2),COUNT(*),MIN(c6) WHERE (c1<-8 ) ORDER by AVG(c6)
+SELECT c2 WHERE c4!='_'
+select c1, c1 WHERE ( c6 != '-491')
+Select c2, c4, c3, c6 ORDER by c5 DESC Limit 3
+SELECT c5, c2, c2, c1 where 'apple'>=c4 ORDER By c1, c5 ASC
+select c1,c1,MIN(c1),MIN(c2) GROUP BY c1
+SELECT MIN(c3),c1 WHERE c5>18 OR c2!=10 GROUP BY c1 limit 0
+select c1,c1 WHERE c4>='say "hi"' GROUP BY c1 Order by Avg(c6) DESC
+SELECT c3, c6
+SELECT SUM(c1) where c1!=c2 AND c2!=-827 group BY c1
+SELECT SUM(c6),SUM(c2),sum(c1),COUNT(*) GROUP BY c5 ORDER BY AVG(c5), COUNT(*) DESC, c5 DESC LIMIT zz
+SELECT c6, SUM(c6), c6 group By c6
+SELECT MAX(c1) where '-3'>c3 GROUP BY c4
+SELECT c1,c6,c2,c4 WHERE (c1>5 AND c1<=16 OR c2 >= 356 ) Limit 0
+SELECT AVG(c1), c2, MAX(c5) GROUP By c2 Order by SUM(c5) DESC, COUNT(*) ASC, max(c6) DESC
+select c4, MAX(c5), avg(c2), c4 where NOT c5 > c5 GROUP BY c4 ORDER BY sum(c2)
+SELECT c2, c3, c2, c4 ORDER BY c2, c2
+SELECT AVG(c4) GROUP BY c6 LIMIT 1
+SELECT COUNT(*),COUNT(*),COUNT(*),SUM(c5) GROUP By c6
+SELECT AVG(c2) WHERE '9'!=c4 OR c5 < c6 GROUP BY c5 order BY MAX(c6) asc
+SELECT c4
+SELECT c5, c5 WHERE not c4 != 'null' OR c1 >= 19 ORDER by c2, c4 Desc, c2 ASC
+SELECT c3,c1,c4,c3 ORDER BY c1
+select c4, c2, c3, c3 ORDER by c5, c5, c1 ASC LIMIT 0
+select c2,c3,SUM(c1),AVG(c1) GROUP BY c3
+select c6 WHERE c2 1
+select c1, c1, c5, c3 WHERE c6 >= -8
+SELECT c5,c6,c1,c1 ORDER by c6, c4 DESC
+select c1, c2
+select c5, c2, c5, c5
+Select c5, c4, c1 Limit 5
+SELECT c3,c2 order BY c6, c4
+SELECT c6,c1,c1 order BY c2 DESC, c2, c4 LIMIT 1
+SELECT c1, c6, c1
+SELECT SUM(c1), c6, SUM(c2), SUM(c6) group By c6
+SELECT c4 ORDER By c5, c1
+SELECT MAX(c4),SUM(c6) GROUP BY c3 LIMIT 5
+SELECT c4,SUM(c6) WHERE c4 < '-3' GROUP BY c4 ORDER BY avg(c2), sum(c5) asc, MIN(c3)
+select AVG(c6),SUM(c2) limit 1
+SELECT c1 ORDER BY c6 LIMIT 1
+Select AVG(c5) GROUP BY c3 ORDER By sum(c6) ASC, AVG(c4) ASC, MIN(c4)
+SELECT AVG(c2),c4 Group BY c4 order by c4, Sum(c6) DESC
+SELECT c5 where c5=0 ORDER BY c6 ASC, c5 limit 4
+SELECT count(*),c3,Min(c3),c3 GROUP by c3 ORDER
+SELECT c1 WHERE c4>c4 AND c6>=443 ORDER BY c4, c1, c1
+SELECT c5, c1 where c1>=5
+select COUNT(*),MAX(c5) WHERE c5 = 12 GROUP BY c4 ORDER by c4 LIMIT 5
+SELECT c5, c5 where (c2 >= 2) OR -12 <= c3 AND c2!=c5 GROUP BY c5 Order BY Max(c4) DESC
+SELECT c1 WHERE
+Select c3
+SELECT c3,c4,c2 WHERE c2>=17 ORDER BY c5, c2 DESC, c1 ASC LIMIT 4
+SELECT c1, AVG(c6), AVG(c5), c3, SUM(c2) WHERE c2>=-511 GROUP BY c1 ORDER BY SUM(c6) ASC LIMIT 6
+SELECT c4, c5, c4, c6 ORDER BY c3 ASC
+select c2, c4 Where c3>='Apple' AND (c6!=-491 OR c6>=-494) Order by c5 ASC, c3 DESC
+Select c4,c6,c6 ORDER BY c4
+Select SUM(c2), MIN(c3), AVG(c5) GROUP BY c3 LIMIT 3
+SELECT AVG(c2), Max(c4), AVG(c6) WHERE c4>' ' group BY c3
+SELECT c4, c2, c6, c4 Where c6 >= 807 ORDER by c1, c1 ASC LIMIT 4
+SELECT avg(c1) where -928 < c6 AND c5 <= 1 GROUP by c5 ORDER by COUNT(*), AVG(c4) DESC
+SELECT SUM(c1),min(c1) where c2<=-17 GROUP by c2 ORDER By SUM(c2) Asc, MIN(c3) Asc LIMIT 5
+select c4, c3 WHERE c5 = -7
+zz c5
+Select COUNT(*), SUM(c2), COUNT(*), c3 Where NOT '9' != c4 GROUP BY c3
+SELECT SUM(c1), COUNT(*), c3 GROUP BY c3
+select c2, c4
+SELECT c5 WHERE c6 >= -3 LIMIT 2
+Select AVG(c5),SUM(c1),SUM(c2),SUM(c4) GROUP BY c2 order by SUM(c2) ASC limit 0
+SELECT c1
+SELECT c1,c3,c3,c6 where c4>='zed' AND c5>=c5 ORDER BY c4 LIMIT 5
+SELECT avg(c5) group BY c6 Order by MIN(c3) desc, Avg(c2), AVG(c1)
+SELECT c4, c1 where c1 = 6
+select c3,c5 ORDER BY c2, c6 Asc, c3 ASC limit 1
+SELECT c5, c5 Group BY c5 ORDER BY c5 ASC, MIN(c1)
+select c1 where c5 < 'a,b' LIMIT 4
+SELECT c3,c6,c1,c5 WHERE c1 < -4 AND c6=-20
+SELECT AVG(c2),c5 WHERE c1=-4 group BY c5 Order BY c5 DESC, sum(c2), AVG(c1) ASC LIMIT 6
+SELECT c5,c3,c2 Limit 4
+SELECT c3, c2, c3, c3 where 'Zed' >= c4 ORDER by c3, c1 LIMIT 6
+SELECT Avg(c6) WHERE c4>'say "hi"' GROUP BY c1
+SELECT c1, c1, c2 ORDER BY c3 ASC, c2, c2 ASC LIMIT 0
+select MIN(c5), MIN(c1), c4, Sum(c2) WHERE c6<=-413 GROUP BY c4 LIMIT 0
+SELECT SUM(c6),c6,AVG(c2) Group BY c6 ORDER BY SUM(c2), MAX(c5) ASC
+Select c3, c5 Where not c1<=0 order BY c6 ASC, c5
+SELECT c1, c4, c1, c2 where c2>-11
+select c4, c5 where (c3 = 'Zed' AND c1 >= c6 ) ORDER BY c5 ASC
+t c1, c2, c5 ORDER BY c3 limit 2
+select MAX(c1), sum(c6), sum(c6), MAX(c4) WHERE ( c5<=-15) group BY c4 ORDER BY c4 desc, c4 Desc, c4 LIMIT 6
+SELECT c4, c3, c3 WHERE c3>='ab' ORDER BY c6 ASC, c3
+select MIN(c3), c3, Avg(c6) WHERE c4!='a' group BY c3 ORDER BY SUM(c1) DESC, c3 ASC, Count(*) Asc
+SELECT c5 where c5<-15
+select c5, c3, c6, c6 where c5 = c2 Limit 2
+Select c1,c5 ORDER BY c2, c5 desc, c2 desc
+SELECT c1,c5,c3 WHERE not c1 < c6 order BY c6
+
+SELECT c5,c1,c3 ORDER BY c2, c1
+SELECT SUM(c1),c2,MIN(c1) WHERE c4='abc' and -561 <= c6 GROUP BY c2 LIMIT 4
+SELECT c5 Name 1
+SELECT MIN(c3), AVG(c1), AVG(c6), c4 WHERE '-423' > c6 group by c4 ORDER by c4 desc, c4, MIN(c3) ASC
+SELECT AVG(c1),AVG(c2) LIMIT
+SELECT c5 WHERE c3=-14 AND c3 = 'a' or -13>c5
+SELECT c5, c5, c4, c3 WHERE c5 <= 0
+SELECT COUNT(*), min(c5), c5 WHERE c3>'a' GROUP By c5 Order by c5, AVG(c2), MIN(c4)
+SELECT c2, c4, c1, c1 LIMIT 0
+SELECT c3,avg(c2) where (c5 = c5) GROUP BY c3
+SELECT c2, c5, c2 WHERE c5>=c1 order By c2 DESC, c5, c3 ASC
+Select SUM(c1),COUNT(*) where NOT c5 <= 5 Order BY COUNT(*) DESC, SUM(c2) ASC
+SELECT c1,MAX(c6),min(c1) WHERE c5 >= 1 OR c2 <= -838 GROUP BY c1 ORDER BY COUNT(*), AVG(c1) ASC, AVG(c2) DESC Limit 4
+SELECT c4, c6, c1, c2 where c6 >= '-418' LIMIT 2
+SELECT c4, c2, c6, c5 ORDER BY c2 DESC, c3, <> c4
+SELECT c1 where (c6<-24 OR c1 > 'kiwi') LIMIT 1
+SELECT MAX(c2), sum(c6), SUM(c3), SUM(c1) WHERE c3='10' ORDER BY COUNT(*)
+select c2, c3 Where c1 < '1' AND c6<751 LIMIT 2
+select c2,c2,Sum(c5) WHERE c4 > '12a' GROUP BY c2
+SELECT c2, c2, c5, c5 WHERE c5<-2 ORDER BY c4 ASC, c3, c4
+SELECT c1, c2, c3, c4 where c3!='a,b' limit 0
+select SUM(c5),SUM(c6)
+select c4,c4,c2,c6 Where c5 != 5 limit 6
+SELECT c2 where c3>='plum' NOT
+SELECT c2 group by c2 Limit 1
+Select c5, c1 WHERE c6 <= 118 ORDER BY c4 DESC, c5, c3 ASC
+select c5,c5,SUM(c2) WHERE (c2 > '-102' OR c6!=c5 or c4 <= ' ') GROUP by c5
+select c1, c4 #
+Select c6, c3 ORDER By c3, c2 asc limit 4
+SELECT c2, c1, c3 WHERE c3 > 'null'
+SELECT sum(c6) GROUP BY c6
+select c3,c5,c6,c3 WHERE NOT c2=6 order BY c5 ASC, c4 DESC limit 0
+select c1, c4, c4 where c2 > -10
+SELECT sum(c2), c2, sum(c5) WHERE 2>=c1 GROUP BY c2
+SELECT MAX(c5), c6 WHERE c4 = 'Apple' OR c6 >= -757 AND c2>=-13 Or 'apple'!=c4
+SELECT c3,SUM(c5),AVG(c2) where NOT not c6!=309 Group BY c3 ORDER BY c3 ASC
+select avg(c5),AVG(c2),SUM(c1) WHERE c4<='' GROUP BY c5 ORDER by c5, AVG(c5)
+SELECT c2,c2,MAX(c4),avg(c6) group BY c2
+select c3 WHERE 'zed'>c4
+select c3,c1,c5,c6 WHERE c1<=9 LIMIT 5
+SELECT sum(c6),max(c1) WHERE c4='Apple'
+Select c5, c5, c6, c2 WHERE c3>'ab' order BY c3 asc, c6 DESC
+SELECT c4,c6 ORDER BY c2, c1 ASC
+SELECT c4, c4, c1, c5 WHERE c2 > '774'
+select c4 where c5 > c1 and c2>'688' order BY c6 ASC, c3, c6
+SELECT Max(c4) GROUP c5 ORDER BY c5 LIMIT 3
+SELECT c5 order by c4, c5 asc, c3 LIMIT 3
+SELECT c1,c3,c2,c4 ORDER BY c1 DESC
+SELECT c2,c3,c5 ORDER By c4 ASC, c5, c5 Asc
+SELECT c1,c4,c6,c3 LIMIT 6
+SELECT avg(c5),c3,max(c2) GROUP BY c3 ORDER BY count(*), c3 ASC, sum(c1)
+SELECT c6, c3 WHERE c1 < 4 LIMIT 6
+SELECT c3,c1 WHERE c2>-939 ORDER by c5 ASC, c4 LIMIT 0
+select c6 WHERE c4 >= 'b'
+SELECT max(c5),c5,avg(c1),MIN(c4) GROUP BY c5
+SELECT c3, c3, c4, c1 WHERE 0 <= c5 Order BY c2, c1 ASC, c1
+SELECT c2,c2 order BY c5 DESC, c1 LIMIT 5
+SELECT SUM(c2) WHERE c6>'a' Or c5 <= c2 GROUP By c2
+SELECT c6, c3, c6 ORDER BY c5 Asc, c5 LIMIT 5
+Select c1,c1 Limit 2
+SELECT c6,c2,c2,c2 WHERE c3='-3' Order by c1 DESC, c6, c5 DESC
+select c2, AVG(c6), c2, c2 GROUP BY c2 ORDER BY Avg(c2), Sum(c6), sum(c5) desc
+SELECT c2, c5 WHERE c2 <= 137 Order by c1 ASC, c6
+SELECT c1 WHERE c3 = 'plum'
+SELECT c4, c5, c6 ORDER BY c3 LIMIT 3
+SELECT c6,c6 <> where 10 = c4 GROUP BY c6 order by max(c4), SUM(c2) desc, c6
+SELECT c5 WHERE '12a' >= c4
+SELECT c3 WHERE c6>=-6 Order by c3, c3 DESC
+SELECT AVG(c2), AVG(c2), MAX(c1) group BY c2 LIMIT 2
+SELECT c3, c1 WHERE c4 >= '9'
+Select c6,c6,SUM(c2) WHERE c3<'-3' OR c6 > c6 GROUP BY c6 order BY c6 DESC, SUM(c5) ASC
+SELECT c4, c1, c5, c3 order BY c1 DESC, c5 ASC LIMIT 6
+SELECT MAX(c1),SUM(c5) group By c1 ORDER BY c1 desc
+Select c5,c1,c6,c4 WHERE c5 > 5 ORDER by c1 DESC
+SELECT c4, c4, c2, c4 WHERE c4!='Apple' LIMIT 6
+SELECT c6, sum(c1) WHERE c6=347 GROUP by c6 Order by SUM(c1) ASC
+Select c5 where c4 < 'Apple' Group BY c5 ORDER BY c5 ASC
+Select c3 where c5>4
+Select c5, c1, c3, c1 where c4 != 'ab' Order BY c1 DESC
+SELECT c3, c4, c6, c3 Where (c5='3' )
+Select c6,c1,c6,c2 WHERE c6>=-14
+SELECT AVG(c6), SUM(c2), COUNT(*) group BY c6 ORDER by c6 asc, SUM(c6) ASC LIMIT 3
+SELECT COUNT(*),count(*) GROUP BY c4
+select sum(c2),COUNT(*),SUM(c5),AVG(c2) GROUP by c6
+Select SUM(c5), c4, MAX(c3) where 'pear' < c4 GROUP BY c4 ORDER By c4
+SELECT Name WHERE c4<'x y' LIMIT 3
+SELECT c3, sum(c2) GROUP by c3 ORDER BY AVG(c1), c3
+SELECT c1 WHERE c1 <= 2
+SELECT COUNT(*),MIN(c1),SUM(c5),SUM(c2) group BY c5 ORDER BY c5 asc, COUNT(*)
+select SUM(c6),SUM(c6),MIN(c4),c6 GROUP by c6 ORDER BY MAX(c1) ASC, Min(c1), AVG(c1)
+SELECT SUM(c5),COUNT(*),c3 GROUP BY c3 Order By avg(c5), MIN(c6) ASC
+SELECT c5,c1,c4,c4
+SELECT SUM(c1),SUM(c6) WHERE c2 <= 800 LIMIT 0
+SELECT Sum(c1),MAX(c2) GROUP BY c3 ORDER BY c3 asc, MAX(c2)
+select c6, c2, c6 WHERE c2 >= order BY c5 DESC
+SELECT c3,c3,c3 ORDER BY c3 asc, c2, c4 DESC LIMIT 0
+select c3, c3 WHERE c6 <= 968 GROUP BY c3
+SELECT SUM(c2),c1 GROUP BY c1 order By c1, c1, c1 LIMIT 4
+SELECT c6 where c6 = 549 ORDER By c3, c1
+SELECT c1,c5,c2,c6
+SELECT c4,c5,c3,c6 ORDER ! by c3 DESC, c1 DESC
+select max(c4), c1 WHERE c2 > -779 GROUP BY c1 ORDER BY SUM(c5)
+Select c3, c2 where 18<c6 Order By c5, c2 ASC
+SELECT c4, c2 WHERE Not c6 < -8 order by c2 DESC LIMIT 6
+Select c5,c3 WHERE c1>c2 ORDER BY c4 DESC
+SELECT c1,c1,MAX(c5) WHERE c4 >= 'MAX' GROUP by c1 ORDER by SUM(c2) DESC, COUNT(*) ASC, c1
+select max(c2), c4, c4 GROUP by c4 ORDER By c4, c4 ASC, AVG(c2) DESC
+Select c3, SUM(c2) GROUP BY c3 ORDER by c3 DESC, sum(c6), SUM(c5) DESC
+SELECT avg(c6),MAX(c2),count(*) WHERE c1 >= -10 GROUP BY c4
+SELECT c3, AVG(c5), c2, c2 GROUP by c2
+SELECT Min(c2),Avg(c4) WHERE 'say "hi"' < c4 Group BY c2 ORDER BY COUNT(*) ASC limit 4
+SELECT c2 WHERE Not c2>c6 Order BY c4
+Select SUM(c5),min(c3),Sum(c2) WHERE c1 > 2 GROUP by c3 ORDER by COUNT(*) ASC, max(c4) DESC, AVG(c6)
+Select MIN(c1), c5, c6 Group BY c6 ORDER BY Avg(c1) DESC
+Select c1, c3, c5, c5 ORDER BY c1 DESC
+SELECT c2 Where c4>'-3' GROUP BY c2 Order by AVG(c2) DESC, Count(*) asc, MAX(c3) Desc
+SELECT c4 where c4>'_'
+Select c4, SUM(c1) group by c4 ORDER By c4 DESC, c4, c4 LIMIT 2
+SELECT c5 WHERE c6!=-667 GROUP BY c5 order BY c5 desc, SUM(c5) DESC, AVG(c5) limit 1
+Select c5
+Select c5 ORDER by c5, c3 asc, c5
+select AVG(c2)
+SELECT c5, c4, c2, c2 where c5!=3 Limit 4
+select c1, c3 ORDER BY c2 ASC, c1 DESC, c5
+SELECT c1 ORDER BY c6, c4 ASC, c2
+SELECT COUNT(*),SUM(c2),COUNT(*) WHERE c1>=1 GROUP BY c1 ORDER BY c1 ASC, c1 DESC
+select c3,c5,c1 Where 'abc' != c3 order By c6, c2, c4
+select sum(c5), MAX(c5) GROUP BY c1 order BY AVG(c1) ASC, Avg(c6) Asc LIMIT 5
+SELECT SUM(c2), c6 Where ( c4!='plum') AND c2 = -7 GROUP BY c6 LIMIT 2
+SELECT c6,c5,c1 where c6<-606 AND '12a'<c3 Order BY c6, c1 Desc, c2 limit 0
+SELECT MAX(c6),c5 WHERE NOT c4 <= 'b' ORDER BY MAX(c5) LIMIT 6
+select c6 WHERE c3 <= 'plum' GROUP BY c6 LIMIT 1
+SELECT avg(c6), AVG(c2) GROUP BY c6 ORDER BY c6 DESC LIMIT 5
+SELECT SUM(c5) group BY c6
+SELECT c2 WHERE c1=c6 Or -4<c1 Group BY c2
+SELECT c3,c1 ORDER BY c3 DESC, c2
+SELECT c6 Where c1>0 LIMIT 2
+SELECT AVG(c1), c1 Group BY c1
+SELECT AVG(c6), SUM(c5), c2 GROUP BY c2 ORDER by c2
+SELECT c5,c6 WHERE c6 != 11 ORDER by c5, c4, c2 ASC
+SELECT COUNT(*),sum(c2) WHERE 0 < c5 Group by c5
+SELECT c4,Avg(c5),c4 WHERE NOT c3 > -8 GROUP BY c4 LIMIT 5
+SELECT AVG(c1),MAX(c3),MAX(c5),sum(c5),c2 WHERE c5!=9 LIMIT 4
+select c6,c3
+select MAX(c4) GROUP BY c1 ORDER BY c1
+SELECT c6 limit 4
+select c2
+SELECT c5,c6,c4,c5 WHERE c2 = -358
+SELECT c1, c4, c3 where Not c3>'12a' order By c3
+SELECT c4,c1,c2,c5 where c1=0 limit 3
+SELECT c3, SUM(c5), min(c5) where ( c1<18 ) and c2 = 10 or NOT c3<='MAX' group BY c3
+SELECT COUNT(*), sum(c5), c3, c4, Avg(c6) Group BY c4 ORDER by AVG(c2) LIMIT 5
+SELECT c3, c4, c1 where c4 < ' ' OR 'b' < c3 Or not c2 <= -940 ORDER by c2, c1 Asc, c2
+Select c2 WHERE c6 < 774 AND c5 < 0
+SELECT c4
+SELECT c6, c5, c5 LIMIT 5
+SELECT SUM(c6),AVG(c6),c4,c4 where c1 >= -8 OR c4='10' OR c3>8 GROUP BY c4 ORDER By MAX(c2) ASC, COUNT(*)
+SELECT AVG(c6) GROUP BY c1 ORDER BY SUM(c2), MIN(c3) DESC, SUM(c5) DESC
+SELECT c3,c2 LIMIT 2
+SELECT c2, c1 where c1 > -10 OR Not 955 = c6
+SELECT c1, c4 ORDER by c6, c2 BY ASC
+SELECT c5, c4, c1, c5 ORDER BY c6, c1
+SELECT c3,c3 where c2 >= 12 limit 4
+SELECT c3, c6, c4 WHERE c2 < 923 ORDER BY c4
+select c4,c6,c6 WHERE c3 != 'MAX' ORDER BY c2 ASC, c1, c5 LIMIT 5
+SELECT SUM(c6),max(c4),Avg(c6) WHERE '9' < c3 GROUP by c2 ORDER BY c2 limit 2
+SELECT c3,c2 ORDER BY c6 LIMIT 1
+SELECT SUM(c5) GROUP BY c1 ORDER BY COUNT(*), c1 DESC

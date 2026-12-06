@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "13-ini-config",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 73,
+   "explanation": "The entry is inserted into the section before the `_port` and `_enabled` checks run. An entry rejected with `invalid port value` or `invalid boolean` is therefore still stored and printed. A later valid entry with the same key is then wrongly reported as `duplicate key`. The insert must happen only after all checks pass."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 73, \"explanation\": \"The entry is inserted into the section before the `_port` and `_enabled` checks run. An entry rejected with `invalid port value` or `invalid boolean` is therefore still stored and printed. A later valid entry with the same key is then wrongly reported as `duplicate key`. The insert must happen only after all checks pass.\"}]}\n```",
+ "cost": 0.016648,
+ "found": true
+}

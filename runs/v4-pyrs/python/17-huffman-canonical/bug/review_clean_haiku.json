@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "17-huffman-canonical",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.014225100000000001
+}

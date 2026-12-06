@@ -1,0 +1,126 @@
+added B1 copies 1
+added B2 copies 1
+joined ann limit 1
+joined bob limit 4
+joined cy limit 1
+borrowed cy B2 due 15
+reserved ann B2 position 1
+borrowed ann B1 due 16
+report day 2
+member ann owes 0.00 loans 1
+loan ann B1 due 16 renewals 0
+member bob owes 0.00 loans 0
+member cy owes 0.00 loans 1
+loan cy B2 due 15 renewals 0
+book B1 total 1 shelf 0 loaned 1 aside 0 queue 0
+book B2 total 1 shelf 0 loaned 1 aside 0 queue 1
+line 10: unavailable
+line 11: already borrowed
+line 12: unavailable
+line 13: unavailable
+line 14: exceeds balance 0.00
+line 15: exceeds balance 0.00
+report day 8
+member ann owes 0.00 loans 1
+loan ann B1 due 16 renewals 0
+member bob owes 0.00 loans 0
+member cy owes 0.00 loans 1
+loan cy B2 due 15 renewals 0
+book B1 total 1 shelf 0 loaned 1 aside 0 queue 0
+book B2 total 1 shelf 0 loaned 1 aside 0 queue 1
+line 17: limit reached
+line 18: already borrowed
+report day 10
+member ann owes 0.00 loans 1
+loan ann B1 due 16 renewals 0
+member bob owes 0.00 loans 0
+member cy owes 0.00 loans 1
+loan cy B2 due 15 renewals 0
+book B1 total 1 shelf 0 loaned 1 aside 0 queue 0
+book B2 total 1 shelf 0 loaned 1 aside 0 queue 1
+added B1 copies 2
+renewed ann B1 due 27
+reserved bob B2 position 2
+borrowed bob B1 due 27
+line 24: limit reached
+line 25: day out of order
+line 27: exceeds balance 0.00
+returned ann B1
+added B1 copies 3
+line 30: exceeds balance 0.00
+line 31: overdue loan
+line 32: unavailable
+borrowed ann B1 due 34
+report day 20
+member ann owes 0.00 loans 1
+loan ann B1 due 34 renewals 0
+member bob owes 0.00 loans 1
+loan bob B1 due 27 renewals 0
+member cy owes 0.00 loans 1
+loan cy B2 due 15 renewals 0
+book B1 total 3 shelf 1 loaned 2 aside 0 queue 0
+book B2 total 1 shelf 0 loaned 1 aside 0 queue 2
+line 35: already reserved
+returned cy B2 fee 1.50
+hold B2 for ann until 24
+paid cy 0.75 balance 0.75
+line 38: limit reached
+renewed bob B1 due 38
+expired B2 for ann
+hold B2 for bob until 28
+reserved ann B2 position 1
+added B1 copies 4
+line 42: not borrowed
+added B1 copies 5
+expired B2 for bob
+hold B2 for ann until 32
+renewed bob B1 due 43
+returned ann B1
+borrowed ann B2 due 45
+line 47: bad command
+borrowed cy B1 due 48
+added B2 copies 2
+paid cy 0.75 balance 0.00
+line 51: member exists ann
+line 52: already borrowed
+line 53: already borrowed
+line 54: exceeds balance 0.00
+borrowed bob B2 due 54
+added B1 copies 6
+line 57: limit reached
+line 58: already borrowed
+line 59: already borrowed
+returned ann B2
+line 61: overdue loan
+returned bob B1 fee 0.25
+line 63: already borrowed
+borrowed ann B2 due 59
+renewed bob B2 due 61
+paid bob 0.25 balance 0.00
+line 67: already borrowed
+line 68: already borrowed
+renewed ann B2 due 63
+line 70: already borrowed
+line 71: already borrowed
+borrowed bob B1 due 66
+line 73: already borrowed
+line 74: limit reached
+line 75: already borrowed
+line 76: overdue loan
+report day 55
+member ann owes 0.00 loans 1
+loan ann B2 due 63 renewals 1
+member bob owes 0.00 loans 2
+loan bob B1 due 66 renewals 0
+loan bob B2 due 61 renewals 1
+member cy owes 0.00 loans 1
+loan cy B1 due 48 renewals 0
+book B1 total 6 shelf 4 loaned 2 aside 0 queue 0
+book B2 total 2 shelf 0 loaned 2 aside 0 queue 0
+returned bob B1
+line 79: overdue loan
+line 80: already borrowed
+line 81: day out of order
+line 82: already borrowed
+line 84: exceeds balance 0.00
+returned ann B2

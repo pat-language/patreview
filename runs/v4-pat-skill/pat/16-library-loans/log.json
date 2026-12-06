@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "16-library-loans",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.22246939999999998,
+ "turns": 8,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

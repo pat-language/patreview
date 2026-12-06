@@ -1,0 +1,61 @@
+rm a
+ cp  -r  .  ./b/a
+ cp  /c  /
+ touch .
+ mkdir -p //a
+mkdir  -p  a
+ls
+cd  a/a
+cp -r . .
+tree
+mkdir /a
+mv . a
+rm  -r  /a
+ls /f
+mv . /
+mv . c
+ cp -r ./f/b /b
+mkdir  -p  ./a
+ LS
+mkdir  /
+write . Hi x x
+cd /
+rm  -r  a
+mv .. /
+ move  a  b
+write  /
+ touch  c
+ cd /a
+ls  .
+mv / c
+ rmdir  .
+pwd
+ write b q !?
+ mkdir -p f/b
+cat  c
+mkdir  -p  /f/b/c
+cp  f  f/b/c
+ rmdir  /f/b/c
+ ls  /
+touch  b
+ mkdir  f/b/f/f
+ ls
+touch f/b
+ touch  c
+pwd
+cd .
+cd f/f
+mv f/b/c /f
+mkdir -p f/c
+ mv f/b/c/c ..//c
+ mkdir  f/c
+cp -r .. c
+mkdir  -p  /c
+ls /f/c/b
+mkdir f/c
+ write /../. q Hi hello !?
+cp  -r  /../.  f/c
+mv f /f/c
+cat b/b/f
+cp  -r  /c  /b
+tree

@@ -1,0 +1,31 @@
+line 2: unknown event z1
+agenda 2023-06-01 2023-06-22: 0
+conflicts 2023-12-14: 0
+line 14: no occurrence z1 2025-08-18
+line 15: no occurrence bday 2023-02-01
+line 16: no occurrence x137 2023-02-28
+agenda 2024-02-07 2024-03-13: 0
+conflicts 2023-06-13: 0
+line 19: no occurrence z 2023-08-24
+line 21: no occurrence night 2024-07-03
+conflicts 2024-02-03: 0
+line 24: no occurrence z 2023-12-26
+agenda 2025-03-28 2025-04-02: 2
+2025-03-29 08:23 2025-04-05 08:23 lunch
+2025-04-02 08:23 2025-04-09 08:23 lunch
+line 26: no occurrence rent84 2024-01-27
+line 27: no occurrence x137 2023-04-15
+line 28: no occurrence B 2024-02-16
+line 29: no occurrence lunch 2023-01-12
+agenda 2023-02-28 2023-03-21: 2
+2023-02-28 23:59 2023-03-01 23:59 B15
+2023-03-20 23:30 2023-03-21 00:00 bday
+agenda 2023-12-26 2024-01-07: 1
+2023-12-31 00:00 2023-12-31 10:00 z1
+agenda 2025-12-11 2026-01-18: 1
+2026-01-03 00:59 2026-01-10 00:59 rent84
+line 33: no occurrence night 2023-01-30
+conflicts 2025-12-01: 0
+line 35: no occurrence rent84 2023-01-31
+line 36: no occurrence bday 2025-03-21
+line 37: no occurrence x1 2023-02-01

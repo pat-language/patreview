@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "12-csv-query",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.151336,
+ "solved_round": 0
+}

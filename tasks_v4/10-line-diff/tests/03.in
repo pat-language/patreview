@@ -1,0 +1,49 @@
+3 3 1 exact
+a
+b
+c
+a
+b
+d
+3 3 1 squash
+a  b
+ x
+c
+a b
+  x
+c
+3 3 1 exact
+a  b
+ x
+c
+a b
+  x
+c
+3 3 0 squash
+x
+  y
+z
+x
+y
+z
+3 4 2 squash
+f(a,  b)
+   g()
+h
+f(a, b)
+ g()
+h()
+h
+2 3 0 squash
+one two
+three
+one   two
+three
+one two
+3 3 10 exact
+a
+b
+c
+d
+e
+f

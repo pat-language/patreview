@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "19-ledger",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 112,
+   "explanation": "`withdraw` writes `b - amt` into the dictionary before checking `b < amt`. When funds are insufficient, the command prints `insufficient funds` and returns, but the account keeps a negative balance. The command should have no effect, and balances must never be negative. Later `balance` calls and the final listing then show wrong values. The `d.set` must come after the check, as line 117 already does."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 112, \"explanation\": \"`withdraw` writes `b - amt` into the dictionary before checking `b < amt`. When funds are insufficient, the command prints `insufficient funds` and returns, but the account keeps a negative balance. The command should have no effect, and balances must never be negative. Later `balance` calls and the final listing then show wrong values. The `d.set` must come after the check, as line 117 already does.\"}]}\n```",
+ "cost": 0.0268529,
+ "found": true
+}

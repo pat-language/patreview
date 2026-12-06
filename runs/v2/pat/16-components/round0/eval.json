@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v2/pat/16-components/round0/sol.pat: error: 48:20: type (int, int) does not satisfy the bound `T: Ord`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/16-components"
+}

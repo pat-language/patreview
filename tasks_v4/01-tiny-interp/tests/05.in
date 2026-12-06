@@ -1,0 +1,11 @@
+let x = 1
+if x
+    if x == 2
+        print 1
+    else
+        print 2
+    else
+        print 3
+    end
+end
+return x

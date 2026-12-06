@@ -1,0 +1,200 @@
+deposit  D 093.80
+deposit e_1  93.30
+deposit c  60.07
+balance c
+deposit b 87.26
+withdraw  a 29.69
+balance
+withdraw D 34.60
+deposit  e_1 72.64
+deposit b 79.08
+withdraw c 1.60
+transfer  b e_1 060.34
+transfer  b  D 5.75
+transfer e_1  D 21.23
+withdraw b  41.70
+deposit b 5.33
+transfer  e_1 c 13.66
+transfer e_1 a 45.36
+withdraw D 20.02
+deposit a 1
+deposit b 15.64
+balance  a
+deposit  a  80.34
+withdraw  D  45.81
+withdraw  c 46.00
+withdraw e_1  13.77
+deposit b  90.42
+balance e_1
+transfer e_1 a 43.65
+transfer a D 47.44
+transfer D  b 50.70
+withdraw  D  50.87
+balance c
+deposit e_1 076.84
+balance a-b 1.00
+balance  D
+withdraw a 6.52
+deposit e_1  66.73
+withdraw b 0.92
+deposit a  95.63
+deposit e_1 44.80
+deposit b 0.71
+deposit a 54.46
+withdraw e_1 0.09
+transfer D c 21.88
+close a
+balance D
+x
+transfer D D 21.60
+deposit D 0.74
+deposit  e_1 16.52
+deposit b 55.37
+transfer D e_1  28.76
+transfer a b 10.73
+deposit e_1 82.03
+deposit c 68.98
+open c
+deposit a 39.89
+transfer b c 33.58
+withdraw a 39.47
+balance
+withdraw a 5.66
+withdraw  e_1 8.94
+transfer D a 0.82
+deposit D 20.90
+open  c
+transfer D b 33.94
+deposit  e_1 6.01
+transfer  c c  13.26
+deposit  b 9.33
+withdraw b 079.76
+open a b
+deposit a 54.48
+transfer a e_1 0.26
+transfer b c 0.14
+open a-b
+transfer a e_1  44.45
+open a
+deposit a 1
+withdraw b  4.38
+open a
+deposit c 87.88
+balance a-b 1.00
+deposit c 14.18
+deposit b 70.76
+deposit b  18.27
+transfer D  b 40.81
+transfer b c  18.00
+open b
+deposit e_1 0.32
+transfer D a 15.47
+deposit a 1.0
+deposit e_1 0.41
+withdraw b 43.28
+deposit a 35.56
+deposit b 019.90
+open e_1
+deposit D 52.06
+balance  D
+deposit a 58.12
+deposit  e_1 93.34
+withdraw b 48.85
+open  c
+deposit a  66.21
+transfer b b 5.48
+transfer  e_1 D 28.60
+transfer  e_1 D 4.34
+withdraw e_1 1.43
+transfer  D c 20.03
+transfer a b 31.81
+withdraw D 19.87
+transfer  e_1 a  16.11
+withdraw  D 8.65
+withdraw a 11.11
+deposit b 0.94
+deposit  a  91.90
+balance  D
+transfer  D D  40.65
+balance e_1
+deposit c 97.27
+deposit  a 75.30
+deposit e_1 099.80
+transfer e_1 D 1.48
+transfer c c  16.78
+transfer a b 17.33
+open  c
+transfer  b  b 40.60
+transfer a b
+deposit c  49.93
+balance D
+open b
+open a
+deposit e_1 21.81
+open a
+withdraw  e_1 22.41
+open c
+withdraw a  32.23
+transfer D b 0.10
+open c
+deposit b 0.31
+close a
+withdraw b 0.23
+withdraw a 4.07
+withdraw e_1 8.01
+transfer a D  43.19
+transfer a  e_1 50.60
+open D
+deposit b 32.68
+transfer  b e_1  36.09
+open b
+transfer e_1 D 14.50
+transfer b c  29.14
+deposit e_1  6.34
+transfer a c 48.65
+balance c
+open e_1
+balance e_1
+transfer c e_1 29.15
+transfer  c a 44.41
+deposit a 1.000
+transfer e_1 c  45.89
+withdraw e_1 7.58
+withdraw a 49.79
+transfer b a  49.33
+withdraw e_1  24.83
+transfer  c e_1 44.12
+withdraw  e_1 4.52
+deposit a 40.38
+deposit b 1.45
+deposit a 041.78
+withdraw a 37.59
+transfer  b  a 35.24
+open D
+open a-b
+withdraw a 43.67
+deposit e_1 14.29
+deposit a
+withdraw c  19.51
+deposit e_1 10.71
+transfer b a  26.09
+deposit  b 14.37
+balance  D
+transfer  e_1 D 14.56
+transfer b c 35.16
+transfer b c  41.36
+open c
+withdraw  a 29.50
+open a
+deposit  D 25.62
+transfer D a  30.34
+withdraw e_1  18.45
+deposit  e_1 11.97
+withdraw c  5.40
+balance b
+balance b
+balance b
+withdraw a  19.50
+transfer c  a 20.59
+deposit b 14.81
+transfer D  D  45.62

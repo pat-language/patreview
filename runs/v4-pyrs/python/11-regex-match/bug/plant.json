@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "11-regex-match",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.042886
+  }
+ ],
+ "ok": true,
+ "lines": [
+  194
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 45,
+   "explanation": "AMOUNT must be greater than zero, so `pay` with `0.00` (or `000.00`) is malformed and should give `bad command`. The check `>= 0` accepts it, so the program wrongly runs the command, outputs `paid ... 0.00 ...` and exits 0. The check should be `> 0`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 45, \"explanation\": \"AMOUNT must be greater than zero, so `pay` with `0.00` (or `000.00`) is malformed and should give `bad command`. The check `>= 0` accepts it, so the program wrongly runs the command, outputs `paid ... 0.00 ...` and exits 0. The check should be `> 0`.\"}]}\n```",
+ "cost": 0.035452,
+ "found": true
+}

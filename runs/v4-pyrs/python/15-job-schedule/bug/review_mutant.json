@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 145,
+   "explanation": "max with key (pr[n], n) breaks priority ties by choosing the largest name. The task requires the smallest name among equal priorities. Example: ready jobs 'a' and 'b' with equal priority will start 'b' first instead of 'a'. The key needs to rank smaller names higher, for example by selecting with min over (-pr[n], n)."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 145, \"explanation\": \"max with key (pr[n], n) breaks priority ties by choosing the largest name. The task requires the smallest name among equal priorities. Example: ready jobs 'a' and 'b' with equal priority will start 'b' first instead of 'a'. The key needs to rank smaller names higher, for example by selecting with min over (-pr[n], n).\"}]}\n```",
+ "cost": 0.033462,
+ "found": true
+}

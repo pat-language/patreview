@@ -1,0 +1,58 @@
+{
+ "compiled": true,
+ "passed": 8,
+ "total": 10,
+ "tests": [
+  {
+   "test": "01",
+   "ok": true
+  },
+  {
+   "test": "02",
+   "ok": true
+  },
+  {
+   "test": "03",
+   "ok": false,
+   "stdout": "line 1: bad date 2023-02-29\nline 2: bad time 24:00\nline 3: bad duration 0\nline 4: bad duration 010\nline 5: bad duration 10081\nline 6: bad days MO,MO\nline 7: bad days mo\nline 8: bad count 0\nline 9: bad count 10000\nline 10: until before start\nline 11: bad date 2024-02-30\nline 12: bad command\nline 13: bad command\nline 14: bad command\nline 15: bad command\nline 16: bad command\nline 17: bad name a-b\nline 18: bad date 2023-02-29\nline 19: bad time 24:00\nline 21: duplicate event a\nline 22: unknown event b\nline 23: bad date 2023-02-29\nline 24: no occurrence a 2024-03-01\nline 25: unknown event a-b\nline 27: no occurrence a 2024-02-29\nline 28: bad range\nagenda 2024-02-29 2024-02-29: 0\nline 30: bad date 2024-02-30\nline 31: bad command\nline 32: bad command\nline 33: bad command\nagenda 1999-01-01 1999-01-01: 0\nagenda 1901-01-01 1901-01-02: 2\n1901-01-01 00:00 1901-01-01 00:01 b\n1901-01-02 00:00 1901-01-02 00:01 b\n",
+   "stderr": "",
+   "code": 1,
+   "expected": "line 1: bad date 2023-02-29\nline 2: bad time 24:00\nline 3: bad duration 0\nline 4: bad duration 010\nline 5: bad duration 10081\nline 6: bad days MO,MO\nline 7: bad days mo\nline 8: bad count 0\nline 9: bad count 10000\nline 10: until before start\nline 11: bad date 2024-02-30\nline 12: bad command\nline 13: bad command\nline 14: bad command\nline 15: bad command\nline 16: bad command\nline 17: bad name a-b\nline 18: bad date 2023-02-29\nline 19: bad time 24:00\nline 21: duplicate event a\nline 22: unknown event b\nline 23: bad date 2023-02-29\nline 24: no occurrence a 2024-03-01\nline 25: bad name a-b\nline 27: no occurrence a 2024-02-29\nline 28: bad range\nagenda 2024-02-29 2024-02-29: 0\nline 30: bad date 2024-02-30\nline 31: bad command\nline 32: bad command\nline 33: bad command\nagenda 1999-01-01 1999-01-01: 0\nagenda 1901-01-01 1901-01-02: 2\n1901-01-01 00:00 1901-01-01 00:01 b\n1901-01-02 00:00 1901-01-02 00:01 b\n",
+   "expected_code": 1
+  },
+  {
+   "test": "04",
+   "ok": true
+  },
+  {
+   "test": "05",
+   "ok": false,
+   "stdout": "line 3: bad date 2024-01-1\nline 6: unknown event Sync_241\nagenda 2029-08-10 2029-09-04: 0\nline 12: no occurrence B 2023-09-11\nline 18: bad name bad-name\nline 23: no occurrence a 2027-07-05\nconflicts 2023-11-21: 0\nline 32: bad name x+y\nagenda 2023-10-10 2023-10-30: 0\nagenda 2028-07-14 2028-07-31: 0\nline 36: bad command\nagenda 2025-08-05 2025-08-26: 22\n2025-08-05 23:59 2025-08-07 09:19 lunch_19\n2025-08-06 23:59 2025-08-08 09:19 lunch_19\n2025-08-07 23:59 2025-08-09 09:19 lunch_19\n2025-08-08 23:59 2025-08-10 09:19 lunch_19\n2025-08-09 23:59 2025-08-11 09:19 lunch_19\n2025-08-10 23:59 2025-08-12 09:19 lunch_19\n2025-08-11 23:59 2025-08-13 09:19 lunch_19\n2025-08-12 23:59 2025-08-14 09:19 lunch_19\n2025-08-13 23:59 2025-08-15 09:19 lunch_19\n2025-08-14 23:59 2025-08-16 09:19 lunch_19\n2025-08-15 23:59 2025-08-17 09:19 lunch_19\n2025-08-16 23:59 2025-08-18 09:19 lunch_19\n2025-08-17 23:59 2025-08-19 09:19 lunch_19\n2025-08-18 23:59 2025-08-20 09:19 lunch_19\n2025-08-19 23:59 2025-08-21 09:19 lunch_19\n2025-08-20 23:59 2025-08-22 09:19 lunch_19\n2025-08-21 23:59 2025-08-23 09:19 lunch_19\n2025-08-22 23:59 2025-08-24 09:19 lunch_19\n2025-08-23 23:59 2025-08-25 09:19 lunch_19\n2025-08-24 23:59 2025-08-26 09:19 lunch_19\n2025-08-25 23:59 2025-08-27 09:19 lunch_19\n2025-08-26 23:59 2025-08-28 09:19 lunch_19\nline 38: no occurrence standup_15 2020-02-29\nline 41: no occurrence standup_10 2028-08-03\nagenda 2030-08-03 2030-09-08: 1\n2030-08-04 05:30 2030-08-04 07:02 gym\nline 43: bad command\nline 45: bad date 1899-12-31\nconflicts 2024-02-28: 0\nconflicts 2023-07-26: 0\nline 48: no occurrence rent 2027-02-01\nline 49: no occurrence standup_15 2023-07-03\nline 50: unknown event night\nconflicts 2027-03-27: 0\nconflicts 2028-07-06: 0\nconflicts 2024-02-28: 0\nconflicts 2028-12-21: 0\nline 56: unknown event nobody\nline 57: no occurrence lunch 2023-05-09\nconflicts 2020-11-29: 0\nconflicts 2025-12-08: 0\nconflicts 2028-07-24: 0\nagenda 2020-10-13 2020-10-15: 0\nline 63: no occurrence B_23 2026-04-10\nconflicts 2023-03-01: 0\nline 65: no occurrence standup_10 2024-11-14\nline 66: unknown event x+y\nconflicts 2023-01-29: 0\nline 68: no occurrence trip 2028-03-21\nconflicts 2026-11-07: 0\nline 72: no occurrence gym 2030-02-02\nline 73: no occurrence trip 2023-12-28\nline 74: no occurrence rent_7 2026-12-14\nline 75: no occurrence z26 2020-02-29\nagenda 2023-03-17 2023-03-30: 0\nagenda 2024-12-28 2025-02-04: 18\n2024-12-30 15:59 2024-12-30 17:59 B\n2024-12-31 15:59 2024-12-31 17:59 B\n2025-01-01 12:30 2025-01-02 12:30 oncall\n2025-01-01 15:59 2025-01-01 17:59 B\n2025-01-06 15:59 2025-01-06 17:59 B\n2025-01-07 15:59 2025-01-07 17:59 B\n2025-01-08 15:59 2025-01-08 17:59 B\n2025-01-13 15:59 2025-01-13 17:59 B\n2025-01-14 15:59 2025-01-14 17:59 B\n2025-01-15 15:59 2025-01-15 17:59 B\n2025-01-20 15:59 2025-01-20 17:59 B\n2025-01-21 15:59 2025-01-21 17:59 B\n2025-01-22 15:59 2025-01-22 17:59 B\n2025-01-27 15:59 2025-01-27 17:59 B\n2025-01-28 15:59 2025-01-28 17:59 B\n2025-01-29 15:59 2025-01-29 17:59 B\n2025-02-03 15:59 2025-02-03 17:59 B\n2025-02-04 15:59 2025-02-04 17:59 B\nline 78: bad date 2024-1-01\nline 79: no occurrence x181 2020-12-30\nline 80: no occurrence gym 2020-09-10\nagenda 2028-01-07 2028-01-09: 0\nconflicts 2020-02-29: 0\nline 83: no occurrence standup 2020-12-30\nconflicts 2024-10-11: 0\nconflicts 2022-10-06: 0\nagenda 2024-01-01 2024-02-09: 2\n2024-01-01 12:30 2024-01-02 12:30 oncall\n2024-02-08 00:30 2024-02-08 00:31 Sync_241\nagenda 2020-12-30 2021-01-25: 0\nconflicts 2022-09-12: 0\nconflicts 2020-02-29: 0\nagenda 2024-02-28 2024-03-04: 0\nagenda 2029-09-28 2029-11-05: 0\nline 93: no occurrence lunch 2027-12-11\nline 94: bad date 2023-02-29\nline 95: no occurrence B_23 2020-04-25\nconflicts 2020-12-28: 0\nagenda 2029-01-06 2029-02-05: 12\n2029-01-06 18:59 2029-01-06 19:29 standup\n2029-01-07 18:59 2029-01-07 19:29 standup\n2029-01-08 18:59 2029-01-08 19:29 standup\n2029-01-09 18:59 2029-01-09 19:29 standup\n2029-01-10 18:59 2029-01-10 19:29 standup\n2029-01-11 18:59 2029-01-11 19:29 standup\n2029-01-13 18:59 2029-01-13 19:29 standup\n2029-01-14 18:59 2029-01-14 19:29 standup\n2029-01-15 18:59 2029-01-15 19:29 standup\n2029-01-16 18:59 2029-01-16 19:29 standup\n2029-01-17 18:59 2029-01-17 19:29 standup\n2029-01-18 18:59 2029-01-18 19:29 standup\nconflicts 2026-01-29: 0\n",
+   "stderr": "",
+   "code": 1,
+   "expected": "line 3: bad date 2024-01-1\nline 6: unknown event Sync_241\nagenda 2029-08-10 2029-09-04: 0\nline 12: no occurrence B 2023-09-11\nline 18: bad name bad-name\nline 23: no occurrence a 2027-07-05\nconflicts 2023-11-21: 0\nline 32: bad name x+y\nagenda 2023-10-10 2023-10-30: 0\nagenda 2028-07-14 2028-07-31: 0\nline 36: bad command\nagenda 2025-08-05 2025-08-26: 22\n2025-08-05 23:59 2025-08-07 09:19 lunch_19\n2025-08-06 23:59 2025-08-08 09:19 lunch_19\n2025-08-07 23:59 2025-08-09 09:19 lunch_19\n2025-08-08 23:59 2025-08-10 09:19 lunch_19\n2025-08-09 23:59 2025-08-11 09:19 lunch_19\n2025-08-10 23:59 2025-08-12 09:19 lunch_19\n2025-08-11 23:59 2025-08-13 09:19 lunch_19\n2025-08-12 23:59 2025-08-14 09:19 lunch_19\n2025-08-13 23:59 2025-08-15 09:19 lunch_19\n2025-08-14 23:59 2025-08-16 09:19 lunch_19\n2025-08-15 23:59 2025-08-17 09:19 lunch_19\n2025-08-16 23:59 2025-08-18 09:19 lunch_19\n2025-08-17 23:59 2025-08-19 09:19 lunch_19\n2025-08-18 23:59 2025-08-20 09:19 lunch_19\n2025-08-19 23:59 2025-08-21 09:19 lunch_19\n2025-08-20 23:59 2025-08-22 09:19 lunch_19\n2025-08-21 23:59 2025-08-23 09:19 lunch_19\n2025-08-22 23:59 2025-08-24 09:19 lunch_19\n2025-08-23 23:59 2025-08-25 09:19 lunch_19\n2025-08-24 23:59 2025-08-26 09:19 lunch_19\n2025-08-25 23:59 2025-08-27 09:19 lunch_19\n2025-08-26 23:59 2025-08-28 09:19 lunch_19\nline 38: no occurrence standup_15 2020-02-29\nline 41: no occurrence standup_10 2028-08-03\nagenda 2030-08-03 2030-09-08: 1\n2030-08-04 05:30 2030-08-04 07:02 gym\nline 43: bad command\nline 45: bad date 1899-12-31\nconflicts 2024-02-28: 0\nconflicts 2023-07-26: 0\nline 48: no occurrence rent 2027-02-01\nline 49: no occurrence standup_15 2023-07-03\nline 50: unknown event night\nconflicts 2027-03-27: 0\nconflicts 2028-07-06: 0\nconflicts 2024-02-28: 0\nconflicts 2028-12-21: 0\nline 56: unknown event nobody\nline 57: no occurrence lunch 2023-05-09\nconflicts 2020-11-29: 0\nconflicts 2025-12-08: 0\nconflicts 2028-07-24: 0\nagenda 2020-10-13 2020-10-15: 0\nline 63: no occurrence B_23 2026-04-10\nconflicts 2023-03-01: 0\nline 65: no occurrence standup_10 2024-11-14\nline 66: bad name x+y\nconflicts 2023-01-29: 0\nline 68: no occurrence trip 2028-03-21\nconflicts 2026-11-07: 0\nline 72: no occurrence gym 2030-02-02\nline 73: no occurrence trip 2023-12-28\nline 74: no occurrence rent_7 2026-12-14\nline 75: no occurrence z26 2020-02-29\nagenda 2023-03-17 2023-03-30: 0\nagenda 2024-12-28 2025-02-04: 18\n2024-12-30 15:59 2024-12-30 17:59 B\n2024-12-31 15:59 2024-12-31 17:59 B\n2025-01-01 12:30 2025-01-02 12:30 oncall\n2025-01-01 15:59 2025-01-01 17:59 B\n2025-01-06 15:59 2025-01-06 17:59 B\n2025-01-07 15:59 2025-01-07 17:59 B\n2025-01-08 15:59 2025-01-08 17:59 B\n2025-01-13 15:59 2025-01-13 17:59 B\n2025-01-14 15:59 2025-01-14 17:59 B\n2025-01-15 15:59 2025-01-15 17:59 B\n2025-01-20 15:59 2025-01-20 17:59 B\n2025-01-21 15:59 2025-01-21 17:59 B\n2025-01-22 15:59 2025-01-22 17:59 B\n2025-01-27 15:59 2025-01-27 17:59 B\n2025-01-28 15:59 2025-01-28 17:59 B\n2025-01-29 15:59 2025-01-29 17:59 B\n2025-02-03 15:59 2025-02-03 17:59 B\n2025-02-04 15:59 2025-02-04 17:59 B\nline 78: bad date 2024-1-01\nline 79: no occurrence x181 2020-12-30\nline 80: no occurrence gym 2020-09-10\nagenda 2028-01-07 2028-01-09: 0\nconflicts 2020-02-29: 0\nline 83: no occurrence standup 2020-12-30\nconflicts 2024-10-11: 0\nconflicts 2022-10-06: 0\nagenda 2024-01-01 2024-02-09: 2\n2024-01-01 12:30 2024-01-02 12:30 oncall\n2024-02-08 00:30 2024-02-08 00:31 Sync_241\nagenda 2020-12-30 2021-01-25: 0\nconflicts 2022-09-12: 0\nconflicts 2020-02-29: 0\nagenda 2024-02-28 2024-03-04: 0\nagenda 2029-09-28 2029-11-05: 0\nline 93: no occurrence lunch 2027-12-11\nline 94: bad date 2023-02-29\nline 95: no occurrence B_23 2020-04-25\nconflicts 2020-12-28: 0\nagenda 2029-01-06 2029-02-05: 12\n2029-01-06 18:59 2029-01-06 19:29 standup\n2029-01-07 18:59 2029-01-07 19:29 standup\n2029-01-08 18:59 2029-01-08 19:29 standup\n2029-01-09 18:59 2029-01-09 19:29 standup\n2029-01-10 18:59 2029-01-10 19:29 standup\n2029-01-11 18:59 2029-01-11 19:29 standup\n2029-01-13 18:59 2029-01-13 19:29 standup\n2029-01-14 18:59 2029-01-14 19:29 standup\n2029-01-15 18:59 2029-01-15 19:29 standup\n2029-01-16 18:59 2029-01-16 19:29 standup\n2029-01-17 18:59 2029-01-17 19:29 standup\n2029-01-18 18:59 2029-01-18 19:29 standup\nconflicts 2026-01-29: 0\n",
+   "expected_code": 1
+  },
+  {
+   "test": "06",
+   "ok": true
+  },
+  {
+   "test": "07",
+   "ok": true
+  },
+  {
+   "test": "08",
+   "ok": true
+  },
+  {
+   "test": "09",
+   "ok": true
+  },
+  {
+   "test": "10",
+   "ok": true
+  }
+ ],
+ "_task": "tasks_v4/18-recurring-events"
+}

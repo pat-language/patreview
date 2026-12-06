@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "06-order-book",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.003097
+}

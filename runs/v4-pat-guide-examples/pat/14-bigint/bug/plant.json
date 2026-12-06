@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "14-bigint",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.0406852
+  }
+ ],
+ "ok": true,
+ "lines": [
+  240
+ ]
+}

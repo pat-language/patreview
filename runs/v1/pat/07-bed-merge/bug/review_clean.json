@@ -1,0 +1,8 @@
+{
+ "lang": "pat",
+ "task": "07-bed-merge",
+ "which": "clean",
+ "bugs": [],
+ "raw": "The program looks correct against the spec, and I found no input within the task's constraints that gives a wrong output or exit code. I traced both examples and the edge cases (empty input, empty fields, a trailing tab, `start == end`, and tie handling in the sort). Parsing, sorting, merging and the final `invalid K` line all behave as required.\n\n```json\n{\"bugs\": []}\n```",
+ "cost": 0.0247389
+}

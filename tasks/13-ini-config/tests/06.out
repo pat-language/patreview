@@ -1,0 +1,6 @@
+line 4: invalid boolean 'TRUE'
+line 5: invalid boolean ''
+[s]
+v_enabled=true
+x_enabled=true
+y_enabled=false

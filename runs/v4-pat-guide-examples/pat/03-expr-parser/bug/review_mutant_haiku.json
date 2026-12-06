@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "03-expr-parser",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 227,
+   "explanation": "The assignment test requires more than two tokens (`len(p.tkind) > 2`), so a two-token line like `y =` or `y = ` (a name and `=` with no expression) is not treated as an assignment. It is parsed as the expression `y`, and the error is reported at the `=` token as `unexpected token '='` at column 3. The spec says the first four characters of `y = ` form the beginning of a valid line, so the correct report is `error at column 5: unexpected end of input` (or column 4 for `y =`)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 227, \"explanation\": \"The assignment test requires more than two tokens (`len(p.tkind) > 2`), so a two-token line like `y =` or `y = ` (a name and `=` with no expression) is not treated as an assignment. It is parsed as the expression `y`, and the error is reported at the `=` token as `unexpected token '='` at column 3. The spec says the first four characters of `y = ` form the beginning of a valid line, so the correct report is `error at column 5: unexpected end of input` (or column 4 for `y =`).\"}]}",
+ "cost": 0.009905400000000002,
+ "found": true
+}

@@ -1,0 +1,53 @@
+line 1: rm: a: No such file or directory
+line 2: cp: ./b/a: No such file or directory
+line 3: cp: /c: No such file or directory
+a/
+line 8: cd: a/a: No such file or directory
+line 9: cp: .: Invalid argument
+/
+  a/
+line 11: mkdir: /a: File exists
+line 12: mv: .: Device or resource busy
+line 14: ls: /f: No such file or directory
+line 15: mv: .: Device or resource busy
+line 16: mv: .: Device or resource busy
+line 17: cp: ./f/b: No such file or directory
+line 19: bad command
+line 20: mkdir: /: File exists
+line 21: write: .: Is a directory
+line 24: mv: ..: Device or resource busy
+line 25: bad command
+line 26: write: /: Is a directory
+line 28: cd: /a: No such file or directory
+c
+line 30: mv: /: Device or resource busy
+line 31: rmdir: .: Device or resource busy
+/
+
+line 37: cp: f: Is a directory
+b
+c
+f/
+line 41: mkdir: f/b/f/f: No such file or directory
+b
+c
+f/
+/
+line 47: cd: f/f: No such file or directory
+line 48: mv: f/b/c: No such file or directory
+line 50: mv: f/b/c/c: No such file or directory
+line 51: mkdir: f/c: File exists
+line 52: cp: c: Invalid argument
+line 53: mkdir: /c: File exists
+line 54: ls: /f/c/b: No such file or directory
+line 55: mkdir: f/c: File exists
+line 56: write: /../.: Is a directory
+line 57: cp: f/c: Invalid argument
+line 58: mv: /f/c: Invalid argument
+line 59: cat: b/b/f: Not a directory
+/
+  b
+  c
+  f/
+    b/
+    c/

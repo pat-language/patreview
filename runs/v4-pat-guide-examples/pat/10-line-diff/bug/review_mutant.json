@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 135,
+   "explanation": "Two changes belong to the same group when they are separated by at most 2c keeps, so the gap test must be `<= 2 * c`. The code uses `< 2 * c`, which splits groups whose gap is exactly 2c. With c=0, adjacent changes such as `-z`, `+x`, `+` are printed as separate hunks, but example 2 expects one hunk. With c=1 in example 1, `-b`, two keeps, `+x` is also wrongly split, but example 1 expects them in one hunk."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 135, \"explanation\": \"Two changes belong to the same group when they are separated by at most 2c keeps, so the gap test must be `<= 2 * c`. The code uses `< 2 * c`, which splits groups whose gap is exactly 2c. With c=0, adjacent changes such as `-z`, `+x`, `+` are printed as separate hunks, but example 2 expects one hunk. With c=1 in example 1, `-b`, two keeps, `+x` is also wrongly split, but example 1 expects them in one hunk.\"}]}\n```",
+ "cost": 0.0312299,
+ "found": true
+}

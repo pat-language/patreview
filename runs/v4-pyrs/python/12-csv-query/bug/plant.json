@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "12-csv-query",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.07905
+  }
+ ],
+ "ok": true,
+ "lines": [
+  287
+ ]
+}

@@ -1,0 +1,9 @@
+{"lang": "pat", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.30601, "solved_round": 0}
+{"lang": "python", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.009262, "solved_round": 0}
+{"lang": "rust", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.011822, "solved_round": 0}
+{"lang": "pat", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": false, "passed": 0, "total": 10}, {"round": 1, "compiled": true, "passed": 8, "total": 10}, {"round": 2, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 1.0347274999999998, "solved_round": 2}
+{"lang": "python", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.015624, "solved_round": 0}
+{"lang": "rust", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.020914000000000002, "solved_round": 0}
+{"lang": "pat", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": false, "passed": 0, "total": 10}, {"round": 1, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.123641, "solved_round": 1}
+{"lang": "python", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.016956, "solved_round": 0}
+{"lang": "rust", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.023756, "solved_round": 0}

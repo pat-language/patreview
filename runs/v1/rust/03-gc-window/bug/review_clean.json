@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "03-gc-window",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.010256000000000001
+}

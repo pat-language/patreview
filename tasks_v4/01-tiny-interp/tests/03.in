@@ -1,0 +1,15 @@
+func depth(n)
+    if n == 0
+        return 0
+    end
+    return 1 + depth(n - 1)
+end
+func wrap(n)
+    return depth(n)
+end
+print depth(49)
+print wrap(49)
+print depth(50)
+print 1
+print wrap(50)
+print 2

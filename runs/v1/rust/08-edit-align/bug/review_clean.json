@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "08-edit-align",
+ "which": "clean",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.012878
+}

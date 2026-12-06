@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "20-mini-fs",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.088836
+  }
+ ],
+ "ok": true,
+ "lines": [
+  239
+ ]
+}

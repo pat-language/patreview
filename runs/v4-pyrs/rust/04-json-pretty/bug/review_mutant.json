@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "04-json-pretty",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 115,
+   "explanation": "Control characters are codes 0 to 31 and also 127, but the check is only `c < 32`. A DEL (127) byte inside a string is accepted and copied to the output. It should give `control character in string` at that position."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 115, \"explanation\": \"Control characters are codes 0 to 31 and also 127, but the check is only `c < 32`. A DEL (127) byte inside a string is accepted and copied to the output. It should give `control character in string` at that position.\"}]}\n```",
+ "cost": 0.0384,
+ "found": true
+}

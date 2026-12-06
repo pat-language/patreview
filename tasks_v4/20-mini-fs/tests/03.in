@@ -1,0 +1,46 @@
+cd ..
+pwd
+cd /../..//.
+pwd
+mkdir a
+mkdir a/b/
+touch a//f
+cd a/f
+cd a/f/
+cd a/f/.
+cd a/f/..
+cat a/f/
+cat a/f/x
+ls a/f/
+ls a/f/zz
+ls a/zz/f
+cd a/b
+pwd
+cd ../../..
+pwd
+cd /a/./b/../b//
+pwd
+ls ..
+ls ../f
+ls /
+cd ..
+cd b/../../a/f/../b
+pwd
+cd /
+mkdir ...
+mkdir .x
+mkdir -
+touch a-b
+mkdir _.-
+ls
+cd ...
+pwd
+cd /
+touch .
+touch /
+touch ..
+write . x
+write a/f/x y
+write a/zz/y z
+ls /a/f/..
+tree

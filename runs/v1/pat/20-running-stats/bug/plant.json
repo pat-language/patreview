@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "20-running-stats",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 3,
+   "total": 10,
+   "cost": 0.0363541
+  }
+ ],
+ "ok": true,
+ "lines": [
+  109
+ ]
+}

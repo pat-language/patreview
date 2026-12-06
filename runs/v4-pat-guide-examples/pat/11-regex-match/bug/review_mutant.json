@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "11-regex-match",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 322,
+   "explanation": "`best` is only set while it is still negative, so it keeps the first (shortest) match end instead of the largest. Leftmost-longest needs `best = j` every time a match state is reached. For example, `/x*/` on `xxx` prints `0 0 []` instead of `0 3 [xxx]`, and `/[a-c]+\\.(d|e)?$/` can stop before the optional group."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 322, \"explanation\": \"`best` is only set while it is still negative, so it keeps the first (shortest) match end instead of the largest. Leftmost-longest needs `best = j` every time a match state is reached. For example, `/x*/` on `xxx` prints `0 0 []` instead of `0 3 [xxx]`, and `/[a-c]+\\\\.(d|e)?$/` can stop before the optional group.\"}]}\n```",
+ "cost": 0.0486339,
+ "found": true
+}

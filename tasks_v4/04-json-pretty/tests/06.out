@@ -1,0 +1,218 @@
+error at line 2, column 1: unexpected end of input
+---
+error at line 12, column 5: control character in string
+---
+[
+  "^x#y<%9{",
+  true,
+  [
+    {
+      "\n": "#{\"",
+      " sp": "{;B\"z",
+      "/": ",",
+      "a": ")Z<0:_z^"
+    },
+    {
+      "\"q": "]",
+      "a b": "\b)z0?",
+      "key": ":"
+    }
+  ],
+  "`.|? ",
+  true
+]
+---
+false
+---
+error at line 41, column 4: expected value
+---
+{
+  " sp": 20170,
+  "B": 70389,
+  "aa": {
+    "/": {
+      "\t": ".](",
+      "\"q": false,
+      "/": "'||",
+      "/x": "+=0/a+z&",
+      "9": "",
+      "Z": "`[y@_ZB+"
+    },
+    "_": []
+  },
+  "~": [
+    80260,
+    {},
+    "c"
+  ]
+}
+---
+{
+  "\"q": [],
+  "10": {
+    "aa": {
+      "/x": ">;B"
+    },
+    "key": {
+      "a\\": ""
+    }
+  },
+  "_": ["-"]
+}
+---
+-50274
+---
+{
+  "_": 85170,
+  "a": "|"
+}
+---
+4063
+---
+error at line 94, column 4: invalid literal
+---
+error at line 96, column 3: control character in string
+---
+error at line 103, column 4: expected value
+---
+null
+---
+[
+  {
+    "\t": "\\",
+    "0": {
+      "\n": "y",
+      "/": "A!$/+",
+      "A": "|",
+      "ab": true
+    },
+    "B": "=",
+    "key": -127531961945121454321117033334
+  },
+  "/`\b=$",
+  null
+]
+---
+error at line 137, column 1: unexpected end of input
+---
+error at line 138, column 6: control character in string
+---
+"A"
+---
+{
+  "0": {},
+  "Z": {
+    "ab": false,
+    "b": null,
+    "key": [";\"~", "9<*Z__-:"],
+    "~": []
+  }
+}
+---
+{
+  "\n": [
+    {
+      "A": "",
+      "a b": "/?(",
+      "b": "+(/= "
+    },
+    "Z.yz="
+  ],
+  "9": {
+    "B": "[[=",
+    "Z": ["", 52098, "9"],
+    "aa": []
+  },
+  "a": ")",
+  "a\\": {
+    "/": "a\"+",
+    "9": [false, "'/\t}B", "\\/<"],
+    "Z": "=\n\\",
+    "_": 3400
+  }
+}
+---
+error at line 167, column 1: expected value
+---
+error at line 172, column 7: invalid literal
+---
+[]
+---
+""
+---
+true
+---
+null
+---
+[
+  {
+    "/x": null,
+    "a b": {},
+    "z9": 18585
+  },
+  "\" /\r[",
+  37389
+]
+---
+error at line 196, column 13: expected key
+---
+error at line 205, column 3: invalid number
+---
+true
+---
+error at line 210, column 4: invalid literal
+---
+error at line 213, column 2: invalid literal
+---
+38506
+---
+error at line 218, column 3: invalid literal
+---
+error at line 220, column 4: expected key
+---
+"b{*^"
+---
+[
+  "x@`b:,/\r",
+  "(_[",
+  {
+    "/": {},
+    "10": "z`[",
+    "A": ",",
+    "_": ["", "\f", 62252, "_zx%}}\b=", "/(\n%x%`("],
+    "a b": 48969,
+    "ab": 27579
+  }
+]
+---
+""
+---
+[
+  [37488],
+  [
+    "+\t<\b.z\n*",
+    [8828, "\n-\"~\\[1|", "", "B9$x/^A:", "0+("],
+    710544986497107429446049957802
+  ],
+  "@",
+  "\t",
+  [
+    ["[9;", "A", 12733, "", "^]!"],
+    [],
+    90100
+  ]
+]
+---
+[
+  false,
+  [
+    {
+      "Key": "0~-"
+    },
+    6245,
+    13493,
+    "",
+    35528
+  ],
+  58576
+]

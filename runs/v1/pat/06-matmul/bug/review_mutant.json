@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "06-matmul",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 138,
+   "explanation": "On a dimension mismatch the spec requires exit code 1, but the program calls die(\"dimension mismatch\", 2), so it exits with code 2. Example 2 expects exit code 1 and fails."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 138, \"explanation\": \"On a dimension mismatch the spec requires exit code 1, but the program calls die(\\\"dimension mismatch\\\", 2), so it exits with code 2. Example 2 expects exit code 1 and fails.\"}]}",
+ "cost": 0.29997599999999996,
+ "found": true
+}

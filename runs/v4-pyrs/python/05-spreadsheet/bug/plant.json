@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "05-spreadsheet",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.060532
+  }
+ ],
+ "ok": true,
+ "lines": [
+  337
+ ]
+}

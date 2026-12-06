@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "08-edit-align",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.029013999999999998,
+ "solved_round": 0
+}

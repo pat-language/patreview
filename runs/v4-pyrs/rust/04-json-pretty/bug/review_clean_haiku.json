@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "04-json-pretty",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0059819
+}

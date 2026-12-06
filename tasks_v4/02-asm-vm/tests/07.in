@@ -1,0 +1,125 @@
+  push 4
+  store r6
+L1:
+push 75
+        peek
+        push 91
+        peek
+  load r5
+call f0
+  load r5  ; tmp
+        push -5  ; x = y
+div  ; x = y
+store r5
+  print
+pop
+  print
+  load r6
+  push 1  ; tmp
+        sub
+dup  ; x = y
+  store r6
+  jnz L1
+  push 6  ; tmp
+        store r6
+L2:
+  push 8
+        push -770  ; x = y
+  print  ; loop
+  push 0
+  call f0
+  push -108
+        eq  ; x = y
+        mul
+        push 4
+pop
+  print
+load r6  ; tmp
+push 1
+        sub
+dup
+        store r6  ; loop
+  jnz L2  ; loop
+  push 9
+        load r5
+        push 95
+  poke
+print
+  push 2
+  store r6
+L3:
+  load r1
+push 4
+        push 102
+  peek
+  call f0
+  mul
+  add  ; tmp
+        load r6  ; step
+  push 170
+peek
+store r2
+sub
+        pop
+load r6
+push 1
+        sub
+  dup
+  store r6  ; step
+  jnz L3
+        push 11
+  store r7  ; loop
+L4:
+push 2
+load r3
+  swap  ; x = y
+        sub
+  push -824
+        push 103
+  poke  ; x = y
+        push 81
+  peek
+        add
+        push 251  ; x = y
+peek
+pop
+pop
+load r7  ; tmp
+push 1
+        sub
+  dup
+  store r7
+  jnz L4
+  push 6
+store r6
+L5:
+        push -4
+push -877
+  push 7
+store r1  ; tmp
+        store r3
+  push -532
+  push 97
+  mod
+  pop
+        print
+load r6
+  push 1  ; loop
+        sub
+dup  ; tmp
+store r6
+        jnz L5  ; tmp
+        jmp the_end  ; x = y
+f0:
+  push -49
+mul
+  push 65536
+mod
+  ret
+f1:
+push 31
+sub
+        push 1000003
+  mod
+  ret
+the_end:  ; nothing after this

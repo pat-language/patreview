@@ -1,0 +1,104 @@
+DECODE
+symbols 3
+97 1
+98 1
+97 2
+bits 1
+data 0
+DECODE
+symbols 4
+97 1
+98 2
+99 2
+100 2
+bits 1
+data 0
+DECODE
+symbols 4
+97 1
+97 1
+98 1
+99 1
+bits 1
+data 0
+DECODE
+symbols 3
+97 1
+98 1
+99 1
+bits 0
+data -
+DECODE
+symbols 2
+97 1
+98 1
+bits 4
+data -
+DECODE
+symbols 2
+97 1
+98 1
+bits 4
+data 00
+DECODE
+symbols 2
+97 1
+98 1
+bits 0
+data 0
+DECODE
+symbols 2
+97 1
+98 1
+bits 3
+data 2
+DECODE
+symbols 2
+97 1
+98 1
+bits 3
+data f
+DECODE
+symbols 2
+97 1
+98 2
+bits 4
+data 6
+DECODE
+symbols 0
+bits 1
+data 0
+DECODE
+symbols 3
+97 2
+98 2
+99 2
+bits 8
+data 1b
+DECODE
+symbols 2
+97 1
+98 3
+bits 4
+data 8
+DECODE
+symbols 3
+97 1
+98 2
+99 2
+bits 5
+data c8
+DECODE
+symbols 2
+97 1
+98 1
+bits 2
+data 4
+DECODE
+symbols 2
+97 1
+98 1
+bits 2
+data 4
+ENCODE 1
+ok

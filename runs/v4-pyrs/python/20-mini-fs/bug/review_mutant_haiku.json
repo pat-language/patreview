@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 21,
+   "explanation": "validp accepts tokens that start with '-', because '-' is in VALID and the function never checks the first character. The spec says a path token must not start with '-', and an invalid argument must produce 'bad command'. So a line such as 'cat -x' or 'mkdir -x' is run as a path (producing a 'No such file' error or creating a directory named '-x') instead of being rejected with 'bad command'."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 21, \"explanation\": \"validp accepts tokens that start with '-', because '-' is in VALID and the function never checks the first character. The spec says a path token must not start with '-', and an invalid argument must produce 'bad command'. So a line such as 'cat -x' or 'mkdir -x' is run as a path (producing a 'No such file' error or creating a directory named '-x') instead of being rejected with 'bad command'.\"}]}",
+ "cost": 0.0111038,
+ "found": true
+}

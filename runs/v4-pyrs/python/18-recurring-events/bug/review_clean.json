@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "18-recurring-events",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.045017999999999996
+}

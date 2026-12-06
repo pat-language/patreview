@@ -1,0 +1,99 @@
+event gym 2029-08-04 05:30 92 yearly count 36
+event Sync_2 2029-03-03 08:00 120 weekly TU,FR,SA count 46
+agenda 2020-02-01 2024-01-1
+event oncall 2023-01-01 12:30 1440 yearly count 45
+event B_23 2026-01-04 07:30 600 yearly count 9
+cancel Sync_241 2024-02-08
+agenda 2029-08-10 2029-09-04
+event B 2024-04-06 15:59 120 weekly TU,WE,MO until 2025-02-28
+event B_2 2022-10-19 00:00 10080
+event standup 2028-11-27 18:59 30 weekly SA,WE,SU,TU,TH,MO count 46
+event lunch 2027-05-07 22:30 600 yearly until 2039-06-24
+cancel B 2023-09-11
+event a 2027-07-05 23:30 60 weekly TH,TU,FR,WE,SU,SA count 56
+event rent 2030-11-28 00:00 60 daily until 2030-11-28
+event rent_7 2029-02-22 00:59 45 yearly until 2041-02-28
+event review 2021-03-06 23:12 600 yearly count 4
+event standup_10 2020-01-28 23:34 1440
+event bad-name 2024-12-29 23:04 2000 weekly WE,TU count 10
+event B_11 2022-07-16 23:59 15
+event gym61 2023-12-29 00:30 1
+event x181 2027-04-19 23:30 30
+event z26 2025-09-23 00:30 60
+cancel a 2027-07-05
+cancel rent 2030-11-28
+event standup_15 2030-09-22 23:30 1
+event a72 2020-02-29 23:09 265
+event Sync_241 2024-02-08 00:30 1 monthly until 2024-07-01
+event lunch_19 2025-05-02 23:59 2000 daily until 2025-11-06
+conflicts 2023-11-21
+event bday25 2020-02-28 11:43 88 weekly TU,SU count 54
+event trip 2022-08-13 08:28 90 weekly TU,SU,WE,SA,TH until 2022-10-16
+event x+y 2030-05-01 23:59 2000 monthly until 2032-02-29
+cancel lunch 2027-05-07
+agenda 2023-10-10 2023-10-30
+agenda 2028-07-14 2028-07-31
+agenda 2024-01-01
+agenda 2025-08-05 2025-08-26
+cancel standup_15 2020-02-29
+cancel standup_15 2030-09-22
+cancel Sync_2 2029-03-03
+cancel standup_10 2028-08-03
+agenda 2030-08-03 2030-09-08
+Event a 2024-01-01 10:00 5
+cancel B_23 2026-01-04
+agenda 2030-12-24 1899-12-31
+conflicts 2024-02-28
+conflicts 2023-07-26
+cancel rent 2027-02-01
+cancel standup_15 2023-07-03
+cancel night 2028-04-06
+conflicts 2027-03-27
+cancel B_11 2022-07-16
+conflicts 2028-07-06
+conflicts 2024-02-28
+conflicts 2028-12-21
+cancel nobody 2029-03-11
+cancel lunch 2023-05-09
+cancel standup_10 2020-01-28
+conflicts 2020-11-29
+conflicts 2025-12-08
+conflicts 2028-07-24
+agenda 2020-10-13 2020-10-15
+cancel B_23 2026-04-10
+conflicts 2023-03-01
+cancel standup_10 2024-11-14
+cancel x+y 2030-05-01
+conflicts 2023-01-29
+cancel trip 2028-03-21
+cancel rent_7 2029-02-22
+cancel oncall 2023-01-01
+conflicts 2026-11-07
+cancel gym 2030-02-02
+cancel trip 2023-12-28
+cancel rent_7 2026-12-14
+cancel z26 2020-02-29
+agenda 2023-03-17 2023-03-30
+agenda 2024-12-28 2025-02-04
+agenda 2022-09-27 2024-1-01
+cancel x181 2020-12-30
+cancel gym 2020-09-10
+agenda 2028-01-07 2028-01-09
+conflicts 2020-02-29
+cancel standup 2020-12-30
+conflicts 2024-10-11
+conflicts 2022-10-06
+agenda 2024-01-01 2024-02-09
+agenda 2020-12-30 2021-01-25
+cancel z26 2025-09-23
+conflicts 2022-09-12
+conflicts 2020-02-29
+agenda 2024-02-28 2024-03-04
+agenda 2029-09-28 2029-11-05
+cancel lunch 2027-12-11
+agenda 2023-02-01 2023-02-29
+cancel B_23 2020-04-25
+cancel B_2 2022-10-19
+conflicts 2020-12-28
+agenda 2029-01-06 2029-02-05
+conflicts 2026-01-29

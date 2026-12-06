@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "17-flagstat",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 8,
+   "total": 10,
+   "cost": 0.0323701
+  }
+ ],
+ "ok": true,
+ "lines": [
+  87
+ ]
+}

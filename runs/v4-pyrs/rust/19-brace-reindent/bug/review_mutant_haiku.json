@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 179,
+   "explanation": "`prev_end` is set from `oe`, which is never true for a postfix `++`/`--` (line 166-167 only sets `t.post`). The spec says a postfix `++`/`--` is an operand end, so the next `+ - * &` should be binary. For `i++ - 1` the `-` is treated as unary, and the output is `i++ -1` instead of `i++ - 1`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 179, \"explanation\": \"`prev_end` is set from `oe`, which is never true for a postfix `++`/`--` (line 166-167 only sets `t.post`). The spec says a postfix `++`/`--` is an operand end, so the next `+ - * &` should be binary. For `i++ - 1` the `-` is treated as unary, and the output is `i++ -1` instead of `i++ - 1`.\"}]}",
+ "cost": 0.0040356,
+ "found": false
+}

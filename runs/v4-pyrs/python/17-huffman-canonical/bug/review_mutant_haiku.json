@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 8,
+   "explanation": "The canonical sort uses -x[0] as the secondary key, so symbols with equal code length are ordered by descending byte value. The spec requires ascending byte value. This gives wrong canonical codes in both ENCODE (the printed table and bit stream) and DECODE (wrong symbols decoded or spurious errors) whenever two or more symbols share a length."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 8, \"explanation\": \"The canonical sort uses -x[0] as the secondary key, so symbols with equal code length are ordered by descending byte value. The spec requires ascending byte value. This gives wrong canonical codes in both ENCODE (the printed table and bit stream) and DECODE (wrong symbols decoded or spurious errors) whenever two or more symbols share a length.\"}]}",
+ "cost": 0.0030483,
+ "found": true
+}

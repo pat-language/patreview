@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v3/pat/09-newick-stats/round0/sol.pat:122:13: error: bad f-string interpolation: expected an expression",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/09-newick-stats"
+}

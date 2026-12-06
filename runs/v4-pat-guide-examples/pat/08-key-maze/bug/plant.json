@@ -1,0 +1,18 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.020532599999999998
+  }
+ ],
+ "ok": true,
+ "lines": [
+  69,
+  70
+ ]
+}

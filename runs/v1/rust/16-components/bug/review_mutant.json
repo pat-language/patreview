@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "16-components",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 45,
+   "explanation": "The tie-break sorts by min descending (b.1.cmp(&a.1)), but the task requires min ascending for components of equal size. Example 2 would print '1\t5', '1\t3', '1\t1' instead of '1\t1', '1\t3', '1\t5'. It should be a.1.cmp(&b.1)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 45, \"explanation\": \"The tie-break sorts by min descending (b.1.cmp(&a.1)), but the task requires min ascending for components of equal size. Example 2 would print '1\\t5', '1\\t3', '1\\t1' instead of '1\\t1', '1\\t3', '1\\t5'. It should be a.1.cmp(&b.1).\"}]}",
+ "cost": 0.00902,
+ "found": true
+}

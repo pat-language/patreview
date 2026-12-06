@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "18-longest-orf",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 42,
+   "explanation": "The loop condition `i + 3 < n` skips the last complete codon. A codon at 0-based index i is complete when `i + 3 <= n`. A stop codon at the very end of the sequence is never examined, so an ORF ending there is missed. For example, `ATGTAA` should give `1 1 6 2 M` but prints `none`. The condition should be `i + 3 <= n`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 42, \"explanation\": \"The loop condition `i + 3 < n` skips the last complete codon. A codon at 0-based index i is complete when `i + 3 <= n`. A stop codon at the very end of the sequence is never examined, so an ORF ending there is missed. For example, `ATGTAA` should give `1 1 6 2 M` but prints `none`. The condition should be `i + 3 <= n`.\"}]}\n```",
+ "cost": 0.023442900000000003,
+ "found": true
+}

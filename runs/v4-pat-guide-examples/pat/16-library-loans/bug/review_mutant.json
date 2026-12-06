@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 95,
+   "explanation": "The addbook check only requires COPIES to be 1 to 9 digits. It never rejects a value of 0 (e.g. `addbook 1 B 0`), although COPIES must be \u2265 1. Such a line should be rejected as `bad command`. Instead it is accepted and prints `added B copies T`, creating a book with zero copies. join does check `to_int(t[3]) >= 1` for LIMIT."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 95, \"explanation\": \"The addbook check only requires COPIES to be 1 to 9 digits. It never rejects a value of 0 (e.g. `addbook 1 B 0`), although COPIES must be \u2265 1. Such a line should be rejected as `bad command`. Instead it is accepted and prints `added B copies T`, creating a book with zero copies. join does check `to_int(t[3]) >= 1` for LIMIT.\"}]}\n```",
+ "cost": 0.048977900000000005,
+ "found": true
+}

@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "14-bigint",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.034162000000000005
+}

@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-spec/pat/08-key-maze/round0/sol.pat:127:39: error: expected end of line, found string literal",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/08-key-maze"
+}

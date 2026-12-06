@@ -1,0 +1,5 @@
+{"01-tiny-interp": "state", "02-asm-vm": "error", "03-expr-parser": "boundary", "04-json-pretty": "error",
+ "05-spreadsheet": "error", "06-order-book": "state", "07-counter-sim": "boundary", "08-key-maze": "order",
+ "09-cache-sim": "state", "10-line-diff": "boundary", "11-regex-match": "order", "12-csv-query": "order",
+ "13-markdown-html": "state", "14-bigint": "arith", "15-job-schedule": "order", "16-library-loans": "error",
+ "17-huffman-canonical": "order", "18-recurring-events": "boundary", "19-brace-reindent": "state", "20-mini-fs": "error"}

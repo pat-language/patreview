@@ -1,0 +1,30 @@
+g,x,t
+a,1,p
+b,2,q
+a,2,r
+c,-1,s
+b,1,t
+a,2,u
+d,-2,v
+d,1,w
+c,-2,x
+e,5,""
+e,0,y
+e,0,z
+---
+SELECT g, AVG(x), COUNT(*), SUM(x) GROUP BY g
+SELECT g, AVG(x) GROUP BY g ORDER BY AVG(x)
+SELECT g, AVG(x) GROUP BY g ORDER BY AVG(x) DESC
+SELECT g GROUP BY g ORDER BY COUNT(*) DESC, g DESC
+SELECT AVG(x) WHERE g = 'c' OR g = 'd'
+SELECT AVG(x) WHERE x < 0
+SELECT AVG(x) WHERE x = 1 OR x = 2 OR g = 'c'
+SELECT AVG(x), MIN(t), MAX(t) WHERE g = 'zz'
+SELECT SUM(x), COUNT(*) WHERE g = 'zz'
+SELECT g, COUNT(*) WHERE g = 'zz' GROUP BY g
+SELECT x ORDER BY x
+SELECT x, t ORDER BY x DESC
+SELECT t WHERE t < 'q' ORDER BY t DESC LIMIT 3
+SELECT g, MIN(t) GROUP BY g ORDER BY MIN(t) DESC
+SELECT x, g ORDER BY x, g DESC
+SELECT x GROUP BY x ORDER BY SUM(x)

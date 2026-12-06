@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v1/pat/12-rpn-calc/round0/sol.pat: error: 44:23: cannot use `st`: it is mutably borrowed",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/12-rpn-calc"
+}

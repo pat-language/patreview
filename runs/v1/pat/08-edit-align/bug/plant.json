@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "08-edit-align",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.0293481
+  }
+ ],
+ "ok": true,
+ "lines": [
+  31
+ ]
+}

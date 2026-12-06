@@ -1,0 +1,8 @@
+{
+ "lang": "python",
+ "task": "06-matmul",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.013822
+}

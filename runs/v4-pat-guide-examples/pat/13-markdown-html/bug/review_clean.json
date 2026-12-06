@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "13-markdown-html",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.0548039
+}

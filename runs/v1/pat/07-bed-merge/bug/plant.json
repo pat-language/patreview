@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "07-bed-merge",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.0240101
+  }
+ ],
+ "ok": true,
+ "lines": [
+  57
+ ]
+}

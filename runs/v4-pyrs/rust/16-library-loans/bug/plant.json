@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "16-library-loans",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.08069199999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  93
+ ]
+}

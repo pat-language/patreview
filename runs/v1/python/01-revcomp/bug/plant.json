@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "01-revcomp",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.009358
+  }
+ ],
+ "ok": true,
+ "lines": [
+  16
+ ]
+}

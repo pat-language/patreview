@@ -1,0 +1,11 @@
+maze 1: ragged rows
+maze 2: bad character at row 1, column 3
+maze 3: bad character at row 1, column 3
+maze 4: expected one S, found 2
+maze 5: expected one G, found 0
+maze 6: teleport 2 appears 1 times
+maze 7: teleport 1 appears 4 times
+maze 8: 2 DR
+maze 9: no path
+maze 10: 3 RRR
+maze 11: bad character at row 2, column 1

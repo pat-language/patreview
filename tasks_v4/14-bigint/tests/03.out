@@ -1,0 +1,28 @@
+error: expected 3 tokens, found 1
+error: expected 3 tokens, found 2
+error: expected 3 tokens, found 4
+error: bad number +
+error: bad number x
+error: bad operator x
+error: bad number x
+error: division by zero
+error: division by zero
+error: bad number +5
+error: bad number --5
+error: bad number 5-
+error: bad number 1.5
+error: bad number -
+error: bad operator **
+error: bad operator //
+error: bad operator <=
+error: bad operator ==
+error: bad exponent
+error: bad exponent
+error: bad exponent
+1
+error: bad exponent
+0
+2
+error: expected 3 tokens, found 2
+error: expected 3 tokens, found 2
+-12

@@ -1,0 +1,25 @@
+line 4: rm: .: Device or resource busy
+line 5: rm: .: Device or resource busy
+line 6: rm: ..: Device or resource busy
+line 7: rm: /: Device or resource busy
+line 8: rm: /: Device or resource busy
+line 9: rmdir: .: Device or resource busy
+line 10: rmdir: /: Device or resource busy
+line 11: rmdir: c/..: Device or resource busy
+line 12: rmdir: file: Not a directory
+line 13: rmdir: zz: No such file or directory
+line 14: rm: zz: No such file or directory
+line 15: rm: c/zz: No such file or directory
+line 16: rm: file/x: Not a directory
+line 17: rm: c: Is a directory
+file
+line 23: rmdir: a: Directory not empty
+line 25: rm: a: Is a directory
+line 26: rm: a/b/: No such file or directory
+line 32: rm: /x: Device or resource busy
+line 33: rmdir: ../x: Device or resource busy
+line 34: mv: /x: Device or resource busy
+/x
+/
+/
+  y/

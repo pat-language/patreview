@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.018269689999999998
+}

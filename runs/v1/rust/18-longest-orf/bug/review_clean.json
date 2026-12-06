@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "18-longest-orf",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.016554
+}

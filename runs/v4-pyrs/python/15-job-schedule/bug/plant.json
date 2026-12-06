@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "15-job-schedule",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 8,
+   "total": 10,
+   "cost": 0.042044
+  }
+ ],
+ "ok": true,
+ "lines": [
+  145
+ ]
+}

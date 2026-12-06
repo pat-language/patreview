@@ -1,0 +1,39 @@
+/
+/
+line 8: cd: a/f: Not a directory
+line 9: cd: a/f/: Not a directory
+line 10: cd: a/f/.: Not a directory
+line 11: cd: a/f/..: Not a directory
+
+line 13: cat: a/f/x: Not a directory
+f
+line 15: ls: a/f/zz: Not a directory
+line 16: ls: a/zz/f: No such file or directory
+/a/b
+/
+/a/b
+b/
+f
+f
+a/
+line 27: cd: b/../../a/f/../b: Not a directory
+/a
+line 32: bad command
+.../
+.x/
+_.-/
+a/
+a-b
+/...
+line 42: write: .: Is a directory
+line 43: write: a/f/x: Not a directory
+line 44: write: a/zz/y: No such file or directory
+line 45: ls: /a/f/..: Not a directory
+/
+  .../
+  .x/
+  _.-/
+  a/
+    b/
+    f
+  a-b

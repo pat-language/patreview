@@ -1,0 +1,55 @@
+stored a
+hit a
+hit a
+hit a
+stored b
+evict b
+stored c
+hit c
+evict c
+evict a
+stored b
+miss a
+stored a
+evict b
+stored d
+hit d
+stored e
+updated d
+evict a
+capacity 5
+evict e
+stored c
+hit c
+hit c
+evict d
+evict c
+stored f
+stats hits 7 misses 1 evictions 8 items 1 bytes 5
+evict f
+stored g
+stored h
+stored i
+hit g
+evict h
+stored j
+capacity 10
+hit g
+hit g
+hit g
+evict i
+evict g
+updated j
+miss i
+reject j
+stored g
+stored G
+hit G
+---
+hits 12
+misses 2
+evictions 12
+bytes 9 of 10
+hit ratio 85.71%
+g 4 1
+G 5 2

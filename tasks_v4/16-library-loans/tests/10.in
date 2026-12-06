@@ -1,0 +1,3006 @@
+addbook 0 W 1
+addbook 0 X 1
+join 0 al
+join 0 bo 4
+join 0 ci 1
+join 0 du
+
+reserve  1  bo  W
+pay 15 ci 0.25
+pay  17  al  0.01
+reserve 17 du X
+borrow 17 du X
+return 17 du X
+borrow 18 du W
+pay 18 bo 0.01
+borrow 18 bo X
+pay 18 du 2.50
+join 5 an1
+borrow 18 ci W
+addbook 18 X 1
+pay 18 al 0.01
+reserve 20 ci W
+renew  20  bo  X
+reserve  22  al  W
+return 23 bo X
+renew 23 du W
+return 25 du W
+report 25
+borrow 26 ci X
+renew 27 ci X
+pay 27 du 0.01
+borrow  52  bo  W
+borrow 52 al W
+renew 53 bo W
+borrow 54 al X
+pay 54 du 0.01
+borrow 54 bo X
+borrow 54 ci W
+borrow 54 ci W
+Borrow 5 ann B1
+return  073  al  X
+reserve 73 bo W
+borrow  73  bo  X
+pay 73 du 0.01
+return 73 ci X
+renew 74 bo W
+return 76 bo W
+  
+join  79  al
+renew 079 ci W
+borrow 79 du X
+return 79 du X
+addbook 81 NX 1
+borrow 81 du W
+borrow 81 bo X
+renew 81 du W
+renew 89 du W
+borrow  100  ci  W
+borrow 102 du W
+reserve 102 bo W
+return 102 du W
+pay  102  al  0.62
+borrow 102 bo W
+renew 102 al W
+reserve 102 du W
+renew 129 bo X
+reserve 130 du W
+borrow 0131 al X
+addbook 132 X 1
+addbook 132 NX 1
+renew  132  bo  X
+join  132  ci
+borrow 132 du W
+renew 132 du W
+pay 132 al 0.63
+borrow  128  du  X
+renew 132 du W
+reserve 132 bo W
+return 132 ci W
+borrow 132 bo W
+reserve 134 du W
+renew 134 al X
+renew 134 du X
+return 153 bo X
+return 153 du W
+reserve 154 al W
+return 156 al X
+borrow 156 bo W
+return 157 du X
+borrow 157 al W
+reserve 157 al W
+pay 158 ci 5.00
+report 158
+borrow 158 al X
+pay 158 al 2.00
+renew 158 du X
+reserve 158 du W
+pay 158 bo 2.84
+pay 158 bo 4.66
+renew 158 al X
+return 158 al X
+borrow 158 ci X
+borrow  0158  ci  X
+renew 159 al W
+borrow 159 bo W
+join 5 an1
+borrow 159 bo X
+borrow  160  bo  X
+reserve 1234567890 ann B1
+borrow  160  du  X
+renew 160 al W
+return 160 ci X
+reserve 160 du W
+return 160 bo X
+reserve  160  al  W
+renew 0160 du X
+report 160
+return 160 al W
+pay 160 du 2.28
+borrow  160  bo  W
+return 161 du X
+reserve 161 du W
+join 161 al
+renew 168 du W
+borrow 168 al X
+return 168 al X
+borrow  179  du  W
+report 179
+report  179
+return  179  du  W
+return  179  bo  W
+return  0179  du  W
+pay 180 du 0.87
+pay 180 du 2.28
+pay 180 du 0.88
+return  180  al  X
+borrow 180 al X
+borrow  180  al  W
+pay 180 bo 2.20
+
+report 184
+return  184  al  X
+borrow 184 al W
+reserve  184  al  W
+pay 186 bo 2.21
+renew 186 al W
+borrow 186 ci W
+borrow 187 bo X
+report 189
+join 189 box
+reserve 190 al W
+return 190 bo X
+reserve  190  bo  W
+borrow  191  ci  W
+pay 191 du 0.01
+borrow  191  ci  X
+reserve 191 ci W
+borrow 191 bo W
+return 192 ci X
+reserve 194 ci W
+return 200 al W
+borrow 202 bo W
+return 210 bo W
+reserve 210 al W
+borrow 232 ci W
+renew 248 ci W
+join 250 al
+borrow 250 ci X
+return 251 ci W
+reserve 252 bo X
+return 252 bo X
+return 253 ci X
+renew 253 du X
+return 253 ci W
+borrow 254 bo W
+reserve 256 bo W
+  
+borrow  256  ci  X
+return  256  ci  X
+renew 258 bo W
+reserve 286 al W
+report 286
+reserve 286 ci W
+pay 287 ci 3.81
+reserve 296 du W
+borrow  296  ci  W
+reserve 296 ci W
+pay  296  ci  1.50
+addbook  296  W  1
+renew 297 bo W
+reserve 316 du W
+reserve 316 bo X
+reserve 317 du W
+return 317 bo W
+pay 318 bo 5.00
+return  318  ci  W
+borrow 318 al W
+return 319 al W
+renew  321  du  X
+borrow 321 al W
+renew 322 al W
+return  324  al  W
+addbook 324 NW 1
+report 324
+borrow 320 bo W
+pay  327  du  0.01
+return  327  al  X
+pay  327  ci  0.62
+borrow  328  ci  W
+reserve 330 ci X
+renew  331  ci  W
+borrow 332 du W
+borrow 333 ci W
+  
+renew 333 ci W
+borrow  333  ci  X
+return 335 ci W
+borrow 335 al W
+addbook  335  X  1
+reserve 340 bo W
+borrow 340 ci W
+borrow 354 ci X
+borrow 354 ci X
+borrow 354 al W
+borrow  354  ci  W
+borrow 354 du X
+return 354 ci X
+return 355 du W
+borrow  357  bo  W
+pay  374  du  2.25
+borrow  372  ci  X
+borrow 5 ann
+return  374  ci  W
+join 374 alx
+reserve 374 ci W
+pay 374 ci 0.88
+return  375  bo  W
+return 376 al W
+return 376 ci W
+reserve 396 du X
+pay 396 al 5.25
+borrow 396 ci X
+reserve 397 bo W
+
+renew  398  ci  X
+reserve  398  du  W
+return 399 ci X
+join 399 du
+borrow 410 du W
+return  0410  du  W
+pay  0410  bo  1.25
+renew  410  bo  W
+pay 410 al 5.00
+renew 410 du X
+return 411 bo X
+borrow 411 al W
+pay 411 bo 1.00
+borrow 411 du W
+renew 411 al W
+pay 411 ci 0.63
+
+return 412 al W
+borrow 412 ci W
+return 412 du W
+reserve 412 bo X
+return 423 bo W
+borrow 425 ci X
+return  427  ci  W
+reserve 427 du W
+reserve 427 bo X
+borrow  427  al  X
+pay  427  ci  0.12
+report 427
+return  427  al  X
+borrow 427 du X
+return 427 du X
+renew 427 bo X
+renew 427 al W
+reserve 427 al W
+return 427 du W
+  
+borrow 429 bo W
+borrow  441  du  W
+renew 441 bo W
+addbook 442 NX 1
+renew 442 du W
+  
+renew 457 bo W
+borrow  457  ci  W
+borrow 457 al X
+renew  457  al  X
+pay 457 ci 3.56
+pay 483 ci 0.06
+reserve 483 ci W
+pay 483 ci 0.07
+borrow  485  bo  W
+reserve  485  al  W
+reserve 486 bo W
+renew 486 du W
+return 486 bo W
+return 491 al X
+return 492 du W
+reserve 492 ci W
+return 492 al X
+borrow  492  al  W
+borrow 492 al W
+borrow 492 al W
+borrow 516 al X
+pay 516 bo 5.25
+renew 516 al W
+addbook 5 b1 2
+pay 518 al 2.50
+borrow  519  al  X
+reserve  519  du  W
+borrow 519 du W
+addbook 527 X 1
+reserve 527 du W
+  
+return 527 al X
+renew  527  bo  W
+report
+return 529 du W
+return 529 bo W
+reserve  529  al  W
+renew  530  ci  X
+reserve 530 du X
+return 0554 du X
+return 555 al W
+return  555  du  X
+borrow  555  ci  X
+borrow  556  bo  W
+renew 556 ci X
+borrow  556  bo  X
+borrow 580 al X
+return 581 ci X
+return 581 al X
+reserve  583  al  X
+reserve 583 al X
+pay 583 du 5.25
+borrow 583 ci W
+pay 585 al 1.25
+reserve  585  du  W
+pay  585  ci  1.37
+reserve 585 du X
+pay 585 du 5.25
+borrow  586  bo  W
+return 586 ci W
+borrow 586 du W
+pay 586 du 5.25
+return 613 ci W
+report  0613
+borrow  614  bo  X
+renew  614  ci  W
+borrow 614 bo W
+renew 614 al W
+reserve 614 du W
+return  616  al  X
+pay  617  al  1.50
+renew 617 du W
+renew 617 du W
+addbook  618  X  1
+reserve 618 du W
+return  618  al  X
+pay 618 ci 0.69
+pay 5 ann 1
+join 618 bo
+reserve 618 bo X
+pay 618 ci 4.64
+return 618 bo W
+pay  618  du  5.00
+renew 618 ci W
+reserve  620  al  X
+borrow 621 ci W
+borrow 618 al W
+borrow 651 al W
+join 653 cix
+renew 653 du X
+return 653 ci W
+borrow  654  du  X
+  
+renew 656 du X
+reserve 656 du X
+renew  656  al  W
+reserve 656 ci W
+borrow 657 bo X
+borrow 659 al W
+return 659 al W
+borrow  660  bo  X
+pay 660 bo 5.00
+return 660 du X
+borrow 662 al X
+pay 662 ci 5.44
+borrow 662 al X
+return 663 al X
+borrow  688  ci  X
+return 688 bo W
+return 5 ann B1 extra
+renew  690  du  W
+renew 690 du W
+return 695 ci W
+pay 697 al 0.62
+reserve  697  du  X
+reserve 697 al W
+return 697 al X
+borrow  697  bo  W
+join 705 du
+renew 705 bo W
+borrow 706 du X
+renew 706 bo W
+report 706
+borrow 706 al W
+return 706 al W
+return 706 bo W
+return 706 du X
+report 706
+pay 706 al 0.63
+borrow 704 al X
+reserve 706 ci X
+borrow 707 du X
+pay 707 bo 0.01
+reserve 707 al W
+addbook 709 NX 1
+pay 0710 ci 5.19
+borrow 738 du X
+pay 738 du 0.25
+renew 738 du X
+borrow 738 al W
+borrow  738  bo  W
+reserve  738  ci  W
+join  739  cix
+reserve 758 bo W
+borrow  758  du  W
+borrow  758  ci  W
+borrow 758 ci X
+pay  758  al  1.06
+pay 758 du 0.25
+pay 774 bo 0.01
+pay 775 du 0.25
+pay 775 bo 0.14
+borrow  0775  al  X
+return 776 al W
+borrow  776  ci  W
+  
+return 777 ci X
+renew 794 du X
+return  816  du  X
+return 817 bo W
+reserve 0817 al W
+renew 817 al X
+borrow 817 du W
+reserve 817 ci X
+reserve 817 al W
+reserve 817 ci X
+borrow 817 ci X
+renew 818 ci X
+return  818  ci  X
+reserve 820 du X
+return 822 al X
+reserve 822 bo W
+return 822 du W
+addbook 5 b1 2
+borrow 822 ci X
+join  823  du
+reserve 823 al X
+report  823
+borrow 823 ci W
+borrow  823  bo  X
+join  823  ci
+report 823
+borrow 829 du W
+return  829  ci  X
+addbook 829 X 1
+pay 830 al 5.00
+pay 830 bo 5.00
+return  831  du  W
+reserve 831 ci W
+return  831  ci  X
+report 854
+renew 863 bo X
+report 864
+renew 891 ci X
+return 891 ci X
+borrow 891 bo W
+reserve 891 al W
+pay 892 du 2.50
+report 894
+reserve 894 ci X
+renew 895 bo W
+renew 895 bo W
+join 5 an1
+borrow  895  bo  W
+report 921
+addbook 922 NW 1
+renew 924 bo W
+return 924 bo W
+borrow 925 ci W
+join 925 box
+return  925  ci  W
+borrow 925 ci W
+reserve 943 du X
+reserve  0943  bo  X
+renew 943 ci W
+renew  944  ci  W
+return 946 ci W
+return 946 al X
+return 947 al W
+return 0947 du W
+return  947  du  W
+return  947  du  W
+reserve 948 du W
+pay 948 ci 3.00
+renew  949  ci  W
+borrow 950 du W
+return 951 du W
+reserve 951 ci W
+borrow 951 ci X
+return 952 ci X
+borrow  950  du  W
+reserve 952 bo X
+pay 952 du 2.50
+pay 5 ann 1.5
+renew  977  bo  W
+borrow 977 al W
+report 977
+return  977  al  W
+reserve  979  ci  X
+join 979 al
+reserve 979 du X
+reserve 979 bo W
+return 979 ci X
+return 979 du W
+borrow 979 al W
+renew 979 al W
+return  980  bo  X
+report 980
+pay 980 bo 2.55
+return  980  al  W
+pay 980 bo 1.45
+pay 981 bo 1.45
+pay 981 bo 1.20
+borrow 983 al X
+  
+return 983 al X
+reserve 983 bo X
+borrow 985 al X
+return  985  al  X
+borrow  985  ci  X
+borrow 985 du X
+borrow  986  du  X
+borrow  1010  ci  W
+renew  1011  ci  X
+reserve 1011 ci X
+borrow 1012 al X
+renew  1013  ci  X
+addbook 1013 W 1
+borrow  01013  bo  W
+pay 1013 al 4.62
+return 1014 ci X
+reserve 1015 bo W
+borrow 1016 du W
+return 1016 du X
+renew 1018 al X
+reserve 1018 al W
+pay 1018 ci 1.49
+return 1019 al X
+return 1019 bo W
+reserve  1020  du  W
+reserve 1022 ci W
+return 01022 al X
+report 1031
+borrow 1031 du X
+pay 1031 du 0.93
+renew 1033 du W
+return 1033 du W
+renew  1035  al  W
+return 1036 al W
+borrow 1036 bo W
+addbook 1036 X 1
+return 1065 bo W
+pay  1065  ci  1.67
+join 1067 al
+return 1069 al W
+join  1069  alx
+report 5.0
+return  1069  ci  W
+reserve  1069  du  X
+reserve 1070 al X
+addbook 1070 X 1
+reserve 1070 al X
+borrow 1072 du W
+return 1101 du W
+borrow 1103 ci W
+return 1103 ci W
+borrow 1104 bo W
+return 1104 du X
+return  1106  du  X
+renew  1107  du  W
+addbook 1107 W 1
+reserve  1129  du  W
+join  1129  dux
+pay 1129 du 3.57
+return 1129 bo W
+return 1129 ci X
+  
+reserve 1130 ci X
+reserve  1131  ci  W
+return 1131 al X
+reserve 1131 ci X
+join 1131 ci
+reserve 1133 bo W
+borrow 1133 du W
+  
+return  1136  ci  X
+renew 1136 bo X
+borrow 1166 al W
+borrow 1166 du W
+renew 1166 al W
+borrow 1166 ci W
+pay 1166 bo 1.87
+borrow 1167 ci X
+borrow 1167 ci X
+renew 1167 al W
+borrow 1167 du X
+borrow 1167 bo W
+borrow  1167  ci  X
+report 5.0
+renew 1168 ci W
+borrow 1191 al W
+addbook 1191 W 1
+reserve  1211  ci  X
+borrow 1212 ci W
+return 1212 al W
+borrow 1214 du X
+pay  1214  du  3.32
+borrow 1214 al W
+pay 1214 al 5.00
+renew  1227  bo  W
+borrow  1227  al  W
+pay 1227 du 0.01
+renew  1229  ci  W
+return 1229 bo W
+reserve  1229  bo  W
+renew 1229 ci W
+report 1229
+reserve  1230  du  X
+join  1230  cix
+pay  1230  bo  3.44
+borrow 1232 ci W
+reserve 1232 bo W
+
+report 1257
+return  1258  du  X
+return 1258 al W
+return 1260 ci W
+borrow 1260 al X
+reserve 1262 al X
+pay 1262 al 4.25
+renew 1262 du X
+
+reserve  1262  al  X
+renew 1262 al X
+pay  1264  ci  5.59
+borrow 1265 ci W
+return 1265 ci W
+return 1265 ci W
+return 1266 bo X
+reserve 1266 bo W
+addbook 1267 NW 1
+addbook 1269 X 1
+return  1269  du  X
+addbook  1269  X  1
+borrow  1269  ci  W
+return  1271  ci  W
+pay 1273 bo 5.66
+pay 1273 bo 3.69
+borrow 1273 al W
+pay 1299 bo 5.83
+borrow 1299 du W
+reserve 1301 bo W
+
+addbook 1302 W 1
+pay 1303 bo 3.44
+return 1304 al W
+addbook 1304 NW 1
+borrow 1321 bo W
+pay  1321  al  4.50
+return 01321 bo W
+return 1321 du W
+pay 1321 du 1.00
+pay 1322 du 1.00
+renew  1322  bo  X
+renew 1322 bo W
+return 1322 ci W
+return 1323 du X
+join 5 ann 0
+return  1344  du  W
+pay 1345 ci 0.01
+pay  1345  bo  0.01
+borrow  1345  bo  W
+return 1345 bo W
+
+borrow 1345 du X
+addbook 1345 W 1
+return 1360 du X
+return 1360 ci X
+borrow 01360 ci W
+pay 1360 bo 2.67
+return 1360 du W
+borrow 1360 du W
+return 1360 ci W
+renew  1360  du  W
+return  1360  du  W
+return 1374 al X
+pay 01374 al 2.12
+return  1374  bo  W
+renew 1374 al X
+borrow  1374  ci  W
+reserve 1374 bo X
+reserve 1374 bo W
+reserve 1399 al W
+return  1399  ci  W
+reserve 1399 du X
+borrow 01399 ci W
+renew 1399 ci W
+return 1399 du X
+return 1399 ci W
+renew  1399  ci  X
+join  1399  al
+renew 1399 du W
+borrow  1399  ci  W
+borrow  1395  bo  W
+pay 1400 ci 3.00
+borrow 1401 al X
+pay 01401 ci 2.75
+return 1401 bo X
+return 1403 du X
+renew 1403 al X
+addbook 1405 NX 1
+return 1406 bo W
+pay 1406 du 0.50
+borrow 1406 ci X
+reserve 1406 du W
+borrow  1408  ci  W
+return 1408 al X
+borrow 1408 bo W
+borrow  1409  ci  W
+
+report 1411
+return  1411  bo  W
+renew 1411 bo W
+pay 1412 ci 3.86
+pay 1412 al 1.06
+borrow 1412 du W
+borrow 1412 ci X
+return 1412 du W
+renew 1413 ci W
+pay 1413 al 0.53
+borrow 1413 du W
+pay 1414 al 0.54
+addbook 1415 X 1
+borrow 1415 ci X
+borrow 1415 du X
+addbook  1415  NW  1
+report 1415
+reserve 1415 al X
+renew 1416 du W
+return 1417 du W
+renew 1418 du X
+return 1418 du X
+borrow  1419  al  X
+borrow  1416  ci  W
+
+borrow 1433 du W
+return 1433 du W
+borrow 1433 al X
+borrow 1435 ci W
+report 1435
+reserve  1436  bo  W
+borrow 1436 bo W
+borrow 1436 al W
+reserve  1436  ci  X
+return 1436 ci X
+return 1436 ci W
+borrow  1438  ci  W
+report 1438
+reserve  1438  bo  W
+reserve 1439 ci X
+pay 01439 du 0.25
+borrow 1439 du X
+reserve 1439 ci X
+reserve 1439 ci X
+renew 1441 al X
+  
+reserve 1443 ci W
+return  1469  ci  W
+return 1483 du X
+borrow 1483 bo X
+pay 1483 du 5.00
+borrow 01483 al X
+return 1483 bo W
+pay 1485 ci 3.25
+join 1486 dux
+
+return 1496 al X
+borrow 1496 du W
+pay  1496  du  0.01
+addbook  1498  NW  1
+return 1498 du W
+addbook 1498 X 1
+reserve  1498  al  X
+pay 1498 al 5.00
+borrow 5 Ann B1
+addbook 1499 W 1
+renew 1499 du X
+pay  1499  du  0.01
+renew 1500 du W
+return 1500 bo W
+return 1529 ci W
+pay 1531 bo 5.00
+pay 1543 ci 1.62
+pay 1543 bo 0.25
+return  1543  bo  W
+borrow 1545 du W
+borrow  1547  al  W
+borrow 1548 bo W
+pay  1577  ci  5.84
+
+addbook  1578  W  1
+renew  1578  bo  W
+pay  1578  ci  4.51
+reserve 1585 bo X
+return 1585 al W
+pay 1585 ci 1.63
+addbook 1585 NX 1
+reserve  1585  ci  W
+return 1586 du W
+reserve 1586 ci W
+addbook 1607 X 1
+borrow 1607 al W
+renew 1609 bo W
+pay 1611 du 2.50
+reserve 1611 bo X
+reserve 1612 al X
+reserve 1614 al W
+pay 1614 al 2.50
+borrow 1614 ci X
+return 1614 bo W
+borrow 1614 al W
+reserve 1614 ci W
+return  1616  ci  X
+renew 1616 al W
+return 1628 al W
+borrow  1628  al  W
+pay 1630 bo 5.00
+borrow  1630  al  X
+borrow 1630 bo W
+borrow  1625  bo  X
+borrow 1638 ci W
+return 1638 bo W
+renew  1639  al  X
+reserve 1639 al X
+return 1640 ci W
+borrow 1640 bo W
+renew 1640 bo W
+borrow  1640  ci  X
+pay 1641 al 2.50
+reserve  1641  ci  X
+borrow 1642 ci X
+return 1643 al W
+return 1644 bo W
+borrow 1644 ci X
+reserve 1644 bo W
+borrow  1644  al  W
+pay 1644 al 0.25
+return 1644 al X
+borrow 1644 al X
+return 1644 al W
+join 1645 al
+reserve 1652 al X
+return 1652 ci X
+borrow 1654 al W
+renew 1656 al W
+reserve 1656 al X
+borrow  1657  al  W
+borrow 1657 ci W
+pay  1674  du  2.75
+reserve 1675 ci W
+join 1675 cix
+reserve 1675 al X
+report 1675
+borrow 1675 al X
+  
+renew 01676 bo W
+return 1677 al X
+renew 1677 bo W
+renew 1677 al W
+renew 1678 ci W
+renew 1678 ci W
+pay 1678 al 2.37
+reserve  1678  du  W
+return 1678 al W
+renew  1678  ci  W
+addbook  1678  W  1
+pay 1678 al 1.83
+return 1678 ci W
+
+borrow 1679 al W
+return 1679 al W
+pay 1680 ci 1.93
+pay 1690 al 2.55
+renew 1690 ci X
+reserve 1690 al W
+reserve 1691 ci W
+reserve 1720 bo W
+renew 1720 ci W
+reserve 1720 al X
+reserve  1720  ci  X
+pay 1721 ci 1.75
+renew 1721 du X
+
+borrow 1721 bo W
+renew 1721 bo W
+pay 1721 du 2.50
+renew 1721 du X
+reserve 1722 al X
+borrow 1722 ci W
+renew 1722 du X
+reserve 1723 ci W
+addbook 1723 X 1
+borrow 1723 du W
+return 1724 du W
+return 1750 ci W
+return  1751  bo  W
+addbook 1751 W 1
+return  1751  ci  X
+borrow 1751 du X
+return  1751  du  X
+reserve 1766 ci W
+
+borrow 1788 ci X
+borrow 1789 bo X
+reserve 1789 du W
+borrow 1790 al W
+pay 1790 ci 3.50
+report 1790
+addbook  1792  X  1
+return 1815 al W
+return 1835 du W
+reserve  1835  ci  W
+pay 1835 al 2.75
+borrow  1835  du  W
+borrow 1835 al W
+borrow  1835  bo  X
+renew  1835  al  W
+reserve  1836  du  X
+reserve 1836 bo W
+borrow  1837  du  W
+return 1837 du W
+return 1837 al W
+reserve 1837 al X
+borrow  1837  bo  W
+reserve 1837 ci X
+return 1837 al X
+borrow 1837 bo W
+borrow 1837 bo W
+return 1838 al W
+borrow 1847 ci W
+borrow 1849 ci X
+report 1849
+  
+reserve  1852  du  X
+borrow 1854 al W
+renew 1854 ci W
+return  1854  al  W
+return 1854 ci W
+pay 1855 bo 4.00
+addbook 1857 W 1
+join 1857 al
+reserve 1859 al X
+reserve  1859  ci  X
+return 1859 bo X
+borrow 1859 ci W
+pay 1860 du 0.01
+Borrow 5 ann B1
+report
+renew 1863 ci W
+addbook  1864  X  1
+return 1864 du W
+pay  1864  al  0.25
+
+return 1864 ci W
+borrow 1864 ci X
+borrow 1864 ci W
+pay 1864 bo 0.01
+borrow  1864  du  W
+borrow 1876 ci W
+return 1876 du W
+pay 1877 du 0.01
+borrow 1876 ci W
+return 1907 ci X
+reserve  1907  bo  X
+renew  1907  du  X
+renew 1907 al X
+borrow 1908 du W
+return 1908 du W
+renew 1908 al X
+renew 1908 ci X
+borrow 1909 ci W
+borrow 1921 du W
+borrow 1921 ci W
+report  1921
+reserve 1921 du W
+reserve 1921 bo X
+pay 1923 ci 5.25
+return 1923 du W
+reserve 1923 al W
+borrow 1923 bo W
+pay 1923 ci 5.00
+borrow 1934 al X
+renew 1934 bo W
+pay 1934 ci 0.76
+renew 1935 al X
+borrow 1935 du X
+report 1935
+reserve 1935 al W
+addbook 1935 W 1
+reserve 1935 ci X
+borrow 1942 du X
+reserve 1942 al X
+renew 1942 bo W
+pay  1942  ci  0.25
+borrow 1942 bo W
+join 1942 ci
+pay 1942 du 0.25
+report 1944
+pay 1944 al 5.80
+addbook 1944 NX 1
+return 1944 al X
+renew  1944  du  W
+pay  1944  al  5.48
+borrow 1944 du W
+borrow 1944 du W
+borrow 1944 bo W
+renew 1944 du W
+borrow 1942 du W
+reserve  1944  bo  X
+pay  1974  bo  0.01
+borrow 1970 bo X
+borrow 1975 bo X
+return 01975 bo W
+return 1975 du W
+pay 1975 du 4.50
+renew 1975 du X
+borrow 1975 du X
+join 1975 dux
+reserve  1975  al  X
+pay 1994 bo 5.00
+renew  1995  du  X
+borrow 2025 bo X
+reserve  2025  bo  X
+borrow  2025  bo  W
+reserve 2043 du W
+join 2043 du
+
+pay  2045  bo  4.75
+join 2045 alx
+reserve 2045 ci X
+reserve 2045 al X
+renew 02045 du X
+reserve 2045 ci W
+return 2045 du X
+renew 2046 ci X
+pay 2047 du 9.50
+return 2048 bo X
+report 2048
+return 2061 ci X
+return 2061 al W
+return  2062  bo  W
+pay 2063 du 9.25
+renew 2063 bo X
+borrow 2063 du X
+borrow 2063 ci W
+reserve  2063  ci  W
+reserve 2064 ci W
+report 5.0
+borrow 2065 bo W
+return  2066  du  X
+return  2066  ci  W
+return 2066 bo W
+borrow 2066 bo W
+reserve 2066 du X
+borrow 2068 du X
+renew 2068 du X
+pay  2070  al  0.25
+reserve 2070 al W
+return 2070 du X
+reserve 2071 al X
+borrow 2071 al X
+reserve 2080 du W
+return 2080 al X
+reserve 2080 du W
+reserve 2080 al W
+renew 2080 bo W
+borrow 2080 bo X
+reserve 2080 al W
+
+return  2081  bo  X
+reserve 2081 bo X
+join 2082 du
+pay 2082 du 0.25
+pay  02083  du  0.01
+borrow 2083 ci W
+renew 2084 bo W
+renew 2084 bo W
+return 2084 bo W
+renew 2084 ci W
+borrow 2086 du X
+report 2113
+reserve 2113 bo W
+borrow  2113  al  W
+renew 2114 ci W
+return  2114  al  W
+renew  2114  du  X
+pay 2114 al 0.01
+reserve 2115 al W
+reserve 2115 bo W
+borrow 2115 ci W
+reserve 2115 bo W
+borrow 2115 al X
+borrow 2115 al X
+join  2115  ci
+return 2127 ci W
+return  2127  du  X
+reserve 2128 al W
+addbook 2128 NW 1
+pay 2130 ci 2.50
+borrow  2130  ci  W
+addbook  2131  NW  1
+
+borrow 2131 al X
+reserve 2131 ci X
+renew  2132  ci  W
+return 2132 al X
+return 2159 ci W
+return 2161 bo W
+report  2161
+reserve 2163 ci X
+borrow 2163 ci X
+renew  2186  ci  X
+borrow 2187 ci X
+renew 2207 al W
+borrow 2207 du X
+borrow 2208 bo W
+return  2208  du  X
+reserve 2218 ci X
+reserve 2218 al W
+return 2219 bo W
+return 2219 al X
+renew  2219  al  X
+borrow  2219  bo  X
+return 2219 bo X
+return 2226 bo X
+  
+renew 2226 ci X
+addbook 2226 W 1
+borrow 2226 ci W
+renew 2246 ci X
+borrow 02246 bo W
+borrow  2246  al  W
+return 2246 al W
+return  2248  bo  W
+borrow 2248 al X
+pay 2248 al 4.85
+return 2249 bo X
+borrow 2249 du X
+borrow 2249 bo X
+pay  2249  ci  1.84
+renew 2249 ci W
+renew 2249 bo X
+renew 2249 al X
+pay 2249 du 5.00
+borrow 2249 al X
+reserve 2249 al W
+join 2268 box
+addbook 2270 X 1
+reserve 2271 al W
+join 2271 dux
+borrow 2267 du X
+
+borrow 2272 ci X
+borrow 2272 du X
+renew  2272  al  X
+borrow 2272 bo X
+return 2272 al X
+return 2272 du X
+renew  2273  bo  X
+return  2273  bo  X
+addbook 2273 NX 1
+pay  2273  ci  1.95
+join 2273 dux
+pay  2273  bo  1.25
+return 2273 ci X
+reserve 2273 ci W
+reserve 2273 al W
+borrow  2274  al  W
+borrow 2274 al X
+renew 2289 du W
+reserve 2289 bo W
+borrow 2289 bo X
+borrow 2289 bo X
+renew 02289 bo X
+pay 2289 ci 2.21
+return 2291 bo X
+renew 2292 ci W
+join 2292 al
+reserve  2292  ci  X
+reserve 2292 al X
+reserve 2292 bo W
+renew 2294 du W
+borrow 2291 ci X
+return  2295  al  X
+return 2295 al X
+borrow 2296 du W
+borrow  2320  ci  W
+return 2320 ci W
+pay 2320 bo 1.25
+return 2320 du W
+reserve 2320 du X
+reserve 2321 du W
+join 2321 alx
+renew  2322  bo  W
+reserve  2322  bo  W
+pay 2346 al 1.50
+reserve 2346 du X
+reserve 2347 al X
+reserve 2348 al X
+borrow 2348 du X
+borrow 2348 ci W
+return 2349 ci W
+borrow 2349 bo X
+borrow  2367  du  X
+borrow 2368 du W
+return 2368 du X
+addbook 2369 X 1
+addbook 2370 NW 1
+renew  2370  du  W
+pay 02370 al 1.75
+reserve  2370  du  W
+pay  2370  ci  2.21
+report 2370
+reserve 2370 du X
+Borrow 5 ann B1
+reserve 2371 du X
+pay  2388  du  4.00
+return 2388 bo X
+return 2409 bo X
+return  2409  al  X
+renew 2409 bo W
+renew  02411  du  W
+borrow 2411 du W
+borrow 2411 du W
+return 2411 du W
+borrow 2432 ci W
+return 2432 ci W
+reserve 2432 al W
+borrow 2432 du X
+renew 2433 du X
+reserve 2433 du W
+return 2433 du X
+return 2434 du W
+borrow 2434 du X
+borrow 2436 ci X
+borrow 2436 ci W
+renew 2436 du X
+borrow 2446 bo W
+pay  2446  bo  5.00
+renew 2446 du X
+borrow 2446 du X
+borrow 2447 ci W
+return 2453 ci X
+return 2453 du X
+addbook 02453 W 1
+borrow 2453 al W
+addbook 2453 NW 1
+pay  2453  al  1.75
+return 2453 al W
+pay  2453  al  1.50
+
+pay 2453 ci 2.71
+renew 2453 ci W
+borrow 2453 du X
+reserve 2453 du W
+reserve 2453 bo X
+reserve  2454  ci  W
+return  2455  du  X
+renew 2456 bo X
+borrow 2456 al X
+borrow 2456 du W
+borrow 2456 al W
+return 2457 du W
+renew 2457 al W
+reserve 2457 bo W
+report 2457
+borrow 2457 al X
+borrow 2458 bo W
+join 2458 ci
+return 2458 al W
+renew 2459 bo W
+pay  2459  al  0.25
+pay  2459  du  0.01
+borrow 2461 bo X
+reserve 2461 du W
+pay  2461  bo  0.01
+pay 2461 ci 0.01
+addbook 5 B1 0
+return 2461 al X
+pay 2461 al 0.01
+borrow 2461 ci W
+report 5 x
+
+pay 2461 al 0.25
+borrow 2461 ci W
+borrow  2461  ci  W
+addbook 5 B1 0
+borrow  2461  al  W
+report 2461
+reserve 2461 du X
+borrow  2461  al  W
+borrow  2462  ci  X
+borrow 2462 du X
+borrow 02463 al X
+return 2465 bo X
+renew 2465 ci W
+pay  2465  ci  0.01
+reserve  2466  ci  W
+borrow 2466 du X
+borrow 2466 bo X
+reserve  2466  al  X
+return 2466 bo X
+addbook 2472 W 1
+pay 2472 ci 0.25
+pay 2472 bo 1.68
+borrow  2472  al  W
+borrow 2474 du X
+report 2474
+addbook 2476 X 1
+return 2476 du X
+join 2476 du
+reserve 2476 al W
+renew 2476 bo W
+return 2476 bo W
+return 2476 ci W
+borrow 2476 du W
+addbook 2476 W 1
+report 2476
+borrow 2476 al X
+reserve 2476 bo W
+reserve 2476 al X
+report 2477
+renew 2477 du W
+addbook 2477 X 1
+borrow  2477  du  W
+report
+renew -5 ann B1
+return 2480 al W
+renew 2480 al X
+addbook 2480 X 1
+borrow  2482  du  W
+pay  2506  al  0.62
+borrow 2506 ci X
+borrow 2505 du W
+borrow 2507 al W
+renew 02507 du W
+return 2507 al X
+renew 2530 du W
+borrow 2530 ci X
+return 2530 du W
+reserve 2532 du W
+borrow 2533 ci X
+reserve 2533 al X
+return  2535  du  X
+reserve 2536 ci X
+renew 2536 ci X
+reserve 2536 ci X
+borrow 2552 bo W
+return 2552 bo W
+return  2552  ci  X
+borrow  2552  al  X
+reserve 2557 ci W
+reserve  2558  du  X
+reserve 2558 al W
+renew 2559 ci X
+return 2566 bo W
+return 2567 al W
+pay 2567 du 5.00
+reserve 2567 ci X
+reserve 2568 al X
+renew 2568 al W
+pay 2568 ci 5.25
+borrow  2568  bo  W
+renew 2569 bo W
+borrow 2569 al X
+renew  2570  bo  W
+return 2596 bo W
+borrow 2596 ci X
+pay 2596 ci 2.50
+pay 2597 du 0.01
+pay 2597 al 5.88
+renew 2597 al X
+return 02597 du W
+pay 2597 bo 1.87
+addbook 2610 W 1
+return 2610 ci X
+
+renew  2611  al  W
+return 2611 ci X
+  
+borrow  2612  al  W
+addbook 2612 X 1
+renew 2612 du W
+borrow  2612  ci  X
+return  2612  ci  X
+pay 2614 ci 2.50
+reserve  2616  du  W
+borrow 2635 du X
+borrow 2636 du W
+return 2636 du X
+join 2636 dux
+pay 2636 bo 1.88
+borrow 2638 ci X
+addbook 2638 W 1
+renew 2638 ci X
+borrow  2638  ci  W
+pay 2638 al 5.63
+return  2652  bo  W
+reserve 2653 ci W
+return  2654  ci  X
+borrow  2654  bo  W
+return 2654 al W
+borrow 2654 du W
+borrow  2654  ci  W
+pay  2655  ci  0.75
+return 2655 ci W
+borrow 2655 bo W
+borrow 2661 bo X
+borrow 2661 al W
+return 2661 du W
+pay 2663 ci 0.25
+report 2663
+reserve 2663 bo W
+pay 2663 ci 0.25
+renew  2663  bo  W
+report 5.0
+borrow 2663 bo W
+reserve 2665 ci X
+return 2667 bo W
+reserve 2667 al W
+pay 2668 du 5.42
+pay 2668 du 1.37
+reserve 2669 du X
+return 2669 al W
+pay 2681 du 1.38
+borrow  2682  al  W
+renew 2682 bo X
+reserve 2682 al W
+return 2682 bo X
+return 2682 al W
+pay  2682  bo  2.00
+borrow 2682 al W
+pay 2682 bo 1.75
+return  2683  al  W
+return 2683 bo W
+borrow 2683 bo X
+borrow  2683  al  X
+borrow  2683  al  W
+join 2683 bo
+return 2683 al X
+pay 2683 bo 0.25
+pay 2683 du 0.25
+borrow 2683 al W
+renew  2683  bo  X
+borrow  2683  bo  W
+return 2683 bo X
+borrow 2683 du X
+reserve 2683 bo X
+return 2683 du W
+borrow ann B1
+borrow 2683 bo W
+join 2683 bo
+report  2683
+borrow 2683 du W
+return 2683 du X
+report 02683
+borrow  2710  bo  X
+borrow 2710 ci X
+addbook 2710 X 1
+renew  2710  ci  X
+return 2711 du W
+borrow  2710  bo  W
+reserve  2715  al  X
+return  2715  al  W
+reserve  2717  du  X
+join 2718 alx
+return 2720 bo W
+return 2720 ci X
+  
+join  2720  dux
+return 2720 bo X
+borrow 2720 al W
+pay 2720 du 3.50
+join  2720  bo
+return 2720 bo X
+  
+renew 2721 bo W
+renew 2721 al X
+reserve 2722 bo W
+borrow 2731 ci X
+borrow 2741 al X
+borrow 2741 ci W
+borrow 2741 du W
+pay 2742 al 4.50
+return 2742 ci X
+pay  2742  bo  2.50
+borrow 2742 ci W
+renew 2743 ci W
+join  2743  bo
+join 5
+pay 2743 bo 1.25
+borrow  02743  du  X
+borrow 2745 al X
+renew 2745 du W
+reserve 2745 du X
+borrow 2745 bo X
+join 5 ann 2 3
+renew  2745  al  X
+borrow 2754 al W
+borrow 2756 ci W
+borrow 2756 du W
+pay 2756 bo 0.62
+borrow 2756 al X
+borrow 2756 al X
+addbook 2756 W 1
+return  2756  al  X
+reserve 2756 bo W
+join 5 ann x
+return 2758 ci W
+renew 2758 al W
+return 2758 du W
+borrow 2759 bo W
+borrow 2785 al W
+renew 2785 bo X
+borrow 02785 bo W
+pay 2786 bo 0.63
+return 2786 bo X
+
+report  2786
+renew 2786 du X
+pay 2786 ci 0.12
+reserve 2786 al W
+borrow  2786  al  X
+addbook  2786  NW  1
+return  2786  bo  W
+borrow 2786 ci W
+renew  2788  du  X
+borrow  2788  al  X
+return 2798 du X
+renew 2826 ci W
+return 2827 al X
+reserve 2827 ci X
+pay 2827 bo 8.50
+borrow 2850 du X
+join  2850  al
+renew  2850  ci  W
+borrow 2876 al W
+reserve 2876 ci W
+return  2876  ci  W
+reserve 2898 al X
+pay 2908 bo 8.25
+borrow 2904 du W
+return 2908 al W
+borrow 2908 du X
+borrow  2908  du  X
+reserve 2908 du W
+pay  2908  du  5.00
+join 2910 dux
+borrow  2910  ci  W
+renew 2910 du X
+pay  2910  al  3.42
+renew 2911 du W
+renew 2913 du X
+borrow  2913  bo  X
+pay 2913 ci 2.56
+pay  2913  ci  2.57
+  
+borrow 2926 ci W
+borrow  2927  ci  W
+borrow  2927  al  X
+borrow 2927 ci W
+borrow 2928 al W
+join  2929  bo
+  
+renew 2929 ci W
+renew 2931 al W
+borrow 2932 al W
+borrow 2932 bo W
+return 2932 ci W
+borrow 02934 du W
+return  2936  bo  W
+return 2936 al W
+pay  2936  al  0.79
+renew 2937 al X
+return 2957 du W
+return 2958 bo X
+pay 2958 al 1.04
+pay  2980  du  2.52
+pay  2980  al  0.79
+renew 3004 al X
+reserve 3004 al W
+borrow  3004  du  X
+borrow  3006  al  X
+borrow 3006 al X
+borrow 3006 bo X
+addbook 3006 X 1
+borrow 3006 bo X
+borrow 3006 ci W
+borrow 3011 du X
+renew 3011 ci W
+addbook 3011 X 1
+reserve 3013 al W
+pay 3014 bo 5.25
+borrow 3015 du W
+reserve 3016 al X
+borrow  3016  bo  W
+renew 3046 du X
+borrow 3046 ci W
+borrow 3046 al X
+renew 03046 al X
+return 3046 ci W
+return 3046 du X
+pay  3048  du  7.25
+reserve 3050 ci W
+reserve 3051 ci X
+pay  3053  al  2.42
+
+return 3053 bo W
+addbook 3053 X 1
+borrow 3049 bo W
+reserve 3053 du X
+return 3053 du W
+return 3053 al X
+reserve  3053  du  W
+renew 3064 ci W
+pay 3064 bo 4.21
+return 3064 du X
+return 3064 bo X
+join  3064  bo
+report  3064
+return  3064  ci  W
+reserve 1234567890 ann B1
+reserve 3064 du X
+borrow 3065 du X
+pay 3067 ci 2.50
+borrow 3067 du X
+borrow 3067 du X
+pay  3067  du  3.92
+return 3083 bo W
+reserve 3105 ci X
+borrow  3105  ci  W
+return  3105  bo  X
+join 3105 du
+pay 3105 bo 4.65
+renew 3105 ci W
+renew 3105 ci W
+borrow 3105 al W
+reserve 3105 ci X
+reserve 3106 ci X
+renew 3108 ci W
+return 3108 bo X
+borrow 3108 du X
+borrow 3109 du W
+pay 3109 du 0.02
+reserve 3109 du X
+pay 3109 du 1.06
+reserve  3110  ci  X
+pay  3112  bo  3.19
+addbook  03112  X  1
+borrow 3112 al W
+borrow 3119 bo X
+pay 3120 ci 4.98
+return 3120 ci W
+return 3127 bo X
+borrow 3128 ci W
+borrow 03128 bo X
+borrow  3123  du  W
+renew 3128 du X
+return 3152 bo X
+borrow 3152 ci W
+return  3152  ci  W
+borrow  3152  bo  X
+return 3152 du W
+addbook 3153 W 1
+return 3153 du X
+borrow 3178 du W
+borrow 3179 bo X
+addbook 3179 X 1
+borrow 3179 du X
+borrow  3179  bo  X
+return 3179 du W
+reserve 3179 al W
+return 3180 bo W
+reserve 3180 du W
+reserve 3180 ci W
+reserve  3181  bo  W
+  
+reserve 3181 bo W
+reserve 3181 bo W
+borrow 3181 ci X
+borrow 3181 ci W
+renew 3183 ci X
+return 3183 du W
+pay  3192  al  5.25
+return 3193 du W
+addbook 3202 X 1
+borrow 3202 bo X
+pay 3204 al 2.30
+borrow 3204 al W
+borrow 3204 al W
+borrow 3204 bo W
+renew 3204 al W
+renew 3204 al W
+report  3205
+reserve  3235  ci  X
+join  3237  cix
+reserve 3237 ci W
+
+pay 3237 du 10.00
+borrow 3238 bo X
+borrow 3238 ci X
+reserve 3238 al X
+reserve 3244 bo W
+borrow 3244 bo X
+
+borrow  3244  al  W
+pay 03244 al 3.17
+pay 3244 al 4.18
+
+borrow 3246 bo W
+reserve  3246  ci  X
+  
+addbook 3246 W 1
+return 3246 al W
+return 3246 ci X
+borrow 3246 du W
+borrow  3246  al  W
+return 3248 du W
+borrow 3249 bo W
+return 3251 al X
+reserve 3252 ci X
+borrow  3281  ci  X
+pay 3282 bo 0.48
+reserve 3282 bo X
+renew  3282  ci  X
+report  3282
+reserve  3282  al  X
+borrow 3277 du X
+pay  3284  al  7.70
+return 3285 ci W
+reserve  3285  al  W
+join 3285 du
+
+return  3285  ci  W
+reserve  3286  du  W
+join 3286 bo
+borrow 3286 ci W
+borrow 3286 al X
+return 3287 al X
+return 3287 bo X
+reserve 3287 al W
+renew 3287 ci X
+borrow 3287 ci W
+renew  3306  al  W
+addbook 3306 X 1
+renew  3306  bo  W
+reserve 3307 al X
+borrow 5 ann b1
+renew 3338 bo X
+pay 3338 ci 5.50
+join  3338  dux
+borrow 3338 ci W
+reserve  3338  bo  X
+addbook  3339  W  1
+reserve  3339  al  W
+join  3339  cix
+return  3339  ci  W
+pay  3361  ci  5.50
+return 3361 bo X
+reserve 3361 du X
+pay  3361  bo  1.40
+reserve 3361 al X
+reserve 3362 al W
+borrow 3358 du W
+return 3362 du W
+report 3373
+borrow  3373  ci  X
+reserve 3373 al X
+renew 3373 al X
+borrow  3387  bo  W
+reserve 3387 bo X
+return 3387 bo W
+reserve 3387 ci X
+return  3387  ci  X
+borrow  3387  bo  W
+renew 3387 bo W
+pay 03388 bo 0.70
+report 3413
+renew  3413  bo  W
+borrow 3415 al X
+borrow 3415 bo X
+borrow 3415 ci W
+reserve 3416 du W
+  
+addbook  3416  X  1
+return 3416 bo W
+borrow 3418 ci X
+borrow 3420 bo X
+borrow 3420 ci X
+pay 3420 al 0.01
+reserve 3420 al X
+pay 3421 ci 5.50
+borrow 3421 du X
+pay  3422  du  0.01
+borrow  3424  bo  W
+  
+renew  3425  al  X
+renew 3425 al X
+renew  3426  al  X
+renew 3434 al X
+return  3434  al  X
+reserve 03434 bo X
+  
+return 3438 du X
+borrow 3440 al X
+return  3440  al  X
+borrow 3441 ci W
+return 3441 du W
+pay 3441 bo 4.46
+pay 3441 ci 5.50
+pay 3442 ci 0.24
+borrow 3442 du W
+borrow  3442  ci  W
+pay 3442 du 3.31
+pay 3442 ci 5.01
+report 3443
+return 3444 du W
+renew  3444  du  X
+reserve 3444 du W
+return  3444  du  W
+borrow  3444  al  X
+borrow  3444  al  X
+borrow 3445 al W
+return 3445 al X
+pay 3445 bo 0.01
+renew 3445 al W
+reserve 3455 du W
+pay 3456 du 0.75
+borrow 3456 ci W
+borrow 3456 bo W
+renew 3457 ci W
+return 3458 bo W
+pay 3481 bo 2.17
+return 3482 ci W
+return 3482 al W
+borrow 3482 du W
+return 3483 ci X
+addbook 3483 X 1
+renew 3484 du W
+reserve 3484 du W
+return 3484 du W
+return 3486 bo X
+borrow 3486 ci X
+join 3503 cix
+borrow 3503 du X
+return 3508 du X
+renew 3509 ci X
+
+pay  3509  al  5.00
+return 3509 ci X
+return 3509 bo X
+return 3511 bo X
+report 3513
+borrow 3514 ci W
+
+borrow 3515 al W
+renew 3515 al X
+pay 3545 ci 3.40
+return 3545 al W
+renew  3545  al  X
+pay 3545 bo 0.01
+renew 3545 bo X
+pay 3545 al 4.00
+borrow 3546 al W
+report 3546
+borrow 3548 al X
+return 3548 al W
+reserve 3549 ci X
+pay  3550  bo  1.21
+return 3550 al X
+reserve 3551 ci W
+join 3552 dux
+join 3552 bo
+borrow 3552 bo W
+return 3552 bo W
+reserve 3552 al W
+addbook 03553 W 1
+renew  3553  bo  X
+join  3553  ci
+pay  3553  bo  2.90
+borrow  3553  ci  X
+borrow 3553 al X
+borrow  3553  du  W
+pay 3558 ci 1.60
+return 3558 ci X
+borrow 3558 bo W
+pay 3558 bo 0.25
+borrow 3558 al W
+pay 3558 bo 0.25
+
+pay 3558 bo 0.01
+reserve 3558 al W
+join 3559 bo
+addbook  3560  NW  1
+reserve  3560  du  X
+renew  3561  al  W
+return 3561 bo W
+borrow 3563 ci W
+borrow 3563 al X
+borrow 3582 bo W
+renew 3590 ci W
+reserve  3592  bo  W
+return 3592 bo W
+borrow 3619 ci X
+reserve 3619 ci W
+borrow  3620  bo  X
+borrow 3620 al W
+return 3621 ci W
+borrow 3621 bo X
+return  03644  du  W
+return 3644 ci X
+borrow 3644 bo W
+borrow 3644 du X
+pay  3644  bo  0.04
+return  3644  bo  W
+return 3644 al X
+
+reserve 3644 al X
+
+pay 3644 du 5.00
+return  3645  al  W
+borrow 3655 ci W
+report  3655
+pay 3655 ci 5.00
+reserve  3655  bo  X
+reserve 3656 al W
+borrow 3656 al W
+return 3656 bo X
+borrow 3657 bo W
+renew  3658  bo  W
+return 3658 du W
+report 3659
+addbook 3659 X 1
+borrow 3659 du W
+pay 3659 al 5.00
+borrow  3659  du  W
+borrow 3659 bo W
+borrow 3659 bo X
+borrow  3659  bo  X
+reserve 3660 bo X
+addbook  3660  W  1
+pay 3660 al 5.00
+borrow  03661  al  X
+reserve 3661 bo X
+borrow 3687 al W
+reserve  3689  du  W
+renew 3689 du W
+return 3691 du W
+return 3691 al X
+return 3691 bo W
+return 3691 ci W
+pay 3691 du 4.75
+renew 3691 al X
+return 3692 ci W
+borrow  3692  bo  W
+reserve 3698 du W
+report 3698
+borrow 3698 al X
+return  3698  du  W
+addbook  3698  W  1
+return  3698  al  X
+borrow 3698 bo X
+return 3698 bo W
+borrow 3698 al X
+return 3699 ci X
+reserve 3699 bo X
+renew 3724 du X
+pay 3725 du 2.25
+borrow 3726 al W
+reserve 3726 al W
+addbook  3727  W  1
+
+return 3727 du W
+borrow 3727 ci X
+borrow 3728 bo W
+pay  3748  al  4.00
+report 3750
+return 3751 ci X
+return 3753 bo X
+return 3753 du X
+return  3769  ci  W
+borrow 3769 bo X
+reserve 3769 ci W
+pay 3780 bo 5.00
+borrow 3780 al W
+renew 3780 al W
+borrow 3780 al W
+return 3791 al W
+report 3791
+borrow  03801  al  X
+renew 3827 al X
+reserve 3828 ci W
+addbook  3828  NW  1
+borrow  3828  ci  X
+reserve 3828 ci W
+borrow 3828 bo X
+renew 3828 al X
+borrow 3830 ci X
+reserve 3830 bo X
+reserve 3830 bo X
+pay 5 ann -1.00
+borrow 3830 ci X
+return 3830 al X
+reserve 3830 ci W
+reserve 3832 bo W
+borrow  3832  al  X
+borrow 3833 ci W
+reserve 3833 du W
+reserve  3833  ci  W
+borrow 3833 ci X
+return  3833  ci  X
+return  3833  bo  W
+return 3833 bo X
+addbook 3833 X 1
+pay 3835 ci 1.25
+return 3836 ci X
+return 3836 bo X
+pay 3837 ci 1.53
+renew 3837 du W
+renew 3837 bo W
+reserve 3838 ci W
+addbook 3839 W 1
+reserve  3840  bo  W
+pay  3840  du  2.70
+return 3841 bo X
+return 3841 al W
+pay  3842  du  2.50
+return 3844 bo W
+return  3844  ci  X
+borrow 3844 al X
+borrow 3844 ci X
+borrow 3844 bo X
+borrow 03844 ci W
+borrow 3844 du W
+return 3846 bo W
+return 3846 bo X
+return 3846 ci X
+return 3846 du W
+borrow  3847  ci  W
+reserve 3848 al X
+return 3848 ci W
+renew 3848 al W
+pay 3850 du 2.25
+borrow 3850 al W
+pay 3850 al 4.00
+borrow 3850 du X
+reserve 3850 ci X
+return 3851 du X
+return  3851  du  W
+borrow 3856 ci X
+return 3857 ci X
+join 3878 alx
+pay 3878 al 3.75
+borrow 3893 al W
+join 3893 dux
+join 3893 dux
+renew  3893  al  W
+report 3895
+
+borrow 3896 al X
+return 3896 al X
+pay 3896 ci 1.25
+borrow 3897 bo W
+borrow 5 ann
+reserve 3920 bo X
+addbook  3922  X  1
+addbook 3923 W 1
+renew 3923 al W
+borrow 5 ann
+pay  3923  ci  1.00
+reserve  3923  al  W
+reserve  3923  ci  W
+renew  3923  al  W
+borrow 3923 al X
+  
+borrow 03923 al X
+addbook 3923 X 1
+reserve 3923 ci W
+borrow 3923 ci X
+borrow 3946 bo X
+pay 3946 al 0.01
+return 3946 ci X
+pay 3946 ci 5.34
+renew  3965  du  X
+reserve 3966 du X
+renew 3979 al W
+pay  3979  ci  0.78
+return  3979  al  W
+borrow 3979 bo W
+  
+return 3979 bo W
+renew 3981 bo W
+borrow  3981  du  X
+return 3981 du X
+addbook 3981 W 1
+reserve 3982 bo W
+pay 3982 al 2.50
+addbook 3983 W 1
+borrow 4000 al X
+  
+borrow  4000  bo  W
+renew  4000  al  X
+return 4000 du X
+reserve 4001 ci X
+reserve 4002 ci X
+reserve  4002  bo  W
+return 4002 al X
+borrow  4002  du  W
+pay 4023 ci 1.47
+report 4037
+return 04037 du W
+renew 4037 bo W
+renew 4038 du W
+return 4038 bo W
+pay  4038  du  3.36
+report 4040
+renew  4041  bo  X
+renew 4042 bo W
+borrow 4043 ci X
+renew 4044 ci X
+reserve 4058 ci W
+pay  4059  al  1.25
+reserve 4059 du W
+reserve 4060 ci W
+report 4060
+reserve  4061  bo  X
+reserve  04063  al  X
+borrow 4064 al W
+return 4064 ci X
+borrow 4064 du W
+renew 4064 du W
+pay 04064 bo 5.00
+pay 4064 al 0.62
+borrow 4064 bo X
+reserve  4064  ci  X
+borrow 4066 al W
+pay 5 ann -1.00
+renew  4067  du  W
+borrow 4068 al W
+  
+return 4069 du W
+return 4069 bo X
+return 4069 al W
+  
+return 4069 ci X
+borrow 4070 ci X
+pay  4070  ci  0.75
+pay 4070 du 1.64
+addbook 4070 NX 1
+reserve 4070 al X
+pay 4089 ci 0.37
+renew 04089 ci X
+return 4089 ci X
+renew 4091 bo W
+pay 4091 al 0.88
+addbook 4091 NX 1
+renew 4092 al X
+borrow  4093  bo  W
+borrow 4093 du X
+borrow 4093 ci X
+borrow 4119 ci W
+pay  4119  ci  0.81
+pay 4119 ci 0.82
+return 4136 ci X
+addbook  4138  NW  1
+return 4138 bo W
+report  04138
+return 4138 du X
+addbook 5 B_1 1
+return 4139 bo X
+renew 4139 al W
+borrow 4140 ci W
+pay 4140 bo 4.02
+borrow  4140  du  W
+borrow 4166 du W
+pay  4166  ci  4.18
+join 04166 dux
+reserve 4166 ci X
+reserve  4166  al  W
+  
+addbook 4168 W 1
+join 4168 dux
+return 4168 bo X
+renew 4168 du W
+join 4170 dux
+return 4170 du X
+borrow  4187  bo  W
+reserve 4187 du X
+return  4188  bo  W
+return 4188 ci W
+return 4189 ci W
+reserve 4189 al X
+borrow 4191 du W
+borrow 4191 al X
+borrow  4192  al  W
+reserve  4192  bo  X
+borrow 4192 ci W
+addbook  4192  X  1
+pay  04192  du  5.00
+return 4194 ci W
+reserve  4211  du  W
+return 4212 al W
+borrow  4212  bo  X
+return 4212 bo X
+borrow 4212 du W
+join 4212 bo
+renew  4212  al  X
+return 4225 al X
+renew 4226 du W
+report 4226
+renew  4226  du  W
+reserve  4226  al  X
+borrow 4226 ci W
+renew -5 ann B1
+borrow 4227 du W
+borrow 4228 al W
+pay 04230 ci 0.82
+addbook  4230  W  1
+return 4230 ci W
+borrow 4230 ci W
+join 4254 du
+pay 4254 al 3.56
+borrow  4249  bo  X
+borrow  4254  bo  X
+addbook 5 B1 0
+join 4274 dux
+borrow 4274 ci X
+reserve 4274 du X
+reserve  4274  al  X
+pay 4274 bo 0.49
+return 4274 ci W
+renew 4290 du W
+reserve 4290 du X
+reserve 4291 ci X
+borrow 4288 bo W
+renew 4291 du W
+return 4291 du W
+addbook 4293 W 1
+renew 4294 bo X
+reserve 4294 du W
+join 4294 bo
+pay 4295 bo 0.49
+pay 4296 ci 2.75
+report 4296
+pay 4296 al 1.78
+borrow  4296  al  W
+pay 4296 ci 0.84
+return 4297 bo X
+return  4297  al  W
+renew 4298 bo W
+borrow 4299 ci X
+borrow 4300 al W
+return 4300 al W
+renew 4300 ci X
+renew 4300 ci X
+borrow 4300 ci X
+return 4300 ci X
+renew 4300 ci W
+borrow 4314 al X
+borrow  4315  al  X
+addbook 4315 X 1
+addbook 4315 W 1
+borrow 4317 ci W
+return 4317 al X
+return 4317 ci W
+borrow 4317 du X
+borrow  4317  du  X
+return  4318  ci  W
+reserve 4318 al W
+borrow  4319  al  W
+pay 4319 ci 1.41
+reserve 4319 du X
+return 4319 al W
+renew 4320 ci X
+renew 4320 du X
+renew 4321 du W
+borrow  4322  al  X
+reserve 4322 al W
+reserve  4322  du  W
+join  4322  al
+reserve 4324 du W
+reserve  4324  ci  W
+
+pay 4328 du 2.50
+return 4352 al X
+borrow 4353 bo X
+renew 4353 bo W
+reserve 4353 du W
+reserve 4353 al W
+pay 4361 al 6.04
+return 4370 du W
+borrow  4370  ci  X
+join 4371 dux
+return 4372 ci X
+
+
+pay 4390 al 6.04
+reserve 4391 du W
+borrow 4388 al W
+renew 4391 al X
+reserve  4393  al  X
+renew 4393 bo X
+borrow  4403  bo  W
+reserve 4403 bo X
+renew 4403 al X
+addbook 4403 NW 1
+pay 4404 al 4.08
+return 4404 al X
+return  4405  du  X
+pay 5 ann 0.00
+return 4418 bo W
+return 4418 du W
+pay 4418 du 2.50
+addbook  4418  W  1
+return  4426  al  W
+report 4426
+addbook 4426 W 1
+reserve 4428 al W
+reserve 4430 al W
+renew 4430 al W
+renew 04430 al X
+borrow  4429  bo  X
+reserve 4431 bo W
+borrow 4433 bo W
+renew 4433 ci W
+report
+borrow  4433  al  X
+return 4433 al X
+return  4434  du  W
+return 4435 du X
+borrow 4435 al W
+borrow 4435 ci X
+borrow 4435 ci X
+renew 4435 ci X
+borrow  4430  al  X
+borrow 4438 al X
+return 4439 ci X
+return 4455 al W
+renew 4455 al X
+return 4455 du X
+report 4455
+reserve 4456 al X
+reserve 4456 al X
+return 4457 al X
+borrow 4481 al W
+reserve 4483 bo X
+borrow 4483 du X
+return 4483 du X
+  
+borrow 4485 ci W
+renew 4486 ci W
+addbook  4486  NW  1
+return  4486  ci  W
+reserve 4486 al W
+renew 4486 al X
+borrow 4486 bo X
+borrow 4486 ci W
+return 4498 ci W
+report 4524
+return  4524  al  X
+borrow 5 ann
+reserve 4524 du W
+renew 4525 du X
+renew 4525 bo X
+return 4525 du X
+reserve 4525 bo W
+borrow 4525 al W
+pay 4527 ci 0.01
+borrow 4527 bo W
+renew 4527 ci X
+return  4542  ci  X
+borrow 4572 al X
+renew 4572 bo W
+pay 4572 al 4.71
+borrow 4573 bo W
+reserve  4573  al  X
+reserve  4590  ci  X
+return 4591 ci W
+borrow 4591 al W
+pay 4592 al 4.46
+return 4592 al X
+reserve 4592 bo W
+borrow 4593 al X
+reserve 4593 ci W
+borrow 4593 ci W
+return 4609 ci W
+report 4609
+borrow  4619  al  X
+pay 4619 ci 0.75
+borrow 4618 du W
+return  4620  al  X
+return 4620 al X
+pay  4620  al  3.25
+return  4621  bo  W
+borrow 4621 al X
+pay 4621 ci 0.50
+reserve  4621  bo  X
+renew 4622 al X
+return 4638 al X
+renew  4638  ci  X
+pay 4650 al 0.50
+renew  4650  bo  W
+renew 4650 al X
+renew 4651 ci X
+return 4652 ci X
+return  4653  du  W
+renew 4653 du X
+borrow 04653 du X
+reserve 4653 bo X
+renew 4654 du X
+return 4654 du X
+return  4654  du  X
+borrow 4654 al X
+borrow  04654  ci  X
+reserve 4654 bo X
+return  4655  al  X
+join 4655 box
+reserve 4656 al W
+borrow 4656 du X
+reserve 4656 al X
+renew 4656 du X
+borrow  4657  ci  X
+renew 4657 ci X
+borrow  4657  ci  W
+borrow  4662  al  W
+return 4664 al W
+renew 4692 ci X
+return  4692  du  X
+reserve 4692 du W
+renew 4692 ci X
+renew  4692  ci  X
+reserve 4692 ci X
+borrow 4694 bo X
+report 4694
+borrow 4696 bo W
+reserve  4696  bo  W
+renew 4696 ci X
+borrow 4696 al W
+renew  4697  al  W
+borrow 4699 al X
+reserve 04700 du X
+report 4702
+borrow 4704 ci X
+return 04704 al X
+return 4705 ci X
+join  4705  ci
+reserve  4726  al  W
+return 4726 al W
+pay 5 ann -1.00
+borrow 4733 ci X
+join 4735 cix
+reserve  4735  du  W
+return 4736 bo W
+borrow 4736 du X
+renew 4736 ci X
+return  4763  al  W
+join 4764 alx
+reserve 4766 du X
+reserve 4766 ci X
+reserve 4766 ci X
+borrow 04766 ci W
+reserve 4768 al W
+reserve 4768 bo W
+return  4768  du  W
+pay 4768 ci 5.00
+report 4768
+
+return 4783 ci W
+return 4783 du W
+borrow 4783 bo X
+
+renew 4787 ci W
+borrow 4789 bo W
+renew 4791 du X
+renew 4807 al X
+borrow  4807  bo  W
+renew 4808 du W
+addbook  4808  NW  1
+borrow  4813  du  X
+borrow 4813 ci W
+renew 04813 al W
+return 4813 ci W
+join 5 ann x
+report  4814
+renew 4815 ci W
+reserve 4815 al X
+borrow  4815  du  X
+borrow 4815 al W
+return 4816 al W
+reserve 4817 bo X
+return 4817 ci W
+reserve 4817 du X
+renew  4817  al  W
+return 4817 ci W
+join 5 ann 0
+join 5 ann 2 3
+return 4818 bo W
+borrow  4818  ci  W
+join 4818 ci
+reserve 4818 al X
+
+return 4818 ci W
+return  4818  ci  W
+return 4818 du W
+join 4819 du
+borrow  4819  du  X
+renew 4819 ci X
+return 4819 du X
+renew 4819 al W
+reserve 4820 al W
+return 4821 ci X
+join 4821 cix
+reserve  4821  ci  X
+return 4821 al W
+reserve 4821 ci X
+
+reserve 4821 al X
+return 4823 ci W
+borrow  4823  ci  X
+return 4823 ci X
+renew  4823  al  W
+return 4823 ci X
+
+join 4823 cix
+
+reserve 4825 ci W
+report  4827
+renew 4827 du W
+join 4827 alx
+return 4827 du X
+pay 4842 du 5.25
+reserve 4843 du W
+renew 4843 du W
+borrow 4844 ci W
+renew 4844 bo W
+report 4844
+borrow  4846  ci  W
+reserve  4847  bo  X
+pay 4847 bo 5.00
+pay 4847 du 5.00
+join 5 ann x
+join 4863 dux
+report
+borrow 4863 al W
+return 4864 ci W
+return 4866 du W
+borrow 4866 bo W
+renew 4867 du X
+borrow  4896  du  X
+borrow 4897 al W
+pay  4897  bo  0.25
+renew 4897 bo W
+borrow  4897  bo  X
+borrow 4893 bo W
+borrow 4899 al W
+borrow 4899 du X
+reserve  4899  du  X
+borrow 4899 bo X
+pay 4900 ci 3.89
+return 4927 bo W
+reserve  4927  al  X
+borrow 4927 al X
+return 4929 du X
+borrow 4929 al W
+borrow 04929 bo X
+addbook 5 B_1 1
+report  4929
+borrow 4929 du X
+  
+addbook 4931 X 1
+report  4931
+pay 4931 al 1.87
+renew 4932 ci W
+
+renew 4932 al X
+borrow 04933 al X
+
+renew 4933 al X
+renew 4933 al X
+renew 04956 al X
+pay 4956 du 4.75
+return  4978  al  X
+reserve  4978  al  X
+return 4999 ci W
+borrow  5000  al  W
+borrow 5016 du X
+addbook 5017 NX 1
+return 5018 du X
+borrow 5018 bo W
+pay  5018  ci  0.75
+renew  5018  bo  W
+pay 5019 bo 5.00
+borrow 5043 ci W
+borrow 5043 bo X
+borrow 5043 bo X
+reserve  5043  ci  W
+renew 5043 du W
+pay  5055  al  3.44
+borrow 5080 ci X
+borrow  5080  bo  W
+return 5082 ci W
+reserve  5082  bo  X
+reserve 5082 bo W
+join 5
+pay  5082  al  3.44
+reserve  5082  du  W
+return 5082 bo X
+return 5082 du X
+borrow  5083  du  X
+renew 5083 du X
+reserve 5083 ci X
+renew 5083 du X
+renew 5083 du X
+borrow 5083 bo X
+return 5084 du X
+reserve 5084 bo X
+borrow 05084 al W
+join  5084  box
+report  5085
+borrow 5085 bo X
+return 5086 al W
+borrow  5085  du  X
+reserve  5086  ci  X
+reserve  5086  bo  X
+borrow  5087  al  W
+renew 5087 al W
+reserve  5087  al  X
+borrow 5087 du W
+renew 5089 du W
+borrow 5090 al W
+return 5090 du W
+borrow 5089 al X
+  
+pay 5091 bo 5.00
+renew 5092 ci X
+reserve 5093 ci W
+addbook 5093 W 1
+renew 5093 al W
+reserve 5093 ci W
+renew 5112 al W
+reserve  5112  bo  X
+return 5113 al W
+addbook 5114 X 1
+pay 5114 ci 6.00
+return 5114 du X
+return  5116  bo  X
+borrow 5116 al X
+return 5116 al X
+renew 5116 ci W
+return  5116  du  W
+borrow 5116 ci X
+renew  5117  al  W
+return  5117  al  X
+reserve 5117 ci W
+borrow 5117 ci W
+renew 5117 du X
+renew 5117 ci W
+pay 05117 al 1.75
+pay  5119  al  1.50
+borrow 5120 bo W
+reserve 5121 du X
+join  5122  bo
+reserve 5123 al X
+
+renew 5124 bo X
+borrow 5124 bo X
+
+renew 5127 bo X
+return 5127 bo W
+report 5128
+renew  5128  du  W
+borrow 5127 bo X
+borrow 5129 bo X
+reserve  5130  du  W
+borrow 5130 al W
+return  5130  al  W
+pay 5132 ci 3.05
+reserve  5134  bo  W
+pay 5135 ci 2.70
+reserve 5135 du X
+addbook  5135  W  1
+return 5135 bo X
+reserve 5137 ci X
+reserve  5166  ci  X
+borrow 5168 du X
+return 5168 du X
+report 5196
+return 5196 ci X
+pay 5197 du 0.01
+borrow 5199 ci W
+borrow  5199  du  X
+return 5199 du X
+addbook 5199 W 1
+renew 5199 ci W
+reserve 5199 al W
+reserve 5200 du W
+reserve 5200 bo X
+return 5200 ci W
+return 5200 ci W
+borrow 5202 bo W
+borrow 5203 du X
+return 5205 du X
+reserve 5205 bo W
+borrow 5206 bo X
+return  5206  bo  W
+return 5207 bo X
+reserve 5207 du X
+renew 5208 bo W
+borrow 05208 bo W
+reserve 5208 al X
+pay  5228  du  0.01
+join  5228  ci
+join 5228 al
+reserve 5228 bo W
+pay  5228  bo  0.01
+borrow  5228  du  W
+renew 5230 du W
+reserve 5230 al W
+reserve 1234567890 ann B1
+pay 5258 bo 0.01
+reserve  5258  al  W
+reserve 5259 al W
+pay  05259  bo  0.01
+join 5 an1
+return 5259 bo W
+reserve 5259 bo X
+borrow  5261  ci  X
+borrow 5263 ci X
+borrow 5262 ci W
+renew 5263 du W
+return  5263  ci  X
+reserve 5263 bo X
+return  5263  du  W
+renew  5263  du  X
+return 5263 al W
+return 5263 ci W
+
+return 5265 ci X
+borrow 5283 bo X
+borrow  5283  du  X
+borrow 5283 al W
+renew 5283 al W
+pay 5283 bo 5.00
+return 5283 al W
+return 5283 al X
+join 5308 bo
+borrow 05308 bo W
+
+join 05321 bo
+addbook 5321 X 1
+borrow 5321 bo X
+borrow 5321 ci W
+borrow 5326 du W
+borrow 5328 du W
+borrow 5328 al W
+reserve 5328 du X
+renew 5328 bo W
+pay 5328 du 4.86
+return 5328 ci W
+report 5339
+pay  5339  al  0.01
+borrow 5339 al X
+renew 5339 al X
+reserve 5341 du X
+
+report  5342
+borrow 5342 bo W
+addbook 5342 X 1
+return  05343  bo  X
+renew 5345 al W
+borrow 5345 ci W
+return 5346 al X
+return  5347  bo  W
+reserve 5347 bo W
+borrow  5348  du  W
+reserve 5348 ci X
+addbook  5349  X  1
+join 5349 ci
+borrow 5349 al W
+borrow 5350 bo X
+borrow 5352 ci X
+report 5372
+return 5374 ci W
+borrow 5375 al X
+reserve 5377 al W
+reserve 5377 du X
+renew 5377 ci X
+borrow 5377 ci W
+return  5377  al  W
+pay 5377 bo 7.25
+reserve 5379 ci W
+pay 5379 du 5.00
+borrow 5384 du X
+renew  5384  al  X
+return  5393  ci  W
+pay  5393  al  5.00
+borrow  5393  bo  X
+renew 5394 ci W
+borrow 5395 du W
+return  5395  ci  W
+return 5395 bo X
+reserve 5395 du X
+borrow 5418 du W
+renew 5418 ci X
+return  5419  al  X
+renew 05420 al W
+borrow  5420  du  X
+reserve 5420 al W
+borrow  5420  al  X
+borrow  5422  al  X
+borrow  5423  bo  W
+return 5424 al X
+reserve  5425  bo  W
+report 5425
+renew 5425 ci W
+join 5425 alx
+renew 5425 bo W
+borrow 5422 bo X
+pay 5426 bo 7.25
+reserve  5426  du  X
+borrow  5426  ci  X
+renew 5426 ci W
+borrow  5440  al  W
+  
+borrow 5448 ci W
+return  5449  al  W
+return 5449 al W
+pay 5449 du 5.00
+return 5451 al X
+return 5451 du W
+borrow 5447 al W
+reserve 5452 du X
+reserve 5452 ci X
+borrow 5480 al W
+pay 5481 ci 3.75
+borrow  5481  du  W
+borrow 5506 ci X
+pay 5506 bo 3.50
+return 5506 bo X
+borrow  05507  ci  X
+return 5531 al W
+reserve  5531  du  W
+borrow  5531  ci  X
+borrow  5531  al  W
+renew 5531 ci X
+borrow  5531  ci  W
+borrow  5531  ci  W
+borrow  5532  al  W
+borrow 5532 du X
+borrow 5533 ci X
+pay  5533  du  4.75
+renew 5533 ci X
+borrow 5533 bo W
+return 5533 ci X
+addbook  5533  X  1
+borrow 5534 du W
+join  5534  dux
+reserve  5534  al  W
+join 5534 box
+borrow  5536  bo  W
+reserve 5536 al X
+return 5536 du W
+borrow 5536 bo W
+report  5536
+reserve  5537  ci  X
+borrow 5537 ci W
+borrow 5537 al W
+renew 5538 ci X
+borrow 5 Ann B1
+borrow 5534 bo W
+
+return  5568  du  W
+renew 5568 ci W
+reserve  5569  ci  X
+renew  5569  al  W
+borrow 5569 du W
+reserve 5569 du W
+borrow 5569 bo W
+borrow  5569  al  X
+addbook 5569 X 1
+renew 5569 du W
+renew 5569 du W
+renew  5569  du  W
+borrow 05569 al X
+return 5569 du W
+borrow 5569 al W
+renew  5569  al  W
+return 5569 bo W
+borrow  5569  ci  X
+return  5569  al  X
+pay 5569 al 5.00
+reserve 5570 al X
+return 5596 al X
+renew  05596  du  X
+borrow 5597 al W
+borrow 5599 bo W
+return 5600 al W
+borrow 5601 al X
+return 5601 al X
+borrow  5601  al  W
+reserve 5601 ci W
+borrow 5601 bo W
+borrow 5601 du X
+borrow  5601  al  W
+borrow 5601 du W
+reserve 5601 bo X
+report  5601
+report 5601
+borrow 5602 al W
+join 5603 alx
+return  5603  du  W
+pay 05605 ci 3.25
+borrow 5605 bo X
+renew 5605 al X
+return  5606  du  X
+return 5606 al W
+pay 5607 bo 3.50
+pay 5608 ci 0.01
+pay 5608 ci 0.01
+borrow  5609  ci  X
+borrow 5609 bo X
+reserve 5610 al W
+borrow 5629 al W
+return  5630  al  W
+join  5631  alx
+borrow 5657 du X
+borrow 5658 bo X
+pay 5670 al 0.01
+reserve  5670  du  W
+renew 5671 bo X
+reserve 5671 ci W
+report  5672
+return 5672 ci X
+borrow 5672 al X
+return 5672 du X
+join 5672 bo
+join  5674  cix
+reserve 05674 bo X
+reserve 5674 al W
+reserve 5676 al W
+join 5
+return  5676  bo  X
+addbook 5676 NX 1
+addbook 5677 W 1
+borrow 5677 al W
+borrow 5678 al W
+borrow  05680  al  W
+reserve 5681 al X
+reserve 5682 du W
+pay  5683  bo  5.00
+addbook 5683 X 1
+addbook 5683 X 1
+borrow 5684 bo X
+borrow 5684 al W
+borrow  5685  al  W
+renew 5687 al W
+renew 5689 bo X
+addbook 5691 W 1
+pay  5691  ci  5.00
+reserve 5691 bo W
+join  5692  cix
+reserve  5692  ci  W
+reserve  5692  al  X
+reserve 5692 bo W
+borrow 5692 bo W
+reserve 5693 du X
+join  5693  dux
+return 5710 al W
+renew  5712  al  X

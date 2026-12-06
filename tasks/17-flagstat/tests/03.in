@@ -1,0 +1,8 @@
+r	0	chr1	1	60	4M	*	0	0	ACGT
+r	4096	chr1	1	60	4M	*	0	0	ACGT	IIII
+r	-1	chr1	1	60	4M	*	0	0	ACGT	IIII
+r	0x4	chr1	1	60	4M	*	0	0	ACGT	IIII
+r	0	chr1	1	256	4M	*	0	0	ACGT	IIII
+r	0	chr1	1		4M	*	0	0	ACGT	IIII
+r 0 chr1 1 60 4M * 0 0 ACGT IIII
+r	+4	chr1	1	60	4M	*	0	0	ACGT	IIII

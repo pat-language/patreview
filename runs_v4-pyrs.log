@@ -1,0 +1,40 @@
+{"lang": "python", "task": "01-tiny-interp", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.076024, "solved_round": 0}
+{"lang": "rust", "task": "01-tiny-interp", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.106084, "solved_round": 0}
+{"lang": "python", "task": "02-asm-vm", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.042564000000000005, "solved_round": 0}
+{"lang": "rust", "task": "02-asm-vm", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.052294, "solved_round": 0}
+{"lang": "python", "task": "03-expr-parser", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.043226, "solved_round": 0}
+{"lang": "rust", "task": "03-expr-parser", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.059536, "solved_round": 0}
+{"lang": "python", "task": "04-json-pretty", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.048111999999999995, "solved_round": 0}
+{"lang": "rust", "task": "04-json-pretty", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.067002, "solved_round": 0}
+{"lang": "python", "task": "05-spreadsheet", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.065982, "solved_round": 0}
+{"lang": "rust", "task": "05-spreadsheet", "model": "sonnet", "rounds": [{"round": 0, "compiled": false, "passed": 0, "total": 10}, {"round": 1, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.29468720000000004, "solved_round": 1}
+{"lang": "python", "task": "06-order-book", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.04285, "solved_round": 0}
+{"lang": "rust", "task": "06-order-book", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.054169999999999996, "solved_round": 0}
+{"lang": "python", "task": "07-counter-sim", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.03359, "solved_round": 0}
+{"lang": "rust", "task": "07-counter-sim", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.04015, "solved_round": 0}
+{"lang": "python", "task": "08-key-maze", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.027034000000000002, "solved_round": 0}
+{"lang": "rust", "task": "08-key-maze", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.036654000000000006, "solved_round": 0}
+{"lang": "python", "task": "09-cache-sim", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.03398, "solved_round": 0}
+{"lang": "rust", "task": "09-cache-sim", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.04178, "solved_round": 0}
+{"lang": "python", "task": "10-line-diff", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.032778, "solved_round": 0}
+{"lang": "rust", "task": "10-line-diff", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.044627999999999994, "solved_round": 0}
+{"lang": "python", "task": "11-regex-match", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.04462, "solved_round": 0}
+{"lang": "rust", "task": "11-regex-match", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 5, "total": 10}, {"round": 1, "compiled": true, "passed": 5, "total": 10}, {"round": 2, "compiled": true, "passed": 5, "total": 10}, {"round": 3, "compiled": true, "passed": 5, "total": 10}], "cost_usd": 0.6897975999999999, "solved_round": null}
+{"lang": "python", "task": "12-csv-query", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.082346, "solved_round": 0}
+{"lang": "rust", "task": "12-csv-query", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.151336, "solved_round": 0}
+{"lang": "python", "task": "13-markdown-html", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 4, "total": 10}, {"round": 1, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.14923619999999999, "solved_round": 1}
+{"lang": "rust", "task": "13-markdown-html", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.068132, "solved_round": 0}
+{"lang": "python", "task": "14-bigint", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.018934, "solved_round": 0}
+{"lang": "rust", "task": "14-bigint", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.053523999999999995, "solved_round": 0}
+{"lang": "python", "task": "15-job-schedule", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.044978, "solved_round": 0}
+{"lang": "rust", "task": "15-job-schedule", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.070688, "solved_round": 0}
+{"lang": "python", "task": "16-library-loans", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.05345799999999999, "solved_round": 0}
+{"lang": "rust", "task": "16-library-loans", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.075068, "solved_round": 0}
+{"lang": "python", "task": "17-huffman-canonical", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.046835999999999996, "solved_round": 0}
+{"lang": "rust", "task": "17-huffman-canonical", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.064166, "solved_round": 0}
+{"lang": "python", "task": "18-recurring-events", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.057672, "solved_round": 0}
+{"lang": "rust", "task": "18-recurring-events", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.088162, "solved_round": 0}
+{"lang": "python", "task": "19-brace-reindent", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.045242000000000004, "solved_round": 0}
+{"lang": "rust", "task": "19-brace-reindent", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.060362, "solved_round": 0}
+{"lang": "python", "task": "20-mini-fs", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.06616999999999999, "solved_round": 0}
+{"lang": "rust", "task": "20-mini-fs", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.09187, "solved_round": 0}

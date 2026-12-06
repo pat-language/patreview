@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 159,
+   "explanation": "The step-3 check (close the innermost list if it has the other type) runs before the step-2 trimming (pop until depth <= L+1), and only when depth == L+1. The spec requires trimming first, then the type check. When the depth exceeds L+1 before the item, the type check is skipped and a mismatched-type item is appended to the wrong list. Example 1 fails on this: the item `3. three` at depth 2 should close the nested ul and the top-level ul, then open a new top-level `<ol start=\"3\">`, but the code appends `three` to the top-level `<ul>`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 159, \"explanation\": \"The step-3 check (close the innermost list if it has the other type) runs before the step-2 trimming (pop until depth <= L+1), and only when depth == L+1. The spec requires trimming first, then the type check. When the depth exceeds L+1 before the item, the type check is skipped and a mismatched-type item is appended to the wrong list. Example 1 fails on this: the item `3. three` at depth 2 should close the nested ul and the top-level ul, then open a new top-level `<ol start=\\\"3\\\">`, but the code appends `three` to the top-level `<ul>`.\"}]}",
+ "cost": 0.007088799999999999,
+ "found": true
+}

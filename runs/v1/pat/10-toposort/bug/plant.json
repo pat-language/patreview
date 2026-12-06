@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "10-toposort",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.028732100000000003
+  }
+ ],
+ "ok": true,
+ "lines": [
+  24
+ ]
+}

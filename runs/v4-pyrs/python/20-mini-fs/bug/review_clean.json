@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "20-mini-fs",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.046508
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "01-tiny-interp",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 231,
+   "explanation": "`sys.stdin.read()` uses text mode with universal newlines, which converts `\\r\\n` and lone `\\r` into `\\n` before tokenizing. The spec treats `\\r` as an ASCII character that is not a listed token, so a line such as `print 1\\r` must be a syntax error (exit 2). This program accepts it and runs it, giving the wrong exit code and output. Reading stdin as bytes or with `newline=''` would keep the `\\r` visible."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 231, \"explanation\": \"`sys.stdin.read()` uses text mode with universal newlines, which converts `\\\\r\\\\n` and lone `\\\\r` into `\\\\n` before tokenizing. The spec treats `\\\\r` as an ASCII character that is not a listed token, so a line such as `print 1\\\\r` must be a syntax error (exit 2). This program accepts it and runs it, giving the wrong exit code and output. Reading stdin as bytes or with `newline=''` would keep the `\\\\r` visible.\"}]}",
+ "cost": 0.0069295
+}

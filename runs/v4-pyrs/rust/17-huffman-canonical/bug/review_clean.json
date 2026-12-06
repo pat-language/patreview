@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "17-huffman-canonical",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.044544
+}

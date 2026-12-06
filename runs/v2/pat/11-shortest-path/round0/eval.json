@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v2/pat/11-shortest-path/round0/sol.pat: error: 130:28: `char` has no attribute or method `join`\n  help: `join` is a `str` method; a single-quoted literal of one character is a `char`: write the string in double quotes (`\" \".join(...)`), or convert with `str(c)`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/11-shortest-path"
+}

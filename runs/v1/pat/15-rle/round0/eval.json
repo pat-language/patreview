@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v1/pat/15-rle/round0/sol.pat: error: fflush declared with two signatures",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/15-rle"
+}

@@ -1,0 +1,37 @@
+event B15 2023-02-28 23:59 1440
+cancel z1 2024-06-05
+event bday 2023-03-20 23:30 30
+event x137 2024-07-19 00:00 600
+event x1 2023-07-24 20:59 60 daily until 2023-09-22
+event lunch 2024-09-05 08:23 10080 weekly SA,WE count 60
+event rent84 2025-01-03 00:59 10080 yearly count 16
+event night 2023-04-08 19:00 90
+event z 2025-08-08 23:24 1440
+event B 2023-12-01 22:30 1440 weekly SA until 2023-12-01
+event z1 2023-12-31 00:00 600
+agenda 2023-06-01 2023-06-22
+conflicts 2023-12-14
+cancel z1 2025-08-18
+cancel bday 2023-02-01
+cancel x137 2023-02-28
+agenda 2024-02-07 2024-03-13
+conflicts 2023-06-13
+cancel z 2023-08-24
+cancel rent84 2025-01-03
+cancel night 2024-07-03
+conflicts 2024-02-03
+cancel x137 2024-07-19
+cancel z 2023-12-26
+agenda 2025-03-28 2025-04-02
+cancel rent84 2024-01-27
+cancel x137 2023-04-15
+cancel B 2024-02-16
+cancel lunch 2023-01-12
+agenda 2023-02-28 2023-03-21
+agenda 2023-12-26 2024-01-07
+agenda 2025-12-11 2026-01-18
+cancel night 2023-01-30
+conflicts 2025-12-01
+cancel rent84 2023-01-31
+cancel bday 2025-03-21
+cancel x1 2023-02-01

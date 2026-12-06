@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 184,
+   "explanation": "`have_prev` and `prev_end` are updated for every token, including comments (kd 0 or 1). The spec says the previous token for the spacing and unary/postfix rules is the closest earlier non-comment token. For `a /*c*/ - b`, the `-` is classified as unary because the comment is treated as the previous token, so the output becomes `a /*c*/ -b` instead of `a /*c*/ - b`. The same problem affects `++`/`--` classification after a comment."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 184, \"explanation\": \"`have_prev` and `prev_end` are updated for every token, including comments (kd 0 or 1). The spec says the previous token for the spacing and unary/postfix rules is the closest earlier non-comment token. For `a /*c*/ - b`, the `-` is classified as unary because the comment is treated as the previous token, so the output becomes `a /*c*/ -b` instead of `a /*c*/ - b`. The same problem affects `++`/`--` classification after a comment.\"}]}",
+ "cost": 0.00627049,
+ "found": true
+}

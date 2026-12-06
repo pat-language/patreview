@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "14-histogram",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.012076
+  }
+ ],
+ "ok": true,
+ "lines": [
+  17
+ ]
+}

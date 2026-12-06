@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "03-expr-parser",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 43,
+   "explanation": "sys.stdin.read() uses universal-newline translation, so a '\\r' inside a line is turned into '\\n' and splits the line. The task says only '\\n' ends a line and any other character, '\\r' included, is an unexpected character at its column. For example, '1 +\\r2' should give \"error at column 4: unexpected character '\\r'\", but this code reads two lines and prints different output. Reading from sys.stdin.buffer and decoding, or reconfiguring stdin with newline='\\n', would fix it."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 43, \"explanation\": \"sys.stdin.read() uses universal-newline translation, so a '\\\\r' inside a line is turned into '\\\\n' and splits the line. The task says only '\\\\n' ends a line and any other character, '\\\\r' included, is an unexpected character at its column. For example, '1 +\\\\r2' should give \\\"error at column 4: unexpected character '\\\\r'\\\", but this code reads two lines and prints different output. Reading from sys.stdin.buffer and decoding, or reconfiguring stdin with newline='\\\\n', would fix it.\"}]}\n```",
+ "cost": 0.035058
+}

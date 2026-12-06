@@ -1,0 +1,46 @@
+BOOK
+BID 103 x_1:2
+line 6: bad command
+line 7: bad command
+line 8: invalid price
+TRADE buy=x_1 sell=4 qty=2 price=103
+TRADE buy=2 sell=4 qty=1 price=100
+TRADE buy=2 sell=6 qty=1 price=100
+TRADE buy=x_8 sell=6 qty=4 price=98
+TRADE buy=o9 sell=O7 qty=3 price=101
+line 16: bad command
+TRADE buy=O10 sell=O7 qty=1 price=101
+TRADE buy=O10 sell=11 qty=7 price=101
+TRADE buy=x_8 sell=11 qty=1 price=100
+TRADE buy=x_8 sell=x_12 qty=5 price=100
+line 20: unknown order x_3
+line 22: unknown order x_8
+BOOK
+ASK 99 x_12:4
+ASK 98 x_13:4 o15:9
+BID 96 o5:1
+BID 95 O14:5
+BOOK
+ASK 105 O16:6
+ASK 99 x_12:4
+ASK 98 x_13:4 o15:9
+BID 96 o5:1
+BID 95 O14:5
+TRADE buy=o17 sell=x_13 qty=4 price=98
+TRADE buy=o17 sell=o15 qty=5 price=98
+TRADE buy=18 sell=o15 qty=4 price=98
+TRADE buy=18 sell=x_12 qty=4 price=99
+line 30: unknown order x_1
+line 31: bad command
+TRADE buy=18 sell=O19 qty=2 price=100
+TRADE buy=O21 sell=O19 qty=6 price=100
+TRADE buy=o25 sell=O16 qty=6 price=105
+UNFILLED id=o25 qty=2
+line 39: unknown order x_12
+BOOK
+BID 103 x_23:2
+BID 102 22:8
+BID 101 O21:2
+BID 96 o5:1
+BID 95 O14:5 20:2 x_24:5 O26:10
+TRADES 16 VOLUME 56 NOTIONAL 5609

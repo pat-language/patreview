@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "13-ini-config",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.023122000000000004,
+ "solved_round": 0
+}

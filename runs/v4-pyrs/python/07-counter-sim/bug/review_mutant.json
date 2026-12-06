@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 37,
+   "explanation": "The check `T <= prevT` rejects customers with equal arrival times, but the spec allows equal times and only a T smaller than the previous one is 'unsorted arrival'. It should be `T < prevT`. As written, valid inputs such as Example 1 (two customers at time 0) wrongly produce 'error line N: unsorted arrival' and exit code 2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 37, \"explanation\": \"The check `T <= prevT` rejects customers with equal arrival times, but the spec allows equal times and only a T smaller than the previous one is 'unsorted arrival'. It should be `T < prevT`. As written, valid inputs such as Example 1 (two customers at time 0) wrongly produce 'error line N: unsorted arrival' and exit code 2.\"}]}\n```",
+ "cost": 0.023711999999999997,
+ "found": true
+}

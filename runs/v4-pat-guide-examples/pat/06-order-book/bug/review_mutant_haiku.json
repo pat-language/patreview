@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "06-order-book",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 182,
+   "explanation": "MODIFY overwrites the resting quantity before the priority check on line 183. That check then compares qty with itself, so it is always true. A MODIFY at the same price with QTY greater than the remaining quantity R should remove the order and re-process it as a new limit order, losing its time priority. Instead the order keeps its place and simply takes the larger quantity. Example 2 (`MODIFY a 4 100` after a has 3 resting at 100) produces different trades under this bug."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 182, \"explanation\": \"MODIFY overwrites the resting quantity before the priority check on line 183. That check then compares qty with itself, so it is always true. A MODIFY at the same price with QTY greater than the remaining quantity R should remove the order and re-process it as a new limit order, losing its time priority. Instead the order keeps its place and simply takes the larger quantity. Example 2 (`MODIFY a 4 100` after a has 3 resting at 100) produces different trades under this bug.\"}]}",
+ "cost": 0.0088547,
+ "found": true
+}

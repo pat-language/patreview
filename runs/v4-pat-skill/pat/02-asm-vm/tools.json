@@ -1,0 +1,30 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-02-asm-vm-ig2nioj0/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-02-asm-vm-ig2nioj0/.claude/skills/pat; cat guide.md; ls examples\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-02-asm-vm-ig2nioj0 && cat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Two-pass assembler and stack machine.\\\"\\\"\\\"\\n\\ndef is_name(t: str)"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"sed -i '' -E 's/\\\\bref\\\\b/rf/g; s/\\\\bnext\\\\b/nxt/g' sol.pat && patc sol.pat -o sol --release 2>&1 | head -40\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"perl -pi -e 's/\\\\bref\\\\b/rf/g; s/\\\\bnext\\\\b/nxt/g' sol.pat && patc sol.pat -o sol --release 2>&1 | head -40\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"perl -0pi -e 's/\\\"\\\"\\\"Assemble and run the program on stdin.\\\"\\\"\\\"/\\\"\\\"\\\"Assemble and run the program on stdin.\\\\n\\\\n    throws IoError: stdin cannot be read.\\\\n    \\\"\\\"\\\"/' sol.pat && pa"
+ ]
+]

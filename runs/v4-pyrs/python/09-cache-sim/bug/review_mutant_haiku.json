@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 92,
+   "explanation": "On a PUT of an existing key, the spec says `inserted` never changes, but this line overwrites e[1] (inserted) with the current line number. This breaks FIFO eviction order after any update: e.g. `PUT a 1`, `PUT b 1`, `PUT a 1` should evict `a` first under FIFO, but this code ranks `a` as newest and evicts `b`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 92, \"explanation\": \"On a PUT of an existing key, the spec says `inserted` never changes, but this line overwrites e[1] (inserted) with the current line number. This breaks FIFO eviction order after any update: e.g. `PUT a 1`, `PUT b 1`, `PUT a 1` should evict `a` first under FIFO, but this code ranks `a` as newest and evicts `b`.\"}]}",
+ "cost": 0.0020663,
+ "found": true
+}

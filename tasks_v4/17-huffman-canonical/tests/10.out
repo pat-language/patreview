@@ -1,0 +1,73 @@
+text "\n\"xz\ny\n"
+text "\"\n\"zx\"\" \n yxyz\n"
+symbols 5
+10 2 00
+100 2 01
+101 2 10
+97 3 110
+99 3 111
+bits 22
+data 971570
+symbols 6
+97 1 0
+10 3 100
+99 3 101
+100 3 110
+98 4 1110
+101 4 1111
+bits 32
+data d61ca67c
+text " \n\"yx\"y\n \n"
+text "yxyz\nyx  x y  \nx\" z\n"
+text "z \"\"yzx \"z y\ny\"\"\"\"z\"\"\"\"\"z\n\"y  xy\"\"\"x\n"
+symbols 4
+10 2 00
+97 2 01
+100 2 10
+101 2 11
+bits 10
+data 630
+symbols 5
+100 1 0
+10 3 100
+98 3 101
+99 3 110
+101 3 111
+bits 30
+data defa1150
+symbols 4
+10 2 00
+97 2 01
+98 2 10
+101 2 11
+bits 14
+data e720
+symbols 3
+98 1 0
+10 2 10
+97 2 11
+bits 11
+data d64
+symbols 4
+98 1 0
+99 2 10
+10 3 110
+97 3 111
+bits 19
+data f468c
+text "z  xxxx\nyzzx\n  z z\"yyxx\n"
+symbols 5
+98 2 00
+100 2 01
+101 2 10
+10 3 110
+97 3 111
+bits 31
+data 3aa39a8c
+text "  y x\nz zzyxy\nxy\" y\n"
+text "y\"x z y\nzz\n  \n"
+text "\" \nyy\" y\n\"\"\"\"yyz\n"
+text "zz\"\n  y\nzx\"zy   z\n"
+text "yx y\"\"x\"y  \nz\"xz zzy x\n\n"
+text "xyyzy\"\" xzzy\nx\"z\"xx\nxy\"\"y y  y y\n"
+error: malformed line 144

@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "04-json-pretty",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 184,
+   "explanation": "sys.stdin.read() uses universal-newline translation, so '\\r\\n' and lone '\\r' in the input become '\\n'. A carriage return is not whitespace under the task's rules. It must be reported as an error (for example 'expected value', or 'control character in string' inside a string), and it must not be treated as a newline. After translation, inputs containing '\\r' are accepted as valid, or the error positions and messages come out wrong. The fix is to read bytes (sys.stdin.buffer.read().decode('ascii')) or to open stdin with newline=''."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 184, \"explanation\": \"sys.stdin.read() uses universal-newline translation, so '\\\\r\\\\n' and lone '\\\\r' in the input become '\\\\n'. A carriage return is not whitespace under the task's rules. It must be reported as an error (for example 'expected value', or 'control character in string' inside a string), and it must not be treated as a newline. After translation, inputs containing '\\\\r' are accepted as valid, or the error positions and messages come out wrong. The fix is to read bytes (sys.stdin.buffer.read().decode('ascii')) or to open stdin with newline=''.\"}]}\n```",
+ "cost": 0.035089999999999996
+}

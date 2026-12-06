@@ -1,0 +1,10 @@
+a,b
+
+SUM(a),AVG(b),COUNT(*),MAX(a)
+0,NULL,0,NULL
+
+error: cannot compare integer and text
+
+error: column a is not grouped
+
+a

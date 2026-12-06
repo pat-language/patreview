@@ -1,0 +1,85 @@
+addbook 0 B1 1
+addbook 0 B2 1
+join 0 ann 1
+join 0 bob 4
+join 0 cy 1
+borrow 1 cy B2
+reserve 1 ann B2
+borrow  2  ann  B1
+report 2
+borrow 3 bob B2
+borrow 05 cy B2
+borrow 5 bob B2
+borrow  5  bob  B2
+pay 6 ann 0.01
+pay  7  cy  0.01
+report 8
+borrow 9 ann B2
+reserve 9 ann B1
+report  10
+addbook  11  B1  1
+renew 13 ann B1
+reserve 13 bob B2
+borrow 13 bob B1
+borrow 14 ann B2
+borrow 12 bob B2
+  
+pay 15 ann 0.01
+return 016 ann B1
+addbook 16 B1 1
+pay 018 bob 0.01
+renew  18  cy  B2
+borrow 20 ann B2
+borrow 20 ann B1
+report 20
+reserve 21 ann B2
+return 21 cy B2
+pay  21  cy  0.75
+borrow 22 ann B2
+renew 024 bob B1
+reserve 026 ann B2
+addbook 27 B1 1
+renew 27 cy B2
+addbook 28 B1 1
+renew 29 bob B1
+return  30  ann  B1
+borrow  31  ann  B2
+addbook 5 B1
+borrow 34 cy B1
+addbook 34 B2 1
+pay 35 cy 0.75
+join 36 ann
+reserve 36 bob B1
+borrow 38 ann B2
+pay 39 bob 0.01
+borrow  40  bob  B2
+addbook 41 B1 1
+borrow 41 cy B2
+borrow 41 cy B1
+reserve 41 bob B2
+return 42 ann B2
+renew 44 bob B1
+return 44 bob B1
+borrow  45  bob  B2
+borrow 45 ann B2
+renew  47  bob  B2
+pay 48 bob 0.25
+borrow 48 ann B2
+reserve 49 bob B2
+renew  49  ann  B2
+borrow 50 ann B2
+borrow 50 cy B1
+borrow 52 bob B1
+borrow 52 bob B1
+borrow 53 ann B1
+borrow  54  ann  B2
+borrow 54 cy B2
+report 55
+return 56 bob B1
+renew 56 cy B1
+borrow 057 cy B1
+borrow  52  cy  B2
+borrow 60 cy B1
+
+pay 061 ann 0.01
+return 61 ann B2

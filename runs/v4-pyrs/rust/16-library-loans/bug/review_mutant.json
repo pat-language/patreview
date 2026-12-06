@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 93,
+   "explanation": "LIMIT must be at least 1, but `v >= 0` accepts `join DAY MEMBER 0`. That command should be rejected as `bad command` and exit with code 1. Instead the program prints `joined MEMBER limit 0` and creates a member who can never borrow."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 93, \"explanation\": \"LIMIT must be at least 1, but `v >= 0` accepts `join DAY MEMBER 0`. That command should be rejected as `bad command` and exit with code 1. Instead the program prints `joined MEMBER limit 0` and creates a member who can never borrow.\"}]}\n```",
+ "cost": 0.044498,
+ "found": true
+}

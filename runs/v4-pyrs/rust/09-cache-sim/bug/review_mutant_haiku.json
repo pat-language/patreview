@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 83,
+   "explanation": "A GET hit overwrites the entry's inserted line (`e.ins = ln`). The spec says a GET hit only adds a use and never changes `inserted`. This corrupts FIFO eviction order. In Example 2, after `GET x` at line 8, the program evicts z before x on `RESIZE 3`, while the expected output evicts only x."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 83, \"explanation\": \"A GET hit overwrites the entry's inserted line (`e.ins = ln`). The spec says a GET hit only adds a use and never changes `inserted`. This corrupts FIFO eviction order. In Example 2, after `GET x` at line 8, the program evicts z before x on `RESIZE 3`, while the expected output evicts only x.\"}]}",
+ "cost": 0.0025418,
+ "found": true
+}

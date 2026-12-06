@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "09-newick-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 145,
+   "explanation": "The fractional part is padded to 2 digits instead of 3 before the trailing \"0\" is appended. A fraction below 100 thousandths comes out wrong: 0.05 (fr=50) prints as 0.5000 and 0.005 (fr=5) prints as 0.0500. The padding loop should run to length 3."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 145, \"explanation\": \"The fractional part is padded to 2 digits instead of 3 before the trailing \\\"0\\\" is appended. A fraction below 100 thousandths comes out wrong: 0.05 (fr=50) prints as 0.5000 and 0.005 (fr=5) prints as 0.0500. The padding loop should run to length 3.\"}]}\n```",
+ "cost": 0.0263989,
+ "found": true
+}

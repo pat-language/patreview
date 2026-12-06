@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 320,
+   "explanation": "The lookback window for active occurrences is too short. Durations go up to 10080 minutes (7 days). An occurrence that starts 7 days before DATE at a time after 00:00 ends after DATE 00:00, so it is active, but the search starts at dn-6 and skips it. Conflicts and counts involving such occurrences come out wrong. The bound should be dn-7."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 320, \"explanation\": \"The lookback window for active occurrences is too short. Durations go up to 10080 minutes (7 days). An occurrence that starts 7 days before DATE at a time after 00:00 ends after DATE 00:00, so it is active, but the search starts at dn-6 and skips it. Conflicts and counts involving such occurrences come out wrong. The bound should be dn-7.\"}]}\n```",
+ "cost": 0.048022,
+ "found": true
+}

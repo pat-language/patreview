@@ -1,0 +1,37 @@
+ls -r
+mkdir
+mkdir -r a
+mkdir -p
+cd
+cd a b
+pwd x
+tree x
+rm
+rm -p a
+rm -r
+rmdir -r a
+mv a
+mv -r a b
+cp a
+cp -r a
+cp -x a b
+touch
+cat
+write
+write -r x
+LS
+dir
+mkdir a*b
+touch -a
+cat a b
+mkdir --p a
+ls a b
+mkdir -p -p a
+rm -r -r a
+touch a~
+move a b
+mkdir a\b
+
+   
+pwd
+tree

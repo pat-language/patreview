@@ -1,0 +1,21 @@
+{
+ "lang": "pat",
+ "task": "12-rpn-calc",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 8,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.1019938,
+ "solved_round": 1
+}

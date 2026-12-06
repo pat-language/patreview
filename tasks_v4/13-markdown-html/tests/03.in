@@ -1,0 +1,82 @@
+- a
+- b
+- c
+
+1. a
+2. b
+
+3. a
+1. b
+
+0. zero
+
+007. x
+
+1234567890. not an item
+
+-x
+- y
+
+- 
+-  
+- end
+
+- a
+  - b
+    - c
+  - d
+- e
+
+  - starts deep
+    - deeper
+
+- a
+      - jump
+
+- a
+   - odd
+     - odder
+
+- a
+1. b
+- c
+
+- a
+  - b
+  1. c
+  - d
+
+1. a
+  - b
+2. c
+  3. d
+
+- a
+text after
+- b
+
+- a
+
+- b
+
+- a
+  - b
+# h
+- c
+
+- *a
+- b*
+
+- - x
+
+-- x
+
+  1. a
+ 2. b
+
+- a
+    - b
+  - c
+      - d
+- e
+  - f

@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-guide/pat/15-job-schedule/round0/sol.pat:114:1: warning: function `main`: `throws IoError` is not described (add `throws IoError: ...`)\nruns/v4-pat-guide/pat/15-job-schedule/round0/sol.pat: error: 121:9: cannot assign to immutable binding `cnt`\n  help: declare it with `var`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/15-job-schedule"
+}

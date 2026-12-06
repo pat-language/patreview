@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "04-json-pretty",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.07042
+  }
+ ],
+ "ok": true,
+ "lines": [
+  115
+ ]
+}

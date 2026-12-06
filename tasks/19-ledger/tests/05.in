@@ -1,0 +1,12 @@
+open a
+open b
+deposit a 10.00
+withdraw a 10.00
+withdraw a 0.01
+transfer a b 0.01
+transfer c d 1.00
+transfer a d 1.00
+transfer d a 1.00
+transfer a a 5.00
+transfer b b 1.00
+balance a

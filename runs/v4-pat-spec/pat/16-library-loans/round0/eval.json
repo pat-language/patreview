@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `limit` is not described (add `limit: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `owed` is not described (add `owed: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `due` is not described (add `due: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `ren` is not described (add `ren: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `total` is not described (add `total: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `shelf` is not described (add `shelf: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `qb` is not described (add `qb: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `qm` is not described (add `qm: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat:116:1: warning: class `State`: field `aside` is not described (add `aside: ...`)\nruns/v4-pat-spec/pat/16-library-loans/round0/sol.pat: error: 309:17: cannot assign to immutable binding `old`\n  help: declare it with `var`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/16-library-loans"
+}

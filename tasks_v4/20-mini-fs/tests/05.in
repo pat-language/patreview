@@ -1,0 +1,40 @@
+mkdir -p a/b/c
+touch a/b/file
+cd a/b
+rm .
+rm -r .
+rm -r ..
+rm /
+rm -r /
+rmdir .
+rmdir /
+rmdir c/..
+rmdir file
+rmdir zz
+rm zz
+rm c/zz
+rm file/x
+rm c
+rmdir c
+ls
+rm file
+ls
+cd /
+rmdir a
+rmdir a/b
+rm a
+rm -r a/b/
+ls a
+rm -r a
+ls
+mkdir x
+cd x
+rm -r /x
+rmdir ../x
+mv /x /y
+cp -r /x /y
+pwd
+cd ..
+rmdir x
+pwd
+tree

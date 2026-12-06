@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 189,
+   "explanation": "RESIZE assigns the parsed value to cache.capacity before checking it is valid. A bad RESIZE such as `RESIZE 0` or `RESIZE abc` sets the capacity to -1, although a bad command must have no effect. Later PUTs are then rejected, and the final `bytes B of C` line prints -1. The capacity should be assigned only after the `c < 1` check."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 189, \"explanation\": \"RESIZE assigns the parsed value to cache.capacity before checking it is valid. A bad RESIZE such as `RESIZE 0` or `RESIZE abc` sets the capacity to -1, although a bad command must have no effect. Later PUTs are then rejected, and the final `bytes B of C` line prints -1. The capacity should be assigned only after the `c < 1` check.\"}]}\n```",
+ "cost": 0.0323639,
+ "found": true
+}

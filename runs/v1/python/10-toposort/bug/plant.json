@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "10-toposort",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.016288
+  }
+ ],
+ "ok": true,
+ "lines": [
+  27
+ ]
+}

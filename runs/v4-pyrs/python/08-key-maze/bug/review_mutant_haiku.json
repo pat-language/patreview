@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 18,
+   "explanation": "The move order D, R, L, U is not ASCII order (D < L < R < U). BFS with first-visit parent pointers only yields the lexicographically smallest shortest walk when neighbours are expanded in ASCII order. Counterexample: the 3x3 maze '.S.' / '.#.' / '.G.' has shortest walks LDDR and RDDL (4 steps). The code expands R before L, so it prints 'RDDL' instead of 'LDDR'."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 18, \"explanation\": \"The move order D, R, L, U is not ASCII order (D < L < R < U). BFS with first-visit parent pointers only yields the lexicographically smallest shortest walk when neighbours are expanded in ASCII order. Counterexample: the 3x3 maze '.S.' / '.#.' / '.G.' has shortest walks LDDR and RDDL (4 steps). The code expands R before L, so it prints 'RDDL' instead of 'LDDR'.\"}]}",
+ "cost": 0.0036103000000000003,
+ "found": true
+}

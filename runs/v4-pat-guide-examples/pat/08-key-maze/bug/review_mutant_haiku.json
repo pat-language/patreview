@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 78,
+   "explanation": "The neighbour order is D, R, L, U, but the task's tie-break is ASCII order D < L < R < U. BFS takes the first-discovered parent, so when a left-first and a right-first shortest walk both exist, the program returns the R-first one. For a 3x3 maze with rows `.S.`, `.#.`, `.G.`, the correct answer is `4 LDDR`, but this code returns `4 RDDL`. Expanding in D, L, R, U order fixes it."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 78, \"explanation\": \"The neighbour order is D, R, L, U, but the task's tie-break is ASCII order D < L < R < U. BFS takes the first-discovered parent, so when a left-first and a right-first shortest walk both exist, the program returns the R-first one. For a 3x3 maze with rows `.S.`, `.#.`, `.G.`, the correct answer is `4 LDDR`, but this code returns `4 RDDL`. Expanding in D, L, R, U order fixes it.\"}]}",
+ "cost": 0.005077589999999999,
+ "found": false
+}

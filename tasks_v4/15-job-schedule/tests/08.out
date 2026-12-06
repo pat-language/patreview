@@ -1,0 +1,127 @@
+critical 24
+path D -> g -> ituu -> cr -> w -> wyk -> thqq -> mrdt -> ejna
+job D es 0 ef 3 slack 0
+job I8p es 0 ef 3 slack 19
+job Ih es 0 ef 3 slack 21
+job Kvfh es 0 ef 3 slack 21
+job Lehx es 7 ef 9 slack 15
+job Lj es 3 ef 5 slack 19
+job Q es 0 ef 2 slack 22
+job Rq es 12 ef 13 slack 11
+job V es 0 ef 1 slack 18
+job byc es 0 ef 1 slack 23
+job cb es 0 ef 4 slack 20
+job cr es 5 ef 9 slack 0
+job d es 3 ef 4 slack 18
+job e es 9 ef 10 slack 10
+job ejna es 20 ef 24 slack 0
+job eyj es 0 ef 4 slack 12
+job f es 0 ef 2 slack 20
+job fU es 20 ef 24 slack 0
+job fczj es 0 ef 4 slack 20
+job fnyc es 13 ef 16 slack 8
+job g es 3 ef 4 slack 0
+job h es 0 ef 3 slack 17
+job hDqb es 8 ef 9 slack 11
+job hij es 0 ef 4 slack 20
+job i es 5 ef 8 slack 11
+job it es 16 ef 17 slack 3
+job ituu es 4 ef 5 slack 0
+job k es 0 ef 1 slack 23
+job ki es 4 ef 6 slack 18
+job kj es 16 ef 20 slack 4
+job kr es 16 ef 20 slack 2
+job l es 4 ef 7 slack 2
+job laG es 2 ef 4 slack 20
+job lvyy es 0 ef 3 slack 18
+job mai es 5 ef 7 slack 17
+job mrdt es 16 ef 20 slack 0
+job nd es 0 ef 4 slack 20
+job nuhc es 10 ef 14 slack 10
+job o es 0 ef 1 slack 23
+job omyn es 9 ef 12 slack 11
+job on es 13 ef 17 slack 7
+job phO es 8 ef 9 slack 15
+job qn es 3 ef 4 slack 16
+job qq es 15 ef 16 slack 6
+job qx_l es 0 ef 3 slack 10
+job rs es 0 ef 3 slack 15
+job rvr es 20 ef 22 slack 2
+job sdz es 0 ef 2 slack 16
+job t es 0 ef 3 slack 16
+job th es 4 ef 5 slack 4
+job thqq es 15 ef 16 slack 0
+job tin es 0 ef 1 slack 18
+job u es 0 ef 1 slack 15
+job ub es 16 ef 18 slack 6
+job uc es 0 ef 1 slack 19
+job w es 9 ef 13 slack 0
+job wyk es 13 ef 15 slack 0
+job xd es 1 ef 3 slack 18
+job y es 0 ef 2 slack 21
+job yd es 3 ef 7 slack 17
+schedule
+D 0 3 1
+qx_l 0 3 2
+eyj 0 4 3
+g 3 4 1
+rs 3 6 2
+ituu 4 5 1
+l 4 7 3
+cr 5 9 1
+th 6 7 2
+u 7 8 2
+i 7 10 3
+sdz 8 10 2
+w 9 13 1
+t 10 13 2
+h 10 13 3
+wyk 13 15 1
+V 13 14 2
+lvyy 13 16 3
+tin 14 15 2
+thqq 15 16 1
+I8p 15 18 2
+mrdt 16 20 1
+kr 16 20 3
+e 18 19 2
+hDqb 19 20 2
+it 20 21 1
+qn 20 21 2
+uc 20 21 3
+xd 21 23 1
+cb 21 25 2
+ejna 21 25 3
+f 23 25 1
+fU 25 29 1
+fczj 25 29 2
+hij 25 29 3
+kj 29 33 1
+nd 29 33 2
+nuhc 29 33 3
+omyn 33 36 1
+on 33 37 2
+yd 33 37 3
+Ih 36 39 1
+Kvfh 37 40 2
+d 37 38 3
+fnyc 38 41 3
+qq 39 40 1
+y 40 42 1
+Lehx 40 42 2
+Lj 41 43 3
+Q 42 44 1
+ki 42 44 2
+laG 43 45 3
+mai 44 46 1
+rvr 44 46 2
+ub 45 47 3
+Rq 46 47 1
+byc 46 47 2
+k 47 48 1
+o 47 48 2
+phO 47 48 3
+makespan 48
+worker 1 busy 48
+worker 2 busy 48
+worker 3 busy 48

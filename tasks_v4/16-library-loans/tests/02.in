@@ -1,0 +1,32 @@
+
+borrow 5 ann
+borrow ann B1
+borrow 5 Ann B1
+borrow 5 ann b1
+Borrow 5 ann B1
+pay 5 ann 1
+pay 5 ann 1.5
+pay 5 ann 0.00
+pay 5 ann -1.00
+pay 5 ann 12345678.00
+join 5
+join 5 ann 0
+join 5 ann 2 3
+join 5 ann x
+addbook 5 B1
+addbook 5 B1 0
+addbook 5 b1 2
+report
+report 5 x
+return 5 ann B1 extra
+renew -5 ann B1
+reserve 1234567890 ann B1
+lend 5 ann B1
+report 5.0
+join 5 an1
+addbook 5 B_1 1
+  
+join 7 ann
+join 6 bob
+join 7 bob
+join 007 ann

@@ -1,0 +1,20 @@
+{"lang": "pat", "task": "01-revcomp", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.31226200000000004, "solved_round": 0}
+{"lang": "pat", "task": "02-kmer-top", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.315194, "solved_round": 0}
+{"lang": "pat", "task": "03-gc-window", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.30730799999999997, "solved_round": 0}
+{"lang": "pat", "task": "04-csv-groupby", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.32016, "solved_round": 0}
+{"lang": "pat", "task": "05-fastq-filter", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.31220600000000004, "solved_round": 0}
+{"lang": "pat", "task": "06-matmul", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.322484, "solved_round": 0}
+{"lang": "pat", "task": "07-bed-merge", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.030620800000000004, "solved_round": 0}
+{"lang": "pat", "task": "08-edit-align", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0276408, "solved_round": 0}
+{"lang": "pat", "task": "09-newick-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": false, "passed": 0, "total": 10}, {"round": 1, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.11758350000000001, "solved_round": 1}
+{"lang": "pat", "task": "10-toposort", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0373748, "solved_round": 0}
+{"lang": "pat", "task": "11-shortest-path", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.038796800000000006, "solved_round": 0}
+{"lang": "pat", "task": "12-rpn-calc", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 8, "total": 10}, {"round": 1, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.100855, "solved_round": 1}
+{"lang": "pat", "task": "13-ini-config", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0432468, "solved_round": 0}
+{"lang": "pat", "task": "14-histogram", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0283848, "solved_round": 0}
+{"lang": "pat", "task": "15-rle", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.033706799999999995, "solved_round": 0}
+{"lang": "pat", "task": "16-components", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.024702800000000004, "solved_round": 0}
+{"lang": "pat", "task": "17-flagstat", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.032280800000000005, "solved_round": 0}
+{"lang": "pat", "task": "18-longest-orf", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.032210800000000005, "solved_round": 0}
+{"lang": "pat", "task": "19-ledger", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0408168, "solved_round": 0}
+{"lang": "pat", "task": "20-running-stats", "model": "sonnet", "rounds": [{"round": 0, "compiled": true, "passed": 10, "total": 10}], "cost_usd": 0.0383208, "solved_round": 0}

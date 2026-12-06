@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "09-newick-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 48,
+   "explanation": "The fractional part is stored in thousandths, so it must be padded to 3 digits (`while n < 3`). Padding only to 2 makes `0.1` count as 10 thousandths (0.010) instead of 100, and `0.25` count as 250 but `0.5` as 50. For example, Example 1 prints the wrong length."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 48, \"explanation\": \"The fractional part is stored in thousandths, so it must be padded to 3 digits (`while n < 3`). Padding only to 2 makes `0.1` count as 10 thousandths (0.010) instead of 100, and `0.25` count as 250 but `0.5` as 50. For example, Example 1 prints the wrong length.\"}]}\n```",
+ "cost": 0.017408,
+ "found": true
+}

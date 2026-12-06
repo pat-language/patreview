@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "18-longest-orf",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.022242
+  }
+ ],
+ "ok": true,
+ "lines": [
+  35
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "17-flagstat",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 27,
+   "explanation": "mapq30 must count records with MAPQ >= 30, but the code uses `mapq > 30`, so records with MAPQ exactly 30 are not counted. In example 2, r9 has MAPQ 30 and should be counted to give mapq30 = 3."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 27, \"explanation\": \"mapq30 must count records with MAPQ >= 30, but the code uses `mapq > 30`, so records with MAPQ exactly 30 are not counted. In example 2, r9 has MAPQ 30 and should be counted to give mapq30 = 3.\"}]}",
+ "cost": 0.012684,
+ "found": true
+}

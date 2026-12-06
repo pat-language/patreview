@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "14-histogram",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.016300000000000002,
+ "solved_round": 0
+}

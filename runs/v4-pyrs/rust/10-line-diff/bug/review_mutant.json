@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 156,
+   "explanation": "Grouping uses `< 2 * c`, but changes separated by at most 2c keeps belong to the same group, so the condition should be `<= 2 * c`. With c=0, adjacent changes such as `-z`, `+x`, `+` are split into separate hunks (Example 2 would fail). In general, changes separated by exactly 2c keeps are wrongly split into two touching hunks."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 156, \"explanation\": \"Grouping uses `< 2 * c`, but changes separated by at most 2c keeps belong to the same group, so the condition should be `<= 2 * c`. With c=0, adjacent changes such as `-z`, `+x`, `+` are split into separate hunks (Example 2 would fail). In general, changes separated by exactly 2c keeps are wrongly split into two touching hunks.\"}]}\n```",
+ "cost": 0.027914,
+ "found": true
+}

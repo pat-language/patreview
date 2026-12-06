@@ -1,0 +1,156 @@
+event oncall 2012-10-28 02:30 1 weekly TU,MO,TH,SA,FR,SU,WE until 2024-01-29
+event bday 2018-12-11 05:49 1 yearly until 2073-06-07
+event z_13 2024-05-28 23:59 159 daily count 19
+agenda 2089-10-03 2090-10-24
+cancel gym28 2073-02-12
+event rent 2035-02-28 00:30 120 weekly FR,WE until 2039-02-06
+event z 2024-06-21 05:01 1440 monthly until 2067-11-02
+event rent_6 2052-07-23 00:30 90 monthly count 34
+event x1 2023-12-31 04:13 120 daily count 32
+agenda 1900-02-28 1900-11-15
+agenda 1920-03-18 1920-08-11
+event trip 2071-03-14 23:59 2000 monthly until 2075-02-27
+conflicts 2077-07-05
+event bday0 2006-07-09 00:00 24 weekly SU,TU,SA,MO,TH until 2006-07-09
+event Sync_298 2061-08-10 00:53 90
+event x1_8 1965-03-03 23:59 1440
+event review62 2070-03-02 00:30 60
+event oncall_10 2090-01-03 00:00 90 weekly MO,SU,TU,FR until 2090-02-28
+event lunch93 2023-02-28 11:00 2000
+conflicts 1928-11-11
+event trip7 1900-02-28 20:00 600 weekly MO,WE,TH,FR,SU until 1950-02-28
+conflicts 1959-09-05
+event gym93 2048-12-31 00:16 60 daily count 35
+event oncall58 2093-09-18 00:59 1440 yearly count 1
+event Sync_230 1975-07-09 24:00 90 daily count 32
+event gym28 1937-12-17 00:59 2000 yearly until 2062-01-28
+event x151 2051-03-15 23:00 2000 monthly until 2051-03-15
+event x1_21 2009-02-10 00:59 60 weekly SU,MO,WE,TH,SA,TU until 2020-04-18
+event bday_25 2025-06-27 23:38 1
+event standup 1956-03-02 23:19 275 weekly WE until 1961-04-08
+event gym 2064-04-13 23:00 15 daily until 2089-04-17
+event trip 2100-12-31 21:37 1
+agenda 1998-04-16 1999-04-28
+event lunch14 1914-02-28 -1:00 1440 monthly until 1920-11-10
+event B 2082-07-12 23:30 30 daily count 55
+event x112 1926-05-21 17:00 279 monthly count 24
+event review 2000-01-28 23:05 10080 weekly TH,SU,TU,MO count 55
+agenda 1977-12-05 1977-12-22
+event lunch 1976-11-25 11:44 1
+event Sync_2 2100-01-29 17:00 1440 yearly until 2100-12-29
+cancel bday79 1943-01-31
+event Sync_259 1925-02-28 00:00 2000 monthly count 55
+event gym17 2009-01-15 23:00 120 monthly count 27
+event bday22 2082-01-27 23:30 120 weekly TH until 2100-10-31
+cancel B 2082-07-12
+event standup80 2023-01-31 01:55 241 monthly until 2024-02-28
+event night 2075-08-11 16:21 8 yearly count 44
+event night_33 2068-09-19 23:30 184 daily until 2068-09-19
+event night_35 2000-02-01 1200 600
+event Sync_2_37 2058-10-25 00:03 30 daily times 3
+event a 2000-02-29 00:25 1
+agenda 2048-08-11 2049-08-17
+cancel x1_8 2000-02-28
+conflicts 2085-07-18
+cancel gym17 2100-02-01
+agenda 2090-01-07 2090-07-03
+cancel Sync_2_37 2058-10-25
+cancel night 2018-04-16
+cancel lunch14 1900-02-01
+cancel night_35 2038-10-10
+agenda 2058-08-21 2059-07-13
+cancel rent 2035-02-28
+conflicts 2100-02-01
+agenda 2100-02-28 2100-10-01
+agenda 1956-01-15 1956-02-13
+cancel x151 2000-12-01
+agenda 1958-11-15 1959-06-24
+agenda 2098-11-27 2099-09-26
+agenda 1919-10-04 1920-01-25
+cancel Sync_259 1909-08-28
+agenda 2023-01-30 2023-11-12
+cancel Sync_259 1908-06-12
+cancel oncall58 2000-02-29
+cancel lunch14 2100-02-28
+conflicts 2093-06-15
+cancel gym28 2061-06-09
+cancel night_35 2000-02-01
+cancel bday22 1935-12-31
+conflicts 2060-04-11
+cancel oncall58 2080-12-04
+cancel x1 1926-09-28
+agenda 2100-06-11 2100-09-09
+conflicts 1983-10-13
+cancel gym 1969-03-13
+conflicts 1918-12-08
+agenda 1993-01-12 1993-07-10
+conflicts 2064-10-28
+cancel x1_21 2009-02-10
+cancel standup80 2023-01-31
+Event a 2024-01-01 10:00 5
+agenda 1996-04-28 1997-05-19
+cancel x1_8 1965-03-03
+agenda 1913-07-16 2000-02-30
+cancel Sync_230 2075-10-27
+agenda 1937-06-03 24-01-01
+cancel x1 2023-12-31
+agenda 1900-07-28 1901-08-10
+cancel x112 2029-04-24
+agenda 1992-04-28 1993-03-18
+cancel lunch14 1967-02-11
+cancel a 1939-05-28
+conflicts 1959-03-03
+cancel rent_6 1913-02-07
+agenda 1988-08-03 1989-01-07
+agenda 2072-12-11 2073-06-20
+cancel rent_6 2052-07-23
+cancel nobody 1983-03-06
+conflicts 1989-08-25
+agenda 2024-01-29 2025-02-26
+agenda 2098-11-04 2099-01-21
+cancel z_13 1900-02-01
+cancel bday22 1900-01-01
+conflicts 1994-11-04
+conflicts 2023-01-28
+cancel gym17 2009-01-15
+cancel bday0 1981-02-26
+conflicts 1988-02-21
+cancel Sync_298 2061-08-10
+cancel bday0 2024-02-29
+agenda 2000-12-28 2001-04-06
+cancel bday0 2006-07-09
+cancel B 1988-05-21
+conflicts 2023-08-01
+conflicts 2068-12-09
+cancel standup 1956-03-02
+cancel standup 2036-12-08
+cancel review 1988-12-09
+agenda 2024-04-04 2024-08-15
+cancel B 1900-01-28
+cancel oncall 2012-10-28
+cancel x112 1934-11-22
+cancel bday79 1930-10-14
+agenda 2023-02-28 2023-05-13
+cancel Sync_230 1975-07-09
+cancel bday22 2065-07-22
+agenda 1900-12-29 1901-01-14
+conflicts 2100-01-31
+cancel x1_8 2001-06-14
+cancel review 1992-06-27
+conflicts 2074-02-12
+cancel trip7 1900-02-28
+agenda 1979-08-22 1979-09-25
+cancel review 2037-04-23
+conflicts 1934-09-15
+cancel bday 2042-05-21
+conflicts 1922-10-04
+cancel bday 1903-01-29
+conflicts 2017-06-24
+cancel Sync_230 2098-06-04
+agenda 1916-04-20 1916-05-05
+agenda 1950-02-28 1951-02-04
+cancel lunch 1900-12-31
+agenda 2095-07-25 2096-05-18
+conflicts 2024-12-29
+agenda 2024-06-30 2025-04-15
+list

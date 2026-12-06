@@ -1,0 +1,10 @@
+func pair(a, b)
+    return a * 10 + b
+end
+func one(a)
+    print a
+    return a
+end
+print pair(1, 2), one(3)
+print pair(one(4), one(5))
+print 7, one(1 / 0, 2)

@@ -1,0 +1,34 @@
+k,name,v,w
+1,apple,10,3
+2,pear,-4,0
+3,"a,b",7,-2
+4,fig,10,
+5,,0,8
+---
+SELECT zz
+SELECT k, zz, yy
+SELECT SUM(name)
+SELECT AVG(name), SUM(zz)
+SELECT SUM(w)
+SELECT k WHERE v = 'x'
+SELECT k WHERE 'x' = v
+SELECT k WHERE name < 3
+SELECT k WHERE zz = 3
+SELECT k WHERE 3 = zz
+SELECT k WHERE 1 = 'a'
+SELECT k WHERE v = name
+SELECT k, COUNT(*)
+SELECT COUNT(*), k
+SELECT COUNT(*) ORDER BY k
+SELECT k ORDER BY COUNT(*)
+SELECT name, SUM(v) GROUP BY k
+SELECT k GROUP BY zz
+SELECT zz GROUP BY k
+SELECT SUM(name) WHERE v = 'q' GROUP BY zz
+SELECT k WHERE v = 'q' AND name = 1 GROUP BY name
+SELECT K
+SELECT Name
+SELECT k GROUP BY k ORDER BY v
+SELECT k GROUP BY k ORDER BY MIN(name)
+SELECT MIN(name), MAX(name), MIN(w), MAX(w) GROUP BY v
+SELECT v, AVG(k) GROUP BY v ORDER BY AVG(k) DESC

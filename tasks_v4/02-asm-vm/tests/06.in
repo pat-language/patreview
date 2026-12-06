@@ -1,0 +1,401 @@
+    
+  store r0
+lab2: pop
+  swap
+    
+jz undefined_here
+  store r0
+  
+lab8: pop
+  load r3
+  push 3
+  print
+    
+  jz lab2
+  add
+load R1
+push +4
+  add
+  store r0
+  store r0
+  store r0
+  dup
+lab22: pop
+    
+  store r0
+  push 3
+  swap
+  dup
+  load r3
+  jnz lab22
+lab2: push 1
+  push 3
+lab22: push 1
+  swap
+  dup
+lab22: push 1
+lab36:  ; here
+  print
+  load r3
+  
+    
+push
+lab42:  ; here
+    
+  load r3
+push 1.5
+lab46:
+  push 3
+  add
+  push 3
+  
+  add
+  jmp zz
+  print
+    
+  call lab36
+  load r3
+lab36: push 1
+  store r0
+lab8: push 1
+jmp
+  push 3
+  
+  
+  swap
+    
+  print
+lab67:
+lab42: push 1
+  
+  swap
+  add
+  jnz lab36
+  
+  print
+  dup
+    
+lab77:  ; here
+  store r0
+  dup
+  store r0
+  store r0
+  jnz lab46
+  store r0
+  print
+lab85: pop
+push 1 2
+  print
+  load r3
+  load r3
+  swap
+push 1 2
+  swap
+  add
+    
+  load r3
+  print
+  dup
+lab98:
+  jz later_label
+  dup
+  store r0
+  call lab2
+  store r0
+  dup
+  store r0
+  
+  store r0
+  store r0
+  print
+lab110: pop
+  swap
+  swap
+  
+  add
+  dup
+  jz zz
+  load r3
+  store r0
+  print
+  push 3
+  add
+  add
+  push 3
+  dup
+  
+  jmp lab42
+  store r0
+store r1 r2
+  
+lab130: pop
+  store r0
+    
+push --3
+push --3
+  store r0
+    
+  print
+  print
+  print
+lab140: pop
+  store r0
+  push 3
+  
+  
+    
+  store r0
+  load r3
+  print
+lab149: pop
+  push 3
+  print
+  add
+  dup
+lab154:
+  add
+store r
+  push 3
+  add
+  swap
+  print
+  
+  call lab22
+  print
+call nope
+  swap
+  jmp lab77
+  load r3
+store r1 r2
+  load r3
+add 1
+  store r0
+  dup
+  load r3
+  push 3
+lab175: pop
+  store r0
+  swap
+lab178: pop
+  add
+  
+  push 3
+  print
+  push 3
+  push 3
+print it
+  load r3
+  print
+    
+  
+lab175: push 1
+push 1.5
+  print
+lab193: pop
+  dup
+  dup
+  load r3
+  swap
+  dup
+  load r3
+  add
+  add
+  jz lab175
+x: x: pop
+  store r0
+  swap
+  store r0
+  swap
+lab46: push 1
+  store r0
+  load r3
+    
+  load r3
+    
+  push 3
+  call lab175
+  
+  swap
+  print
+lab140: push 1
+  push 3
+  
+  swap
+  load r3
+a:b: pop
+    
+    
+  add
+  add
+  swap
+load r8
+  print
+  dup
+  store r0
+  jnz lab67
+  jz lab130
+  swap
+lab237:
+  load r3
+  add
+  dup
+  store r0
+  add
+lab110: push 1
+  
+  store r0
+lab246:  ; here
+  print
+  store r0
+  print
+  push 3
+  
+lab252:
+  
+  push 3
+  add
+  swap
+  
+  push 3
+  
+  jz lab237
+  print
+  push 3
+  print
+  
+  print
+  store r0
+  store r0
+  
+push 1.5
+lab36: push 1
+    
+  jnz lab67
+  jmp lab149
+  add
+  jz lab77
+  store r0
+    
+  load r3
+store r
+lab67: push 1
+  swap
+  store r0
+  jmp lab36
+lab130: push 1
+  add
+  swap
+  
+  jnz lab193
+jmp a:
+  add
+push 1 2
+  swap
+  print
+  push 3
+    
+    
+  push 3
+  store r0
+  store r0
+lab85: push 1
+  call lab175
+  jnz lab252
+  
+lab237: push 1
+  dup
+  swap
+  load r3
+  
+  dup
+  
+  add
+  dup
+  
+lab314:  ; here
+  add
+  push 3
+  store r0
+  
+  push 3
+1x: halt
+lab67: push 1
+  
+  store r0
+  call lab237
+    
+  push 3
+  print
+  print
+  dup
+  
+  push 3
+  load r3
+    
+  dup
+  store r0
+  push 3
+    
+  store r0
+  dup
+  jnz lab237
+  load r3
+  push 3
+  print
+  jmp lab193
+    
+  add
+  call lab314
+  swap
+  
+lab350:  ; here
+lab351:  ; here
+  call lab178
+  load r3
+lab350: push 1
+store r1 r2
+  dup
+  add
+  load r3
+  add
+  print
+  jz lab149
+  push 3
+  load r3
+  jnz lab130
+  push 3
+  add
+lab367: pop
+  swap
+  
+  load r3
+  
+  print
+  call lab85
+x: x: pop
+  push 3
+  dup
+  add
+  
+  jmp lab140
+  load r3
+  dup
+push +4
+  dup
+  jmp lab130
+  swap
+  print
+  print
+  jnz lab130
+  call lab67
+    
+lab391:  ; here
+push 1234567890123456789
+lab393: pop
+  swap
+  
+  swap
+  load r3
+  add
+lab178: push 1
+later_label: halt

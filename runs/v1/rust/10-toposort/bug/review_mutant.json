@@ -1,0 +1,18 @@
+{
+ "lang": "rust",
+ "task": "10-toposort",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 49,
+   "explanation": "The heap orders by (first-seen index, name), so the smallest node is chosen by input order, not by name. For example 1 it outputs tie before socks, which is wrong. The key must be the name (ASCII order). The same bug is on line 61."
+  },
+  {
+   "line": 61,
+   "explanation": "Same ordering bug as line 49: pushes (index, name) so ties are broken by first appearance rather than by name."
+  }
+ ],
+ "raw": "The heap is keyed by `(i, name)`, where `i` is the node's first-seen index. The tuple compares `i` first, so nodes come out in order of first appearance rather than by name. The task requires plain ASCII name order. Example 1 shows the failure: `shirt` is first seen, then `tie`, `jacket`, `trousers`, `shoes`, `socks`, `belt`, `watch`. After `shirt`, the ready nodes are `tie` (index 1), `trousers` (index 3) and `socks` (index 5). The program outputs `tie` before `socks`, while the expected output has `socks` first. The key should be `(name, i)` or just the name.\n\nA smaller issue is the self-loop. The edge (a, a) gives `a` an in-degree of 1 that is never cleared. So `a` never enters the heap and the count falls short of n, which correctly reports a cycle. This part is fine.\n\nThe `\\r` handling treats a carriage return as whitespace. The input is specified as `\\n`-terminated ASCII, so this does not matter.\n\n```json\n{\"bugs\": [{\"line\": 49, \"explanation\": \"The heap orders by (first-seen index, name), so the smallest node is chosen by input order, not by name. For example 1 it outputs tie before socks, which is wrong. The key must be the name (ASCII order). The same bug is on line 61.\"}, {\"line\": 61, \"explanation\": \"Same ordering bug as line 49: pushes (index, name) so ties are broken by first appearance rather than by name.\"}]}\n```",
+ "cost": 0.014862,
+ "found": true
+}

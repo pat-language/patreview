@@ -1,0 +1,21 @@
+{
+ "lang": "pat",
+ "task": "02-kmer-top",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 2,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.1050067,
+ "solved_round": 1
+}

@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "11-regex-match",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.010398300000000001
+}

@@ -1,0 +1,88 @@
+{
+ "compiled": true,
+ "passed": 2,
+ "total": 10,
+ "tests": [
+  {
+   "test": "01",
+   "ok": true
+  },
+  {
+   "test": "02",
+   "ok": true
+  },
+  {
+   "test": "03",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "A\t6\nC\t5\n",
+   "expected_code": 0
+  },
+  {
+   "test": "04",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "ACGT\t2\nCGTA\t2\nAATT\t1\nCATG\t1\nGCGC\t1\nGTAC\t1\nTTAA\t1\n",
+   "expected_code": 0
+  },
+  {
+   "test": "05",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "AA\t22\nCC\t17\nAG\t16\nCA\t16\nGA\t14\nAC\t13\nGC\t10\nCG\t8\nTA\t8\nAT\t5\n",
+   "expected_code": 0
+  },
+  {
+   "test": "06",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "AGGGCC\t3\n",
+   "expected_code": 0
+  },
+  {
+   "test": "07",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "AAAAAAAAAAAA\t12\nAAAAAAAACAAA\t7\nAAAAAAAAAACA\t5\nAAGAAAAAAAAC\t5\nAAAAGAAAAAAA\t4\nAAAGAAAAAAAA\t4\nAAAAAAAAAAAC\t3\n",
+   "expected_code": 0
+  },
+  {
+   "test": "08",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "AAA\t26\nCCC\t2\nCCG\t2\n",
+   "expected_code": 0
+  },
+  {
+   "test": "09",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "AAAAAAAA\t259\nAGAAAAAA\t102\nAAAATAAA\t101\nAAAACAAA\t99\nAAAGAAAA\t99\nAAAAAGAA\t97\nAAATAAAA\t96\nTAAAAAAA\t94\nAAAAAAAT\t93\nAAAAAATA\t91\nGAAAAAAA\t90\nAAAAAAGA\t89\nAAAAATAA\t89\nAAAAAAAG\t88\nAAAAGAAA\t88\nAAAAAACA\t87\nAAAAACAA\t86\nAAGAAAAA\t85\nAACAAAAA\t81\nAATAAAAA\t80\nAAAAAAAC\t79\nATAAAAAA\t78\nAAACAAAA\t76\nACAAAAAA\t71\nCAAAAAAA\t70\n",
+   "expected_code": 0
+  },
+  {
+   "test": "10",
+   "ok": false,
+   "stdout": "",
+   "stderr": "panic: RuntimeError: integer overflow\n",
+   "code": 1,
+   "expected": "ACGTACGTACG\t2396\nGTACGTACGTA\t2394\nCCCCCCCCCCC\t21\nCCCCCCCCCCA\t15\nCGCCCCCCCCC\t14\nCCCACCCCACC\t13\nCCCCCCCCCAC\t13\nCCCCCCCCACC\t12\nCCCGCCCCCCC\t12\nCCGCCCCCCCC\t12\nGCCCCCCCCCC\t12\nCCACCCCACCC\t11\nCCCCCCGCCCC\t11\nCCCACCCCCCC\t10\nCCCCACCCCAC\t10\nCCCCCACCCCC\t10\nCCCCCCACCCC\t10\nCCCCCCCACCC\t10\nACCCCCCCCCC\t9\nAGGGGTGGGGG\t9\nCCCCCCCCCCG\t9\nCCCCCCCGCGC\t9\nCCCCGCCCCCA\t9\nCCCCTCCACCC\t9\nCCTCCCCCGCC\t9\nCTCCCCCCGCC\t9\nCTCGCCCCCCC\t9\nGCCCACCCCCC\t9\nGCCCCCACCCC\t9\nGGGGGGGGGGA\t9\n",
+   "expected_code": 0
+  }
+ ],
+ "_task": "tasks/02-kmer-top"
+}

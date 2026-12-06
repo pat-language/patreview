@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v2/pat/02-kmer-top/round0/sol.pat: error: 60:24: type (int, str) does not satisfy the bound `T: Ord`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/02-kmer-top"
+}

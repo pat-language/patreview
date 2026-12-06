@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.1922019
+}

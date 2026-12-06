@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0292899
+}

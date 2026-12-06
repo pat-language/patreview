@@ -1,0 +1,568 @@
+@@ -5,5 +5,5 @@
+ x
+ }
+-
++}
+ x
+ return 0;
+@@ -12,3 +12,3 @@
+   i++;
+ y
+-{
++int  i;
+2 deleted, 2 inserted, 12 kept
+@@ -15 +14,0 @@
+-return 0;
+@@ -16,0 +16 @@
++{
+@@ -21 +20,0 @@
+-  i++;
+@@ -30 +29 @@
+-return 0;
++
+@@ -32,0 +32 @@
++  i++;
+@@ -40 +40 @@
+-return 0;
++  i++;
+@@ -42 +42 @@
+-x
++{
+@@ -49,0 +50 @@
++int i;
+5 deleted, 6 inserted, 45 kept
+@@ -1,29 +1,27 @@
+ int i;
++}
+ 
+-  i++;
++y
+ }
+ y
+-
+ x
+ int i;
+   i++;
++y
+   i++;
+ }
+-x
+ return 0;
+ int i;
+-return 0;
++y
+ {
+-int i;
+-}
+ {
++{
+   i++;
+ 
+   i++;
+ }
+ return 0;
+-x
+ {
+ {
+   i++;
+ y
+7 deleted, 5 inserted, 29 kept
+@@ -1,6 +1,7 @@
+ x
+ 
+ }
++x
+ y
+ 
+ return 0;
+@@ -19,16 +20,17 @@
+ y
+ }
+ x
+-
++x
+ {
++y
+ x
+ }
+ int i;
+ y
++return 0;
+ {
+ return 0;
+ 
+-return 0;
+ 
+   i++;
+ y
+@@ -36,7 +38,6 @@
+ int i;
+ }
+ int i;
+-y
+ }
+ {
+ int i;
+3 deleted, 4 inserted, 46 kept
+@@ -4,3 +4,2 @@
+ y
+-  i++;
+ 
+@@ -9,3 +8,2 @@
+ x
+-x
+ }
+@@ -16,7 +14,7 @@
+ 
+-}
++  i++;
+ }
+ x
++int i;
+ return 0;
+-x
+ }
+@@ -29,3 +27,3 @@
+   i++;
+-
++  i++;
+ x
+@@ -42,4 +40,5 @@
+   i++;
+-int i;
+ }
++
++}
+   i++;
+6 deleted, 5 inserted, 50 kept
+@@ -1,20 +1,22 @@
+ y
+ int i;
+ int i;
+ int i;
++int i;
+ 
+ 
+   i++;
+ }
++  i++;
+ {
+ }
+ }
+ y
+ 
+ 
+ int i;
+-  i++;
++{
+ int i;
+ int i;
+ y
+ return 0;
+@@ -22,8 +24,9 @@
+ 
+ x
+ {
+ 
++return 0;
+ {
+   i++;
+ y
+ int i;
+1 deleted, 4 inserted, 34 kept
+@@ -6 +6 @@
+-{
++}
+@@ -14,0 +15 @@
++
+@@ -15,0 +17 @@
++y
+@@ -26,2 +28 @@
+-{
+-{
++int i;
+3 deleted, 4 inserted, 25 kept
+@@ -2,8 +2,9 @@
+ {
+ }
+ 
+-}
++{
+   i++;
+ }
+ {
+ int i;
++  i++;
+1 deleted, 2 inserted, 8 kept
+@@ -1 +0,0 @@
+-int i;
+@@ -4,2 +3,2 @@
+-y
+-  i++;
++}
++x
+3 deleted, 2 inserted, 6 kept
+@@ -4,3 +4,2 @@
+ int i;
+-}
+ return 0;
+@@ -13,3 +12,3 @@
+ }
+-y
++{
+ return 0;
+@@ -20,2 +19,3 @@
+ y
++int i;
+ y
+2 deleted, 2 inserted, 21 kept
+@@ -2,3 +2,3 @@
+ int i;
+-return 0;
++  i++;
+ return 0;
+1 deleted, 1 inserted, 9 kept
+0 deleted, 0 inserted, 2 kept
+@@ -1 +1 @@
+-  i++;
++{
+@@ -5 +4,0 @@
+-  i++;
+@@ -10 +8,0 @@
+-return 0;
+@@ -11,0 +10,2 @@
++int i;
++y
+@@ -20 +20 @@
+-}
++y
+@@ -23,2 +23 @@
+-{
+-return 0;
++y
+@@ -31,2 +30 @@
+-  i++;
+-}
++int i;
+@@ -46,0 +45 @@
++int i;
+8 deleted, 7 inserted, 44 kept
+@@ -10,5 +10,4 @@
+ return 0;
+ x
+-x
+ int i;
+ }
+@@ -19,4 +18,5 @@
+ y
+ 
++return 0;
+   i++;
+ y
+@@ -35,4 +35,4 @@
+ {
+ }
+-
++  i++;
+ 
+2 deleted, 2 inserted, 36 kept
+@@ -1,5 +1,5 @@
+ return 0;
+ return 0;
+-  i++;
++x
+ }
+ int i;
+@@ -10,4 +10,5 @@
+ }
+ 
++  i++;
+ 
+ return 0;
+1 deleted, 2 inserted, 12 kept
+0 deleted, 0 inserted, 6 kept
+0 deleted, 0 inserted, 9 kept
+@@ -3,12 +3,12 @@
+ }
+ 
+-x
++
+ int i;
+   i++;
+ y
++  i++;
+ int i;
+ }
+ y
+-}
+ 
+ y
+@@ -19,5 +19,5 @@
+ 
+ y
+-  i++;
++x
+   i++;
+ {
+@@ -27,5 +27,4 @@
+ {
+ y
+-  i++;
+ int i;
+ }
+@@ -42,4 +41,5 @@
+   i++;
+ 
++
+ y
+ y
+4 deleted, 4 inserted, 41 kept
+@@ -4,7 +4,6 @@
+   i++;
+ {
+ y
+-y
+ 
+ x
+ {
+@@ -12,7 +11,6 @@
+ int i;
+ y
+ 
+-int i;
+ y
+ y
+ y
+@@ -20,13 +18,13 @@
+ 
+ {
+ y
+-y
++  i++;
+ x
+   i++;
+ int i;
+ {
+ 
+-  i++;
++return 0;
+ x
+ 
+ y
+@@ -36,8 +34,7 @@
+ 
+ y
+ int i;
+-int i;
+-return 0;
++y
+ int i;
+   i++;
+ y
+6 deleted, 3 inserted, 46 kept
+@@ -3,14 +3,13 @@
+ x
+ }
+-}
++x
+ 
+ int i;
+ {
+ int i;
+-{
++
+ int i;
+ 
+ }
+-}
+ int i;
+ y
+@@ -34,10 +33,10 @@
+ int i;
+ return 0;
++return 0;
+ 
+ y
+ int i;
+-int i;
++}
+ int i;
+-{
+ 
+ }
+5 deleted, 4 inserted, 41 kept
+@@ -6,3 +6,3 @@
+ return 0;
+-
++x
+ int i;
+@@ -30,5 +30,3 @@
+ y
+-int i;
+ }
+-}
+ x
+@@ -38,2 +36,3 @@
+ x
++{
+ 
+@@ -43,2 +42,3 @@
+ y
++{
+ int i;
+@@ -58 +58,2 @@
+ 
++  i++;
+3 deleted, 4 inserted, 55 kept
+@@ -3,7 +3,7 @@
+   i++;
+ {
+ y
+-int i;
++return 0;
+ }
+   i++;
+ return 0;
+1 deleted, 1 inserted, 9 kept
+@@ -3,6 +3,7 @@
+   i++;
+ int i;
+ y
+ y
++x
+ {
+ return 0;
+0 deleted, 1 inserted, 8 kept
+@@ -1,7 +1,8 @@
+ y
+ x
+ x
++int i;
+ 
+ {
+ y
+ {
+@@ -23,10 +24,10 @@
+ int i;
+ return 0;
+ }
+ int i;
+-  i++;
+ 
+ {
++  i++;
+ 
+ x
+ y
+1 deleted, 2 inserted, 31 kept
+@@ -12,4 +12,3 @@
+ int i;
+-y
+-}
++
+ }
+@@ -18,3 +17,3 @@
+ return 0;
+-{
++
+ {
+3 deleted, 2 inserted, 20 kept
+@@ -4,0 +5 @@
++  i++;
+@@ -7 +7,0 @@
+-  i++;
+@@ -22,3 +22 @@
+-y
+-{
+-  i++;
++return 0;
+@@ -25,0 +24 @@
++  i++;
+4 deleted, 3 inserted, 24 kept
+@@ -1,11 +1,8 @@
+-{
+ int i;
+ {
+-{
+ }
+ return 0;
+-{
+-return 0;
++x
+ y
+ {
+ x
+@@ -31,11 +28,9 @@
+ int i;
+ {
+ }
+-}
+ return 0;
+ {
+ y
+-}
+   i++;
+ return 0;
+ }
+6 deleted, 1 inserted, 45 kept
+@@ -3 +2,0 @@
+-y
+@@ -5,0 +5 @@
++int i;
+@@ -19 +18,0 @@
+-x
+@@ -26 +24,0 @@
+-{
+@@ -29 +27 @@
+-y
++x
+4 deleted, 2 inserted, 38 kept
+@@ -1,9 +1,9 @@
+ }
+ int i;
+-  i++;
+ int i;
+ int i;
++int i;
+ y
+ x
+ }
+ {
+@@ -20,31 +20,28 @@
+ {
+ {
+ int i;
+   i++;
+-
+-  i++;
++}
+ int i;
+ y
+ {
+-x
+ 
+ {
+ return 0;
+ x
+ {
+-int i;
+   i++;
+ x
+ int i;
+-x
+ y
++
+ y
+ y
+ }
+-int i;
+ x
+ {
+ y
+ x
++y
+   i++;
+ {
+7 deleted, 4 inserted, 43 kept
+0 deleted, 0 inserted, 3 kept
+error: line 1795: bad header

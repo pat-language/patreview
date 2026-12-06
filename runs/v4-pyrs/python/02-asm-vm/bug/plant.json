@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "02-asm-vm",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.046822
+  }
+ ],
+ "ok": true,
+ "lines": [
+  36
+ ]
+}

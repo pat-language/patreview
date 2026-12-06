@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "14-histogram",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 59,
+   "explanation": "The bar length must be floor(count*40/maxcount), but `(c * 40 + maxc - 1) / maxc` computes the ceiling. Example 2 shows it: for count 1 and maxcount 6 the expected bar is 6 `#` (floor of 6.67), and this code prints 7. Use `c * 40 / maxc`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 59, \"explanation\": \"The bar length must be floor(count*40/maxcount), but `(c * 40 + maxc - 1) / maxc` computes the ceiling. Example 2 shows it: for count 1 and maxcount 6 the expected bar is 6 `#` (floor of 6.67), and this code prints 7. Use `c * 40 / maxc`.\"}]}\n```",
+ "cost": 0.0204409,
+ "found": true
+}

@@ -1,0 +1,18 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-15-job-schedule-o75r2a3k/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat; cat guide.md; ls examples; which patc\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-15-job-schedule-o75r2a3k\\ncat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Job scheduling: validate, critical path, simulate on K workers"
+ ]
+]

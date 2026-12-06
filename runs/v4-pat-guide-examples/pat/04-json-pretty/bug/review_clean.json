@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "04-json-pretty",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.046013899999999996
+}

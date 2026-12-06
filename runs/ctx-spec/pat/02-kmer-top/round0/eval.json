@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/ctx-spec/pat/02-kmer-top/round0/sol.pat:45:9: error: invalid assignment target",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/02-kmer-top"
+}

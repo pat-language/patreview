@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "04-json-pretty",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 118,
+   "explanation": "The control-character check only rejects codes below 32. The task also lists code 127 (DEL) as a control character, so a raw DEL inside a string should give `control character in string`. This code accepts it and copies it into the output."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 118, \"explanation\": \"The control-character check only rejects codes below 32. The task also lists code 127 (DEL) as a control character, so a raw DEL inside a string should give `control character in string`. This code accepts it and copies it into the output.\"}]}",
+ "cost": 0.00484499,
+ "found": true
+}

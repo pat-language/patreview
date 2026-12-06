@@ -1,0 +1,8 @@
+workers 2
+a 1
+b 2 a
+e 1 a zz e
+c 2 c
+f 1 b b
+g 1 g h
+h 1 g

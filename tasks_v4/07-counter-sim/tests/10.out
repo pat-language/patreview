@@ -1,0 +1,7126 @@
+0 arrive c0
+0 start c0 2
+1 arrive c1
+1 arrive c2
+1 arrive c3
+1 arrive c4
+1 arrive c5
+1 start c3 1
+3 arrive c6
+5 depart c0 2
+5 arrive c7
+5 arrive c8
+5 start c7 3
+5 start c1 2
+6 arrive c9
+7 depart c1 2
+7 arrive c10
+7 arrive c11
+7 start c10 2
+8 depart c3 1
+8 depart c7 3
+8 arrive c12
+8 arrive c13
+8 start c12 1
+8 start c13 3
+10 depart c13 3
+10 arrive c14
+10 arrive c15
+10 arrive c16
+10 arrive c17
+10 start c14 3
+11 depart c12 1
+12 arrive c18
+12 arrive c19
+12 start c18 1
+13 depart c14 3
+13 arrive c20
+14 depart c10 2
+14 arrive c21
+14 arrive c22
+14 start c22 3
+14 start c2 2
+15 arrive c23
+15 arrive c24
+16 arrive c25
+16 arrive c26
+18 arrive c27
+19 depart c2 2
+19 arrive c28
+19 start c23 2
+21 depart c18 1
+21 arrive c29
+21 start c24 1
+23 depart c22 3
+23 arrive c30
+23 arrive c31
+23 arrive c32
+23 arrive c33
+23 arrive c34
+23 arrive c35
+23 arrive c36
+23 arrive c37
+23 start c25 3
+24 arrive c38
+24 arrive c39
+24 arrive c40
+26 depart c23 2
+26 depart c25 3
+26 arrive c41
+26 arrive c42
+26 arrive c43
+26 arrive c44
+26 arrive c45
+26 arrive c46
+26 start c29 3
+26 start c35 2
+27 arrive c47
+27 arrive c48
+28 abandon c17
+29 depart c24 1
+29 abandon c34
+29 arrive c49
+29 start c37 1
+30 depart c29 3
+30 arrive c50
+30 arrive c51
+30 start c39 3
+31 depart c37 1
+31 depart c39 3
+31 arrive c52
+31 start c42 1
+31 start c44 3
+32 arrive c53
+33 depart c42 1
+33 depart c35 2
+33 start c45 1
+33 start c52 2
+34 depart c45 1
+34 depart c44 3
+34 arrive c54
+35 arrive c55
+35 arrive c56
+35 start c55 1
+36 arrive c57
+36 arrive c58
+36 arrive c59
+36 start c57 3
+37 arrive c60
+38 arrive c61
+38 arrive c62
+39 depart c52 2
+39 arrive c63
+39 arrive c64
+39 arrive c65
+39 arrive c66
+39 arrive c67
+39 start c62 2
+40 depart c55 1
+40 start c63 1
+41 arrive c68
+41 arrive c69
+42 depart c62 2
+42 arrive c70
+42 arrive c71
+42 start c65 2
+43 depart c57 3
+43 arrive c72
+43 start c72 3
+45 arrive c73
+46 depart c72 3
+47 depart c63 1
+47 arrive c74
+49 depart c65 2
+49 arrive c75
+49 arrive c76
+49 arrive c77
+49 arrive c78
+49 start c75 1
+49 start c4 2
+50 arrive c79
+50 arrive c80
+50 arrive c81
+50 arrive c82
+50 arrive c83
+50 start c79 3
+52 arrive c84
+52 arrive c85
+54 arrive c86
+54 arrive c87
+55 arrive c88
+55 arrive c89
+55 arrive c90
+55 arrive c91
+55 arrive c92
+56 depart c75 1
+56 depart c4 2
+56 abandon c32
+56 arrive c93
+56 arrive c94
+56 start c84 1
+56 start c85 2
+58 arrive c95
+58 arrive c96
+58 arrive c97
+58 arrive c98
+59 depart c85 2
+59 depart c79 3
+59 start c87 3
+59 start c89 2
+60 arrive c99
+60 arrive c100
+62 depart c84 1
+62 arrive c101
+62 arrive c102
+62 arrive c103
+62 start c90 1
+63 depart c90 1
+63 arrive c104
+63 arrive c105
+63 arrive c106
+63 start c95 1
+64 depart c87 3
+64 start c96 3
+65 arrive c107
+65 arrive c108
+65 arrive c109
+65 arrive c110
+65 arrive c111
+65 arrive c112
+67 abandon c9
+67 arrive c113
+67 arrive c114
+68 depart c95 1
+68 depart c89 2
+68 arrive c115
+68 start c97 1
+68 start c98 2
+69 arrive c116
+69 arrive c117
+71 abandon c102
+71 arrive c118
+72 arrive c119
+73 depart c96 3
+73 start c99 3
+74 depart c98 2
+74 arrive c120
+74 arrive c121
+74 start c103 2
+76 arrive c122
+76 arrive c123
+76 arrive c124
+76 arrive c125
+76 arrive c126
+77 depart c97 1
+77 arrive c127
+77 arrive c128
+77 start c104 1
+78 depart c104 1
+78 depart c99 3
+78 abandon c81
+78 abandon c93
+78 arrive c129
+78 start c109 1
+78 start c110 3
+79 depart c109 1
+79 arrive c130
+79 start c111 1
+80 depart c110 3
+80 arrive c131
+80 arrive c132
+80 arrive c133
+80 start c119 3
+81 depart c103 2
+81 arrive c134
+81 arrive c135
+81 start c121 2
+83 depart c121 2
+83 depart c119 3
+83 arrive c136
+83 arrive c137
+83 arrive c138
+83 arrive c139
+83 start c122 3
+83 start c125 2
+84 abandon c48
+84 arrive c140
+84 arrive c141
+84 arrive c142
+84 arrive c143
+84 arrive c144
+85 depart c111 1
+85 start c127 1
+86 arrive c145
+87 depart c122 3
+87 start c128 3
+88 depart c125 2
+88 arrive c146
+88 arrive c147
+88 start c131 2
+89 arrive c148
+89 arrive c149
+91 arrive c150
+91 arrive c151
+91 arrive c152
+91 arrive c153
+91 arrive c154
+91 arrive c155
+92 depart c128 3
+92 arrive c156
+92 arrive c157
+92 arrive c158
+92 start c132 3
+94 depart c127 1
+94 depart c131 2
+94 arrive c159
+94 start c133 1
+94 start c134 2
+95 arrive c160
+95 arrive c161
+95 arrive c162
+96 depart c134 2
+96 arrive c163
+96 arrive c164
+96 arrive c165
+96 start c137 2
+97 depart c132 3
+97 abandon c155
+97 start c144 3
+98 depart c144 3
+98 arrive c166
+98 start c151 3
+99 depart c137 2
+99 start c153 2
+100 arrive c167
+100 arrive c168
+100 arrive c169
+100 arrive c170
+102 depart c153 2
+102 arrive c171
+102 arrive c172
+102 start c158 2
+103 depart c133 1
+103 abandon c165
+103 start c168 1
+104 depart c151 3
+104 abandon c112
+104 abandon c162
+104 arrive c173
+104 arrive c174
+104 arrive c175
+104 start c169 3
+106 depart c168 1
+106 depart c169 3
+106 arrive c176
+106 start c171 1
+107 arrive c177
+108 depart c171 1
+108 abandon c64
+108 arrive c178
+108 arrive c179
+108 arrive c180
+109 arrive c181
+109 arrive c182
+109 arrive c183
+109 arrive c184
+109 arrive c185
+109 arrive c186
+109 start c181 1
+109 start c183 3
+110 depart c181 1
+110 depart c158 2
+110 abandon c70
+110 start c5 2
+111 depart c5 2
+111 arrive c187
+111 start c6 2
+112 depart c183 3
+113 arrive c188
+113 arrive c189
+113 arrive c190
+113 arrive c191
+113 arrive c192
+113 arrive c193
+113 start c188 1
+113 start c189 3
+115 abandon c21
+115 abandon c74
+115 arrive c194
+115 arrive c195
+116 depart c189 3
+116 start c191 3
+117 abandon c194
+117 arrive c196
+118 depart c6 2
+118 abandon c8
+118 abandon c94
+118 start c192 2
+119 arrive c197
+119 arrive c198
+119 arrive c199
+120 depart c188 1
+120 start c198 1
+121 depart c191 3
+121 abandon c174
+121 arrive c200
+121 arrive c201
+121 start c201 3
+122 arrive c202
+122 arrive c203
+122 arrive c204
+123 abandon c19
+124 arrive c205
+125 depart c198 1
+125 depart c192 2
+125 depart c201 3
+125 start c203 1
+125 start c204 3
+125 start c205 2
+126 arrive c206
+127 arrive c207
+128 abandon c146
+128 arrive c208
+129 arrive c209
+129 arrive c210
+129 arrive c211
+129 arrive c212
+129 arrive c213
+129 arrive c214
+129 arrive c215
+129 arrive c216
+130 abandon c159
+130 abandon c211
+131 depart c203 1
+131 abandon c68
+131 arrive c217
+131 start c214 1
+132 depart c205 2
+132 start c216 2
+133 depart c204 3
+133 arrive c218
+133 arrive c219
+133 arrive c220
+133 arrive c221
+133 arrive c222
+134 abandon c31
+135 depart c216 2
+135 abandon c47
+135 abandon c73
+135 arrive c223
+135 start c11 2
+136 arrive c224
+138 arrive c225
+138 arrive c226
+138 arrive c227
+138 arrive c228
+138 arrive c229
+138 arrive c230
+138 start c227 3
+139 arrive c231
+140 depart c214 1
+140 abandon c61
+140 start c230 1
+141 arrive c232
+141 arrive c233
+142 depart c11 2
+142 abandon c136
+142 abandon c172
+142 start c233 2
+143 depart c233 2
+143 abandon c46
+143 arrive c234
+143 arrive c235
+143 arrive c236
+143 arrive c237
+143 arrive c238
+143 start c234 2
+144 arrive c239
+144 arrive c240
+144 arrive c241
+145 abandon c237
+145 arrive c242
+145 arrive c243
+145 arrive c244
+145 arrive c245
+145 arrive c246
+146 depart c230 1
+146 depart c234 2
+146 abandon c178
+146 arrive c247
+146 arrive c248
+146 arrive c249
+146 arrive c250
+146 arrive c251
+146 start c235 1
+146 start c238 2
+147 depart c238 2
+147 depart c227 3
+147 arrive c252
+147 arrive c253
+147 arrive c254
+147 arrive c255
+147 arrive c256
+147 arrive c257
+147 start c241 3
+147 start c244 2
+149 arrive c258
+150 arrive c259
+150 arrive c260
+150 arrive c261
+151 depart c244 2
+151 abandon c38
+151 start c248 2
+152 abandon c120
+152 arrive c262
+154 depart c241 3
+154 arrive c263
+154 arrive c264
+154 arrive c265
+154 arrive c266
+154 start c255 3
+155 depart c235 1
+155 start c257 1
+156 arrive c267
+156 arrive c268
+156 arrive c269
+157 depart c257 1
+157 depart c248 2
+157 depart c255 3
+157 arrive c270
+157 start c259 1
+157 start c260 3
+157 start c265 2
+159 abandon c258
+159 arrive c271
+159 arrive c272
+159 arrive c273
+159 arrive c274
+160 arrive c275
+162 depart c260 3
+162 abandon c249
+162 arrive c276
+162 arrive c277
+162 arrive c278
+162 start c267 3
+164 depart c259 1
+164 abandon c221
+164 arrive c279
+164 arrive c280
+164 arrive c281
+164 arrive c282
+164 arrive c283
+164 arrive c284
+164 start c269 1
+165 depart c269 1
+165 depart c265 2
+165 depart c267 3
+165 start c272 1
+165 start c275 3
+165 start c277 2
+166 depart c275 3
+166 arrive c285
+166 arrive c286
+166 arrive c287
+167 abandon c262
+168 abandon c149
+168 arrive c288
+168 arrive c289
+168 arrive c290
+168 arrive c291
+168 arrive c292
+168 start c290 3
+170 arrive c293
+170 arrive c294
+171 depart c277 2
+171 abandon c88
+171 start c15 2
+172 depart c272 1
+172 abandon c160
+172 arrive c295
+174 depart c290 3
+174 abandon c145
+174 arrive c296
+175 arrive c297
+175 arrive c298
+175 arrive c299
+175 arrive c300
+175 start c297 1
+175 start c298 3
+176 depart c297 1
+176 depart c15 2
+176 abandon c53
+176 start c300 1
+176 start c16 2
+177 arrive c301
+177 arrive c302
+178 depart c298 3
+178 abandon c288
+178 arrive c303
+178 arrive c304
+178 start c302 3
+179 abandon c143
+180 arrive c305
+180 arrive c306
+181 depart c16 2
+181 arrive c307
+181 arrive c308
+181 arrive c309
+181 arrive c310
+181 arrive c311
+181 arrive c312
+181 start c306 2
+183 abandon c148
+183 arrive c313
+184 depart c300 1
+184 abandon c140
+184 arrive c314
+184 arrive c315
+184 arrive c316
+184 arrive c317
+184 arrive c318
+184 start c308 1
+185 arrive c319
+185 arrive c320
+185 arrive c321
+185 arrive c322
+186 depart c302 3
+186 abandon c27
+186 abandon c83
+186 abandon c114
+186 abandon c246
+186 abandon c304
+186 start c313 3
+187 abandon c130
+187 arrive c323
+187 arrive c324
+187 arrive c325
+187 arrive c326
+187 arrive c327
+187 arrive c328
+188 depart c313 3
+188 abandon c276
+188 abandon c321
+188 arrive c329
+188 start c318 3
+189 arrive c330
+189 arrive c331
+189 arrive c332
+190 depart c308 1
+190 depart c306 2
+190 start c319 1
+190 start c320 2
+191 depart c319 1
+191 abandon c208
+191 arrive c333
+191 arrive c334
+191 arrive c335
+191 arrive c336
+191 start c328 1
+193 depart c318 3
+193 abandon c91
+193 abandon c213
+193 arrive c337
+193 arrive c338
+193 arrive c339
+193 arrive c340
+193 arrive c341
+193 start c330 3
+195 abandon c166
+195 arrive c342
+195 arrive c343
+196 depart c330 3
+196 start c333 3
+197 depart c320 2
+197 arrive c344
+197 arrive c345
+197 start c335 2
+198 depart c328 1
+198 depart c335 2
+198 arrive c346
+198 start c342 1
+198 start c346 2
+199 abandon c271
+200 abandon c69
+200 arrive c347
+201 arrive c348
+201 arrive c349
+202 abandon c54
+202 abandon c293
+203 depart c346 2
+203 depart c333 3
+203 arrive c350
+203 arrive c351
+203 start c347 3
+203 start c348 2
+204 abandon c86
+205 arrive c352
+205 arrive c353
+206 depart c347 3
+206 start c350 3
+207 depart c342 1
+207 arrive c354
+207 arrive c355
+207 arrive c356
+207 arrive c357
+207 start c351 1
+208 depart c350 3
+208 abandon c40
+208 arrive c358
+208 start c358 3
+209 depart c351 1
+210 abandon c195
+210 arrive c359
+210 arrive c360
+210 arrive c361
+210 start c359 1
+211 arrive c362
+212 depart c348 2
+212 depart c358 3
+212 start c360 3
+212 start c361 2
+213 abandon c210
+213 arrive c363
+213 arrive c364
+213 arrive c365
+214 arrive c366
+215 depart c360 3
+215 abandon c224
+215 abandon c324
+215 arrive c367
+215 start c365 3
+217 abandon c26
+217 abandon c231
+217 arrive c368
+217 arrive c369
+217 arrive c370
+218 depart c365 3
+218 arrive c371
+218 start c366 3
+219 depart c359 1
+219 depart c366 3
+219 arrive c372
+219 start c369 1
+219 start c370 3
+220 arrive c373
+220 arrive c374
+220 arrive c375
+221 depart c361 2
+221 abandon c190
+221 arrive c376
+221 arrive c377
+221 start c373 2
+222 arrive c378
+222 arrive c379
+222 arrive c380
+222 arrive c381
+223 depart c373 2
+223 abandon c311
+223 start c374 2
+224 arrive c382
+224 arrive c383
+224 arrive c384
+225 depart c369 1
+225 arrive c385
+225 start c375 1
+227 depart c370 3
+227 abandon c92
+227 arrive c386
+227 start c378 3
+229 depart c378 3
+229 abandon c60
+229 abandon c163
+229 arrive c387
+229 arrive c388
+229 arrive c389
+229 arrive c390
+229 arrive c391
+229 arrive c392
+229 arrive c393
+229 start c381 3
+230 abandon c250
+230 arrive c394
+230 arrive c395
+230 arrive c396
+231 arrive c397
+232 depart c374 2
+232 abandon c266
+232 abandon c294
+232 arrive c398
+232 start c383 2
+233 arrive c399
+233 arrive c400
+233 arrive c401
+234 depart c375 1
+234 arrive c402
+234 start c386 1
+235 depart c383 2
+235 depart c381 3
+235 arrive c403
+235 start c389 3
+235 start c391 2
+237 arrive c404
+237 arrive c405
+239 arrive c406
+240 depart c386 1
+240 abandon c118
+240 arrive c407
+240 start c392 1
+241 depart c391 2
+241 start c393 2
+242 depart c392 1
+242 depart c389 3
+242 arrive c408
+242 start c394 1
+242 start c398 3
+243 abandon c187
+243 arrive c409
+244 abandon c295
+244 arrive c410
+245 abandon c376
+245 arrive c411
+245 arrive c412
+246 depart c393 2
+246 start c399 2
+247 arrive c413
+248 depart c394 1
+248 start c402 1
+249 arrive c414
+249 arrive c415
+249 arrive c416
+249 arrive c417
+249 arrive c418
+250 depart c402 1
+250 start c406 1
+251 depart c399 2
+251 depart c398 3
+251 abandon c49
+251 arrive c419
+251 start c408 3
+251 start c411 2
+252 abandon c200
+252 abandon c354
+253 abandon c371
+253 arrive c420
+254 arrive c421
+254 arrive c422
+254 arrive c423
+255 abandon c138
+255 abandon c412
+255 arrive c424
+256 abandon c223
+257 depart c408 3
+257 arrive c425
+257 arrive c426
+257 arrive c427
+257 arrive c428
+257 arrive c429
+257 arrive c430
+257 start c413 3
+258 arrive c431
+258 arrive c432
+259 depart c406 1
+259 depart c411 2
+259 abandon c28
+259 abandon c30
+259 start c415 1
+259 start c417 2
+260 arrive c433
+260 arrive c434
+260 arrive c435
+261 abandon c327
+261 arrive c436
+261 arrive c437
+262 arrive c438
+262 arrive c439
+263 arrive c440
+264 depart c417 2
+264 depart c413 3
+264 start c419 3
+264 start c422 2
+265 abandon c388
+265 arrive c441
+265 arrive c442
+265 arrive c443
+265 arrive c444
+266 abandon c80
+266 arrive c445
+266 arrive c446
+266 arrive c447
+267 arrive c448
+268 depart c415 1
+268 abandon c186
+268 arrive c449
+268 start c424 1
+269 abandon c196
+269 arrive c450
+270 abandon c41
+271 depart c419 3
+271 abandon c252
+271 arrive c451
+271 start c429 3
+273 depart c422 2
+273 depart c429 3
+273 abandon c185
+273 abandon c222
+273 abandon c343
+273 arrive c452
+273 arrive c453
+273 start c435 3
+273 start c437 2
+274 depart c424 1
+274 depart c437 2
+274 arrive c454
+274 start c441 1
+274 start c443 2
+275 depart c441 1
+275 depart c435 3
+275 arrive c455
+275 start c444 1
+275 start c450 3
+276 abandon c247
+276 abandon c362
+276 arrive c456
+276 arrive c457
+277 arrive c458
+278 abandon c33
+278 abandon c339
+279 arrive c459
+280 abandon c453
+281 arrive c460
+282 arrive c461
+282 arrive c462
+283 depart c444 1
+283 depart c443 2
+283 abandon c129
+283 abandon c273
+283 arrive c463
+283 arrive c464
+283 start c454 1
+283 start c459 2
+284 depart c450 3
+284 abandon c135
+284 abandon c157
+284 abandon c299
+284 arrive c465
+284 start c462 3
+285 abandon c141
+285 abandon c291
+285 abandon c400
+285 arrive c466
+285 arrive c467
+286 arrive c468
+287 arrive c469
+288 depart c454 1
+288 abandon c164
+288 abandon c251
+288 abandon c284
+288 arrive c470
+288 start c464 1
+290 abandon c124
+290 arrive c471
+291 abandon c113
+291 arrive c472
+291 arrive c473
+292 depart c459 2
+292 depart c462 3
+292 arrive c474
+292 start c468 3
+292 start c469 2
+293 arrive c475
+294 arrive c476
+295 abandon c202
+295 abandon c466
+295 arrive c477
+295 arrive c478
+295 arrive c479
+295 arrive c480
+295 arrive c481
+295 arrive c482
+295 arrive c483
+295 arrive c484
+295 arrive c485
+296 abandon c357
+296 arrive c486
+296 arrive c487
+296 arrive c488
+296 arrive c489
+297 depart c464 1
+297 start c471 1
+298 depart c471 1
+298 depart c469 2
+298 arrive c490
+298 arrive c491
+298 arrive c492
+298 arrive c493
+298 arrive c494
+298 start c474 1
+298 start c476 2
+299 depart c468 3
+299 abandon c473
+299 arrive c495
+299 arrive c496
+299 arrive c497
+299 start c478 3
+300 depart c478 3
+300 abandon c100
+300 abandon c184
+300 abandon c226
+300 arrive c498
+300 arrive c499
+300 start c484 3
+301 depart c474 1
+301 arrive c500
+301 start c487 1
+302 depart c484 3
+302 abandon c115
+302 start c488 3
+303 depart c487 1
+303 depart c476 2
+303 abandon c116
+303 abandon c268
+303 arrive c501
+303 start c492 1
+303 start c493 2
+304 arrive c502
+304 arrive c503
+304 arrive c504
+305 depart c488 3
+305 abandon c220
+305 abandon c446
+305 arrive c505
+305 arrive c506
+305 start c500 3
+306 abandon c66
+306 arrive c507
+307 depart c500 3
+307 arrive c508
+307 arrive c509
+307 start c501 3
+308 depart c492 1
+308 arrive c510
+308 arrive c511
+308 arrive c512
+308 start c502 1
+309 arrive c513
+310 arrive c514
+310 arrive c515
+311 depart c501 3
+311 start c504 3
+312 depart c493 2
+312 abandon c43
+312 abandon c209
+312 arrive c516
+312 start c505 2
+313 abandon c479
+313 arrive c517
+313 arrive c518
+313 arrive c519
+314 depart c504 3
+314 abandon c193
+314 start c510 3
+315 depart c505 2
+315 depart c510 3
+315 arrive c520
+315 start c517 3
+315 start c520 2
+316 depart c502 1
+317 abandon c126
+317 arrive c521
+317 start c521 1
+318 depart c517 3
+319 depart c521 1
+319 arrive c522
+319 arrive c523
+319 arrive c524
+320 abandon c150
+320 abandon c152
+321 abandon c77
+321 arrive c525
+323 depart c520 2
+323 arrive c526
+323 start c526 1
+323 start c20 2
+324 abandon c50
+325 depart c20 2
+325 abandon c434
+325 arrive c527
+325 arrive c528
+325 start c36 2
+326 arrive c529
+326 arrive c530
+326 arrive c531
+326 start c530 3
+327 depart c526 1
+328 abandon c440
+328 arrive c532
+328 arrive c533
+328 start c532 1
+329 depart c36 2
+329 start c51 2
+330 depart c532 1
+330 arrive c534
+330 start c534 1
+331 arrive c535
+333 abandon c442
+333 arrive c536
+334 depart c530 3
+334 arrive c537
+335 depart c534 1
+335 abandon c76
+335 arrive c538
+335 arrive c539
+335 arrive c540
+335 arrive c541
+335 arrive c542
+335 arrive c543
+335 arrive c544
+335 arrive c545
+335 arrive c546
+335 start c540 1
+335 start c541 3
+336 depart c51 2
+336 abandon c456
+336 arrive c547
+336 start c543 2
+337 depart c540 1
+337 arrive c548
+337 arrive c549
+337 arrive c550
+337 start c545 1
+338 abandon c154
+339 abandon c410
+339 arrive c551
+340 arrive c552
+341 abandon c285
+341 arrive c553
+341 arrive c554
+341 arrive c555
+343 depart c545 1
+343 depart c541 3
+343 arrive c556
+343 arrive c557
+343 arrive c558
+343 arrive c559
+343 start c548 1
+343 start c549 3
+344 depart c543 2
+344 abandon c305
+344 start c551 2
+345 abandon c245
+345 abandon c449
+345 abandon c503
+345 arrive c560
+345 arrive c561
+345 arrive c562
+346 arrive c563
+346 arrive c564
+347 abandon c286
+347 arrive c565
+347 arrive c566
+347 arrive c567
+348 abandon c161
+349 arrive c568
+349 arrive c569
+350 depart c551 2
+350 depart c549 3
+350 start c553 3
+350 start c556 2
+351 depart c548 1
+351 abandon c67
+351 arrive c570
+351 arrive c571
+351 arrive c572
+351 start c558 1
+352 abandon c334
+352 arrive c573
+353 depart c553 3
+353 abandon c518
+353 arrive c574
+353 arrive c575
+353 start c565 3
+354 arrive c576
+354 arrive c577
+355 depart c565 3
+355 abandon c390
+355 start c569 3
+356 depart c556 2
+356 abandon c465
+356 arrive c578
+356 arrive c579
+356 arrive c580
+356 arrive c581
+356 start c570 2
+357 depart c558 1
+357 arrive c582
+357 arrive c583
+357 arrive c584
+357 arrive c585
+357 start c572 1
+358 depart c572 1
+358 abandon c179
+358 arrive c586
+358 arrive c587
+358 arrive c588
+358 arrive c589
+358 arrive c590
+358 arrive c591
+358 arrive c592
+358 start c574 1
+359 depart c569 3
+359 abandon c180
+359 arrive c593
+359 arrive c594
+359 arrive c595
+359 arrive c596
+359 start c578 3
+360 abandon c156
+361 depart c570 2
+361 depart c578 3
+361 arrive c597
+361 arrive c598
+361 arrive c599
+361 arrive c600
+361 start c581 3
+361 start c586 2
+362 abandon c56
+362 abandon c253
+363 abandon c232
+363 abandon c384
+363 arrive c601
+364 abandon c396
+365 abandon c282
+365 abandon c467
+365 arrive c602
+365 arrive c603
+366 depart c586 2
+366 start c590 2
+367 depart c574 1
+367 abandon c591
+367 arrive c604
+367 start c601 1
+368 arrive c605
+368 arrive c606
+368 arrive c607
+369 depart c581 3
+369 abandon c575
+369 arrive c608
+369 arrive c609
+369 arrive c610
+369 start c604 3
+370 abandon c219
+371 depart c590 2
+371 abandon c364
+371 arrive c611
+371 arrive c612
+371 arrive c613
+371 arrive c614
+371 arrive c615
+371 arrive c616
+371 start c607 2
+372 depart c604 3
+372 arrive c617
+372 arrive c618
+372 arrive c619
+372 arrive c620
+372 start c608 3
+373 depart c601 1
+373 abandon c261
+373 abandon c403
+373 arrive c621
+373 arrive c622
+373 arrive c623
+373 arrive c624
+373 arrive c625
+373 arrive c626
+373 arrive c627
+373 arrive c628
+373 arrive c629
+373 start c610 1
+374 depart c607 2
+374 depart c608 3
+374 start c618 3
+374 start c619 2
+375 abandon c82
+375 abandon c379
+375 arrive c630
+376 depart c619 2
+376 abandon c58
+376 abandon c382
+376 arrive c631
+376 start c620 2
+377 depart c620 2
+377 abandon c404
+377 start c622 2
+378 depart c622 2
+378 abandon c480
+378 arrive c632
+378 start c623 2
+379 abandon c101
+379 arrive c633
+379 arrive c634
+379 arrive c635
+379 arrive c636
+379 arrive c637
+380 abandon c287
+380 abandon c353
+380 arrive c638
+381 depart c610 1
+381 abandon c106
+381 abandon c117
+381 arrive c639
+381 start c625 1
+382 abandon c71
+383 depart c618 3
+383 abandon c199
+383 abandon c490
+383 arrive c640
+383 arrive c641
+383 arrive c642
+383 arrive c643
+383 arrive c644
+383 start c627 3
+384 arrive c645
+384 arrive c646
+384 arrive c647
+384 arrive c648
+385 depart c623 2
+385 arrive c649
+385 arrive c650
+385 start c631 2
+386 depart c625 1
+386 abandon c243
+386 start c632 1
+387 abandon c59
+387 abandon c139
+387 abandon c494
+387 abandon c576
+387 arrive c651
+387 arrive c652
+387 arrive c653
+387 arrive c654
+387 arrive c655
+387 arrive c656
+387 arrive c657
+387 arrive c658
+388 depart c627 3
+388 start c633 3
+389 abandon c571
+389 abandon c573
+389 arrive c659
+390 depart c631 2
+390 abandon c317
+390 abandon c431
+390 arrive c660
+390 start c635 2
+391 depart c632 1
+391 depart c633 3
+391 abandon c242
+391 arrive c661
+391 arrive c662
+391 start c636 1
+391 start c639 3
+393 depart c639 3
+393 arrive c663
+393 arrive c664
+393 arrive c665
+393 start c640 3
+394 depart c636 1
+394 depart c640 3
+394 abandon c356
+394 abandon c594
+394 arrive c666
+394 arrive c667
+394 arrive c668
+394 arrive c669
+394 start c641 1
+394 start c642 3
+395 arrive c670
+395 arrive c671
+395 arrive c672
+395 arrive c673
+395 arrive c674
+395 arrive c675
+397 abandon c582
+397 arrive c676
+397 arrive c677
+397 arrive c678
+398 depart c635 2
+398 start c643 2
+399 abandon c472
+399 abandon c499
+399 abandon c509
+399 abandon c524
+399 abandon c583
+399 arrive c679
+400 depart c642 3
+400 start c648 3
+401 arrive c680
+401 arrive c681
+401 arrive c682
+402 depart c641 1
+402 abandon c439
+402 start c649 1
+403 abandon c455
+403 arrive c683
+403 arrive c684
+403 arrive c685
+404 depart c649 1
+404 depart c648 3
+404 abandon c292
+404 arrive c686
+404 start c650 1
+404 start c651 3
+406 depart c643 2
+406 depart c651 3
+406 abandon c616
+406 arrive c687
+406 start c652 3
+406 start c656 2
+407 abandon c173
+407 abandon c409
+407 abandon c445
+407 arrive c688
+408 abandon c142
+408 arrive c689
+408 arrive c690
+409 arrive c691
+410 depart c650 1
+410 arrive c692
+410 arrive c693
+410 arrive c694
+410 start c660 1
+411 abandon c598
+411 arrive c695
+411 arrive c696
+412 depart c652 3
+412 abandon c256
+412 abandon c345
+412 abandon c695
+412 start c670 3
+413 abandon c283
+413 abandon c344
+413 arrive c697
+414 depart c660 1
+414 depart c656 2
+414 abandon c240
+414 abandon c562
+414 start c681 1
+414 start c78 2
+415 abandon c486
+415 arrive c698
+415 arrive c699
+415 arrive c700
+415 arrive c701
+415 arrive c702
+415 arrive c703
+415 arrive c704
+416 abandon c420
+416 abandon c498
+417 arrive c705
+418 depart c681 1
+418 start c699 1
+419 abandon c229
+419 abandon c427
+419 arrive c706
+419 arrive c707
+419 arrive c708
+419 arrive c709
+421 depart c78 2
+421 depart c670 3
+421 abandon c177
+421 abandon c182
+421 abandon c316
+421 abandon c614
+421 abandon c687
+421 arrive c710
+421 arrive c711
+421 arrive c712
+421 arrive c713
+421 arrive c714
+421 start c700 3
+421 start c706 2
+422 arrive c715
+423 depart c706 2
+423 start c707 2
+424 depart c699 1
+424 abandon c310
+424 abandon c531
+424 arrive c716
+424 arrive c717
+424 arrive c718
+424 arrive c719
+424 start c715 1
+425 abandon c107
+425 abandon c682
+425 arrive c720
+426 abandon c170
+426 abandon c212
+426 abandon c236
+426 abandon c514
+427 depart c700 3
+427 abandon c515
+427 arrive c721
+427 arrive c722
+427 start c716 3
+428 abandon c385
+429 depart c707 2
+429 abandon c567
+429 arrive c723
+429 arrive c724
+429 arrive c725
+429 arrive c726
+429 start c717 2
+430 depart c716 3
+430 abandon c175
+430 abandon c662
+430 start c719 3
+431 depart c715 1
+431 abandon c322
+431 abandon c397
+431 arrive c727
+431 arrive c728
+431 arrive c729
+431 arrive c730
+431 arrive c731
+431 start c722 1
+432 abandon c218
+432 abandon c523
+433 depart c719 3
+433 arrive c732
+433 arrive c733
+433 start c723 3
+434 abandon c529
+434 abandon c563
+435 depart c722 1
+435 arrive c734
+435 start c726 1
+436 abandon c621
+437 abandon c418
+437 arrive c735
+437 arrive c736
+437 arrive c737
+437 arrive c738
+438 depart c717 2
+438 abandon c732
+438 start c729 2
+439 abandon c270
+439 abandon c554
+439 arrive c739
+439 arrive c740
+440 depart c729 2
+440 abandon c105
+440 abandon c108
+440 arrive c741
+440 arrive c742
+440 start c734 2
+441 depart c726 1
+441 abandon c323
+441 abandon c380
+441 arrive c743
+441 arrive c744
+441 arrive c745
+441 arrive c746
+441 start c737 1
+442 depart c723 3
+442 abandon c123
+442 abandon c368
+442 start c741 3
+443 arrive c747
+445 abandon c315
+445 abandon c666
+445 arrive c748
+446 depart c737 1
+446 abandon c421
+446 arrive c749
+446 start c743 1
+447 depart c734 2
+447 abandon c217
+447 arrive c750
+447 arrive c751
+447 arrive c752
+447 arrive c753
+447 arrive c754
+447 arrive c755
+447 start c751 2
+448 abandon c309
+449 abandon c414
+449 arrive c756
+449 arrive c757
+450 abandon c296
+450 abandon c458
+450 arrive c758
+450 arrive c759
+450 arrive c760
+450 arrive c761
+450 arrive c762
+450 arrive c763
+451 depart c741 3
+451 arrive c764
+451 arrive c765
+451 start c752 3
+453 abandon c425
+453 arrive c766
+453 arrive c767
+453 arrive c768
+454 abandon c559
+455 depart c743 1
+455 arrive c769
+455 start c754 1
+456 depart c751 2
+456 start c757 2
+457 depart c754 1
+457 depart c752 3
+457 arrive c770
+457 start c759 1
+457 start c760 3
+458 arrive c771
+459 abandon c215
+459 abandon c745
+460 depart c759 1
+460 arrive c772
+460 arrive c773
+460 arrive c774
+460 arrive c775
+460 start c761 1
+461 abandon c463
+462 depart c760 3
+462 arrive c776
+462 arrive c777
+462 start c765 3
+463 depart c757 2
+463 abandon c279
+463 abandon c477
+463 start c773 2
+464 abandon c771
+464 arrive c778
+464 arrive c779
+465 abandon c693
+466 depart c761 1
+466 depart c773 2
+466 abandon c432
+466 abandon c522
+466 arrive c780
+466 start c774 1
+466 start c776 2
+467 abandon c176
+467 abandon c577
+467 arrive c781
+467 arrive c782
+468 abandon c527
+468 abandon c697
+469 depart c765 3
+469 arrive c783
+469 arrive c784
+469 arrive c785
+469 arrive c786
+469 arrive c787
+469 start c780 3
+470 depart c776 2
+470 start c784 2
+471 abandon c728
+471 arrive c788
+471 arrive c789
+471 arrive c790
+471 arrive c791
+471 arrive c792
+472 depart c774 1
+472 abandon c588
+472 arrive c793
+472 start c787 1
+473 depart c787 1
+473 depart c780 3
+473 abandon c447
+473 abandon c626
+473 abandon c634
+473 start c788 1
+474 depart c788 1
+474 abandon c557
+474 abandon c568
+474 arrive c794
+474 arrive c795
+475 depart c784 2
+475 start c147 2
+476 abandon c401
+476 arrive c796
+476 arrive c797
+476 arrive c798
+476 arrive c799
+476 arrive c800
+476 arrive c801
+476 start c800 1
+476 start c801 3
+478 arrive c802
+478 arrive c803
+478 arrive c804
+478 arrive c805
+478 arrive c806
+479 abandon c225
+479 abandon c547
+480 abandon c686
+480 arrive c807
+480 arrive c808
+481 depart c800 1
+481 depart c801 3
+481 arrive c809
+481 start c804 1
+481 start c808 3
+482 abandon c753
+483 depart c147 2
+483 arrive c810
+483 start c810 2
+484 abandon c629
+485 arrive c811
+485 arrive c812
+485 arrive c813
+486 abandon c274
+486 abandon c280
+486 abandon c537
+486 abandon c696
+487 arrive c814
+487 arrive c815
+487 arrive c816
+487 arrive c817
+488 depart c808 3
+488 abandon c436
+488 start c812 3
+489 depart c804 1
+489 abandon c278
+489 arrive c818
+489 arrive c819
+489 start c817 1
+490 depart c810 2
+490 depart c812 3
+490 start c818 3
+490 start c819 2
+491 depart c819 2
+491 abandon c689
+491 abandon c698
+491 arrive c820
+491 start c820 2
+492 abandon c332
+492 abandon c448
+492 abandon c628
+492 arrive c821
+492 arrive c822
+492 arrive c823
+493 depart c817 1
+493 start c821 1
+494 abandon c508
+494 abandon c560
+494 abandon c671
+494 abandon c775
+494 arrive c824
+495 depart c818 3
+495 start c824 3
+496 abandon c264
+496 arrive c825
+496 arrive c826
+497 abandon c340
+498 abandon c167
+498 abandon c239
+498 arrive c827
+498 arrive c828
+498 arrive c829
+498 arrive c830
+499 arrive c831
+500 depart c820 2
+500 abandon c307
+500 abandon c637
+500 arrive c832
+500 arrive c833
+500 arrive c834
+500 start c826 2
+501 depart c821 1
+501 depart c824 3
+501 abandon c789
+501 start c828 1
+501 start c830 3
+502 abandon c228
+502 abandon c303
+502 abandon c746
+502 arrive c835
+503 abandon c592
+503 arrive c836
+503 arrive c837
+503 arrive c838
+503 arrive c839
+504 abandon c206
+504 abandon c254
+504 arrive c840
+504 arrive c841
+504 arrive c842
+504 arrive c843
+504 arrive c844
+505 arrive c845
+505 arrive c846
+505 arrive c847
+505 arrive c848
+505 arrive c849
+506 depart c828 1
+506 start c831 1
+507 abandon c207
+507 abandon c325
+507 abandon c461
+507 arrive c850
+507 arrive c851
+507 arrive c852
+507 arrive c853
+508 abandon c525
+508 arrive c854
+508 arrive c855
+509 depart c826 2
+509 abandon c352
+509 start c832 2
+510 depart c830 3
+510 abandon c395
+510 arrive c856
+510 arrive c857
+510 arrive c858
+510 arrive c859
+510 arrive c860
+510 arrive c861
+510 arrive c862
+510 arrive c863
+510 arrive c864
+510 arrive c865
+510 arrive c866
+510 arrive c867
+510 arrive c868
+510 arrive c869
+510 start c836 3
+511 abandon c197
+511 abandon c355
+511 abandon c813
+512 depart c836 3
+512 abandon c802
+512 arrive c870
+512 arrive c871
+512 arrive c872
+512 start c838 3
+513 abandon c535
+513 arrive c873
+513 arrive c874
+513 arrive c875
+514 depart c831 1
+514 depart c838 3
+514 abandon c829
+514 arrive c876
+514 arrive c877
+514 arrive c878
+514 arrive c879
+514 start c840 1
+514 start c841 3
+515 arrive c880
+517 abandon c744
+517 arrive c881
+518 depart c832 2
+518 abandon c263
+518 abandon c289
+518 abandon c609
+518 abandon c709
+518 arrive c882
+518 arrive c883
+518 start c843 2
+519 depart c843 2
+519 depart c841 3
+519 abandon c758
+519 start c847 3
+519 start c848 2
+520 depart c840 1
+520 arrive c884
+520 arrive c885
+520 arrive c886
+520 start c851 1
+521 depart c847 3
+521 abandon c428
+521 abandon c452
+521 start c857 3
+522 arrive c887
+523 abandon c496
+523 abandon c597
+523 abandon c600
+523 arrive c888
+523 arrive c889
+523 arrive c890
+524 depart c851 1
+524 abandon c731
+524 arrive c891
+524 start c858 1
+525 depart c857 3
+525 abandon c859
+525 arrive c892
+525 arrive c893
+525 start c862 3
+526 abandon c724
+526 arrive c894
+527 abandon c738
+528 depart c848 2
+528 abandon c301
+528 arrive c895
+528 start c863 2
+530 depart c863 2
+530 arrive c896
+530 start c867 2
+531 depart c867 2
+531 abandon c367
+531 abandon c845
+531 arrive c897
+531 start c870 2
+532 depart c870 2
+532 start c876 2
+533 depart c858 1
+533 abandon c387
+533 abandon c587
+533 abandon c892
+533 arrive c898
+533 start c887 1
+534 depart c862 3
+534 arrive c899
+534 start c893 3
+535 depart c887 1
+535 arrive c900
+535 start c895 1
+536 depart c893 3
+536 abandon c733
+536 abandon c749
+536 start c896 3
+537 arrive c901
+537 arrive c902
+539 arrive c903
+539 arrive c904
+539 arrive c905
+540 abandon c856
+541 depart c876 2
+541 arrive c906
+541 arrive c907
+541 start c897 2
+542 arrive c908
+542 arrive c909
+542 arrive c910
+542 arrive c911
+543 depart c895 1
+543 depart c896 3
+543 abandon c485
+543 abandon c688
+543 arrive c912
+543 arrive c913
+543 start c898 1
+543 start c900 3
+544 arrive c914
+544 arrive c915
+546 depart c900 3
+546 abandon c823
+546 arrive c916
+546 arrive c917
+546 start c901 3
+547 abandon c312
+547 abandon c470
+547 abandon c489
+547 abandon c663
+547 arrive c918
+547 arrive c919
+548 abandon c658
+549 depart c897 2
+549 abandon c596
+549 arrive c920
+549 arrive c921
+549 arrive c922
+549 start c902 2
+550 depart c898 1
+550 abandon c407
+550 arrive c923
+550 arrive c924
+550 start c904 1
+551 depart c904 1
+551 abandon c495
+551 arrive c925
+551 arrive c926
+551 start c905 1
+552 depart c905 1
+552 abandon c589
+552 abandon c646
+552 abandon c675
+552 abandon c796
+552 arrive c927
+552 arrive c928
+552 start c912 1
+553 abandon c481
+553 abandon c878
+554 depart c912 1
+554 depart c901 3
+554 abandon c433
+554 arrive c929
+554 arrive c930
+554 start c914 1
+554 start c920 3
+555 depart c914 1
+555 start c922 1
+556 abandon c602
+556 abandon c647
+556 abandon c834
+556 abandon c837
+556 arrive c931
+557 depart c922 1
+557 depart c902 2
+557 abandon c797
+557 arrive c932
+557 arrive c933
+557 arrive c934
+557 arrive c935
+557 start c925 1
+557 start c929 2
+558 abandon c363
+558 arrive c936
+558 arrive c937
+558 arrive c938
+559 depart c929 2
+559 abandon c281
+559 abandon c617
+559 abandon c644
+559 arrive c939
+559 start c936 2
+560 abandon c685
+560 abandon c782
+560 abandon c906
+561 abandon c539
+561 arrive c940
+562 abandon c326
+562 abandon c511
+562 abandon c606
+562 abandon c756
+562 arrive c941
+563 depart c920 3
+563 abandon c599
+563 abandon c779
+563 abandon c879
+563 start c941 3
+564 depart c936 2
+564 abandon c331
+564 abandon c890
+564 arrive c942
+564 start c314 2
+565 abandon c579
+565 abandon c718
+565 abandon c767
+565 arrive c943
+565 arrive c944
+565 arrive c945
+566 depart c925 1
+566 abandon c708
+566 arrive c946
+566 arrive c947
+566 start c943 1
+567 abandon c405
+568 depart c943 1
+568 depart c314 2
+568 abandon c338
+568 arrive c948
+568 arrive c949
+568 arrive c950
+568 arrive c951
+568 start c947 1
+568 start c948 2
+569 abandon c798
+569 arrive c952
+570 depart c941 3
+570 abandon c783
+570 start c951 3
+571 abandon c750
+571 arrive c953
+571 arrive c954
+573 abandon c506
+573 arrive c955
+573 arrive c956
+574 abandon c329
+574 abandon c337
+574 abandon c341
+574 arrive c957
+576 depart c948 2
+576 abandon c860
+576 arrive c958
+576 start c952 2
+577 depart c947 1
+577 abandon c702
+577 abandon c852
+577 arrive c959
+577 start c953 1
+578 depart c951 3
+578 start c955 3
+579 depart c953 1
+579 abandon c584
+579 arrive c960
+579 arrive c961
+579 arrive c962
+579 start c960 1
+580 depart c952 2
+580 start c961 2
+581 arrive c963
+583 depart c960 1
+583 depart c955 3
+583 abandon c827
+583 abandon c940
+583 arrive c964
+583 arrive c965
+583 start c963 1
+584 abandon c679
+585 depart c961 2
+585 arrive c966
+585 arrive c967
+585 start c967 3
+585 start c336 2
+587 depart c336 2
+587 arrive c968
+587 arrive c969
+587 arrive c970
+587 arrive c971
+587 arrive c972
+587 start c968 2
+588 depart c963 1
+588 start c970 1
+589 arrive c973
+589 arrive c974
+591 abandon c933
+591 abandon c954
+591 arrive c975
+591 arrive c976
+591 arrive c977
+591 arrive c978
+592 depart c970 1
+592 abandon c426
+592 abandon c690
+592 start c972 1
+593 depart c968 2
+593 depart c967 3
+593 abandon c691
+593 arrive c979
+593 start c976 3
+593 start c349 2
+594 abandon c676
+594 abandon c978
+594 arrive c980
+594 arrive c981
+594 arrive c982
+595 depart c976 3
+595 abandon c971
+596 abandon c377
+596 abandon c869
+596 arrive c983
+597 abandon c612
+598 arrive c984
+598 arrive c985
+598 start c985 3
+599 arrive c986
+599 arrive c987
+599 arrive c988
+599 arrive c989
+600 depart c972 1
+600 depart c349 2
+600 depart c985 3
+600 abandon c519
+600 abandon c791
+600 arrive c990
+600 arrive c991
+600 arrive c992
+600 start c989 1
+600 start c992 3
+600 start c372 2
+601 depart c992 3
+601 abandon c423
+601 abandon c564
+601 abandon c748
+602 depart c989 1
+602 abandon c871
+602 arrive c993
+602 arrive c994
+602 start c994 1
+603 abandon c451
+603 abandon c946
+603 arrive c995
+603 arrive c996
+603 start c995 3
+605 abandon c430
+605 abandon c881
+605 abandon c977
+605 arrive c997
+605 arrive c998
+606 abandon c725
+607 abandon c528
+607 abandon c566
+607 abandon c983
+607 arrive c999
+608 depart c372 2
+608 start c997 2
+609 abandon c460
+609 abandon c497
+609 abandon c538
+609 arrive c1000
+609 arrive c1001
+609 arrive c1002
+609 arrive c1003
+609 arrive c1004
+609 arrive c1005
+610 depart c994 1
+610 abandon c769
+610 abandon c846
+610 abandon c868
+610 abandon c942
+610 arrive c1006
+610 arrive c1007
+610 start c1000 1
+611 arrive c1008
+611 arrive c1009
+612 depart c997 2
+612 depart c995 3
+612 abandon c550
+612 start c1005 3
+612 start c1007 2
+613 arrive c1010
+613 arrive c1011
+613 arrive c1012
+613 arrive c1013
+614 arrive c1014
+614 arrive c1015
+615 depart c1000 1
+615 depart c1005 3
+615 abandon c653
+615 start c1009 1
+615 start c1015 3
+616 depart c1007 2
+616 abandon c674
+616 arrive c1016
+616 arrive c1017
+616 arrive c1018
+616 arrive c1019
+616 start c1016 2
+617 depart c1016 2
+617 abandon c416
+617 abandon c755
+617 start c1018 2
+618 arrive c1020
+619 abandon c536
+619 abandon c595
+619 arrive c1021
+619 arrive c1022
+620 depart c1009 1
+620 abandon c833
+620 start c1019 1
+621 abandon c624
+621 arrive c1023
+622 abandon c561
+622 abandon c764
+622 abandon c945
+622 abandon c1023
+623 depart c1018 2
+623 depart c1015 3
+623 abandon c1011
+623 arrive c1024
+623 arrive c1025
+623 arrive c1026
+623 start c1022 3
+623 start c1024 2
+624 abandon c720
+624 arrive c1027
+624 arrive c1028
+624 arrive c1029
+624 arrive c1030
+624 arrive c1031
+624 arrive c1032
+624 arrive c1033
+625 abandon c555
+625 arrive c1034
+625 arrive c1035
+625 arrive c1036
+626 depart c1024 2
+626 abandon c939
+626 abandon c973
+626 start c1025 2
+627 depart c1019 1
+627 abandon c811
+627 abandon c917
+627 arrive c1037
+627 start c1028 1
+628 arrive c1038
+629 depart c1028 1
+629 depart c1025 2
+629 depart c1022 3
+629 start c1029 1
+629 start c1030 3
+629 start c1033 2
+630 depart c1029 1
+630 abandon c825
+630 abandon c853
+630 arrive c1039
+630 arrive c1040
+630 arrive c1041
+630 arrive c1042
+630 arrive c1043
+630 start c1034 1
+631 abandon c516
+631 abandon c611
+631 abandon c913
+631 arrive c1044
+631 arrive c1045
+631 arrive c1046
+632 depart c1034 1
+632 arrive c1047
+632 arrive c1048
+632 start c1038 1
+633 abandon c657
+633 abandon c661
+634 depart c1030 3
+634 abandon c692
+634 abandon c1014
+634 arrive c1049
+634 arrive c1050
+634 start c1039 3
+636 arrive c1051
+636 arrive c1052
+637 depart c1033 2
+637 start c1047 2
+638 abandon c742
+638 abandon c781
+638 arrive c1053
+639 abandon c747
+639 abandon c835
+639 arrive c1054
+640 depart c1047 2
+640 abandon c807
+640 abandon c1048
+640 arrive c1055
+640 arrive c1056
+640 start c1049 2
+641 depart c1038 1
+641 depart c1039 3
+641 abandon c507
+641 abandon c667
+641 start c1050 1
+641 start c1051 3
+642 arrive c1057
+642 arrive c1058
+643 depart c1050 1
+643 abandon c822
+643 start c1055 1
+644 abandon c926
+644 arrive c1059
+644 arrive c1060
+644 arrive c1061
+644 arrive c1062
+644 arrive c1063
+644 arrive c1064
+645 depart c1049 2
+645 depart c1051 3
+645 start c1059 3
+645 start c438 2
+646 arrive c1065
+646 arrive c1066
+647 abandon c457
+647 abandon c908
+648 depart c1059 3
+648 abandon c990
+648 arrive c1067
+648 arrive c1068
+648 start c1065 3
+649 abandon c475
+649 arrive c1069
+649 arrive c1070
+650 abandon c580
+650 abandon c934
+650 arrive c1071
+650 arrive c1072
+651 depart c1055 1
+651 abandon c799
+651 abandon c1026
+651 arrive c1073
+651 arrive c1074
+651 arrive c1075
+651 start c1066 1
+652 depart c1065 3
+652 start c1067 3
+653 abandon c727
+653 abandon c949
+653 arrive c1076
+654 depart c1066 1
+654 depart c438 2
+654 abandon c950
+654 arrive c1077
+654 arrive c1078
+654 arrive c1079
+654 arrive c1080
+654 arrive c1081
+654 arrive c1082
+654 arrive c1083
+654 arrive c1084
+654 arrive c1085
+654 start c1072 1
+654 start c1074 2
+655 depart c1067 3
+655 abandon c672
+655 start c1079 3
+656 arrive c1086
+657 abandon c964
+657 arrive c1087
+657 arrive c1088
+657 arrive c1089
+657 arrive c1090
+657 arrive c1091
+657 arrive c1092
+658 depart c1072 1
+658 abandon c874
+658 start c1086 1
+659 abandon c1003
+659 arrive c1093
+659 arrive c1094
+659 arrive c1095
+659 arrive c1096
+659 arrive c1097
+659 arrive c1098
+659 arrive c1099
+659 arrive c1100
+659 arrive c1101
+659 arrive c1102
+659 arrive c1103
+659 arrive c1104
+659 arrive c1105
+659 arrive c1106
+659 arrive c1107
+659 arrive c1108
+660 arrive c1109
+660 arrive c1110
+661 arrive c1111
+662 depart c1086 1
+662 depart c1074 2
+662 depart c1079 3
+662 abandon c1027
+662 start c1087 1
+662 start c1088 3
+662 start c1092 2
+663 abandon c512
+663 arrive c1112
+663 arrive c1113
+663 arrive c1114
+663 arrive c1115
+664 arrive c1116
+664 arrive c1117
+665 abandon c638
+665 abandon c907
+665 arrive c1118
+666 depart c1087 1
+666 abandon c993
+666 abandon c1089
+666 arrive c1119
+666 arrive c1120
+666 start c1093 1
+667 abandon c513
+668 arrive c1121
+669 abandon c546
+669 abandon c645
+669 abandon c930
+670 depart c1088 3
+670 arrive c1122
+670 arrive c1123
+670 arrive c1124
+670 arrive c1125
+670 start c1095 3
+671 depart c1093 1
+671 depart c1092 2
+671 arrive c1126
+671 arrive c1127
+671 start c1101 1
+671 start c1107 2
+672 abandon c544
+672 arrive c1128
+672 arrive c1129
+672 arrive c1130
+672 arrive c1131
+672 arrive c1132
+673 abandon c959
+673 arrive c1133
+673 arrive c1134
+674 arrive c1135
+674 arrive c1136
+674 arrive c1137
+675 abandon c482
+676 abandon c491
+676 abandon c919
+676 arrive c1138
+677 depart c1101 1
+677 abandon c735
+677 start c1109 1
+678 depart c1107 2
+678 abandon c615
+678 abandon c721
+678 abandon c875
+678 arrive c1139
+678 arrive c1140
+678 start c1112 2
+679 depart c1095 3
+679 arrive c1141
+679 arrive c1142
+679 start c1113 3
+680 arrive c1143
+681 abandon c1136
+682 depart c1109 1
+682 abandon c483
+682 abandon c593
+682 arrive c1144
+682 arrive c1145
+682 arrive c1146
+682 arrive c1147
+682 arrive c1148
+682 arrive c1149
+682 arrive c1150
+682 arrive c1151
+682 arrive c1152
+682 arrive c1153
+682 start c1119 1
+683 abandon c665
+684 arrive c1154
+684 arrive c1155
+684 arrive c1156
+685 depart c1113 3
+685 start c1120 3
+686 depart c1112 2
+686 abandon c605
+686 abandon c701
+686 abandon c873
+686 arrive c1157
+686 arrive c1158
+686 arrive c1159
+686 arrive c1160
+686 start c1124 2
+687 abandon c613
+687 arrive c1161
+687 arrive c1162
+687 arrive c1163
+687 arrive c1164
+687 arrive c1165
+687 arrive c1166
+687 arrive c1167
+687 arrive c1168
+687 arrive c1169
+687 arrive c1170
+688 arrive c1171
+688 arrive c1172
+688 arrive c1173
+688 arrive c1174
+689 depart c1119 1
+689 depart c1124 2
+689 abandon c654
+689 abandon c816
+689 abandon c966
+689 abandon c1080
+689 start c1127 1
+689 start c1131 2
+690 abandon c854
+690 arrive c1175
+690 arrive c1176
+691 abandon c880
+692 abandon c655
+692 arrive c1177
+692 arrive c1178
+693 abandon c705
+693 arrive c1179
+694 depart c1120 3
+694 start c1133 3
+695 arrive c1180
+695 arrive c1181
+695 arrive c1182
+695 arrive c1183
+695 arrive c1184
+695 arrive c1185
+696 depart c1131 2
+696 abandon c1020
+696 start c1135 2
+697 abandon c664
+697 arrive c1186
+698 depart c1127 1
+698 abandon c1121
+698 arrive c1187
+698 arrive c1188
+698 arrive c1189
+698 start c1138 1
+699 abandon c713
+699 abandon c944
+700 abandon c680
+700 abandon c865
+700 abandon c1099
+700 abandon c1146
+700 arrive c1190
+700 arrive c1191
+700 arrive c1192
+701 arrive c1193
+702 abandon c1085
+702 arrive c1194
+702 arrive c1195
+702 arrive c1196
+702 arrive c1197
+702 arrive c1198
+702 arrive c1199
+703 depart c1135 2
+703 depart c1133 3
+703 arrive c1200
+703 start c1141 3
+703 start c1142 2
+704 depart c1141 3
+704 start c1148 3
+705 depart c1138 1
+705 abandon c711
+705 abandon c872
+705 arrive c1201
+705 arrive c1202
+705 arrive c1203
+705 start c1149 1
+706 abandon c806
+706 abandon c996
+706 arrive c1204
+706 arrive c1205
+707 depart c1142 2
+707 depart c1148 3
+707 arrive c1206
+707 start c1151 3
+707 start c1152 2
+708 depart c1149 1
+708 arrive c1207
+708 start c1153 1
+709 depart c1152 2
+709 abandon c533
+709 start c1154 2
+710 depart c1153 1
+710 arrive c1208
+710 arrive c1209
+710 start c1158 1
+711 depart c1151 3
+711 abandon c1206
+711 arrive c1210
+711 arrive c1211
+711 arrive c1212
+711 start c1160 3
+712 depart c1154 2
+712 abandon c903
+712 abandon c1105
+712 start c1164 2
+713 abandon c542
+713 arrive c1213
+713 arrive c1214
+714 abandon c1194
+714 arrive c1215
+714 arrive c1216
+714 arrive c1217
+714 arrive c1218
+715 abandon c730
+715 arrive c1219
+716 depart c1160 3
+716 abandon c740
+716 abandon c938
+716 start c1165 3
+717 depart c1165 3
+717 abandon c766
+717 abandon c1068
+717 abandon c1184
+717 arrive c1220
+717 start c1166 3
+718 depart c1158 1
+718 depart c1166 3
+718 abandon c1114
+718 abandon c1169
+718 arrive c1221
+718 start c1167 1
+718 start c1168 3
+719 depart c1164 2
+719 abandon c885
+719 arrive c1222
+719 start c1173 2
+721 depart c1167 1
+721 abandon c982
+721 abandon c1145
+721 arrive c1223
+721 arrive c1224
+721 start c1175 1
+723 depart c1168 3
+723 abandon c988
+723 abandon c1046
+723 arrive c1225
+723 arrive c1226
+723 start c1182 3
+724 depart c1182 3
+724 arrive c1227
+724 arrive c1228
+724 start c1183 3
+725 abandon c552
+725 arrive c1229
+726 abandon c763
+726 abandon c1071
+726 arrive c1230
+726 arrive c1231
+727 depart c1183 3
+727 start c1185 3
+728 depart c1173 2
+728 abandon c659
+728 arrive c1232
+728 arrive c1233
+728 arrive c1234
+728 start c1189 2
+729 arrive c1235
+729 arrive c1236
+729 arrive c1237
+730 depart c1175 1
+730 arrive c1238
+730 start c1192 1
+731 depart c1185 3
+731 arrive c1239
+731 arrive c1240
+731 arrive c1241
+731 arrive c1242
+731 start c1193 3
+733 depart c1192 1
+733 abandon c1123
+733 arrive c1243
+733 arrive c1244
+733 start c1195 1
+734 depart c1193 3
+734 start c1196 3
+735 depart c1189 2
+735 abandon c882
+735 arrive c1245
+735 arrive c1246
+735 arrive c1247
+735 arrive c1248
+735 start c1203 2
+736 arrive c1249
+736 arrive c1250
+736 arrive c1251
+737 abandon c669
+737 abandon c850
+737 arrive c1252
+738 depart c1196 3
+738 abandon c979
+738 abandon c1052
+738 abandon c1231
+738 start c1211 3
+739 abandon c894
+739 abandon c1057
+739 arrive c1253
+739 arrive c1254
+740 depart c1203 2
+740 abandon c630
+740 abandon c844
+740 arrive c1255
+740 start c1214 2
+741 abandon c585
+741 abandon c677
+741 arrive c1256
+742 depart c1195 1
+742 abandon c861
+742 arrive c1257
+742 arrive c1258
+742 arrive c1259
+742 arrive c1260
+742 start c1219 1
+743 abandon c984
+743 arrive c1261
+743 arrive c1262
+743 arrive c1263
+744 depart c1214 2
+744 start c1222 2
+745 arrive c1264
+745 arrive c1265
+746 abandon c1225
+746 arrive c1266
+746 arrive c1267
+746 arrive c1268
+747 depart c1211 3
+747 abandon c1244
+747 arrive c1269
+747 start c1223 3
+748 depart c1219 1
+748 abandon c1180
+748 arrive c1270
+748 arrive c1271
+748 arrive c1272
+748 arrive c1273
+748 start c1224 1
+749 depart c1224 1
+749 abandon c694
+749 start c1227 1
+750 abandon c668
+750 abandon c889
+750 abandon c1106
+750 arrive c1274
+750 arrive c1275
+750 arrive c1276
+750 arrive c1277
+750 arrive c1278
+751 depart c1223 3
+751 abandon c1162
+751 arrive c1279
+751 arrive c1280
+751 arrive c1281
+751 start c1228 3
+752 depart c1222 2
+752 abandon c792
+752 abandon c884
+752 abandon c916
+752 arrive c1282
+752 arrive c1283
+752 start c1233 2
+753 abandon c855
+753 arrive c1284
+753 arrive c1285
+753 arrive c1286
+753 arrive c1287
+753 arrive c1288
+754 depart c1228 3
+754 abandon c909
+754 abandon c1073
+754 arrive c1289
+754 arrive c1290
+754 start c1237 3
+755 depart c1227 1
+755 abandon c683
+755 start c1243 1
+756 abandon c794
+756 arrive c1291
+756 arrive c1292
+756 arrive c1293
+756 arrive c1294
+757 depart c1243 1
+757 arrive c1295
+757 arrive c1296
+757 start c1245 1
+758 abandon c673
+758 abandon c1285
+759 depart c1233 2
+759 arrive c1297
+759 arrive c1298
+759 start c1246 2
+760 abandon c603
+760 abandon c1031
+760 abandon c1294
+761 depart c1237 3
+761 abandon c1288
+761 arrive c1299
+761 arrive c1300
+761 arrive c1301
+761 start c1247 3
+762 depart c1245 1
+762 depart c1246 2
+762 depart c1247 3
+762 arrive c1302
+762 arrive c1303
+762 arrive c1304
+762 start c1250 1
+762 start c1251 3
+762 start c1257 2
+763 abandon c957
+764 depart c1250 1
+764 arrive c1305
+764 arrive c1306
+764 arrive c1307
+764 start c1264 1
+765 depart c1251 3
+765 abandon c1200
+765 abandon c1287
+765 arrive c1308
+765 start c1265 3
+766 depart c1257 2
+766 arrive c1309
+766 arrive c1310
+766 start c1266 2
+767 abandon c1267
+768 depart c1264 1
+768 depart c1265 3
+768 abandon c714
+768 arrive c1311
+768 start c1270 1
+768 start c1280 3
+769 abandon c849
+769 abandon c1013
+770 abandon c928
+770 arrive c1312
+771 arrive c1313
+771 arrive c1314
+771 arrive c1315
+772 depart c1280 3
+772 abandon c888
+772 abandon c1032
+772 arrive c1316
+772 start c1281 3
+773 depart c1270 1
+773 depart c1266 2
+773 start c1283 1
+773 start c1286 2
+774 depart c1281 3
+774 abandon c1102
+774 arrive c1317
+774 arrive c1318
+774 arrive c1319
+774 arrive c1320
+774 arrive c1321
+774 start c1293 3
+775 abandon c1176
+775 abandon c1262
+775 abandon c1319
+776 abandon c1021
+776 arrive c1322
+778 abandon c678
+778 abandon c1253
+778 arrive c1323
+778 arrive c1324
+779 depart c1283 1
+779 start c1295 1
+780 arrive c1325
+781 depart c1286 2
+781 depart c1293 3
+781 start c1298 3
+781 start c1299 2
+782 depart c1298 3
+782 abandon c768
+782 abandon c1238
+782 arrive c1326
+782 arrive c1327
+782 arrive c1328
+782 arrive c1329
+782 arrive c1330
+782 arrive c1331
+782 arrive c1332
+782 arrive c1333
+782 start c1302 3
+783 depart c1299 2
+783 abandon c1126
+783 abandon c1313
+783 arrive c1334
+783 start c1303 2
+784 abandon c1310
+784 arrive c1335
+785 depart c1295 1
+785 start c1307 1
+786 depart c1302 3
+786 abandon c886
+786 arrive c1336
+786 arrive c1337
+786 start c1308 3
+787 abandon c1159
+787 abandon c1282
+788 abandon c704
+788 abandon c772
+788 arrive c1338
+789 depart c1303 2
+789 abandon c1040
+789 start c1315 2
+790 abandon c684
+790 abandon c703
+790 arrive c1339
+790 arrive c1340
+791 depart c1308 3
+791 abandon c937
+791 start c1317 3
+792 depart c1307 1
+792 arrive c1341
+792 start c1321 1
+793 depart c1321 1
+793 arrive c1342
+793 start c1322 1
+794 abandon c786
+794 abandon c1292
+795 depart c1315 2
+795 arrive c1343
+795 arrive c1344
+795 arrive c1345
+795 start c1326 2
+796 arrive c1346
+797 depart c1326 2
+797 abandon c739
+797 abandon c1012
+797 start c1334 2
+798 depart c1317 3
+798 arrive c1347
+798 start c1336 3
+799 abandon c710
+799 abandon c778
+800 depart c1334 2
+800 depart c1336 3
+800 abandon c975
+800 arrive c1348
+800 start c1337 3
+800 start c1341 2
+801 abandon c1249
+801 arrive c1349
+801 arrive c1350
+801 arrive c1351
+802 depart c1322 1
+802 abandon c762
+802 abandon c1125
+802 abandon c1190
+802 arrive c1352
+802 start c1343 1
+803 abandon c842
+804 abandon c1236
+804 arrive c1353
+805 arrive c1354
+805 arrive c1355
+807 abandon c712
+807 arrive c1356
+807 arrive c1357
+808 abandon c1330
+808 arrive c1358
+808 arrive c1359
+808 arrive c1360
+808 arrive c1361
+808 arrive c1362
+808 arrive c1363
+808 arrive c1364
+809 depart c1341 2
+809 depart c1337 3
+809 arrive c1365
+809 start c1346 3
+809 start c1352 2
+810 depart c1343 1
+810 start c1359 1
+811 abandon c793
+811 arrive c1366
+811 arrive c1367
+812 depart c1346 3
+812 abandon c958
+812 start c1362 3
+813 arrive c1368
+813 arrive c1369
+814 abandon c1204
+815 depart c1362 3
+815 abandon c864
+815 arrive c1370
+815 start c1369 3
+816 depart c1359 1
+816 depart c1352 2
+816 abandon c790
+816 start c736 2
+817 abandon c981
+817 arrive c1371
+818 abandon c770
+819 depart c1369 3
+819 abandon c1010
+819 abandon c1082
+819 arrive c1372
+819 arrive c1373
+819 arrive c1374
+819 arrive c1375
+819 arrive c1376
+819 arrive c1377
+819 start c1376 1
+820 depart c736 2
+820 start c777 2
+821 arrive c1378
+822 depart c1376 1
+823 abandon c974
+823 abandon c1220
+823 abandon c1261
+823 arrive c1379
+823 arrive c1380
+823 start c1380 1
+824 depart c777 2
+824 abandon c1273
+824 start c785 2
+825 abandon c1379
+825 arrive c1381
+825 arrive c1382
+825 arrive c1383
+825 arrive c1384
+825 arrive c1385
+825 start c1382 3
+827 abandon c1063
+827 arrive c1386
+828 depart c785 2
+828 depart c1382 3
+828 abandon c1199
+828 start c1384 3
+828 start c795 2
+829 depart c1380 1
+829 abandon c969
+829 arrive c1387
+830 abandon c918
+830 abandon c1178
+830 abandon c1314
+830 arrive c1388
+832 depart c795 2
+832 abandon c991
+832 arrive c1389
+832 start c1389 1
+832 start c803 2
+833 depart c803 2
+833 arrive c1390
+833 start c805 2
+834 arrive c1391
+835 arrive c1392
+836 depart c805 2
+836 depart c1384 3
+836 abandon c1115
+836 start c1391 3
+836 start c1392 2
+837 arrive c1393
+837 arrive c1394
+837 arrive c1395
+837 arrive c1396
+837 arrive c1397
+837 arrive c1398
+838 abandon c815
+838 abandon c866
+838 abandon c1221
+838 arrive c1399
+838 arrive c1400
+838 arrive c1401
+838 arrive c1402
+838 arrive c1403
+840 depart c1392 2
+840 abandon c883
+840 abandon c1143
+840 arrive c1404
+840 arrive c1405
+840 arrive c1406
+840 arrive c1407
+840 start c1399 2
+841 depart c1389 1
+841 start c1400 1
+842 abandon c1331
+842 abandon c1398
+842 arrive c1408
+842 arrive c1409
+843 depart c1391 3
+843 start c1404 3
+844 abandon c1263
+844 arrive c1410
+845 depart c1399 2
+845 arrive c1411
+845 start c1406 2
+847 depart c1406 2
+847 abandon c809
+847 arrive c1412
+847 start c1412 2
+848 abandon c899
+848 abandon c1053
+848 arrive c1413
+848 arrive c1414
+848 arrive c1415
+848 arrive c1416
+848 arrive c1417
+849 depart c1400 1
+849 depart c1412 2
+849 abandon c1215
+849 start c1416 1
+849 start c1417 2
+850 arrive c1418
+852 depart c1404 3
+852 abandon c980
+852 abandon c1061
+852 arrive c1419
+852 arrive c1420
+852 arrive c1421
+852 start c1419 3
+853 abandon c1002
+854 abandon c1076
+854 abandon c1375
+854 arrive c1422
+854 arrive c1423
+854 arrive c1424
+856 depart c1417 2
+856 arrive c1425
+856 start c1423 2
+857 depart c1416 1
+857 abandon c1118
+857 abandon c1366
+857 abandon c1407
+857 start c1425 1
+858 depart c1425 1
+858 depart c1419 3
+858 abandon c1056
+858 abandon c1276
+858 arrive c1426
+858 arrive c1427
+858 start c1427 1
+859 arrive c1428
+860 abandon c1042
+860 arrive c1429
+860 arrive c1430
+861 abandon c1171
+861 arrive c1431
+861 arrive c1432
+861 arrive c1433
+861 start c1431 3
+862 depart c1423 2
+862 arrive c1434
+862 arrive c1435
+862 arrive c1436
+862 arrive c1437
+862 arrive c1438
+862 arrive c1439
+862 arrive c1440
+862 arrive c1441
+862 start c1434 2
+863 abandon c1364
+863 arrive c1442
+863 arrive c1443
+863 arrive c1444
+864 arrive c1445
+865 depart c1427 1
+865 abandon c877
+865 abandon c1304
+865 start c1435 1
+866 depart c1431 3
+866 abandon c1252
+866 arrive c1446
+866 start c1436 3
+868 depart c1435 1
+868 depart c1436 3
+868 arrive c1447
+868 start c1439 1
+868 start c1444 3
+869 abandon c814
+869 abandon c911
+869 abandon c932
+869 abandon c1395
+870 abandon c1191
+870 arrive c1448
+870 arrive c1449
+870 arrive c1450
+871 depart c1434 2
+871 arrive c1451
+871 arrive c1452
+871 start c1447 2
+872 depart c1439 1
+872 arrive c1453
+872 arrive c1454
+872 start c1450 1
+873 depart c1444 3
+873 start c1453 3
+874 abandon c1430
+874 arrive c1455
+874 arrive c1456
+875 abandon c1103
+876 abandon c1300
+876 arrive c1457
+877 arrive c1458
+878 abandon c1044
+878 arrive c1459
+879 depart c1447 2
+879 abandon c1147
+879 start c1454 2
+880 depart c1450 1
+880 abandon c1324
+880 arrive c1460
+880 arrive c1461
+880 arrive c1462
+880 arrive c1463
+880 arrive c1464
+880 arrive c1465
+880 arrive c1466
+880 arrive c1467
+880 arrive c1468
+880 arrive c1469
+880 arrive c1470
+880 start c1456 1
+881 depart c1456 1
+881 depart c1453 3
+881 abandon c956
+881 abandon c1041
+881 abandon c1174
+881 abandon c1217
+881 arrive c1471
+881 arrive c1472
+881 arrive c1473
+881 arrive c1474
+881 arrive c1475
+881 arrive c1476
+881 start c1458 1
+881 start c1459 3
+882 depart c1454 2
+882 depart c1459 3
+882 arrive c1477
+882 arrive c1478
+882 arrive c1479
+882 arrive c1480
+882 start c1463 3
+882 start c1464 2
+883 depart c1458 1
+883 arrive c1481
+883 arrive c1482
+883 arrive c1483
+883 arrive c1484
+883 start c1467 1
+884 abandon c910
+884 abandon c1035
+884 arrive c1485
+884 arrive c1486
+884 arrive c1487
+884 arrive c1488
+885 abandon c1111
+886 abandon c924
+886 arrive c1489
+886 arrive c1490
+886 arrive c1491
+886 arrive c1492
+887 abandon c1410
+887 abandon c1446
+888 depart c1464 2
+888 abandon c891
+888 arrive c1493
+888 arrive c1494
+888 start c1468 2
+889 depart c1467 1
+889 depart c1463 3
+889 abandon c1177
+889 start c1470 1
+889 start c1474 3
+890 abandon c1108
+890 arrive c1495
+891 depart c1474 3
+891 abandon c1461
+891 abandon c1465
+891 start c1475 3
+892 abandon c1006
+892 abandon c1132
+892 abandon c1207
+892 arrive c1496
+892 arrive c1497
+892 arrive c1498
+893 abandon c1037
+893 abandon c1367
+893 arrive c1499
+894 abandon c1374
+894 arrive c1500
+894 arrive c1501
+894 arrive c1502
+894 arrive c1503
+895 abandon c1075
+895 abandon c1201
+895 abandon c1402
+896 depart c1470 1
+896 depart c1468 2
+896 abandon c1045
+896 arrive c1504
+896 start c1477 1
+896 start c1478 2
+897 depart c1475 3
+897 start c1481 3
+898 abandon c931
+898 abandon c1186
+898 arrive c1505
+898 arrive c1506
+898 arrive c1507
+899 arrive c1508
+900 abandon c839
+900 arrive c1509
+900 arrive c1510
+900 arrive c1511
+900 arrive c1512
+901 arrive c1513
+901 arrive c1514
+902 depart c1478 2
+902 arrive c1515
+902 arrive c1516
+902 start c1482 2
+903 depart c1481 3
+903 abandon c1139
+903 abandon c1486
+903 start c1485 3
+904 depart c1477 1
+904 abandon c921
+904 abandon c1188
+904 arrive c1517
+904 start c1489 1
+905 depart c1489 1
+905 abandon c998
+905 abandon c1155
+905 arrive c1518
+905 arrive c1519
+905 arrive c1520
+905 start c1499 1
+906 depart c1485 3
+906 arrive c1521
+906 arrive c1522
+906 start c1500 3
+907 abandon c927
+907 abandon c1229
+907 abandon c1279
+908 depart c1499 1
+908 abandon c1428
+908 arrive c1523
+908 arrive c1524
+908 arrive c1525
+908 arrive c1526
+908 arrive c1527
+908 arrive c1528
+908 arrive c1529
+908 arrive c1530
+908 arrive c1531
+908 arrive c1532
+908 arrive c1533
+908 start c1503 1
+909 abandon c986
+909 abandon c1208
+909 abandon c1413
+909 arrive c1534
+910 depart c1482 2
+910 start c1504 2
+911 arrive c1535
+911 arrive c1536
+911 arrive c1537
+911 arrive c1538
+912 depart c1504 2
+912 depart c1500 3
+912 arrive c1539
+912 arrive c1540
+912 start c1511 3
+912 start c1513 2
+913 depart c1503 1
+913 start c1514 1
+914 depart c1514 1
+914 depart c1511 3
+914 abandon c1268
+914 arrive c1541
+914 start c1518 1
+914 start c1523 3
+915 abandon c1351
+915 abandon c1537
+916 arrive c1542
+917 abandon c1535
+917 arrive c1543
+917 arrive c1544
+917 arrive c1545
+917 arrive c1546
+917 arrive c1547
+917 arrive c1548
+918 depart c1513 2
+918 abandon c1256
+918 abandon c1350
+918 abandon c1421
+918 abandon c1522
+918 arrive c1549
+918 arrive c1550
+918 arrive c1551
+918 arrive c1552
+918 arrive c1553
+918 arrive c1554
+918 start c1524 2
+919 depart c1523 3
+919 abandon c1297
+919 arrive c1555
+919 start c1526 3
+921 depart c1526 3
+921 abandon c1498
+921 arrive c1556
+921 arrive c1557
+921 arrive c1558
+921 start c1529 3
+922 depart c1518 1
+922 abandon c1432
+922 start c1531 1
+923 depart c1524 2
+923 abandon c1530
+923 arrive c1559
+923 arrive c1560
+923 start c1532 2
+924 depart c1529 3
+924 abandon c1385
+924 arrive c1561
+924 arrive c1562
+924 arrive c1563
+924 start c1533 3
+925 depart c1531 1
+925 abandon c1354
+925 arrive c1564
+925 start c1534 1
+926 depart c1532 2
+926 abandon c987
+926 abandon c1469
+926 start c1536 2
+927 abandon c1345
+927 abandon c1358
+927 arrive c1565
+927 arrive c1566
+928 abandon c923
+929 depart c1534 1
+929 depart c1533 3
+929 arrive c1567
+929 start c1541 1
+929 start c1544 3
+930 depart c1536 2
+930 abandon c999
+930 abandon c1344
+930 arrive c1568
+930 arrive c1569
+930 start c1545 2
+931 abandon c1213
+931 abandon c1373
+931 abandon c1441
+931 arrive c1570
+932 abandon c935
+932 abandon c1110
+932 abandon c1144
+932 abandon c1254
+932 abandon c1357
+932 abandon c1387
+932 arrive c1571
+932 arrive c1572
+933 abandon c915
+933 abandon c1381
+934 abandon c1163
+934 abandon c1179
+934 arrive c1573
+934 arrive c1574
+935 depart c1541 1
+935 depart c1545 2
+935 abandon c1235
+935 arrive c1575
+935 arrive c1576
+935 start c1547 1
+935 start c1552 2
+937 abandon c1096
+937 arrive c1577
+937 arrive c1578
+938 depart c1547 1
+938 depart c1544 3
+938 start c1553 1
+938 start c1557 3
+939 abandon c1328
+939 arrive c1579
+939 arrive c1580
+940 abandon c1098
+940 abandon c1426
+940 arrive c1581
+940 arrive c1582
+940 arrive c1583
+941 depart c1552 2
+941 abandon c1001
+941 start c1562 2
+942 arrive c1584
+943 abandon c1429
+943 arrive c1585
+944 depart c1553 1
+944 depart c1557 3
+944 abandon c1248
+944 arrive c1586
+944 arrive c1587
+944 start c1563 1
+944 start c1570 3
+946 abandon c1004
+946 abandon c1083
+946 abandon c1260
+946 arrive c1588
+947 abandon c1060
+947 abandon c1340
+947 abandon c1566
+948 abandon c1278
+948 abandon c1323
+948 abandon c1586
+948 arrive c1589
+949 depart c1563 1
+949 depart c1562 2
+949 depart c1570 3
+949 abandon c1054
+949 start c1575 1
+949 start c1577 3
+949 start c1582 2
+950 abandon c962
+950 abandon c1347
+950 abandon c1517
+950 arrive c1590
+951 abandon c1338
+952 depart c1582 2
+952 abandon c965
+952 abandon c1097
+952 arrive c1591
+952 start c1584 2
+953 depart c1584 2
+953 start c1585 2
+954 abandon c1415
+954 arrive c1592
+954 arrive c1593
+954 arrive c1594
+955 abandon c1449
+955 arrive c1595
+956 abandon c1451
+956 abandon c1549
+956 abandon c1593
+956 arrive c1596
+957 depart c1575 1
+957 abandon c1230
+957 arrive c1597
+957 arrive c1598
+957 arrive c1599
+957 arrive c1600
+957 start c1590 1
+958 depart c1577 3
+958 abandon c1487
+958 start c1595 3
+959 depart c1590 1
+959 depart c1585 2
+959 depart c1595 3
+959 abandon c1062
+959 arrive c1601
+959 arrive c1602
+959 start c1599 1
+959 start c1600 3
+959 start c1008 2
+960 abandon c1070
+960 abandon c1554
+961 arrive c1603
+962 abandon c1090
+962 arrive c1604
+963 depart c1008 2
+963 abandon c1104
+963 start c1604 2
+964 abandon c1555
+964 arrive c1605
+964 arrive c1606
+964 arrive c1607
+965 depart c1600 3
+965 abandon c1017
+965 abandon c1290
+965 start c1605 3
+966 depart c1599 1
+966 arrive c1608
+967 abandon c1043
+967 abandon c1134
+967 abandon c1424
+968 arrive c1609
+968 arrive c1610
+968 arrive c1611
+968 start c1610 1
+969 abandon c1078
+969 arrive c1612
+969 arrive c1613
+970 depart c1610 1
+970 abandon c1378
+970 start c1612 1
+971 abandon c1491
+971 arrive c1614
+971 arrive c1615
+971 arrive c1616
+972 depart c1604 2
+972 start c1614 2
+973 abandon c1361
+973 abandon c1542
+973 arrive c1617
+973 arrive c1618
+973 arrive c1619
+974 depart c1614 2
+974 depart c1605 3
+974 abandon c1197
+974 start c1615 3
+974 start c1616 2
+975 abandon c1335
+975 arrive c1620
+975 arrive c1621
+975 arrive c1622
+975 arrive c1623
+975 arrive c1624
+975 arrive c1625
+975 arrive c1626
+976 abandon c1494
+977 arrive c1627
+977 arrive c1628
+977 arrive c1629
+978 depart c1612 1
+978 arrive c1630
+978 start c1617 1
+979 depart c1615 3
+979 abandon c1116
+979 abandon c1445
+979 arrive c1631
+979 start c1625 3
+980 abandon c1277
+980 arrive c1632
+980 arrive c1633
+980 arrive c1634
+980 arrive c1635
+982 depart c1616 2
+982 arrive c1636
+982 arrive c1637
+982 start c1628 2
+983 depart c1628 2
+983 depart c1625 3
+983 abandon c1516
+983 arrive c1638
+983 arrive c1639
+983 start c1632 3
+983 start c1633 2
+985 abandon c1301
+985 abandon c1409
+985 arrive c1640
+985 arrive c1641
+985 arrive c1642
+985 arrive c1643
+985 arrive c1644
+987 depart c1617 1
+987 abandon c1624
+987 arrive c1645
+987 arrive c1646
+987 arrive c1647
+987 arrive c1648
+987 arrive c1649
+987 start c1635 1
+988 depart c1635 1
+988 abandon c1318
+988 arrive c1650
+988 arrive c1651
+988 arrive c1652
+988 start c1640 1
+989 depart c1633 2
+989 depart c1632 3
+989 arrive c1653
+989 start c1641 3
+989 start c1642 2
+990 depart c1641 3
+990 abandon c1638
+990 arrive c1654
+990 start c1644 3
+991 abandon c1064
+991 abandon c1084
+991 arrive c1655
+991 arrive c1656
+991 arrive c1657
+991 arrive c1658
+992 abandon c1058
+992 abandon c1240
+992 abandon c1242
+993 depart c1644 3
+993 arrive c1659
+993 start c1653 3
+994 abandon c1543
+995 depart c1640 1
+995 depart c1642 2
+995 arrive c1660
+995 arrive c1661
+995 start c1654 1
+995 start c1658 2
+996 abandon c1161
+996 abandon c1448
+997 depart c1653 3
+997 abandon c1181
+997 arrive c1662
+997 start c1659 3
+998 abandon c1081
+998 abandon c1258
+998 abandon c1356
+999 depart c1658 2
+999 arrive c1663
+999 arrive c1664
+999 arrive c1665
+999 arrive c1666
+999 arrive c1667
+999 arrive c1668
+999 start c1660 2
+1000 abandon c1259
+1000 arrive c1669
+1001 abandon c1234
+1001 abandon c1483
+1001 abandon c1637
+1002 depart c1654 1
+1002 abandon c1122
+1002 abandon c1311
+1002 abandon c1634
+1002 arrive c1670
+1002 arrive c1671
+1002 start c1670 1
+1003 arrive c1672
+1003 arrive c1673
+1004 abandon c1560
+1005 depart c1660 2
+1005 abandon c1306
+1005 arrive c1674
+1005 start c1672 2
+1006 depart c1670 1
+1006 depart c1659 3
+1006 arrive c1675
+1006 start c1675 1
+1007 abandon c1568
+1007 arrive c1676
+1007 start c1676 3
+1008 arrive c1677
+1008 arrive c1678
+1008 arrive c1679
+1009 abandon c1091
+1009 abandon c1094
+1009 abandon c1129
+1009 arrive c1680
+1009 arrive c1681
+1009 arrive c1682
+1009 arrive c1683
+1009 arrive c1684
+1009 arrive c1685
+1010 abandon c1571
+1010 abandon c1611
+1010 arrive c1686
+1010 arrive c1687
+1010 arrive c1688
+1010 arrive c1689
+1010 arrive c1690
+1010 arrive c1691
+1010 arrive c1692
+1011 depart c1675 1
+1011 abandon c1607
+1011 start c1677 1
+1012 depart c1672 2
+1012 arrive c1693
+1012 start c1678 2
+1013 arrive c1694
+1013 arrive c1695
+1014 depart c1676 3
+1014 abandon c1100
+1014 abandon c1157
+1014 abandon c1694
+1014 arrive c1696
+1014 start c1679 3
+1015 depart c1677 1
+1015 abandon c1668
+1015 arrive c1697
+1015 start c1680 1
+1016 depart c1678 2
+1016 abandon c1202
+1016 abandon c1507
+1016 arrive c1698
+1016 arrive c1699
+1016 start c1684 2
+1017 depart c1680 1
+1017 abandon c1509
+1017 arrive c1700
+1017 arrive c1701
+1017 start c1689 1
+1018 abandon c1603
+1019 abandon c1539
+1019 arrive c1702
+1020 depart c1684 2
+1020 depart c1679 3
+1020 abandon c1437
+1020 start c1690 3
+1020 start c1691 2
+1021 arrive c1703
+1021 arrive c1704
+1021 arrive c1705
+1021 arrive c1706
+1021 arrive c1707
+1021 arrive c1708
+1022 abandon c1036
+1022 abandon c1140
+1022 abandon c1172
+1022 abandon c1239
+1022 arrive c1709
+1022 arrive c1710
+1022 arrive c1711
+1023 depart c1689 1
+1023 abandon c1316
+1023 arrive c1712
+1023 arrive c1713
+1023 arrive c1714
+1023 arrive c1715
+1023 arrive c1716
+1023 start c1700 1
+1024 abandon c1269
+1025 abandon c1685
+1025 arrive c1717
+1025 arrive c1718
+1025 arrive c1719
+1026 abandon c1291
+1027 depart c1691 2
+1027 depart c1690 3
+1027 abandon c1627
+1027 arrive c1720
+1027 start c1702 3
+1027 start c1703 2
+1028 abandon c1117
+1028 abandon c1312
+1029 depart c1700 1
+1029 abandon c1565
+1029 arrive c1721
+1029 start c1710 1
+1030 depart c1710 1
+1030 depart c1702 3
+1030 arrive c1722
+1030 arrive c1723
+1030 start c1714 1
+1030 start c1715 3
+1031 depart c1714 1
+1031 start c1718 1
+1032 depart c1718 1
+1032 depart c1715 3
+1032 abandon c1630
+1032 arrive c1724
+1032 arrive c1725
+1032 arrive c1726
+1032 start c1720 1
+1032 start c1723 3
+1033 abandon c1069
+1033 abandon c1187
+1033 abandon c1241
+1033 abandon c1639
+1034 arrive c1727
+1035 depart c1720 1
+1035 depart c1703 2
+1035 depart c1723 3
+1035 abandon c1388
+1035 abandon c1497
+1035 start c1724 1
+1035 start c1725 3
+1035 start c1077 2
+1036 arrive c1728
+1036 arrive c1729
+1037 abandon c1708
+1038 abandon c1216
+1038 abandon c1363
+1038 abandon c1418
+1038 arrive c1730
+1038 arrive c1731
+1038 arrive c1732
+1038 arrive c1733
+1038 arrive c1734
+1038 arrive c1735
+1038 arrive c1736
+1039 abandon c1218
+1040 depart c1724 1
+1040 depart c1077 2
+1040 arrive c1737
+1040 arrive c1738
+1040 arrive c1739
+1040 start c1729 1
+1040 start c1731 2
+1041 abandon c1411
+1041 abandon c1581
+1041 arrive c1740
+1041 arrive c1741
+1041 arrive c1742
+1042 abandon c1137
+1043 depart c1731 2
+1043 abandon c1558
+1043 arrive c1743
+1043 start c1735 2
+1044 depart c1725 3
+1044 abandon c1372
+1044 abandon c1403
+1044 abandon c1671
+1044 start c1736 3
+1045 abandon c1393
+1045 abandon c1538
+1045 arrive c1744
+1045 arrive c1745
+1046 depart c1729 1
+1046 abandon c1479
+1046 start c1742 1
+1047 arrive c1746
+1047 arrive c1747
+1047 arrive c1748
+1047 arrive c1749
+1047 arrive c1750
+1048 abandon c1646
+1048 arrive c1751
+1049 depart c1736 3
+1049 abandon c1255
+1049 abandon c1548
+1049 start c1747 3
+1050 depart c1735 2
+1050 arrive c1752
+1050 arrive c1753
+1050 start c1749 2
+1051 depart c1742 1
+1051 depart c1747 3
+1051 start c1752 1
+1052 abandon c1360
+1052 arrive c1754
+1052 start c1754 3
+1053 depart c1754 3
+1053 abandon c1598
+1053 arrive c1755
+1053 start c1755 3
+1054 depart c1755 3
+1054 arrive c1756
+1054 start c1756 3
+1055 depart c1752 1
+1055 arrive c1757
+1055 arrive c1758
+1055 arrive c1759
+1055 start c1757 1
+1056 depart c1757 1
+1056 depart c1749 2
+1056 start c1128 2
+1057 abandon c1623
+1057 arrive c1760
+1057 start c1760 1
+1058 arrive c1761
+1058 arrive c1762
+1058 arrive c1763
+1059 abandon c1383
+1060 arrive c1764
+1060 arrive c1765
+1061 depart c1756 3
+1061 abandon c1130
+1061 arrive c1766
+1061 start c1762 3
+1062 depart c1128 2
+1062 abandon c1621
+1062 abandon c1688
+1062 abandon c1716
+1062 start c1763 2
+1063 arrive c1767
+1063 arrive c1768
+1064 depart c1763 2
+1064 arrive c1769
+1064 arrive c1770
+1064 start c1766 2
+1065 depart c1760 1
+1065 abandon c1368
+1065 abandon c1422
+1065 arrive c1771
+1065 start c1767 1
+1066 depart c1767 1
+1066 arrive c1772
+1066 arrive c1773
+1066 arrive c1774
+1066 arrive c1775
+1066 arrive c1776
+1066 start c1769 1
+1067 depart c1762 3
+1067 abandon c1212
+1067 abandon c1309
+1067 arrive c1777
+1067 arrive c1778
+1067 arrive c1779
+1067 start c1770 3
+1068 abandon c1232
+1069 abandon c1205
+1069 abandon c1226
+1069 abandon c1722
+1069 abandon c1748
+1069 arrive c1780
+1070 abandon c1495
+1070 abandon c1645
+1070 arrive c1781
+1070 arrive c1782
+1071 arrive c1783
+1071 arrive c1784
+1072 abandon c1502
+1072 arrive c1785
+1072 arrive c1786
+1073 depart c1766 2
+1073 abandon c1508
+1073 arrive c1787
+1073 start c1774 2
+1074 depart c1769 1
+1074 abandon c1561
+1074 arrive c1788
+1074 arrive c1789
+1074 arrive c1790
+1074 arrive c1791
+1074 arrive c1792
+1074 arrive c1793
+1074 arrive c1794
+1074 arrive c1795
+1074 arrive c1796
+1074 arrive c1797
+1074 arrive c1798
+1074 arrive c1799
+1074 start c1776 1
+1075 depart c1774 2
+1075 abandon c1559
+1075 start c1778 2
+1076 depart c1770 3
+1076 abandon c1332
+1076 abandon c1506
+1076 arrive c1800
+1076 arrive c1801
+1076 arrive c1802
+1076 arrive c1803
+1076 start c1784 3
+1077 depart c1778 2
+1077 abandon c1673
+1077 start c1786 2
+1078 abandon c1739
+1078 arrive c1804
+1078 arrive c1805
+1078 arrive c1806
+1078 arrive c1807
+1078 arrive c1808
+1079 abandon c1150
+1079 abandon c1198
+1079 arrive c1809
+1080 abandon c1706
+1080 abandon c1711
+1080 arrive c1810
+1082 abandon c1156
+1082 abandon c1170
+1082 abandon c1788
+1082 arrive c1811
+1083 depart c1776 1
+1083 abandon c1353
+1083 arrive c1812
+1083 arrive c1813
+1083 start c1789 1
+1084 depart c1786 2
+1084 abandon c1329
+1084 abandon c1442
+1084 abandon c1457
+1084 arrive c1814
+1084 arrive c1815
+1084 start c1790 2
+1085 depart c1790 2
+1085 depart c1784 3
+1085 abandon c1753
+1085 abandon c1814
+1085 start c1795 3
+1085 start c1797 2
+1086 arrive c1816
+1087 abandon c1661
+1087 abandon c1785
+1088 depart c1795 3
+1088 arrive c1817
+1088 start c1799 3
+1089 abandon c1210
+1089 abandon c1674
+1090 depart c1789 1
+1090 abandon c1602
+1090 arrive c1818
+1090 start c1801 1
+1091 abandon c1695
+1091 arrive c1819
+1091 arrive c1820
+1091 arrive c1821
+1091 arrive c1822
+1091 arrive c1823
+1091 arrive c1824
+1091 arrive c1825
+1091 arrive c1826
+1091 arrive c1827
+1092 abandon c1370
+1093 depart c1797 2
+1093 depart c1799 3
+1093 arrive c1828
+1093 arrive c1829
+1093 start c1803 3
+1093 start c1805 2
+1094 abandon c1609
+1094 arrive c1830
+1095 abandon c1209
+1095 arrive c1831
+1096 depart c1801 1
+1096 depart c1805 2
+1096 arrive c1832
+1096 start c1806 1
+1096 start c1808 2
+1097 depart c1808 2
+1097 abandon c1342
+1097 abandon c1472
+1097 abandon c1620
+1097 arrive c1833
+1097 arrive c1834
+1097 start c1809 2
+1098 depart c1803 3
+1098 abandon c1826
+1098 arrive c1835
+1098 arrive c1836
+1098 arrive c1837
+1098 start c1812 3
+1099 depart c1806 1
+1099 abandon c1274
+1099 abandon c1320
+1099 arrive c1838
+1099 arrive c1839
+1099 arrive c1840
+1099 start c1820 1
+1100 arrive c1841
+1101 arrive c1842
+1102 abandon c1284
+1102 abandon c1657
+1102 arrive c1843
+1103 abandon c1822
+1103 arrive c1844
+1105 depart c1820 1
+1105 depart c1809 2
+1105 depart c1812 3
+1105 abandon c1289
+1105 abandon c1394
+1105 abandon c1556
+1105 abandon c1734
+1105 abandon c1746
+1105 arrive c1845
+1105 start c1829 1
+1105 start c1830 3
+1105 start c1834 2
+1106 arrive c1846
+1108 abandon c1348
+1108 abandon c1550
+1108 arrive c1847
+1108 arrive c1848
+1108 arrive c1849
+1108 arrive c1850
+1108 arrive c1851
+1109 arrive c1852
+1109 arrive c1853
+1110 abandon c1462
+1111 depart c1830 3
+1111 abandon c1750
+1111 abandon c1816
+1111 arrive c1854
+1111 start c1837 3
+1112 depart c1829 1
+1112 depart c1834 2
+1112 depart c1837 3
+1112 start c1838 1
+1112 start c1840 3
+1112 start c1848 2
+1113 abandon c1296
+1113 abandon c1741
+1113 arrive c1855
+1113 arrive c1856
+1113 arrive c1857
+1113 arrive c1858
+1114 depart c1848 2
+1114 arrive c1859
+1114 arrive c1860
+1114 arrive c1861
+1114 start c1849 2
+1115 abandon c1488
+1115 abandon c1761
+1115 arrive c1862
+1115 arrive c1863
+1116 abandon c1325
+1116 arrive c1864
+1118 abandon c1305
+1118 abandon c1365
+1118 abandon c1800
+1118 arrive c1865
+1118 arrive c1866
+1118 arrive c1867
+1119 depart c1838 1
+1119 depart c1840 3
+1119 abandon c1272
+1119 abandon c1355
+1119 arrive c1868
+1119 arrive c1869
+1119 start c1854 1
+1119 start c1857 3
+1120 abandon c1860
+1120 arrive c1870
+1120 arrive c1871
+1120 arrive c1872
+1120 arrive c1873
+1120 arrive c1874
+1120 arrive c1875
+1121 depart c1849 2
+1121 abandon c1546
+1121 arrive c1876
+1121 arrive c1877
+1121 start c1859 2
+1123 arrive c1878
+1123 arrive c1879
+1123 arrive c1880
+1123 arrive c1881
+1123 arrive c1882
+1123 arrive c1883
+1124 arrive c1884
+1124 arrive c1885
+1125 abandon c1687
+1126 depart c1857 3
+1126 abandon c1480
+1126 abandon c1819
+1126 arrive c1886
+1126 arrive c1887
+1126 arrive c1888
+1126 arrive c1889
+1126 arrive c1890
+1126 arrive c1891
+1126 arrive c1892
+1126 arrive c1893
+1126 start c1861 3
+1127 abandon c1844
+1127 arrive c1894
+1128 depart c1854 1
+1128 depart c1859 2
+1128 abandon c1390
+1128 arrive c1895
+1128 arrive c1896
+1128 arrive c1897
+1128 arrive c1898
+1128 start c1864 1
+1128 start c1865 2
+1129 depart c1861 3
+1129 arrive c1899
+1129 start c1867 3
+1130 depart c1865 2
+1130 abandon c1386
+1130 abandon c1540
+1130 start c1881 2
+1131 depart c1867 3
+1131 abandon c1622
+1131 arrive c1900
+1131 arrive c1901
+1131 arrive c1902
+1131 start c1889 3
+1132 abandon c1662
+1132 arrive c1903
+1132 arrive c1904
+1132 arrive c1905
+1132 arrive c1906
+1132 arrive c1907
+1133 depart c1864 1
+1133 abandon c1473
+1133 abandon c1493
+1133 abandon c1818
+1133 abandon c1901
+1133 start c1893 1
+1134 abandon c1794
+1134 arrive c1908
+1135 depart c1881 2
+1135 abandon c1510
+1135 abandon c1869
+1135 arrive c1909
+1135 arrive c1910
+1135 start c1897 2
+1136 abandon c1271
+1136 abandon c1813
+1136 arrive c1911
+1136 arrive c1912
+1136 arrive c1913
+1136 arrive c1914
+1136 arrive c1915
+1137 depart c1897 2
+1137 depart c1889 3
+1137 abandon c1501
+1137 arrive c1916
+1137 arrive c1917
+1137 arrive c1918
+1137 arrive c1919
+1137 arrive c1920
+1137 arrive c1921
+1137 start c1899 3
+1137 start c1906 2
+1138 abandon c1275
+1138 abandon c1878
+1138 arrive c1922
+1139 abandon c1327
+1139 abandon c1740
+1140 depart c1899 3
+1140 arrive c1923
+1140 arrive c1924
+1140 arrive c1925
+1140 arrive c1926
+1140 start c1909 3
+1141 depart c1906 2
+1141 abandon c1596
+1141 arrive c1927
+1141 arrive c1928
+1141 start c1911 2
+1142 depart c1893 1
+1142 abandon c1875
+1142 arrive c1929
+1142 start c1912 1
+1143 depart c1909 3
+1143 arrive c1930
+1143 arrive c1931
+1143 arrive c1932
+1143 start c1914 3
+1144 abandon c1564
+1145 abandon c1919
+1145 arrive c1933
+1145 arrive c1934
+1146 depart c1914 3
+1146 arrive c1935
+1146 arrive c1936
+1146 start c1918 3
+1147 abandon c1890
+1147 arrive c1937
+1147 arrive c1938
+1148 depart c1912 1
+1148 depart c1911 2
+1148 arrive c1939
+1148 arrive c1940
+1148 start c1921 1
+1148 start c1923 2
+1149 depart c1918 3
+1149 abandon c1333
+1149 start c1929 3
+1150 arrive c1941
+1150 arrive c1942
+1151 abandon c1894
+1151 arrive c1943
+1151 arrive c1944
+1151 arrive c1945
+1151 arrive c1946
+1152 abandon c1851
+1152 arrive c1947
+1153 abandon c1573
+1153 abandon c1886
+1154 depart c1923 2
+1154 depart c1929 3
+1154 abandon c1606
+1154 arrive c1948
+1154 start c1932 3
+1154 start c1936 2
+1155 abandon c1931
+1155 arrive c1949
+1156 depart c1921 1
+1156 abandon c1924
+1156 start c1938 1
+1157 arrive c1950
+1157 arrive c1951
+1158 depart c1932 3
+1158 abandon c1944
+1158 start c1941 3
+1159 abandon c1349
+1159 abandon c1783
+1159 arrive c1952
+1160 depart c1936 2
+1160 abandon c1519
+1160 arrive c1953
+1160 arrive c1954
+1160 arrive c1955
+1160 start c1945 2
+1161 depart c1938 1
+1161 abandon c1452
+1161 start c1946 1
+1162 abandon c1574
+1162 arrive c1956
+1162 arrive c1957
+1162 arrive c1958
+1162 arrive c1959
+1163 depart c1941 3
+1163 start c1950 3
+1164 abandon c1460
+1164 arrive c1960
+1165 abandon c1934
+1165 arrive c1961
+1165 arrive c1962
+1165 arrive c1963
+1165 arrive c1964
+1165 arrive c1965
+1165 arrive c1966
+1165 arrive c1967
+1166 depart c1946 1
+1166 abandon c1401
+1166 start c1955 1
+1167 abandon c1339
+1167 arrive c1968
+1167 arrive c1969
+1167 arrive c1970
+1167 arrive c1971
+1168 depart c1955 1
+1168 start c1956 1
+1169 depart c1945 2
+1169 depart c1950 3
+1169 abandon c1738
+1169 arrive c1972
+1169 arrive c1973
+1169 start c1958 3
+1169 start c1959 2
+1171 abandon c1408
+1171 abandon c1651
+1171 abandon c1880
+1171 arrive c1974
+1171 arrive c1975
+1172 abandon c1910
+1173 arrive c1976
+1174 abandon c1876
+1175 abandon c1377
+1175 arrive c1977
+1175 arrive c1978
+1176 depart c1956 1
+1176 depart c1959 2
+1176 depart c1958 3
+1176 abandon c1414
+1176 arrive c1979
+1176 start c1960 1
+1176 start c1965 3
+1176 start c1966 2
+1177 abandon c1515
+1177 abandon c1719
+1178 arrive c1980
+1178 arrive c1981
+1178 arrive c1982
+1178 arrive c1983
+1178 arrive c1984
+1178 arrive c1985
+1178 arrive c1986
+1179 depart c1960 1
+1179 arrive c1987
+1179 arrive c1988
+1179 arrive c1989
+1179 arrive c1990
+1179 start c1975 1
+1180 abandon c1648
+1180 abandon c1856
+1181 abandon c1862
+1181 abandon c1872
+1181 arrive c1991
+1182 abandon c1371
+1182 abandon c1580
+1182 abandon c1843
+1182 abandon c1954
+1182 arrive c1992
+1182 arrive c1993
+1183 arrive c1994
+1183 arrive c1995
+1183 arrive c1996
+1183 arrive c1997
+1183 arrive c1998
+1183 arrive c1999
+1183 arrive c2000
+1184 depart c1966 2
+1184 depart c1965 3
+1184 abandon c1433
+1184 abandon c1591
+1184 start c1976 3
+1184 start c1979 2
+1185 arrive c2001
+1187 abandon c1643
+1187 arrive c2002
+1188 depart c1975 1
+1188 abandon c1698
+1188 start c1982 1
+1189 abandon c1811
+1189 arrive c2003
+1189 arrive c2004
+1190 abandon c1802
+1190 arrive c2005
+1190 arrive c2006
+1191 abandon c1601
+1191 abandon c1717
+1191 abandon c1907
+1191 abandon c1987
+1191 arrive c2007
+1192 abandon c1396
+1192 abandon c1877
+1192 arrive c2008
+1192 arrive c2009
+1192 arrive c2010
+1192 arrive c2011
+1192 arrive c2012
+1192 arrive c2013
+1192 arrive c2014
+1193 depart c1979 2
+1193 depart c1976 3
+1193 abandon c1728
+1193 abandon c2012
+1193 arrive c2015
+1193 start c1983 3
+1193 start c1988 2
+1194 depart c1988 2
+1194 abandon c1764
+1194 abandon c1765
+1194 abandon c1882
+1194 arrive c2016
+1194 arrive c2017
+1194 arrive c2018
+1194 start c1991 2
+1195 depart c1982 1
+1195 arrive c2019
+1195 arrive c2020
+1195 arrive c2021
+1195 arrive c2022
+1195 arrive c2023
+1195 start c1996 1
+1197 depart c1996 1
+1197 abandon c1505
+1197 arrive c2024
+1197 arrive c2025
+1197 start c1997 1
+1198 depart c1997 1
+1198 depart c1991 2
+1198 start c1998 1
+1198 start c1999 2
+1199 depart c1983 3
+1199 abandon c1405
+1199 abandon c1592
+1199 arrive c2026
+1199 arrive c2027
+1199 start c2000 3
+1200 depart c1998 1
+1200 abandon c1466
+1200 abandon c1496
+1200 abandon c2009
+1200 arrive c2028
+1200 arrive c2029
+1200 arrive c2030
+1200 start c2001 1
+1201 abandon c1476
+1202 depart c2001 1
+1202 abandon c1512
+1202 abandon c1578
+1202 arrive c2031
+1202 arrive c2032
+1202 arrive c2033
+1202 arrive c2034
+1202 arrive c2035
+1202 start c2002 1
+1203 depart c2000 3
+1203 abandon c1471
+1203 abandon c1608
+1203 start c2004 3
+1204 abandon c1970
+1204 arrive c2036
+1204 arrive c2037
+1204 arrive c2038
+1205 depart c1999 2
+1205 abandon c1438
+1205 arrive c2039
+1205 arrive c2040
+1205 arrive c2041
+1205 arrive c2042
+1205 arrive c2043
+1205 arrive c2044
+1205 start c2005 2
+1206 abandon c1576
+1207 abandon c1619
+1207 abandon c2040
+1207 arrive c2045
+1207 arrive c2046
+1207 arrive c2047
+1208 depart c2002 1
+1208 depart c2005 2
+1208 depart c2004 3
+1208 abandon c1772
+1208 abandon c1779
+1208 arrive c2048
+1208 start c2006 1
+1208 start c2007 3
+1208 start c2008 2
+1209 abandon c1733
+1210 abandon c1744
+1210 arrive c2049
+1211 depart c2007 3
+1211 abandon c1484
+1211 start c2011 3
+1212 abandon c1942
+1212 arrive c2050
+1213 abandon c1492
+1213 abandon c1579
+1213 arrive c2051
+1213 arrive c2052
+1215 arrive c2053
+1215 arrive c2054
+1215 arrive c2055
+1215 arrive c2056
+1215 arrive c2057
+1215 arrive c2058
+1215 arrive c2059
+1215 arrive c2060
+1215 arrive c2061
+1215 arrive c2062
+1215 arrive c2063
+1215 arrive c2064
+1215 arrive c2065
+1216 depart c2006 1
+1216 depart c2008 2
+1216 abandon c1891
+1216 arrive c2066
+1216 start c2013 1
+1216 start c2014 2
+1217 depart c2011 3
+1217 arrive c2067
+1217 arrive c2068
+1217 start c2022 3
+1219 abandon c1583
+1219 arrive c2069
+1219 arrive c2070
+1219 arrive c2071
+1219 arrive c2072
+1220 depart c2014 2
+1220 abandon c1420
+1220 arrive c2073
+1220 arrive c2074
+1220 start c2025 2
+1221 depart c2013 1
+1221 abandon c1443
+1221 arrive c2075
+1221 arrive c2076
+1221 start c2031 1
+1223 depart c2022 3
+1223 abandon c1993
+1223 abandon c2015
+1223 arrive c2077
+1223 arrive c2078
+1223 start c2032 3
+1224 depart c2031 1
+1224 start c2035 1
+1225 abandon c2070
+1225 arrive c2079
+1225 arrive c2080
+1226 abandon c1440
+1226 abandon c1572
+1226 arrive c2081
+1227 depart c2025 2
+1227 depart c2032 3
+1227 abandon c1613
+1227 arrive c2082
+1227 arrive c2083
+1227 start c2038 3
+1227 start c2042 2
+1229 depart c2038 3
+1229 abandon c1810
+1229 arrive c2084
+1229 start c2047 3
+1230 depart c2035 1
+1230 abandon c1682
+1230 start c2048 1
+1231 depart c2042 2
+1231 arrive c2085
+1231 arrive c2086
+1231 start c2054 2
+1232 abandon c2051
+1232 arrive c2087
+1233 depart c2047 3
+1233 abandon c1397
+1233 start c2056 3
+1234 abandon c1587
+1234 abandon c1866
+1234 abandon c2003
+1234 arrive c2088
+1235 depart c2056 3
+1235 abandon c1656
+1235 abandon c1832
+1235 start c2061 3
+1236 arrive c2089
+1236 arrive c2090
+1237 depart c2048 1
+1237 start c2064 1
+1238 abandon c1935
+1238 arrive c2091
+1239 abandon c1874
+1239 arrive c2092
+1240 depart c2054 2
+1240 depart c2061 3
+1240 arrive c2093
+1240 start c2065 3
+1240 start c2071 2
+1241 abandon c1693
+1242 abandon c1771
+1242 arrive c2094
+1242 arrive c2095
+1242 arrive c2096
+1242 arrive c2097
+1243 depart c2071 2
+1243 arrive c2098
+1243 start c2073 2
+1244 depart c2073 2
+1244 abandon c1759
+1244 start c2075 2
+1245 abandon c2020
+1245 arrive c2099
+1246 depart c2064 1
+1246 abandon c1780
+1246 arrive c2100
+1246 start c2083 1
+1247 abandon c1967
+1248 depart c2083 1
+1248 depart c2065 3
+1248 arrive c2101
+1248 start c2086 1
+1248 start c2087 3
+1249 depart c2075 2
+1249 abandon c1649
+1249 abandon c1726
+1249 arrive c2102
+1249 start c2088 2
+1250 abandon c1873
+1251 abandon c1666
+1251 abandon c2016
+1251 arrive c2103
+1252 arrive c2104
+1253 depart c2088 2
+1253 arrive c2105
+1253 arrive c2106
+1253 arrive c2107
+1253 arrive c2108
+1253 start c2094 2
+1254 abandon c1842
+1255 abandon c1926
+1255 arrive c2109
+1255 arrive c2110
+1255 arrive c2111
+1255 arrive c2112
+1256 depart c2086 1
+1256 depart c2094 2
+1256 depart c2087 3
+1256 abandon c1905
+1256 start c2097 1
+1256 start c2098 3
+1256 start c2099 2
+1257 arrive c2113
+1257 arrive c2114
+1258 depart c2097 1
+1258 abandon c1490
+1258 abandon c2010
+1258 start c2102 1
+1259 depart c2099 2
+1259 arrive c2115
+1259 arrive c2116
+1259 arrive c2117
+1259 arrive c2118
+1259 arrive c2119
+1259 arrive c2120
+1259 arrive c2121
+1259 arrive c2122
+1259 arrive c2123
+1259 start c2103 2
+1260 depart c2098 3
+1260 abandon c1589
+1260 abandon c1835
+1260 arrive c2124
+1260 arrive c2125
+1260 arrive c2126
+1260 start c2106 3
+1261 depart c2106 3
+1261 start c2108 3
+1262 arrive c2127
+1262 arrive c2128
+1263 abandon c1618
+1264 depart c2108 3
+1264 abandon c2036
+1264 arrive c2129
+1264 arrive c2130
+1264 arrive c2131
+1264 arrive c2132
+1264 start c2109 3
+1265 depart c2102 1
+1265 depart c2103 2
+1265 abandon c1650
+1265 start c2113 1
+1265 start c2114 2
+1266 depart c2109 3
+1266 abandon c1455
+1266 arrive c2133
+1266 arrive c2134
+1266 start c2117 3
+1267 depart c2117 3
+1267 abandon c1773
+1267 arrive c2135
+1267 start c2120 3
+1269 depart c2114 2
+1269 abandon c2059
+1269 arrive c2136
+1269 arrive c2137
+1269 start c2125 2
+1270 abandon c1699
+1270 abandon c1855
+1270 arrive c2138
+1270 arrive c2139
+1271 depart c2113 1
+1271 depart c2120 3
+1271 abandon c1652
+1271 arrive c2140
+1271 arrive c2141
+1271 arrive c2142
+1271 start c2126 1
+1271 start c2130 3
+1272 depart c2126 1
+1272 abandon c2139
+1272 start c2132 1
+1273 abandon c1827
+1273 arrive c2143
+1274 abandon c1793
+1275 depart c2125 2
+1275 arrive c2144
+1275 start c2137 2
+1276 abandon c1629
+1276 arrive c2145
+1276 arrive c2146
+1276 arrive c2147
+1276 arrive c2148
+1277 depart c2132 1
+1277 start c2138 1
+1278 abandon c1831
+1278 abandon c1879
+1278 abandon c1892
+1278 arrive c2149
+1278 arrive c2150
+1278 arrive c2151
+1278 arrive c2152
+1278 arrive c2153
+1279 abandon c1951
+1280 depart c2130 3
+1280 abandon c1758
+1280 arrive c2154
+1280 arrive c2155
+1280 start c2142 3
+1281 depart c2142 3
+1281 abandon c1631
+1281 arrive c2156
+1281 start c2143 3
+1282 depart c2137 2
+1282 abandon c1626
+1282 abandon c1730
+1282 abandon c1989
+1282 abandon c2055
+1282 abandon c2141
+1282 start c1520 2
+1283 abandon c1667
+1283 abandon c2110
+1283 arrive c2157
+1285 arrive c2158
+1285 arrive c2159
+1285 arrive c2160
+1285 arrive c2161
+1286 depart c2138 1
+1286 depart c1520 2
+1286 start c2157 1
+1286 start c2158 2
+1287 arrive c2162
+1288 abandon c1647
+1289 depart c2143 3
+1289 abandon c1986
+1289 arrive c2163
+1289 start c2160 3
+1290 abandon c1527
+1290 abandon c1681
+1290 abandon c1868
+1291 depart c2157 1
+1291 abandon c1528
+1291 abandon c2062
+1291 arrive c2164
+1291 arrive c2165
+1292 depart c2158 2
+1292 abandon c1971
+1292 arrive c2166
+1292 arrive c2167
+1292 arrive c2168
+1292 arrive c2169
+1292 start c2169 1
+1292 start c1521 2
+1293 depart c2169 1
+1293 abandon c1525
+1293 abandon c1751
+1293 arrive c2170
+1293 arrive c2171
+1294 abandon c1994
+1294 abandon c2049
+1295 depart c2160 3
+1295 abandon c1939
+1295 arrive c2172
+1296 arrive c2173
+1297 depart c1521 2
+1297 abandon c1551
+1297 arrive c2174
+1297 arrive c2175
+1297 start c1567 2
+1299 arrive c2176
+1299 arrive c2177
+1299 arrive c2178
+1299 arrive c2179
+1299 start c2176 1
+1299 start c2177 3
+1300 abandon c1683
+1300 abandon c2116
+1301 abandon c2050
+1301 arrive c2180
+1302 depart c2176 1
+1302 abandon c1713
+1302 abandon c1775
+1302 arrive c2181
+1302 arrive c2182
+1302 start c2178 1
+1303 abandon c1669
+1303 abandon c1828
+1303 abandon c1974
+1304 arrive c2183
+1304 arrive c2184
+1305 abandon c1845
+1306 depart c1567 2
+1306 abandon c1597
+1306 arrive c2185
+1306 arrive c2186
+1306 start c2182 2
+1307 depart c2177 3
+1307 arrive c2187
+1307 start c2184 3
+1308 depart c2182 2
+1308 start c2185 2
+1309 depart c2178 1
+1309 abandon c1798
+1309 abandon c1815
+1309 arrive c2188
+1309 start c2186 1
+1310 arrive c2189
+1311 abandon c1977
+1311 arrive c2190
+1311 arrive c2191
+1312 depart c2185 2
+1312 arrive c2192
+1312 start c2187 2
+1314 abandon c1745
+1314 arrive c2193
+1315 depart c2187 2
+1315 depart c2184 3
+1315 start c2188 3
+1315 start c2190 2
+1316 abandon c1569
+1316 abandon c1804
+1316 abandon c1902
+1316 arrive c2194
+1316 arrive c2195
+1317 arrive c2196
+1317 arrive c2197
+1317 arrive c2198
+1317 arrive c2199
+1317 arrive c2200
+1317 arrive c2201
+1317 arrive c2202
+1318 depart c2186 1
+1318 depart c2190 2
+1318 abandon c1948
+1318 arrive c2203
+1318 arrive c2204
+1318 start c2193 1
+1318 start c2194 2
+1319 depart c2193 1
+1319 start c2198 1
+1320 abandon c1636
+1320 arrive c2205
+1320 arrive c2206
+1320 arrive c2207
+1322 abandon c2044
+1322 abandon c2066
+1322 arrive c2208
+1323 depart c2188 3
+1323 abandon c1768
+1323 start c2199 3
+1324 arrive c2209
+1324 arrive c2210
+1324 arrive c2211
+1325 abandon c1737
+1325 arrive c2212
+1326 depart c2198 1
+1326 depart c2194 2
+1326 depart c2199 3
+1326 arrive c2213
+1326 start c2200 1
+1326 start c2202 3
+1326 start c2204 2
+1327 abandon c1665
+1327 arrive c2214
+1327 arrive c2215
+1327 arrive c2216
+1327 arrive c2217
+1327 arrive c2218
+1327 arrive c2219
+1328 arrive c2220
+1329 depart c2202 3
+1329 abandon c1908
+1329 start c2206 3
+1330 depart c2204 2
+1330 abandon c1588
+1330 abandon c1915
+1330 arrive c2221
+1330 arrive c2222
+1330 arrive c2223
+1330 start c2210 2
+1332 depart c2200 1
+1332 arrive c2224
+1332 arrive c2225
+1332 arrive c2226
+1332 arrive c2227
+1332 arrive c2228
+1332 arrive c2229
+1332 start c2213 1
+1333 abandon c2219
+1333 arrive c2230
+1333 arrive c2231
+1333 arrive c2232
+1334 arrive c2233
+1334 arrive c2234
+1335 depart c2206 3
+1335 abandon c1664
+1335 abandon c1884
+1335 start c2225 3
+1336 abandon c2220
+1336 abandon c2222
+1336 arrive c2235
+1338 abandon c1594
+1338 abandon c2053
+1338 arrive c2236
+1338 arrive c2237
+1338 arrive c2238
+1338 arrive c2239
+1338 arrive c2240
+1338 arrive c2241
+1339 depart c2210 2
+1339 abandon c1692
+1339 abandon c1916
+1339 arrive c2242
+1339 start c2230 2
+1340 abandon c1705
+1340 abandon c1969
+1340 abandon c2168
+1340 arrive c2243
+1341 depart c2213 1
+1341 depart c2225 3
+1341 start c2231 1
+1341 start c2232 3
+1342 arrive c2244
+1343 arrive c2245
+1343 arrive c2246
+1343 arrive c2247
+1343 arrive c2248
+1345 arrive c2249
+1346 abandon c1686
+1346 abandon c2192
+1346 arrive c2250
+1347 arrive c2251
+1347 arrive c2252
+1347 arrive c2253
+1348 depart c2230 2
+1348 depart c2232 3
+1348 start c2237 3
+1348 start c2245 2
+1349 abandon c1825
+1349 arrive c2254
+1350 depart c2231 1
+1350 abandon c2216
+1350 start c2247 1
+1351 abandon c2029
+1351 arrive c2255
+1353 depart c2237 3
+1353 arrive c2256
+1353 arrive c2257
+1353 start c2250 3
+1354 depart c2245 2
+1354 start c2253 2
+1355 arrive c2258
+1356 abandon c2026
+1357 depart c2247 1
+1357 abandon c2146
+1357 arrive c2259
+1357 arrive c2260
+1357 start c2254 1
+1358 abandon c1663
+1358 abandon c1696
+1358 arrive c2261
+1359 depart c2253 2
+1359 abandon c1928
+1359 start c2255 2
+1360 abandon c1898
+1360 abandon c2100
+1360 arrive c2262
+1360 arrive c2263
+1360 arrive c2264
+1360 arrive c2265
+1360 arrive c2266
+1360 arrive c2267
+1361 depart c2250 3
+1361 abandon c1791
+1361 start c2261 3
+1362 arrive c2268
+1362 arrive c2269
+1363 abandon c2215
+1364 depart c2255 2
+1364 depart c2261 3
+1364 abandon c2076
+1364 abandon c2134
+1364 arrive c2270
+1364 start c2264 3
+1364 start c2266 2
+1365 abandon c2101
+1365 arrive c2271
+1365 arrive c2272
+1366 depart c2254 1
+1366 start c2268 1
+1367 depart c2264 3
+1367 abandon c1824
+1367 arrive c2273
+1367 arrive c2274
+1367 start c2274 3
+1368 abandon c2161
+1368 arrive c2275
+1368 arrive c2276
+1368 arrive c2277
+1370 depart c2268 1
+1370 arrive c2278
+1370 arrive c2279
+1370 arrive c2280
+1370 start c2277 1
+1371 abandon c2028
+1371 abandon c2171
+1371 abandon c2279
+1372 arrive c2281
+1372 arrive c2282
+1373 depart c2266 2
+1373 depart c2274 3
+1373 start c2281 3
+1373 start c2282 2
+1374 depart c2277 1
+1374 arrive c2283
+1375 abandon c1903
+1375 arrive c2284
+1375 arrive c2285
+1375 start c2284 1
+1376 depart c2284 1
+1376 abandon c1846
+1376 arrive c2286
+1377 abandon c1732
+1377 abandon c1933
+1377 abandon c1952
+1377 abandon c2228
+1378 abandon c1704
+1378 arrive c2287
+1378 arrive c2288
+1378 start c2287 1
+1379 abandon c1712
+1379 abandon c1721
+1379 abandon c2111
+1380 depart c2282 2
+1380 depart c2281 3
+1380 abandon c1836
+1380 arrive c2289
+1380 start c1655 2
+1381 abandon c1707
+1381 abandon c1896
+1382 abandon c2122
+1382 abandon c2249
+1382 arrive c2290
+1383 abandon c1990
+1384 abandon c2285
+1384 arrive c2291
+1384 arrive c2292
+1384 arrive c2293
+1384 start c2291 3
+1386 depart c2287 1
+1386 depart c1655 2
+1386 abandon c2027
+1386 abandon c2262
+1386 arrive c2294
+1386 arrive c2295
+1386 arrive c2296
+1386 start c1697 2
+1387 abandon c1980
+1387 arrive c2297
+1387 arrive c2298
+1388 abandon c2191
+1388 arrive c2299
+1389 abandon c2089
+1390 arrive c2300
+1390 arrive c2301
+1390 arrive c2302
+1390 start c2301 1
+1391 arrive c2303
+1391 arrive c2304
+1392 depart c2291 3
+1392 abandon c1968
+1392 abandon c2063
+1392 abandon c2167
+1392 abandon c2207
+1392 start c2302 3
+1393 depart c2301 1
+1393 abandon c1727
+1393 abandon c1823
+1393 abandon c2085
+1393 arrive c2305
+1393 arrive c2306
+1393 arrive c2307
+1393 arrive c2308
+1393 arrive c2309
+1393 arrive c2310
+1393 arrive c2311
+1393 arrive c2312
+1393 arrive c2313
+1393 start c2309 1
+1394 abandon c2166
+1395 depart c1697 2
+1395 arrive c2314
+1395 arrive c2315
+1395 arrive c2316
+1395 arrive c2317
+1395 arrive c2318
+1395 start c2310 2
+1396 abandon c1701
+1397 depart c2309 1
+1397 arrive c2319
+1397 start c2311 1
+1398 depart c2302 3
+1398 abandon c1937
+1398 abandon c2172
+1398 arrive c2320
+1398 start c2313 3
+1399 abandon c1782
+1399 abandon c1807
+1399 abandon c1963
+1399 arrive c2321
+1399 arrive c2322
+1400 depart c2311 1
+1400 abandon c2209
+1400 arrive c2323
+1400 start c2314 1
+1401 abandon c1777
+1401 abandon c1953
+1402 abandon c1900
+1402 arrive c2324
+1403 abandon c1885
+1403 arrive c2325
+1403 arrive c2326
+1404 depart c2310 2
+1404 abandon c2251
+1404 start c2315 2
+1405 depart c2315 2
+1405 abandon c2034
+1405 arrive c2327
+1405 arrive c2328
+1405 start c2319 2
+1406 depart c2314 1
+1406 depart c2319 2
+1406 abandon c1709
+1406 start c2320 1
+1406 start c2322 2
+1407 depart c2313 3
+1407 abandon c2084
+1407 arrive c2329
+1407 arrive c2330
+1407 arrive c2331
+1407 arrive c2332
+1407 start c2325 3
+1408 depart c2325 3
+1408 abandon c2189
+1408 start c2326 3
+1409 abandon c1792
+1409 abandon c2218
+1409 arrive c2333
+1409 arrive c2334
+1410 depart c2322 2
+1410 abandon c1781
+1410 abandon c2123
+1410 abandon c2327
+1410 start c2328 2
+1411 arrive c2335
+1411 arrive c2336
+1411 arrive c2337
+1411 arrive c2338
+1412 abandon c1913
+1412 abandon c2079
+1413 abandon c2233
+1413 arrive c2339
+1413 arrive c2340
+1413 arrive c2341
+1414 abandon c1922
+1414 abandon c2068
+1414 abandon c2179
+1414 abandon c2323
+1414 arrive c2342
+1415 depart c2320 1
+1415 start c2330 1
+1416 depart c2328 2
+1416 depart c2326 3
+1416 abandon c2052
+1416 arrive c2343
+1416 start c2331 3
+1416 start c2332 2
+1417 abandon c1973
+1417 abandon c2341
+1418 depart c2332 2
+1418 depart c2331 3
+1418 arrive c2344
+1418 start c2342 3
+1418 start c2343 2
+1419 depart c2343 2
+1419 depart c2342 3
+1419 abandon c2112
+1419 start c1743 2
+1420 abandon c1883
+1420 abandon c2165
+1420 arrive c2345
+1420 arrive c2346
+1421 depart c2330 1
+1421 abandon c1852
+1421 abandon c1927
+1421 abandon c2149
+1422 abandon c1949
+1422 arrive c2347
+1422 arrive c2348
+1422 start c2347 1
+1423 depart c1743 2
+1423 arrive c2349
+1423 arrive c2350
+1423 arrive c2351
+1423 start c1787 2
+1425 arrive c2352
+1425 start c2352 3
+1426 abandon c2280
+1426 arrive c2353
+1426 arrive c2354
+1426 arrive c2355
+1426 arrive c2356
+1427 abandon c2017
+1427 arrive c2357
+1427 arrive c2358
+1428 arrive c2359
+1429 depart c2352 3
+1429 start c2353 3
+1430 abandon c1943
+1430 abandon c2288
+1430 arrive c2360
+1431 depart c2347 1
+1431 depart c1787 2
+1431 abandon c1850
+1431 abandon c2180
+1431 arrive c2361
+1431 start c2355 1
+1431 start c2358 2
+1432 abandon c2091
+1432 abandon c2298
+1433 abandon c2144
+1433 abandon c2201
+1433 arrive c2362
+1433 arrive c2363
+1433 arrive c2364
+1433 arrive c2365
+1434 depart c2358 2
+1434 depart c2353 3
+1434 arrive c2366
+1434 start c2359 3
+1434 start c2362 2
+1435 arrive c2367
+1436 abandon c2093
+1436 abandon c2241
+1437 abandon c1796
+1437 abandon c2030
+1437 arrive c2368
+1438 abandon c2057
+1439 depart c2355 1
+1439 depart c2359 3
+1439 abandon c1839
+1439 abandon c2147
+1439 arrive c2369
+1439 start c2363 1
+1440 abandon c1887
+1440 abandon c2152
+1440 abandon c2308
+1441 depart c2363 1
+1441 abandon c2154
+1441 arrive c2370
+1442 arrive c2371
+1442 arrive c2372
+1442 arrive c2373
+1442 arrive c2374
+1442 start c2372 1
+1442 start c2374 3
+1443 depart c2362 2
+1443 depart c2374 3
+1443 abandon c1961
+1443 arrive c2375
+1443 arrive c2376
+1443 arrive c2377
+1443 start c1817 2
+1444 abandon c1895
+1445 arrive c2378
+1445 arrive c2379
+1445 arrive c2380
+1445 arrive c2381
+1445 start c2380 3
+1446 depart c1817 2
+1446 abandon c2256
+1446 arrive c2382
+1446 arrive c2383
+1446 start c2381 2
+1447 abandon c1858
+1447 abandon c1904
+1448 abandon c1972
+1448 arrive c2384
+1449 arrive c2385
+1449 arrive c2386
+1450 depart c2380 3
+1450 abandon c2135
+1450 abandon c2243
+1450 start c2383 3
+1451 depart c2372 1
+1451 arrive c2387
+1451 arrive c2388
+1451 arrive c2389
+1451 arrive c2390
+1451 arrive c2391
+1451 arrive c2392
+1451 start c2392 1
+1452 depart c2383 3
+1452 abandon c1870
+1453 depart c2381 2
+1453 abandon c2118
+1453 arrive c2393
+1453 start c1821 2
+1454 abandon c1841
+1454 abandon c1920
+1454 arrive c2394
+1454 arrive c2395
+1454 arrive c2396
+1454 start c2396 3
+1455 depart c2396 3
+1455 abandon c1853
+1455 abandon c2140
+1455 arrive c2397
+1455 start c2397 3
+1456 abandon c2354
+1456 arrive c2398
+1457 depart c2392 1
+1457 depart c1821 2
+1457 abandon c2267
+1457 arrive c2399
+1457 arrive c2400
+1457 arrive c2401
+1457 arrive c2402
+1457 arrive c2403
+1457 start c2398 1
+1457 start c2401 2
+1458 abandon c2131
+1458 arrive c2404
+1458 arrive c2405
+1459 depart c2397 3
+1459 abandon c1863
+1459 arrive c2406
+1460 depart c2398 1
+1460 arrive c2407
+1461 depart c2401 2
+1461 abandon c2384
+1461 arrive c2408
+1461 start c1833 2
+1462 abandon c2375
+1463 abandon c2019
+1463 arrive c2409
+1463 start c2409 1
+1464 abandon c2046
+1464 arrive c2410
+1465 depart c2409 1
+1465 abandon c1940
+1465 abandon c2236
+1465 arrive c2411
+1465 start c2411 1
+1466 arrive c2412
+1466 arrive c2413
+1466 start c2413 3
+1467 arrive c2414
+1467 arrive c2415
+1467 arrive c2416
+1468 abandon c1984
+1468 abandon c1995
+1469 depart c1833 2
+1469 abandon c1962
+1469 arrive c2417
+1469 start c2416 2
+1470 depart c2411 1
+1470 arrive c2418
+1470 arrive c2419
+1470 arrive c2420
+1470 start c2420 1
+1471 depart c2416 2
+1471 arrive c2421
+1471 start c1847 2
+1472 depart c2413 3
+1472 arrive c2422
+1473 depart c1847 2
+1473 abandon c1930
+1473 arrive c2423
+1473 start c1871 2
+1474 depart c2420 1
+1475 abandon c2039
+1475 arrive c2424
+1475 arrive c2425
+1475 start c2425 1
+1476 arrive c2426
+1476 arrive c2427
+1476 arrive c2428
+1476 arrive c2429
+1476 arrive c2430
+1476 arrive c2431
+1476 arrive c2432
+1476 start c2426 3
+1477 depart c1871 2
+1477 abandon c2349
+1477 abandon c2408
+1477 arrive c2433
+1477 start c1888 2
+1478 depart c2426 3
+1478 arrive c2434
+1478 arrive c2435
+1478 start c2434 3
+1480 depart c2434 3
+1480 arrive c2436
+1480 arrive c2437
+1480 arrive c2438
+1480 arrive c2439
+1481 abandon c2217
+1482 abandon c2403
+1482 arrive c2440
+1482 arrive c2441
+1482 arrive c2442
+1482 arrive c2443
+1482 start c2440 3
+1483 depart c2425 1
+1483 arrive c2444
+1483 arrive c2445
+1483 start c2443 1
+1484 depart c1888 2
+1484 abandon c1957
+1484 start c1917 2
+1485 depart c2440 3
+1485 arrive c2446
+1485 arrive c2447
+1485 arrive c2448
+1486 arrive c2449
+1487 abandon c2183
+1488 depart c1917 2
+1488 abandon c2069
+1488 abandon c2150
+1488 arrive c2450
+1488 arrive c2451
+1488 start c2450 3
+1488 start c2451 2
+1489 abandon c2212
+1489 arrive c2452
+1489 arrive c2453
+1490 abandon c1925
+1490 abandon c1978
+1490 abandon c2181
+1490 arrive c2454
+1490 arrive c2455
+1490 arrive c2456
+1492 depart c2443 1
+1492 depart c2450 3
+1492 arrive c2457
+1492 arrive c2458
+1492 arrive c2459
+1492 start c2455 1
+1492 start c2456 3
+1494 depart c2456 3
+1494 abandon c2081
+1494 arrive c2460
+1494 arrive c2461
+1494 arrive c2462
+1494 arrive c2463
+1494 arrive c2464
+1494 arrive c2465
+1494 start c2464 3
+1495 abandon c2043
+1495 abandon c2128
+1495 abandon c2275
+1495 abandon c2297
+1495 arrive c2466
+1495 arrive c2467
+1496 depart c2455 1
+1496 depart c2464 3
+1496 start c2465 1
+1497 depart c2451 2
+1497 abandon c2136
+1497 arrive c2468
+1497 arrive c2469
+1497 arrive c2470
+1497 start c2470 3
+1497 start c1947 2
+1499 abandon c2317
+1499 arrive c2471
+1499 arrive c2472
+1499 arrive c2473
+1499 arrive c2474
+1499 arrive c2475
+1499 arrive c2476
+1499 arrive c2477
+1501 arrive c2478
+1501 arrive c2479
+1501 arrive c2480
+1501 arrive c2481
+1501 arrive c2482
+1501 arrive c2483
+1501 arrive c2484
+1501 arrive c2485
+1502 depart c2470 3
+1502 abandon c2072
+1502 start c2472 3
+1503 depart c2465 1
+1503 arrive c2486
+1503 start c2473 1
+1504 abandon c2041
+1504 abandon c2077
+1505 depart c2473 1
+1505 arrive c2487
+1505 start c2474 1
+1506 depart c2474 1
+1506 depart c1947 2
+1506 abandon c2276
+1506 start c2477 1
+1506 start c2486 2
+1507 abandon c2105
+1507 arrive c2488
+1507 arrive c2489
+1508 depart c2477 1
+1508 depart c2486 2
+1508 depart c2472 3
+1508 abandon c2304
+1508 arrive c2490
+1508 arrive c2491
+1508 start c2488 1
+1508 start c1964 2
+1509 abandon c2345
+1510 arrive c2492
+1510 start c2492 3
+1511 abandon c2074
+1511 abandon c2096
+1511 arrive c2493
+1511 arrive c2494
+1512 depart c1964 2
+1512 start c2494 2
+1513 depart c2494 2
+1513 arrive c2495
+1513 arrive c2496
+1513 start c2496 2
+1514 depart c2488 1
+1514 arrive c2497
+1514 start c2497 1
+1516 arrive c2498
+1516 arrive c2499
+1516 arrive c2500
+1517 abandon c2095
+1518 abandon c2119
+1518 abandon c2133
+1518 arrive c2501
+1518 arrive c2502
+1519 depart c2497 1
+1519 depart c2492 3
+1519 abandon c2412
+1519 arrive c2503
+1519 arrive c2504
+1519 start c2499 1
+1521 depart c2496 2
+1521 abandon c2145
+1521 arrive c2505
+1521 arrive c2506
+1521 start c2506 3
+1521 start c1981 2
+1522 arrive c2507
+1522 arrive c2508
+1522 arrive c2509
+1522 arrive c2510
+1523 depart c2506 3
+1523 arrive c2511
+1523 start c2508 3
+1524 depart c1981 2
+1524 abandon c2338
+1524 start c2511 2
+1525 depart c2511 2
+1525 depart c2508 3
+1525 abandon c2208
+1525 abandon c2437
+1525 arrive c2512
+1525 arrive c2513
+1525 start c1985 2
+1527 arrive c2514
+1528 depart c2499 1
+1528 abandon c2229
+1529 depart c1985 2
+1529 abandon c2045
+1529 arrive c2515
+1529 start c1992 2
+1530 abandon c2024
+1530 abandon c2386
+1531 abandon c2221
+1531 arrive c2516
+1532 abandon c2430
+1532 arrive c2517
+1532 arrive c2518
+1532 arrive c2519
+1532 arrive c2520
+1532 start c2518 1
+1532 start c2519 3
+1533 abandon c2129
+1534 depart c1992 2
+1534 abandon c2234
+1534 abandon c2515
+1534 arrive c2521
+1534 arrive c2522
+1534 start c2520 2
+1535 depart c2518 1
+1535 depart c2519 3
+1535 abandon c2453
+1535 arrive c2523
+1535 arrive c2524
+1535 start c2523 1
+1535 start c2524 3
+1536 abandon c2151
+1536 abandon c2265
+1536 abandon c2493
+1536 arrive c2525
+1538 arrive c2526
+1538 arrive c2527
+1538 arrive c2528
+1538 arrive c2529
+1538 arrive c2530
+1538 arrive c2531
+1538 arrive c2532
+1538 arrive c2533
+1540 depart c2524 3
+1540 abandon c2021
+1540 arrive c2534
+1540 arrive c2535
+1540 arrive c2536
+1540 start c2528 3
+1541 depart c2523 1
+1541 abandon c2162
+1541 abandon c2286
+1541 start c2529 1
+1542 depart c2520 2
+1542 abandon c2223
+1542 arrive c2537
+1542 start c2530 2
+1543 depart c2530 2
+1543 abandon c2174
+1543 arrive c2538
+1543 arrive c2539
+1543 arrive c2540
+1543 arrive c2541
+1543 arrive c2542
+1543 arrive c2543
+1543 arrive c2544
+1543 arrive c2545
+1543 arrive c2546
+1543 start c2531 2
+1544 depart c2529 1
+1544 abandon c2060
+1544 arrive c2547
+1544 arrive c2548
+1544 arrive c2549
+1544 arrive c2550
+1544 start c2533 1
+1545 abandon c2173
+1545 arrive c2551
+1545 arrive c2552
+1545 arrive c2553
+1546 depart c2528 3
+1546 start c2538 3
+1547 depart c2533 1
+1547 depart c2538 3
+1547 abandon c2104
+1547 abandon c2240
+1547 abandon c2272
+1547 arrive c2554
+1547 start c2540 1
+1547 start c2541 3
+1548 abandon c2092
+1549 depart c2531 2
+1549 abandon c2082
+1549 abandon c2410
+1549 arrive c2555
+1549 arrive c2556
+1549 start c2543 2
+1550 depart c2543 2
+1550 depart c2541 3
+1550 abandon c2269
+1550 arrive c2557
+1550 arrive c2558
+1550 start c2548 3
+1550 start c2556 2
+1551 abandon c2175
+1551 abandon c2522
+1552 abandon c2461
+1552 arrive c2559
+1552 arrive c2560
+1552 arrive c2561
+1552 arrive c2562
+1552 arrive c2563
+1554 depart c2556 2
+1554 arrive c2564
+1554 arrive c2565
+1554 arrive c2566
+1554 start c2559 2
+1555 abandon c2058
+1555 arrive c2567
+1555 arrive c2568
+1556 depart c2540 1
+1556 abandon c2155
+1556 arrive c2569
+1556 arrive c2570
+1556 arrive c2571
+1556 arrive c2572
+1556 arrive c2573
+1556 start c2560 1
+1558 depart c2559 2
+1558 depart c2548 3
+1558 abandon c2127
+1558 arrive c2574
+1558 start c2565 3
+1558 start c2573 2
+1559 abandon c2159
+1559 arrive c2575
+1559 arrive c2576
+1560 abandon c2382
+1560 abandon c2414
+1560 arrive c2577
+1561 abandon c2242
+1561 abandon c2407
+1561 arrive c2578
+1561 arrive c2579
+1561 arrive c2580
+1561 arrive c2581
+1561 arrive c2582
+1561 arrive c2583
+1561 arrive c2584
+1561 arrive c2585
+1561 arrive c2586
+1562 abandon c2257
+1562 abandon c2292
+1562 abandon c2432
+1562 abandon c2572
+1563 depart c2573 2
+1563 depart c2565 3
+1563 abandon c2344
+1563 arrive c2587
+1563 start c2574 3
+1563 start c2578 2
+1564 depart c2574 3
+1564 abandon c2115
+1564 start c2579 3
+1565 depart c2560 1
+1565 abandon c2239
+1565 arrive c2588
+1565 arrive c2589
+1565 start c2580 1
+1566 abandon c2156
+1566 abandon c2475
+1567 depart c2580 1
+1567 abandon c2067
+1567 arrive c2590
+1567 arrive c2591
+1567 start c2581 1
+1568 depart c2578 2
+1568 abandon c2263
+1568 arrive c2592
+1568 arrive c2593
+1568 arrive c2594
+1568 arrive c2595
+1568 start c2582 2
+1569 depart c2581 1
+1569 depart c2582 2
+1569 start c2584 1
+1569 start c2585 2
+1570 abandon c2023
+1570 arrive c2596
+1570 arrive c2597
+1571 abandon c2478
+1571 arrive c2598
+1572 abandon c2299
+1572 abandon c2346
+1572 arrive c2599
+1572 arrive c2600
+1572 arrive c2601
+1572 arrive c2602
+1572 arrive c2603
+1573 depart c2579 3
+1573 abandon c2394
+1573 start c2588 3
+1574 depart c2584 1
+1574 abandon c2536
+1574 arrive c2604
+1574 arrive c2605
+1574 start c2593 1
+1576 depart c2593 1
+1576 abandon c2366
+1576 arrive c2606
+1576 start c2594 1
+1577 abandon c2080
+1577 abandon c2406
+1577 abandon c2605
+1577 arrive c2607
+1578 depart c2585 2
+1578 abandon c2495
+1578 arrive c2608
+1578 arrive c2609
+1578 arrive c2610
+1578 arrive c2611
+1578 start c2598 2
+1579 abandon c2252
+1579 abandon c2422
+1580 abandon c2370
+1580 arrive c2612
+1581 depart c2594 1
+1581 depart c2598 2
+1581 abandon c2018
+1581 abandon c2457
+1581 arrive c2613
+1581 start c2601 1
+1581 start c2608 2
+1582 depart c2601 1
+1582 depart c2588 3
+1582 abandon c2205
+1582 abandon c2399
+1583 arrive c2614
+1583 start c2614 1
+1584 depart c2608 2
+1584 abandon c2561
+1584 arrive c2615
+1584 arrive c2616
+1584 start c2615 3
+1584 start c2616 2
+1585 abandon c2438
+1586 arrive c2617
+1586 arrive c2618
+1587 arrive c2619
+1588 abandon c2562
+1588 arrive c2620
+1588 arrive c2621
+1589 depart c2616 2
+1589 abandon c2078
+1589 abandon c2427
+1589 start c2617 2
+1590 arrive c2622
+1591 depart c2614 1
+1591 abandon c2428
+1591 arrive c2623
+1591 start c2620 1
+1592 depart c2620 1
+1592 arrive c2624
+1592 arrive c2625
+1592 start c2621 1
+1593 depart c2615 3
+1593 start c2622 3
+1594 depart c2621 1
+1594 abandon c2577
+1594 abandon c2596
+1594 arrive c2626
+1594 start c2624 1
+1595 arrive c2627
+1595 arrive c2628
+1595 arrive c2629
+1595 arrive c2630
+1596 abandon c2335
+1596 arrive c2631
+1596 arrive c2632
+1596 arrive c2633
+1597 abandon c2153
+1597 abandon c2203
+1597 arrive c2634
+1598 depart c2617 2
+1598 abandon c2445
+1598 start c2625 2
+1599 depart c2624 1
+1599 abandon c2503
+1599 arrive c2635
+1599 start c2630 1
+1600 depart c2630 1
+1600 depart c2625 2
+1600 depart c2622 3
+1600 abandon c2481
+1600 start c2632 1
+1600 start c2635 3
+1600 start c2033 2
+1601 abandon c2163
+1601 abandon c2423
+1601 arrive c2636
+1601 arrive c2637
+1601 arrive c2638
+1601 arrive c2639
+1602 abandon c2535
+1602 arrive c2640
+1602 arrive c2641
+1603 depart c2033 2
+1603 abandon c2037
+1603 abandon c2306
+1603 abandon c2376
+1603 arrive c2642
+1603 start c2636 2
+1604 depart c2635 3
+1604 abandon c2551
+1604 start c2638 3
+1605 abandon c2513
+1605 arrive c2643
+1606 abandon c2124
+1606 arrive c2644
+1606 arrive c2645
+1606 arrive c2646
+1606 arrive c2647
+1608 depart c2636 2
+1608 arrive c2648
+1608 start c2640 2
+1609 depart c2632 1
+1609 abandon c2271
+1609 arrive c2649
+1609 arrive c2650
+1609 arrive c2651
+1609 arrive c2652
+1609 start c2645 1
+1611 depart c2638 3
+1611 arrive c2653
+1611 arrive c2654
+1611 arrive c2655
+1611 start c2646 3
+1612 depart c2646 3
+1612 start c2647 3
+1613 depart c2640 2
+1613 abandon c2148
+1613 abandon c2244
+1613 arrive c2656
+1613 arrive c2657
+1613 arrive c2658
+1613 arrive c2659
+1613 start c2653 2
+1614 arrive c2660
+1614 arrive c2661
+1614 arrive c2662
+1615 depart c2645 1
+1615 abandon c2290
+1615 abandon c2476
+1615 arrive c2663
+1615 start c2658 1
+1616 abandon c2248
+1617 arrive c2664
+1618 abandon c2224
+1618 abandon c2547
+1618 arrive c2665
+1619 arrive c2666
+1620 depart c2647 3
+1620 abandon c2305
+1620 arrive c2667
+1620 arrive c2668
+1620 arrive c2669
+1620 arrive c2670
+1620 arrive c2671
+1620 arrive c2672
+1620 start c2660 3
+1621 abandon c2164
+1621 arrive c2673
+1621 arrive c2674
+1622 depart c2658 1
+1622 depart c2653 2
+1622 abandon c2452
+1622 start c2662 1
+1622 start c2664 2
+1623 abandon c2312
+1623 abandon c2504
+1623 arrive c2675
+1624 abandon c2334
+1624 abandon c2654
+1624 arrive c2676
+1624 arrive c2677
+1624 arrive c2678
+1624 arrive c2679
+1625 abandon c2300
+1626 arrive c2680
+1626 arrive c2681
+1626 arrive c2682
+1626 arrive c2683
+1627 depart c2662 1
+1627 depart c2660 3
+1627 arrive c2684
+1627 arrive c2685
+1627 start c2667 1
+1627 start c2672 3
+1628 depart c2667 1
+1628 abandon c2318
+1628 arrive c2686
+1628 arrive c2687
+1628 arrive c2688
+1628 arrive c2689
+1628 arrive c2690
+1628 arrive c2691
+1628 arrive c2692
+1628 start c2678 1
+1629 depart c2672 3
+1629 abandon c2604
+1629 start c2679 3
+1630 abandon c2258
+1630 abandon c2525
+1630 arrive c2693
+1630 arrive c2694
+1631 depart c2678 1
+1631 depart c2664 2
+1631 abandon c2553
+1631 arrive c2695
+1631 arrive c2696
+1631 start c2681 1
+1631 start c2687 2
+1632 abandon c2090
+1632 arrive c2697
+1632 arrive c2698
+1632 arrive c2699
+1632 arrive c2700
+1633 depart c2679 3
+1633 abandon c2211
+1633 abandon c2599
+1633 arrive c2701
+1633 arrive c2702
+1633 arrive c2703
+1633 start c2689 3
+1635 abandon c2351
+1635 abandon c2479
+1635 arrive c2704
+1636 abandon c2350
+1636 arrive c2705
+1636 arrive c2706
+1636 arrive c2707
+1637 abandon c2469
+1638 depart c2687 2
+1638 arrive c2708
+1638 arrive c2709
+1638 arrive c2710
+1638 arrive c2711
+1638 arrive c2712
+1638 arrive c2713
+1638 arrive c2714
+1638 start c2690 2
+1639 depart c2681 1
+1639 abandon c2365
+1639 abandon c2467
+1639 start c2692 1
+1640 abandon c2404
+1640 arrive c2715
+1641 abandon c2107
+1642 depart c2689 3
+1642 arrive c2716
+1642 arrive c2717
+1642 arrive c2718
+1642 start c2694 3
+1644 arrive c2719
+1644 arrive c2720
+1644 arrive c2721
+1644 arrive c2722
+1645 depart c2690 2
+1645 abandon c2235
+1645 arrive c2723
+1645 arrive c2724
+1645 arrive c2725
+1645 arrive c2726
+1645 arrive c2727
+1645 start c2695 2
+1646 abandon c2446
+1646 arrive c2728
+1646 arrive c2729
+1646 arrive c2730
+1646 arrive c2731
+1647 depart c2695 2
+1647 arrive c2732
+1647 arrive c2733
+1647 start c2699 2
+1648 depart c2692 1
+1648 abandon c2238
+1648 abandon c2296
+1648 start c2702 1
+1649 abandon c2121
+1649 abandon c2195
+1649 abandon c2316
+1649 arrive c2734
+1650 arrive c2735
+1651 depart c2694 3
+1651 abandon c2337
+1651 start c2703 3
+1652 depart c2703 3
+1652 abandon c2724
+1652 arrive c2736
+1652 arrive c2737
+1652 arrive c2738
+1652 start c2705 3
+1654 abandon c2505
+1654 arrive c2739
+1655 depart c2699 2
+1655 abandon c2278
+1655 abandon c2517
+1655 arrive c2740
+1655 start c2709 2
+1656 depart c2702 1
+1656 abandon c2663
+1656 start c2713 1
+1657 depart c2709 2
+1657 abandon c2226
+1657 abandon c2460
+1657 arrive c2741
+1657 arrive c2742
+1657 start c2714 2
+1658 arrive c2743
+1658 arrive c2744
+1660 depart c2714 2
+1660 depart c2705 3
+1660 abandon c2623
+1660 arrive c2745
+1660 arrive c2746
+1660 start c2715 3
+1660 start c2723 2
+1661 abandon c2402
+1661 arrive c2747
+1661 arrive c2748
+1662 abandon c2321
+1662 abandon c2459
+1662 abandon c2731
+1663 depart c2713 1
+1663 abandon c2607
+1663 arrive c2749
+1663 arrive c2750
+1663 start c2725 1
+1665 depart c2723 2
+1665 abandon c2569
+1665 arrive c2751
+1665 arrive c2752
+1665 start c2726 2
+1666 depart c2715 3
+1666 start c2727 3
+1667 arrive c2753
+1667 arrive c2754
+1667 arrive c2755
+1667 arrive c2756
+1668 abandon c2463
+1668 abandon c2468
+1669 abandon c2348
+1669 abandon c2431
+1669 arrive c2757
+1670 abandon c2227
+1670 abandon c2371
+1671 depart c2725 1
+1671 arrive c2758
+1671 arrive c2759
+1671 arrive c2760
+1671 start c2729 1
+1672 depart c2726 2
+1672 start c2730 2
+1673 depart c2730 2
+1673 arrive c2761
+1673 arrive c2762
+1673 start c2733 2
+1674 abandon c2514
+1674 arrive c2763
+1674 arrive c2764
+1675 depart c2729 1
+1675 depart c2727 3
+1675 abandon c2294
+1675 start c2734 1
+1675 start c2735 3
+1676 depart c2735 3
+1676 arrive c2765
+1676 arrive c2766
+1676 start c2736 3
+1677 abandon c2550
+1678 depart c2736 3
+1678 arrive c2767
+1678 start c2737 3
+1679 abandon c2648
+1680 abandon c2490
+1680 arrive c2768
+1681 depart c2734 1
+1681 depart c2733 2
+1681 abandon c2360
+1681 start c2740 1
+1681 start c2741 2
+1682 depart c2737 3
+1682 abandon c2693
+1682 abandon c2765
+1682 arrive c2769
+1682 arrive c2770
+1682 arrive c2771
+1682 arrive c2772
+1682 start c2743 3
+1683 abandon c2170
+1683 abandon c2400
+1683 abandon c2719
+1683 arrive c2773
+1683 arrive c2774
+1683 arrive c2775
+1684 arrive c2776
+1684 arrive c2777
+1684 arrive c2778
+1684 arrive c2779
+1685 abandon c2480
+1686 arrive c2780
+1686 arrive c2781
+1686 arrive c2782
+1687 depart c2740 1
+1687 depart c2741 2
+1687 abandon c2196
+1687 arrive c2783
+1687 arrive c2784
+1687 arrive c2785
+1687 arrive c2786
+1687 start c2745 1
+1687 start c2747 2
+1688 depart c2745 1
+1688 arrive c2787
+1688 start c2749 1
+1689 depart c2747 2
+1689 abandon c2385
+1689 start c2750 2
+1690 depart c2750 2
+1690 abandon c2246
+1690 abandon c2307
+1690 arrive c2788
+1690 start c2755 2
+1691 depart c2743 3
+1691 abandon c2762
+1691 start c2767 3
+1692 arrive c2789
+1692 arrive c2790
+1692 arrive c2791
+1692 arrive c2792
+1694 abandon c2259
+1694 arrive c2793
+1694 arrive c2794
+1694 arrive c2795
+1694 arrive c2796
+1694 arrive c2797
+1694 arrive c2798
+1696 abandon c2507
+1696 abandon c2512
+1696 arrive c2799
+1697 depart c2749 1
+1697 arrive c2800
+1697 start c2768 1
+1699 depart c2768 1
+1699 depart c2755 2
+1699 depart c2767 3
+1699 abandon c2369
+1699 abandon c2639
+1699 arrive c2801
+1699 start c2771 1
+1699 start c2772 3
+1699 start c2777 2
+1700 depart c2772 3
+1700 abandon c2424
+1700 arrive c2802
+1700 arrive c2803
+1700 start c2783 3
+1701 depart c2777 2
+1701 abandon c2637
+1701 start c2790 2
+1702 abandon c2214
+1702 abandon c2613
+1702 arrive c2804
+1702 arrive c2805
+1703 depart c2771 1
+1703 abandon c2619
+1703 arrive c2806
+1703 arrive c2807
+1703 arrive c2808
+1703 start c2791 1
+1704 abandon c2390
+1704 abandon c2539
+1704 arrive c2809
+1704 arrive c2810
+1704 arrive c2811
+1704 arrive c2812
+1705 abandon c2788
+1705 arrive c2813
+1705 arrive c2814
+1705 arrive c2815
+1706 depart c2791 1
+1706 abandon c2293
+1706 arrive c2816
+1706 start c2793 1
+1707 depart c2793 1
+1707 abandon c2589
+1707 arrive c2817
+1707 arrive c2818
+1707 arrive c2819
+1707 arrive c2820
+1707 arrive c2821
+1707 arrive c2822
+1707 arrive c2823
+1707 arrive c2824
+1707 start c2806 1
+1708 depart c2790 2
+1708 start c2808 2
+1709 depart c2783 3
+1709 abandon c2324
+1709 arrive c2825
+1709 arrive c2826
+1709 start c2811 3
+1710 abandon c2197
+1710 abandon c2419
+1710 abandon c2627
+1710 abandon c2631
+1710 arrive c2827
+1710 arrive c2828
+1710 arrive c2829
+1710 arrive c2830
+1711 abandon c2720
+1711 arrive c2831
+1711 arrive c2832
+1712 depart c2806 1
+1712 abandon c2671
+1712 abandon c2795
+1712 start c2813 1
+1713 abandon c2289
+1713 arrive c2833
+1713 arrive c2834
+1713 arrive c2835
+1714 abandon c2377
+1714 abandon c2521
+1714 arrive c2836
+1714 arrive c2837
+1715 depart c2811 3
+1715 start c2817 3
+1716 arrive c2838
+1716 arrive c2839
+1716 arrive c2840
+1716 arrive c2841
+1716 arrive c2842
+1716 arrive c2843
+1717 depart c2808 2
+1717 abandon c2283
+1717 arrive c2844
+1717 arrive c2845
+1717 start c2822 2
+1718 abandon c2361
+1718 arrive c2846
+1718 arrive c2847
+1720 arrive c2848
+1721 depart c2813 1
+1721 abandon c2676
+1721 arrive c2849
+1721 start c2823 1
+1722 depart c2822 2
+1722 depart c2817 3
+1722 abandon c2454
+1722 abandon c2642
+1722 abandon c2769
+1722 arrive c2850
+1722 arrive c2851
+1722 arrive c2852
+1722 arrive c2853
+1722 arrive c2854
+1722 start c2827 3
+1722 start c2828 2
+1723 abandon c2295
+1723 abandon c2797
+1723 arrive c2855
+1723 arrive c2856
+1723 arrive c2857
+1724 abandon c2717
+1724 arrive c2858
+1724 arrive c2859
+1724 arrive c2860
+1725 abandon c2270
+1725 abandon c2367
+1726 depart c2828 2
+1726 arrive c2861
+1726 arrive c2862
+1726 start c2830 2
+1727 depart c2830 2
+1727 abandon c2489
+1727 abandon c2510
+1727 abandon c2721
+1727 start c2835 2
+1728 depart c2823 1
+1728 depart c2835 2
+1728 abandon c2826
+1728 arrive c2863
+1728 start c2836 1
+1728 start c2840 2
+1729 depart c2827 3
+1729 abandon c2260
+1729 start c2841 3
+1730 arrive c2864
+1731 depart c2836 1
+1731 arrive c2865
+1731 arrive c2866
+1731 arrive c2867
+1731 start c2842 1
+1732 depart c2840 2
+1732 depart c2841 3
+1732 abandon c2544
+1732 arrive c2868
+1732 arrive c2869
+1732 start c2849 3
+1732 start c2856 2
+1733 abandon c2303
+1733 abandon c2373
+1733 abandon c2643
+1734 abandon c2368
+1734 abandon c2833
+1734 arrive c2870
+1734 arrive c2871
+1735 depart c2842 1
+1735 depart c2856 2
+1735 start c2862 1
+1735 start c2863 2
+1736 depart c2863 2
+1736 abandon c2491
+1736 arrive c2872
+1736 arrive c2873
+1736 arrive c2874
+1736 arrive c2875
+1736 arrive c2876
+1736 start c2864 2
+1737 depart c2849 3
+1737 start c2866 3
+1738 arrive c2877
+1739 abandon c2356
+1740 depart c2864 2
+1740 abandon c2462
+1740 abandon c2739
+1740 arrive c2878
+1740 start c2867 2
+1741 abandon c2339
+1741 abandon c2778
+1741 abandon c2838
+1741 arrive c2879
+1741 arrive c2880
+1741 arrive c2881
+1742 abandon c2824
+1742 abandon c2825
+1743 depart c2867 2
+1743 arrive c2882
+1743 start c2868 2
+1744 depart c2862 1
+1744 abandon c2576
+1744 abandon c2583
+1744 start c2871 1
+1745 abandon c2666
+1745 abandon c2872
+1745 arrive c2883
+1745 arrive c2884
+1745 arrive c2885
+1745 arrive c2886
+1745 arrive c2887
+1745 arrive c2888
+1746 depart c2866 3
+1746 start c2878 3
+1747 arrive c2889
+1747 arrive c2890
+1747 arrive c2891
+1748 depart c2868 2
+1748 abandon c2441
+1748 arrive c2892
+1748 arrive c2893
+1748 start c2881 2
+1749 abandon c2364
+1749 arrive c2894
+1749 arrive c2895
+1749 arrive c2896
+1749 arrive c2897
+1751 abandon c2566
+1751 arrive c2898
+1752 depart c2871 1
+1752 depart c2878 3
+1752 abandon c2333
+1752 abandon c2609
+1752 abandon c2657
+1752 abandon c2698
+1752 start c2884 1
+1752 start c2886 3
+1753 depart c2886 3
+1753 arrive c2899
+1753 start c2889 3
+1755 abandon c2683
+1755 arrive c2900
+1756 arrive c2901
+1757 depart c2881 2
+1757 abandon c2527
+1757 arrive c2902
+1757 start c2895 2
+1758 depart c2889 3
+1758 start c2896 3
+1759 arrive c2903
+1760 depart c2895 2
+1760 depart c2896 3
+1760 abandon c2764
+1760 arrive c2904
+1760 arrive c2905
+1760 arrive c2906
+1760 arrive c2907
+1760 arrive c2908
+1760 start c2899 3
+1760 start c2902 2
+1761 depart c2884 1
+1761 depart c2902 2
+1761 abandon c2273
+1761 abandon c2661
+1761 abandon c2798
+1761 start c2904 1
+1761 start c2906 2
+1762 abandon c2718
+1762 abandon c2722
+1762 arrive c2909
+1763 abandon c2537
+1763 arrive c2910
+1764 arrive c2911
+1764 arrive c2912
+1765 depart c2899 3
+1766 depart c2904 1
+1766 abandon c2417
+1766 abandon c2634
+1766 abandon c2898
+1766 arrive c2913
+1766 arrive c2914
+1766 start c2913 1
+1766 start c2914 3
+1767 arrive c2915
+1767 arrive c2916
+1767 arrive c2917
+1767 arrive c2918
+1769 abandon c2704
+1769 abandon c2751
+1769 arrive c2919
+1769 arrive c2920
+1770 depart c2906 2
+1770 depart c2914 3
+1770 abandon c2329
+1770 abandon c2444
+1770 abandon c2675
+1770 start c2916 3
+1770 start c2918 2
+1771 abandon c2603
+1771 arrive c2921
+1772 abandon c2706
+1773 depart c2913 1
+1773 abandon c2674
+1773 arrive c2922
+1773 start c2919 1
+1774 depart c2918 2
+1774 abandon c2435
+1774 abandon c2439
+1774 abandon c2880
+1774 start c2920 2
+1775 abandon c2890
+1775 arrive c2923
+1776 arrive c2924
+1776 arrive c2925
+1777 depart c2916 3
+1777 start c2924 3
+1778 abandon c2449
+1778 arrive c2926
+1778 arrive c2927
+1779 depart c2919 1
+1779 depart c2920 2
+1779 abandon c2673
+1779 start c2925 1
+1779 start c2926 2
+1780 arrive c2928
+1780 arrive c2929
+1780 arrive c2930
+1780 arrive c2931
+1780 arrive c2932
+1780 arrive c2933
+1781 depart c2924 3
+1781 abandon c2558
+1781 start c2931 3
+1782 depart c2925 1
+1782 abandon c2628
+1782 arrive c2934
+1782 arrive c2935
+1782 arrive c2936
+1782 arrive c2937
+1782 arrive c2938
+1782 start c2936 1
+1783 abandon c2732
+1783 abandon c2814
+1784 depart c2931 3
+1784 abandon c2357
+1784 arrive c2939
+1785 depart c2936 1
+1786 abandon c2568
+1786 abandon c2597
+1786 arrive c2940
+1786 arrive c2941
+1786 arrive c2942
+1786 start c2940 1
+1786 start c2941 3
+1787 depart c2926 2
+1787 abandon c2570
+1787 start c2336 2
+1788 abandon c2378
+1788 abandon c2421
+1788 arrive c2943
+1789 abandon c2858
+1790 abandon c2387
+1790 arrive c2944
+1790 arrive c2945
+1791 depart c2336 2
+1791 abandon c2571
+1791 abandon c2810
+1791 abandon c2865
+1791 arrive c2946
+1791 start c2943 2
+1792 depart c2943 2
+1792 abandon c2389
+1792 arrive c2947
+1792 arrive c2948
+1792 arrive c2949
+1792 start c2945 2
+1794 depart c2940 1
+1794 depart c2941 3
+1794 arrive c2950
+1794 start c2946 1
+1794 start c2949 3
+1795 arrive c2951
+1795 arrive c2952
+1795 arrive c2953
+1795 arrive c2954
+1795 arrive c2955
+1795 arrive c2956
+1796 abandon c2483
+1797 abandon c2379
+1797 abandon c2545
+1797 arrive c2957
+1798 depart c2945 2
+1798 depart c2949 3
+1798 arrive c2958
+1798 start c2950 3
+1798 start c2951 2
+1799 depart c2946 1
+1799 abandon c2391
+1799 abandon c2847
+1799 abandon c2885
+1799 abandon c2944
+1799 arrive c2959
+1799 arrive c2960
+1799 arrive c2961
+1799 arrive c2962
+1799 arrive c2963
+1799 start c2953 1
+1800 arrive c2964
+1800 arrive c2965
+1800 arrive c2966
+1801 abandon c2501
+1801 abandon c2831
+1802 arrive c2967
+1802 arrive c2968
+1802 arrive c2969
+1802 arrive c2970
+1802 arrive c2971
+1802 arrive c2972
+1802 arrive c2973
+1803 depart c2950 3
+1803 abandon c2869
+1803 arrive c2974
+1803 arrive c2975
+1803 arrive c2976
+1803 start c2964 3
+1804 abandon c2340
+1804 abandon c2888
+1804 arrive c2977
+1804 arrive c2978
+1804 arrive c2979
+1804 arrive c2980
+1805 depart c2953 1
+1805 depart c2951 2
+1805 start c2971 1
+1805 start c2975 2
+1806 abandon c2429
+1806 abandon c2498
+1806 abandon c2912
+1806 arrive c2981
+1806 arrive c2982
+1806 arrive c2983
+1806 arrive c2984
+1806 arrive c2985
+1807 abandon c2415
+1807 abandon c2590
+1807 abandon c2592
+1808 abandon c2876
+1808 abandon c2937
+1808 arrive c2986
+1809 depart c2964 3
+1809 start c2977 3
+1810 depart c2977 3
+1810 abandon c2534
+1810 arrive c2987
+1810 arrive c2988
+1810 arrive c2989
+1810 arrive c2990
+1810 arrive c2991
+1810 start c2979 3
+1811 depart c2971 1
+1811 start c2985 1
+1812 abandon c2388
+1812 arrive c2992
+1812 arrive c2993
+1814 depart c2975 2
+1814 arrive c2994
+1814 arrive c2995
+1814 start c2986 2
+1815 depart c2979 3
+1815 arrive c2996
+1815 arrive c2997
+1815 start c2988 3
+1816 abandon c2742
+1817 depart c2985 1
+1817 arrive c2998
+1817 arrive c2999
+1817 start c2990 1
+1818 abandon c2744
+1819 depart c2986 2
+1819 depart c2988 3
+1819 abandon c2650
+1819 abandon c2710
+1819 abandon c2887
+1819 start c2991 3
+1819 start c2994 2
+1821 abandon c2448
+1822 depart c2990 1
+1822 abandon c2696
+1822 abandon c2770
+1823 abandon c2555
+1825 depart c2994 2
+1825 abandon c2563
+1825 start c2393 2
+1828 depart c2991 3
+1830 abandon c2655
+1831 depart c2393 2
+1831 abandon c2960
+1831 start c2395 2
+1835 depart c2395 2
+1835 start c2405 2
+1836 abandon c2433
+1842 depart c2405 2
+1842 abandon c2436
+1842 abandon c2509
+1842 start c2418 2
+1845 abandon c2879
+1847 abandon c2487
+1847 abandon c2891
+1849 abandon c2803
+1850 depart c2418 2
+1850 abandon c2586
+1850 abandon c2763
+1850 start c2442 2
+1851 abandon c2652
+1854 abandon c2500
+1854 abandon c2587
+1854 abandon c2659
+1854 abandon c2802
+1854 abandon c2997
+1856 abandon c2669
+1857 abandon c2629
+1857 abandon c2760
+1857 abandon c2820
+1858 abandon c2482
+1859 depart c2442 2
+1859 abandon c2471
+1859 abandon c2575
+1859 abandon c2701
+1859 abandon c2711
+1859 start c2447 2
+1862 abandon c2567
+1865 abandon c2829
+1865 abandon c2844
+1865 abandon c2952
+1867 abandon c2602
+1867 abandon c2649
+1867 abandon c2818
+1868 depart c2447 2
+1868 abandon c2684
+1868 start c2458 2
+1871 depart c2458 2
+1871 abandon c2600
+1871 abandon c2685
+1871 start c2466 2
+1872 abandon c2796
+1873 abandon c2502
+1874 abandon c2485
+1874 abandon c2758
+1874 abandon c2800
+1875 abandon c2780
+1876 abandon c2564
+1877 depart c2466 2
+1877 start c2484 2
+1883 depart c2484 2
+1883 abandon c2947
+1883 start c2516 2
+1885 depart c2516 2
+1885 start c2526 2
+1887 abandon c2815
+1888 abandon c2682
+1891 depart c2526 2
+1891 start c2532 2
+1896 depart c2532 2
+1896 start c2542 2
+1897 depart c2542 2
+1897 abandon c2875
+1897 start c2546 2
+1899 abandon c2756
+1899 abandon c2938
+1900 abandon c2680
+1900 abandon c2970
+1902 abandon c2922
+1905 abandon c2549
+1906 depart c2546 2
+1906 abandon c2921
+1906 start c2552 2
+1912 abandon c2848
+1913 depart c2552 2
+1913 abandon c2712
+1913 abandon c2761
+1913 abandon c2804
+1913 start c2554 2
+1914 abandon c2656
+1915 abandon c2591
+1915 abandon c2641
+1916 abandon c2670
+1916 abandon c2688
+1916 abandon c2752
+1918 abandon c2557
+1918 abandon c2773
+1919 abandon c2665
+1919 abandon c2907
+1921 abandon c2967
+1922 depart c2554 2
+1922 abandon c2595
+1922 abandon c2968
+1922 start c2606 2
+1923 depart c2606 2
+1923 abandon c2799
+1923 abandon c2846
+1923 start c2610 2
+1928 abandon c2774
+1931 depart c2610 2
+1931 abandon c2759
+1931 abandon c2766
+1931 abandon c2963
+1931 start c2611 2
+1937 abandon c2966
+1938 abandon c2697
+1939 depart c2611 2
+1939 start c2612 2
+1940 abandon c2787
+1941 abandon c2812
+1941 abandon c2927
+1946 abandon c2677
+1947 depart c2612 2
+1947 start c2618 2
+1948 depart c2618 2
+1948 abandon c2633
+1948 start c2626 2
+1955 abandon c2972
+1956 depart c2626 2
+1956 abandon c2933
+1956 start c2644 2
+1957 depart c2644 2
+1957 abandon c2974
+1957 start c2651 2
+1958 abandon c2691
+1959 depart c2651 2
+1959 start c2668 2
+1960 depart c2668 2
+1960 start c2686 2
+1966 depart c2686 2
+1966 abandon c2845
+1966 start c2700 2
+1967 abandon c2792
+1969 abandon c2855
+1969 abandon c2870
+1972 depart c2700 2
+1972 abandon c2981
+1972 start c2707 2
+1975 abandon c2728
+1975 abandon c2883
+1978 abandon c2757
+1978 abandon c2857
+1978 abandon c2942
+1981 depart c2707 2
+1981 start c2708 2
+1983 abandon c2853
+1984 abandon c2843
+1985 abandon c2917
+1985 abandon c2973
+1987 abandon c2929
+1987 abandon c2987
+1988 depart c2708 2
+1988 start c2716 2
+1991 depart c2716 2
+1991 start c2738 2
+1992 depart c2738 2
+1992 start c2746 2
+1993 abandon c2959
+1995 abandon c2832
+1995 abandon c2839
+1998 depart c2746 2
+1998 abandon c2983
+1998 start c2748 2
+1999 abandon c2958
+2000 abandon c2754
+2000 abandon c2859
+2000 abandon c2996
+2000 abandon c2999
+2001 abandon c2995
+2004 abandon c2782
+2006 abandon c2956
+2007 depart c2748 2
+2007 abandon c2805
+2007 start c2753 2
+2012 depart c2753 2
+2012 abandon c2784
+2012 start c2775 2
+2018 abandon c2779
+2018 abandon c2809
+2020 abandon c2860
+2020 abandon c2894
+2021 depart c2775 2
+2021 start c2776 2
+2022 abandon c2786
+2022 abandon c2837
+2025 abandon c2834
+2028 depart c2776 2
+2028 abandon c2908
+2028 start c2781 2
+2029 abandon c2980
+2033 abandon c2955
+2035 abandon c2882
+2037 depart c2781 2
+2037 start c2785 2
+2038 abandon c2789
+2039 abandon c2852
+2040 depart c2785 2
+2040 abandon c2794
+2040 abandon c2984
+2040 start c2801 2
+2042 depart c2801 2
+2042 start c2807 2
+2048 abandon c2930
+2049 abandon c2877
+2051 depart c2807 2
+2051 start c2816 2
+2053 abandon c2935
+2054 abandon c2819
+2058 depart c2816 2
+2058 start c2821 2
+2060 abandon c2909
+2063 abandon c2850
+2066 abandon c2874
+2066 abandon c2901
+2067 depart c2821 2
+2067 start c2851 2
+2068 depart c2851 2
+2068 start c2854 2
+2071 depart c2854 2
+2071 start c2861 2
+2073 abandon c2939
+2075 abandon c2897
+2077 depart c2861 2
+2077 start c2873 2
+2078 depart c2873 2
+2078 start c2892 2
+2080 depart c2892 2
+2080 start c2893 2
+2083 abandon c2915
+2087 depart c2893 2
+2087 start c2900 2
+2093 depart c2900 2
+2093 abandon c2934
+2093 start c2903 2
+2096 depart c2903 2
+2096 start c2905 2
+2098 abandon c2911
+2102 abandon c2910
+2102 abandon c2962
+2105 depart c2905 2
+2105 start c2923 2
+2109 abandon c2957
+2111 abandon c2969
+2113 depart c2923 2
+2113 start c2928 2
+2114 depart c2928 2
+2114 start c2932 2
+2117 abandon c2978
+2121 abandon c2992
+2123 depart c2932 2
+2123 start c2948 2
+2129 abandon c2961
+2132 depart c2948 2
+2132 start c2954 2
+2134 abandon c2993
+2136 depart c2954 2
+2136 start c2965 2
+2137 depart c2965 2
+2137 start c2976 2
+2143 abandon c2982
+2145 depart c2976 2
+2145 start c2989 2
+2151 depart c2989 2
+2151 start c2998 2
+2155 depart c2998 2
+served 1118
+abandoned 1882
+mean wait 39.46
+max queue 242
+end 2155
+counter 1 V served 346 busy 1765
+counter 2 R served 414 busy 2155
+counter 3 V served 358 busy 1720

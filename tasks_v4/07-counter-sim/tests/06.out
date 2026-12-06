@@ -1,0 +1,66 @@
+2 arrive c0
+2 arrive c1
+2 start c0 1
+2 start c1 2
+4 depart c0 1
+4 depart c1 2
+4 arrive c2
+4 arrive c3
+4 arrive c4
+4 arrive c5
+4 start c5 1
+5 arrive c6
+5 arrive c7
+5 arrive c8
+5 start c7 2
+7 abandon c3
+7 abandon c4
+7 abandon c6
+7 arrive c9
+8 depart c5 1
+8 arrive c10
+8 arrive c11
+8 start c10 1
+9 depart c10 1
+9 abandon c2
+9 abandon c11
+10 depart c7 2
+10 abandon c8
+10 abandon c9
+10 arrive c12
+10 start c12 1
+12 depart c12 1
+12 arrive c13
+13 arrive c14
+13 arrive c15
+13 start c14 1
+15 arrive c16
+15 arrive c17
+15 arrive c18
+16 arrive c19
+16 arrive c20
+16 arrive c21
+17 depart c14 1
+17 abandon c13
+17 abandon c20
+17 arrive c22
+17 arrive c23
+17 start c22 1
+17 start c23 2
+18 abandon c15
+18 abandon c17
+18 abandon c19
+19 depart c23 2
+19 abandon c16
+19 abandon c18
+19 arrive c24
+21 depart c22 1
+21 abandon c21
+22 abandon c24
+served 9
+abandoned 16
+mean wait 0.00
+max queue 8
+end 22
+counter 1 V served 6 busy 17
+counter 2 V served 3 busy 9

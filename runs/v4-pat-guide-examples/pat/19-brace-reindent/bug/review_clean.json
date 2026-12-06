@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "19-brace-reindent",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0567579
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "01-revcomp",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.011382,
+ "solved_round": 0
+}

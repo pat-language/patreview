@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "09-newick-stats",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.017158
+}

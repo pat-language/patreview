@@ -1,0 +1,8 @@
+{
+ "lang": "python",
+ "task": "18-longest-orf",
+ "which": "clean",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.013814
+}

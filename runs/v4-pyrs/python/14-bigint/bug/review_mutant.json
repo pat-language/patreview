@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "14-bigint",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 55,
+   "explanation": "The remainder must have the sign of A (the dividend), but the code negates it when B is negative. `-7 % 2` gives 1 instead of -1, and `7 % -2` gives -1 instead of 1. The condition should be `x < 0`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 55, \"explanation\": \"The remainder must have the sign of A (the dividend), but the code negates it when B is negative. `-7 % 2` gives 1 instead of -1, and `7 % -2` gives -1 instead of 1. The condition should be `x < 0`.\"}]}\n```",
+ "cost": 0.016116,
+ "found": true
+}

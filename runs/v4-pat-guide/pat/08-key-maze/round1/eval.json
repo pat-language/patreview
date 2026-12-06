@@ -1,0 +1,48 @@
+{
+ "compiled": true,
+ "passed": 10,
+ "total": 10,
+ "tests": [
+  {
+   "test": "01",
+   "ok": true
+  },
+  {
+   "test": "02",
+   "ok": true
+  },
+  {
+   "test": "03",
+   "ok": true
+  },
+  {
+   "test": "04",
+   "ok": true
+  },
+  {
+   "test": "05",
+   "ok": true
+  },
+  {
+   "test": "06",
+   "ok": true
+  },
+  {
+   "test": "07",
+   "ok": true
+  },
+  {
+   "test": "08",
+   "ok": true
+  },
+  {
+   "test": "09",
+   "ok": true
+  },
+  {
+   "test": "10",
+   "ok": true
+  }
+ ],
+ "_task": "tasks_v4/08-key-maze"
+}

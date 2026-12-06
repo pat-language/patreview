@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "18-recurring-events",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0096028
+}

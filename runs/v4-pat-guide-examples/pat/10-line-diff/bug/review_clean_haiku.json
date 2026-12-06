@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "10-line-diff",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.008607789999999999
+}

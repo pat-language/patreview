@@ -1,0 +1,23 @@
+{
+ "lang": "pat",
+ "task": "07-counter-sim",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 10,
+   "total": 10,
+   "cost": 0.0269166
+  },
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.0645532
+  }
+ ],
+ "ok": true,
+ "lines": [
+  102
+ ]
+}

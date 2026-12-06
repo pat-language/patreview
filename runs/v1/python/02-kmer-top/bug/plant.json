@@ -1,0 +1,18 @@
+{
+ "lang": "python",
+ "task": "02-kmer-top",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.010748
+  }
+ ],
+ "ok": true,
+ "lines": [
+  23,
+  24
+ ]
+}

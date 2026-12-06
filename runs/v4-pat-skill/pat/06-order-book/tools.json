@@ -1,0 +1,30 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm/.claude/skills/pat; cat guide.md; ls examples\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm\\ncat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Limit order book matching engine.\\\"\\\"\\\"\\n\\ndef heap_push(h: var "
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm\\npython3 - <<'EOF'\\ns=open('sol.pat').read()\\ns=s.replace(\\\"def match(\\\",\\\"def do_match(\\\").re"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm\\nsed -n 306,309p sol.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-06-order-book-4fa4koqm\\npython3 - <<'EOF'\\ns=open('sol.pat').read()\\ns=s.replace(\\\"            book.kill(book.resting"
+ ]
+]

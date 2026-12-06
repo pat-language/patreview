@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "08-edit-align",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 31,
+   "explanation": "The diagonal move is guarded by an extra condition, `c == 0 or D[i][j] != D[i-1][j] + 1`. The spec takes the diagonal first whenever `D[i][j] == D[i-1][j-1] + c`, even if the up move also applies. On a mismatch where both are valid, the program takes up instead. For a='aa', b='b' the correct output is the rows 'aa', ' *', '-b'; the program prints 'aa', '* ', 'b-'."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 31, \"explanation\": \"The diagonal move is guarded by an extra condition, `c == 0 or D[i][j] != D[i-1][j] + 1`. The spec takes the diagonal first whenever `D[i][j] == D[i-1][j-1] + c`, even if the up move also applies. On a mismatch where both are valid, the program takes up instead. For a='aa', b='b' the correct output is the rows 'aa', ' *', '-b'; the program prints 'aa', '* ', 'b-'.\"}]}\n```",
+ "cost": 0.0252469,
+ "found": true
+}

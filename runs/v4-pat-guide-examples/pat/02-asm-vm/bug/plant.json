@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.0338848
+  }
+ ],
+ "ok": true,
+ "lines": [
+  257
+ ]
+}

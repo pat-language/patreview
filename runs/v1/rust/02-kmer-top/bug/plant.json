@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "02-kmer-top",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 3,
+   "total": 10,
+   "cost": 0.017792000000000002
+  }
+ ],
+ "ok": true,
+ "lines": [
+  50
+ ]
+}

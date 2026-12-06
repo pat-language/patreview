@@ -1,0 +1,23 @@
+{
+ "lang": "rust",
+ "task": "07-counter-sim",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 10,
+   "total": 10,
+   "cost": 0.044096
+  },
+  {
+   "compiled": true,
+   "passed": 1,
+   "total": 10,
+   "cost": 0.0829343
+  }
+ ],
+ "ok": true,
+ "lines": [
+  53
+ ]
+}

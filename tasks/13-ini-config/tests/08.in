@@ -1,0 +1,60 @@
+  	port = true  	
+key82	=80 
+ path  	=  padded  
+	db_port =1  	
+  	path	=	0  	
+  	x_port_=  	a=b 
+key36	=	x y z	
+  	[a  	
+  	port	=	1
+  	bad key = 1	
+Key	=false 
+ #[x]
+port  	=  	65536 
+  	tls_enabled =a=b	
+	[server]
+[bad section]  	
+ [_x] 
+key433=#notcomment
+ Key=	80  	
+name=  	  padded  	
+key393=	a=b	
+db_port	= 
+host=00080  	
+ host =	  padded    	
+name=-1
+Key = yes
+ a] 
+x_port_	= 65535
+a]
+k_2	=80
+tls_enabled=  	1  	
+  	db_port=65536 
+	db_port	=0  	
+	debug_enabled	=	0
+[db]
+host= -1
+	key8  	=  padded  	
+host= 80
+  	enabled =  	1
+path= true 
+	debug_enabled	=true 
+name	=a=b 
+x_port_  	=1	
+ debug_enabled	=-1  	
+ name= 00080 
+tls_enabled	=  	8o
+ [_x] 
+key202  	=	true
+  	key51=  padded    	
+user=#notcomment
+user=65536
+	[db]
+	[A]  	
+user	=yes 
+x_port_=x y z  	
+key488=65535
+k_2= a=b
+[log]
+Key  	=  	a=b	
+  	Key	=x y z  	

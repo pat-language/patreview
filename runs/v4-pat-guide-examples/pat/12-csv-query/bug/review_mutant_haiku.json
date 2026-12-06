@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "12-csv-query",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 924,
+   "explanation": "The merge in msort takes from the right run on ties (cmp <= 0), so rows that are equal on every ORDER BY key come out in reverse input order. The spec requires them to keep their step-2 order, so this needs a strict `< 0` test (take right only when strictly smaller). Example: `SELECT name ORDER BY city` with two rows in the same city outputs them in the wrong order."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 924, \"explanation\": \"The merge in msort takes from the right run on ties (cmp <= 0), so rows that are equal on every ORDER BY key come out in reverse input order. The spec requires them to keep their step-2 order, so this needs a strict `< 0` test (take right only when strictly smaller). Example: `SELECT name ORDER BY city` with two rows in the same city outputs them in the wrong order.\"}]}",
+ "cost": 0.01146669,
+ "found": true
+}

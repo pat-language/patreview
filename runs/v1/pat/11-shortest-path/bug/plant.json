@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "11-shortest-path",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.0325041
+  }
+ ],
+ "ok": true,
+ "lines": [
+  126
+ ]
+}

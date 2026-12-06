@@ -1,0 +1,567 @@
+/((c*|1|])a)*|1*$/
+0 3 [cca]
+0 1 [a]
+0 0 []
+0 0 []
+0 1 [a]
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 2 []a]
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+/[a-c]/
+2 3 [b]
+9 10 [b]
+2 3 [b]
+0 1 [b]
+4 5 [b]
+3 4 [b]
+1 2 [c]
+3 4 [c]
+5 6 [b]
+2 3 [c]
+0 1 [a]
+0 1 [a]
+0 1 [c]
+1 2 [c]
+0 1 [b]
+9 10 [a]
+3 4 [b]
+2 3 [a]
+2 3 [b]
+3 4 [b]
+/^[0-9]$|(| 1)$/
+151 151 []
+71 71 []
+27 27 []
+179 179 []
+192 192 []
+48 48 []
+51 51 []
+181 181 []
+47 47 []
+191 191 []
+162 162 []
+153 153 []
+74 74 []
+36 36 []
+141 141 []
+64 64 []
+67 67 []
+30 30 []
+123 123 []
+107 107 []
+/[\]x]+]$((\\)*)/
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+/\*/
+3 4 [*]
+1 2 [*]
+9 10 [*]
+8 9 [*]
+20 21 [*]
+27 28 [*]
+25 26 [*]
+3 4 [*]
+1 2 [*]
+14 15 [*]
+4 5 [*]
+6 7 [*]
+no match
+15 16 [*]
+12 13 [*]
+0 1 [*]
+8 9 [*]
+9 10 [*]
+56 57 [*]
+4 5 [*]
+/-/
+0 1 [-]
+37 38 [-]
+9 10 [-]
+8 9 [-]
+18 19 [-]
+no match
+11 12 [-]
+44 45 [-]
+0 1 [-]
+52 53 [-]
+0 1 [-]
+1 2 [-]
+1 2 [-]
+7 8 [-]
+4 5 [-]
+70 71 [-]
+8 9 [-]
+no match
+19 20 [-]
+18 19 [-]
+///
+3 4 [/]
+18 19 [/]
+8 9 [/]
+9 10 [/]
+10 11 [/]
+17 18 [/]
+6 7 [/]
+8 9 [/]
+24 25 [/]
+23 24 [/]
+17 18 [/]
+2 3 [/]
+19 20 [/]
+14 15 [/]
+5 6 [/]
+29 30 [/]
+30 31 [/]
+19 20 [/]
+2 3 [/]
+15 16 [/]
+/([a-a]|])(c)*/
+9 10 [a]
+0 1 [a]
+29 30 [a]
+3 4 [a]
+0 1 [a]
+0 1 [a]
+5 6 [a]
+2 4 []c]
+0 1 []]
+7 8 [a]
+5 6 []]
+15 16 [a]
+1 2 []]
+1 2 []]
+0 1 []]
+7 8 [a]
+6 7 []]
+0 1 [a]
+2 4 [ac]
+2 3 [a]
+/(|b[\]x])/
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+/c/
+4 5 [c]
+6 7 [c]
+11 12 [c]
+0 1 [c]
+14 15 [c]
+13 14 [c]
+3 4 [c]
+2 3 [c]
+6 7 [c]
+7 8 [c]
+18 19 [c]
+14 15 [c]
+3 4 [c]
+5 6 [c]
+18 19 [c]
+2 3 [c]
+35 36 [c]
+51 52 [c]
+9 10 [c]
+2 3 [c]
+/$( )*/
+145 145 []
+106 106 []
+64 64 []
+54 54 []
+26 26 []
+135 135 []
+132 132 []
+70 70 []
+172 172 []
+136 136 []
+86 86 []
+65 65 []
+154 154 []
+74 74 []
+96 96 []
+152 152 []
+158 158 []
+6 6 []
+192 192 []
+139 139 []
+/[a-a]/
+6 7 [a]
+13 14 [a]
+23 24 [a]
+12 13 [a]
+2 3 [a]
+14 15 [a]
+8 9 [a]
+11 12 [a]
+0 1 [a]
+11 12 [a]
+10 11 [a]
+22 23 [a]
+15 16 [a]
+no match
+no match
+12 13 [a]
+24 25 [a]
+16 17 [a]
+14 15 [a]
+7 8 [a]
+/[[]/
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+/(c|/)/
+5 6 [c]
+5 6 [/]
+2 3 [c]
+4 5 [c]
+5 6 [c]
+17 18 [c]
+0 1 [c]
+1 2 [/]
+7 8 [/]
+5 6 [/]
+14 15 [c]
+19 20 [c]
+2 3 [/]
+5 6 [c]
+11 12 [/]
+3 4 [c]
+0 1 [c]
+3 4 [c]
+6 7 [/]
+10 11 [c]
+/1$/
+no match
+no match
+no match
+no match
+no match
+no match
+no match
+70 71 [1]
+no match
+no match
+no match
+no match
+no match
+no match
+126 127 [1]
+no match
+100 101 [1]
+no match
+no match
+no match
+/b[ab]/
+18 20 [ba]
+43 45 [ba]
+55 57 [ba]
+36 38 [ba]
+no match
+no match
+8 10 [ba]
+22 24 [ba]
+no match
+47 49 [ba]
+no match
+no match
+no match
+75 77 [ba]
+39 41 [bb]
+29 31 [bb]
+3 5 [bb]
+no match
+no match
+38 40 [ba]
+/1/
+1 2 [1]
+2 3 [1]
+no match
+22 23 [1]
+25 26 [1]
+7 8 [1]
+1 2 [1]
+15 16 [1]
+no match
+5 6 [1]
+39 40 [1]
+2 3 [1]
+2 3 [1]
+23 24 [1]
+0 1 [1]
+1 2 [1]
+9 10 [1]
+no match
+6 7 [1]
+7 8 [1]
+/(|b[0-9]1|([\-a-b]))[\-a-b]([a-a]|[\-a-b])(-)?./
+11 15 [b-a1]
+14 17 [aa.]
+29 33 [--ac]
+no match
+24 28 [b-b{]
+8 11 [b-]]
+3 6 [b-.]
+10 13 [--]]
+35 40 [b-b-.]
+1 4 [ba]]
+4 7 [-b]]
+26 30 [-ab{]
+1 4 [bb\]
+no match
+no match
+1 4 [--{]
+4 7 [b-.]
+no match
+7 10 [aa/]
+20 23 [-b ]
+/[^a]?/
+0 1 [x]
+0 1 [ ]
+0 1 [1]
+0 1 []]
+0 1 [\]
+0 1 [c]
+0 1 []]
+0 0 []
+0 1 [1]
+0 1 [.]
+0 1 [b]
+0 1 [\]
+0 1 [1]
+0 1 [c]
+0 1 [\]
+0 1 [\]
+0 1 [b]
+0 1 [ ]
+0 1 [b]
+0 1 [b]
+/([^ ]?|1+c[a-a]a|(.)+)/
+0 12 [ 1-x*c xx c\]
+0 80 [\]*b *{]c*x.{{xbc*1.-c/*-] bc]1/.//. 1*b 11*x .{x*  xa]..{ba {*{{. x  .*-a.*-*\/]
+0 190 [-/{{c1c11 1/{*b-1-ca-*/ ac\/-]-*{11b b -//]--]xx 1]xc.]111 *x\{./\.x{{]* ]]{.-b{.abbc a {ab]]acax{cxxb b*.b{ ./*a1ac*.ca1* bx aa*ca\{/{.].a/*b{x]{*a]b-\ab.b1]{]{ -\\*{ /x**bcx-*c*c.\.c{xb*/-]
+0 67 [.x *\1]c1{1a*\]\1c{{a*a{c*.b acx]///bx-/-{a\-/  -11-x\1 *-**xca1.{\]
+0 170 [.c/x.a*1bb{\/.]*b1]c- \bx1b]]b.-x * 1ca\/ /--b\a/.--\///b1- a*/1\./{b]b]1 c**]c..-.a \cba-..a*{ab**]/1{ca1* /]ac*.{1].**.1.a* .bbc*]{x/x{{c\\a]]/]c/\b.-{/ b\/.\x-*1]11b\ ]
+0 119 [a /xxc*1\b- b1ac//* /c]{*c]*{1-\1]*\]]c --b--]\ c**b{]{-\1-cc/\a*a-\ /1b1\]-a-x1**-{/-/1-*.]\{**-b{b\b xx1.a  -cx/-c-*b]
+0 161 [cx ccb*-cc - *{ -1]ab1b1-. *aa *a-\*]xb -x /-.{11.**bcaa{b\ c\*{x]/]a{a  xa/{ cb/1** a] cb.]a1x]1.acb/{\{-xa *bb/{1]*.\//x\{-c./1]*x**b{-*]*1a{]1*a-x\]--\\/c1 {]]
+0 192 [aac{]\b/\/cbcxc1{]bx.*xx\\bbx. {/x { 1]x ab-bb\b**x.1- *..a/  a]a]bx-b . aa]-a1\  a]- ccx {.1]*\xx1-{/{\].1xc]/cbx]c -\cb*1.   *-*.-x]x- a/a-c\/]*a{-1-\- *b-./\ {.\.a.\/*] ]1c{\a/\--{/\/b1\a{c]
+0 38 [c1/a /1a\{\x.-.x. a/bb/-. \bx{.1{.-1\a]
+0 46 [{\*-]/c{]c\/c{\.cc11] cbx x.xc1x\ a]\{/ 1x/cx{]
+0 184 [{*x-1 a\-{*x\c*a/1xx1-1a/x/ -c*x1-*{xx]/]*b11.1]xbba-b */*/- bca]bca- /{/\b{\xb{bac* {\]b.ac/-c//-\ x{*-.\ .-.{ .{b1*-b]1/\xa {-{*a//]a /.\x1/{cc-- .{1ba\{x1 { ]x\x1aa*a./ba]{\\1-{xab{]
+0 152 [1  x-1..11*{xb-.c *]c.a/c] .*1ax.1]c{c*1{b--c1{/.\\x{- /c1 c//aaac] ]/\/ccxb1\xba.1\{-.  b1b.1-1/b\\.a{--*.cb] \/\ {1 \xc{x\/-x]\]c\/cb\.cxa*a]a]x ./]b/]
+0 71 [bb.\]].*c-\111\c*1.c/**x]-{{-- bx{ --./{ /.b]/.cc-\xxx-.\\{ 11]{.-1 b\x]
+0 102 [{c\c  -\{/.]a/-1 -b*{a\1c]x1\\1-xx*bx-b\ca1.{ ]-x/]* c1\xb1*\{aa1abx-caa*.aa{b c{ x{ca]xx/\.x./*xx]--c]
+0 78 [*{*xb /]b]xb1 1 b- {\-\{\.\c]/]b]\{*]{/1{ *-ba-\]\**c\{\c1\/\//]x/\\c {a-1 ccb]
+0 43 [{a]/ -]a*bcc {*.\b1* / .b*\axx{{////x.c-1--]
+0 80 [11 / b/x.* {1-]a 11-\.x1. a- *]*.1ax/xacx{*b] axccb{b{ -c {{**{{ab-*\x/xca]/x-\\]
+0 148 [c-{ a]/b* c-.].xbccb xb*.].{c1-a*c]-c/{ .x-{**x{\]b*{*\\a.c- \b/a{1xb\xbc]-a{x1a-*\{-. ./1{]{ x-.{./x*{c/x{/a\/b {/]1\/-].x**]/.]-\]/c]x.*-1{{*ab-cc]
+0 110 [\{aa. {x * 1*/ca.*x*{b{.1/b1a.a{cc*.1a -11/{*1 ..]a/c-\x]*]x*\./\]c{\a*{c*b]/\*1a./ac/ ] b]bc]]-\-{a{//a{1]/.{]
+0 105 [.\.*.x cb \-1ac-bc-c.1{axb*.bccca/x1{{x*/{*xac{*x/xc**- cb-caa*/1{/ba1./1]1 -b. x]{.x.]/]1a/b-  \x{c/\ --]
+/\\+.+{/
+26 143 [\c/a-\/\c{*/-/x */..{]a.\c xx..a**x.{a11. x1c{ /{xc]\.a ]bc/x\axb \cc{*.x.11{*1*cxcx *xaa /*/-]x*{a*-c1]{cb\c]\]./1/{]
+1 155 [\*-/\{xa.x]*1a/1a{ .ca\ca  ]b\ab--a].**]-bx*b]]*b 1c*\.]/ab-1...c1]/]-x.{/\ax.{ ]b/-/a - ].{xb c11-\\xx.1/-   1]aa.b.b./cb --\//c//]/.bb11bx{ {a*/b { \1a{]
+1 165 [\*b.1{*1b. b c{*/-a\]c]c1x\/1-xa].a/{a.xc\{bb\*{x\x..c* cb\x1x*{//..*b/*. -1bb\\\--*x/1/]x{/c.1c1acxca* \c\a-xa]b]-1.*.{] a{/xbx/.ab]]*1{1xa*\xa-c\-*{b/a ]a-{.** /{]
+no match
+1 78 [\b/x/b { cb]]c*/-1\]{x*/c ].x1b//\1a{ *xx1.]*x1b-]/..\*b\.x1]bx11.b/ca-.* {b{]
+43 144 [\1.{/a-1.b1.{]*1b\*-1/ ]]b{ab1b*b x.x-1b xa/.1 x *b\/cxb/1* .--]{ /\1bx{a\xca 1x\x{11{*x.]/]*{]1x-\.{]
+1 99 [\.-\1/ab*.a]-*accb\/-**///c b.1\*]{\1].-xxca1\a/-1{-/ c*cb1/b/.{.1]bc.c/ 1ax-{ bc*c]{babba]a 1{.b{]
+no match
+17 125 [\\ba {-/ccba]{\* /cab ]xb{*]11xc*.]*/.-cx*.. 1/\xc-1c/ab \1bb]x{\xx\.a cc\b]*{*\ a*\{a*/- c{-]1b1.{/-]x{*ax{]
+8 67 [\]x* .**x]{\*/x/*ac .cb]\-/]a  *{x//* b]c\.-11/ab//{\.{]/-{]
+7 167 [\1/ /]\/  x] ]b/x*]-]1-c\]]\x1/{a1c]-x1\]a/*{\*] /.]a {\b]*1-a\c a-]*bccxx1{.1b]1/ac --/\c *-]x b.x c 1\a  1*a{\c*\/x*.{b-.ax*1.-]]*b1]\b{{*{*/./{c -{{/a\].a]1{]
+9 89 [\\.1]*{.-{aa\.]. //*/1b1cc1\{ba]c{.1xa{]a b\-1b1{.{x/*{ .x] ./]c/- 1c*{ *]*] x]{]
+no match
+no match
+22 129 [\/x{ \/a c1/a\1 1\/1.c-/\cbx{*x{.{a\-bx/c  b//-\**-/-{*//] .cc1*babx]/x/{x-cb\a]-*x{/x cbaxax{./]xa1/x*bxb{]
+no match
+no match
+no match
+1 161 [\c-.\ ]{]]*{{ 1*/\.-.*{{{c*{xxb{\ a/x*1--/a ab/x/c{]{.c.\a{.{. .x*..]c ]cx{-]a1b*a.a] c{*-b]*-] ].\ab- ]**xc]]c1.*] bbb-a{] *bb/x.*a- b 1b{/cbc\]1 1b/ /1x\.*.1{]
+1 103 [\-/x1a1*\]x\*.-a\a  /b{*-c1]-c{{ a{\c ]--a1b--.*\ aax{11-{c{bb]/x  \]{{]\..a\]1 ]./a . x\1-b / /..--/{]
+/(/)?$/
+16 16 []
+65 65 []
+90 90 []
+182 182 []
+52 52 []
+1 1 []
+117 117 []
+151 151 []
+25 25 []
+139 139 []
+168 168 []
+44 44 []
+8 8 []
+138 138 []
+115 115 []
+174 174 []
+166 166 []
+20 20 []
+3 3 []
+89 89 []
+/(([0-9])+|\.+)/
+6 8 [11]
+2 4 [11]
+3 4 [1]
+5 6 [1]
+0 1 [1]
+18 19 [1]
+9 10 [.]
+33 34 [.]
+2 3 [1]
+0 1 [1]
+3 4 [.]
+3 4 [.]
+0 1 [.]
+no match
+7 9 [11]
+5 6 [.]
+9 10 [1]
+no match
+9 10 [1]
+2 3 [1]
+//+/
+15 16 [/]
+6 7 [/]
+7 8 [/]
+2 3 [/]
+no match
+12 13 [/]
+6 7 [/]
+3 4 [/]
+2 3 [/]
+no match
+15 16 [/]
+1 3 [//]
+no match
+10 11 [/]
+16 17 [/]
+11 12 [/]
+9 10 [/]
+4 5 [/]
+15 16 [/]
+43 44 [/]
+/(-)/
+1 2 [-]
+29 30 [-]
+1 2 [-]
+18 19 [-]
+8 9 [-]
+0 1 [-]
+4 5 [-]
+10 11 [-]
+10 11 [-]
+1 2 [-]
+0 1 [-]
+6 7 [-]
+2 3 [-]
+20 21 [-]
+2 3 [-]
+24 25 [-]
+12 13 [-]
+0 1 [-]
+7 8 [-]
+11 12 [-]
+/(a|b|c|x| )*(abc|cx)/
+0 12 [axxa xcccccx]
+0 138 [c bbx bcb a  x ba ab  aacba bbxbaacabx xbcxbbc  cabacabxbxaxbxba xxxaacaxxxbaxbxabbcxxcb bbccxcbbaxx  cbcx a abbcb xxbxcxcb  bc  bcaxababc]
+0 144 [axxbbbaxbxccc aa ccccxbbac  axxcxxabc xx  a a  abbcaxabacbbbc xaxcaa cxcxabxabxxccxxcxaxxbbc caxx  cxba xx cbac aacabx bcaccb bab axaxbbcc caccx]
+0 125 [ a  xc  aaxabbcabbcaab bbaccxb c xbacccxbbbcxabbcaaaaa  bc a  cab a acxcxaxxbbcxcbxbcccbcax x   abca cacxcx  aaxcacc cxa cccx]
+0 142 [xaaccbcxcxb xccc bbaxbbx xbb bx bxxcx cac xbacca cb cb c b baxbb a xc   bbacb xc cbacbx cab c  caaxbccacaabaxc x xbxxa a  bxbbacx bcxbaxab acx]
+0 64 [ax  aaxb cb c b bbacxb cbabcx xcb cbcbxcaaab  abcbc bb xcb c bcx]
+no match
+0 191 [aa xxbcbbbcx  xcxaaaxbxab ccc b xb  c acxb cxbxcaccca cxcb bc bxaaxcabxaaxxxcbabcxccbxx   xccxc ab ac aacxcx b xcxx cxxbxcca c acxaxccxcccacx ccb xxxbxb abbaxaaa xa baxxaca cx xxxaa xba xcbcx]
+0 50 [a  bxxx aabx bacb ccx cca abxac ccabxc aaxxacaaxcx]
+0 168 [acxc ba xbac    c bbab xbc bbcxacx xcxxx ca xacc   xcab xcx ac acx  xaabax  ccx axxabxbcaabaa caxbxx axxaxaxbxbxbc ccbxbbcx ccbaccbxbabc cccb cxxcccbxc  a x x bacaabacx]
+0 177 [bc caabcbbaaxabbcccxcxc bbba bbbaabcaxxcaxbxccx x  bbac  xbbxbbbx cacxcabcaacxaxc a aacbc  acaaxbxac b x     acbaabxabxa c  xaaxxx babaxcxccaaa xbaxxbxxbcxxabbb baxbxxcb babx cx]
+no match
+0 58 [xx abbbx  a cxx xxbb cxcaxc x   cxxca bx axxacc xacbcxbabc]
+0 101 [c  axcaaab xxbaxxxc a ax aabcabaaxa  bb axcc accaac  b b xabxcx baacax xx ba xba cbc bbbba bxcxcaxacx]
+0 99 [bxccccxc cbbxbbxb bxbbbbac  x b xbx    bbcx  cab axxba    xaacacbaacxcacab caxcbbxbcx aabcca cc xcx]
+0 157 [ bcacacxxxxxaxbcb ba ax xx a aaaxcx ca bb cabbbccccxx  acbax ccaaa xc  bxcccbxabbxx aa bcbacb bx bbcccbcbabxcab acxb axcxxxxxcx  b   x c bcca xxb cxxabb cabc]
+0 97 [xxxx acbxxc bcba aa c xcxbac cacbcccbbxc xaxx abcxacab ac   bccxx  bxaacacaxacca bcxbbacbbb b xcx]
+0 36 [c bab bxcbxxxcbaxaxcxac bbcxx  baacx]
+0 137 [b cxxaaaxccbxa  bacbbcccccabc cacax bbx   bxbbb a caaxb b  xbxax aa aaa xca xcx  b caba xxcc ccxaxa a bxccxc a baccxcbbxxx aaxaxcbcacbccx]
+0 123 [xbabbccxccbxbbbxx c a xbacbc  bcc aaxcxcbbca abcaccxb acababxbabxabx ccx  ccccbx  bcbxcacxacxabxbxx b bx xacxb abaxbcb xxcx]
+/((a|b)*c(a|x)*)+$/
+0 127 [bbbbbcacbbbccbaacbaccaabbaaabcaacbccbbbccbbcbcacacaaaaaccacbbaabbabcbccabcbaccbbbbccccbbbaaccabcabccccabbacbaacccacccbccaacaccc]
+no match
+0 122 [ccacccaabaaabccbbcbaababababbcacbaacbaccbacbcbaaccabcccbcbbabccbcccaccbaaacbccaccbbabbabbacabbaacbcaaabbbaaabbcbabccbaccac]
+no match
+0 17 [cbaccbbabbcaaaaaa]
+no match
+no match
+0 108 [acacaacacacbbbbbaccaaaaccbbcbababcbaaabbbabccbbbbaaabacbccccabbcbacbbabacaaaacaabccbbcccbcacbcbbcccaaccacccc]
+no match
+no match
+0 124 [ccccbbbaaaabbbcccabbcaacabbccccbccaacbcaaaccacaabcbbaacbbacccbabbcbbcaacacbcacbabcaabaaabbcbccbcbbacbabbaabbbbcaaaaacaacbabc]
+0 161 [bbabccccbcbccacaaccaacbbbbcaccbccccbbacbbacbccbbbbaabcabbcaacbaaaacbaccacccbaccbabaaccbcccbcbacbbacbbbccbcacbcababbcbabaaccaacbbacacccbbbacaccabbabbcacbaccbaaacc]
+0 107 [bbbbbbaaacbccaacbacbaccaaccccabbaaabccabcbbbbababbcbbaabbcababbabccccbabacbcaababbcbacaacbbcbaabccaccaabcbc]
+no match
+0 164 [babbbbaaccbbcccacabbcababaacbcababbbcbcbbbcbcbcabbababbaacbcaababbccacccbbabbccbaccbacbbbcbcacccbcacbabbcbbcbcbcccabcccaababccbbcbccacbacbbccbbbccbaabccccaccbbccbcc]
+no match
+no match
+no match
+0 144 [bcacccaccbabcaccacccabbaacbcbbbaccccbcbbabbabacaccaaaaaccaacacbbabcccbbabcaccbbaaccbbbaacbabbccabacbbbcabcacbbcbcbbbccbabcbaccbbbbabbbacbcabcbca]
+0 173 [bcacaccaacbcbbcbabaaacacabaaabbacbaabacabaccbcbbcacaaccabbbbacbbcbaaaccababaccabacbcbcabbcbcababaaabccacbcbaabcccbabacbbcbbaaaaabaccbccbbabbcbbcacaaacbcaacaccaabbabbaaccccaa]

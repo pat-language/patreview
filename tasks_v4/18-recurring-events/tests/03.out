@@ -1,0 +1,35 @@
+line 1: bad date 2023-02-29
+line 2: bad time 24:00
+line 3: bad duration 0
+line 4: bad duration 010
+line 5: bad duration 10081
+line 6: bad days MO,MO
+line 7: bad days mo
+line 8: bad count 0
+line 9: bad count 10000
+line 10: until before start
+line 11: bad date 2024-02-30
+line 12: bad command
+line 13: bad command
+line 14: bad command
+line 15: bad command
+line 16: bad command
+line 17: bad name a-b
+line 18: bad date 2023-02-29
+line 19: bad time 24:00
+line 21: duplicate event a
+line 22: unknown event b
+line 23: bad date 2023-02-29
+line 24: no occurrence a 2024-03-01
+line 25: bad name a-b
+line 27: no occurrence a 2024-02-29
+line 28: bad range
+agenda 2024-02-29 2024-02-29: 0
+line 30: bad date 2024-02-30
+line 31: bad command
+line 32: bad command
+line 33: bad command
+agenda 1999-01-01 1999-01-01: 0
+agenda 1901-01-01 1901-01-02: 2
+1901-01-01 00:00 1901-01-01 00:01 b
+1901-01-02 00:00 1901-01-02 00:01 b

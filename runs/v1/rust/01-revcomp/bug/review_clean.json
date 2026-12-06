@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "01-revcomp",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.009678
+}

@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "05-fastq-filter",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.020139999999999998
+  }
+ ],
+ "ok": true,
+ "lines": [
+  40
+ ]
+}

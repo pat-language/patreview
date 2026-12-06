@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "error[E0107]: type alias takes 1 generic argument but 2 generic arguments were supplied\n  --> runs/v4-pyrs/rust/05-spreadsheet/round0/sol.rs:5:10\n   |\n 5 | type V = Result<i64, E>;\n   |          ^^^^^^    --- help: remove the unnecessary generic argument\n   |          |\n   |          expected 1 generic argument\n   |\nnote: type alias defined here, with 1 generic parameter: `T`\n  --> ~/.rustup/toolchains/nightly-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/io/error.rs:72:10\n   |\n72 | pub type Result<T> = result::Result<T, Error>;\n   |          ^^^^^^ -\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0107`.",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/05-spreadsheet"
+}

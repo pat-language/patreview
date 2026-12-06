@@ -1,0 +1,8 @@
+open Zed
+open _x
+open 9
+open alice
+deposit 9 1234567.89
+deposit alice 0.05
+balance 9
+balance alice

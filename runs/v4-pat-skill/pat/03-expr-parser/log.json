@@ -1,0 +1,23 @@
+{
+ "lang": "pat",
+ "task": "03-expr-parser",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 8,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.5784805000000002,
+ "turns": 16,
+ "pat_context": "skill+tools",
+ "solved_round": 1
+}

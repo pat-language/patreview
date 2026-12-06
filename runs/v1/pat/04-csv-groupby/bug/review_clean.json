@@ -1,0 +1,13 @@
+{
+ "lang": "pat",
+ "task": "04-csv-groupby",
+ "which": "clean",
+ "bugs": [
+  {
+   "line": 97,
+   "explanation": "`k` is bound at line 95 as `var k = parts[0]`, which per the ownership spec is a shared borrow of part of `parts`, not an owned value. `idx.set(k, ...)` stores into an owned slot, and storing a borrowed part of a value is a compile error that suggests `.clone()` or `move`. The program would not compile as written; it needs `parts[0].clone()`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 97, \"explanation\": \"`k` is bound at line 95 as `var k = parts[0]`, which per the ownership spec is a shared borrow of part of `parts`, not an owned value. `idx.set(k, ...)` stores into an owned slot, and storing a borrowed part of a value is a compile error that suggests `.clone()` or `move`. The program would not compile as written; it needs `parts[0].clone()`.\"}]}\n```",
+ "cost": 0.0328729
+}

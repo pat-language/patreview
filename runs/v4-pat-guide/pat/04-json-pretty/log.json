@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "04-json-pretty",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.10264890000000002,
+ "pat_context": "guide",
+ "solved_round": 0
+}

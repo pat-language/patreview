@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "07-counter-sim",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0027151
+}

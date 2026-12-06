@@ -1,0 +1,101 @@
+error: syntax error at end
+
+error: syntax error at end
+
+error: syntax error at v
+
+error: syntax error at from
+
+error: syntax error at k
+
+error: syntax error at *
+
+error: syntax error at end
+
+error: syntax error at end
+
+error: syntax error at =
+
+error: syntax error at end
+
+error: syntax error at )
+
+error: syntax error at end
+
+error: syntax error at k
+
+error: syntax error at end
+
+error: syntax error at DESC
+
+error: syntax error at end
+
+error: syntax error at -0
+
+error: syntax error at 2
+
+error: syntax error at x
+
+error: syntax error at =
+
+error: syntax error at >
+
+error: unexpected character -
+
+error: unterminated string
+
+error: unexpected character ;
+
+error: unexpected character ;
+
+error: unexpected character #
+
+error: syntax error at 1
+
+error: syntax error at 'x'
+
+k
+1
+2
+3
+
+error: cannot compare text and integer
+
+k,k,k
+1,1,1
+2,2,2
+
+k
+2
+3
+5
+
+MAX(k),MIN(k),COUNT(*)
+5,1,4
+
+k
+3
+5
+
+error: syntax error at WHERE
+
+k
+2
+5
+3
+4
+1
+
+k
+1
+4
+
+k
+1
+
+k
+1
+2
+3
+4
+5

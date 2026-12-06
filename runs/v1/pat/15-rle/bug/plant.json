@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "15-rle",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.027402100000000006
+  }
+ ],
+ "ok": true,
+ "lines": [
+  45
+ ]
+}

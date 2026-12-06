@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "19-ledger",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.031484
+  }
+ ],
+ "ok": true,
+ "lines": [
+  110
+ ]
+}

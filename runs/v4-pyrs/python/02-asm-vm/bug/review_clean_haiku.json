@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "02-asm-vm",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.005660299999999999
+}

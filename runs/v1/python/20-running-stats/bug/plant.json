@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "20-running-stats",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.01882
+  }
+ ],
+ "ok": true,
+ "lines": [
+  35
+ ]
+}

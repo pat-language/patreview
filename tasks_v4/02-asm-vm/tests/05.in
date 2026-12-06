@@ -1,0 +1,13 @@
+    push 0
+    store r1
+deep: load r1
+    push 1
+    add
+    dup
+    store r1
+    push 100
+    mod
+    jnz skip
+    load r1
+    print
+skip: call deep

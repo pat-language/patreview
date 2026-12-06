@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 268,
+   "explanation": "Every ordered item overwrites the list's recorded start number. The spec says the number comes only from the first item's marker. For `3. three` followed by `04. four`, this prints `<ol start=\"4\">` instead of `<ol start=\"3\">`. The start is already set when the list is created at line 257, so this overwrite should be removed."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 268, \"explanation\": \"Every ordered item overwrites the list's recorded start number. The spec says the number comes only from the first item's marker. For `3. three` followed by `04. four`, this prints `<ol start=\\\"4\\\">` instead of `<ol start=\\\"3\\\">`. The start is already set when the list is created at line 257, so this overwrite should be removed.\"}]}\n```",
+ "cost": 0.043464,
+ "found": true
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "01-revcomp",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 16,
+   "explanation": "Slices seq[i:i + 59] instead of seq[i:i + 60]. Each chunk starts 60 characters after the previous one but keeps only 59, so one character per chunk is dropped. Any record whose sequence is longer than 60 characters produces wrong output; Example 2 fails, for instance. The slice should be seq[i:i + 60]."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 16, \"explanation\": \"Slices seq[i:i + 59] instead of seq[i:i + 60]. Each chunk starts 60 characters after the previous one but keeps only 59, so one character per chunk is dropped. Any record whose sequence is longer than 60 characters produces wrong output; Example 2 fails, for instance. The slice should be seq[i:i + 60].\"}]}",
+ "cost": 0.008342,
+ "found": true
+}

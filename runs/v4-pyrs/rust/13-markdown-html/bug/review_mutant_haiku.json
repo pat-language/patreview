@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 268,
+   "explanation": "`if ord { arena[t].start = num; }` runs for every ordered item, so the list's start number is overwritten by later markers. The spec says the number of the first item's marker is recorded and later marker numbers do not matter. In Example 1, `3. three` followed by `04. four` should give `<ol start=\"3\">`, but this code produces `start=\"4\"`. The fix is to set `start` only when the list is opened (line 257)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 268, \"explanation\": \"`if ord { arena[t].start = num; }` runs for every ordered item, so the list's start number is overwritten by later markers. The spec says the number of the first item's marker is recorded and later marker numbers do not matter. In Example 1, `3. three` followed by `04. four` should give `<ol start=\\\"3\\\">`, but this code produces `start=\\\"4\\\"`. The fix is to set `start` only when the list is opened (line 257).\"}]}",
+ "cost": 0.008436899999999999,
+ "found": true
+}

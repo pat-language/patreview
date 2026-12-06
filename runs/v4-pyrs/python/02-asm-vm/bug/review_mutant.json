@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "02-asm-vm",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 36,
+   "explanation": "The duplicate check only looks at `labels`, which holds only labels already attached to an instruction. Names still in `pending` are missed. So `a: a: push 1`, or `a:` on one line followed by `a: push 1` on a later line, never reports `duplicate label a`. A program with this error is then run instead of exiting with code 2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 36, \"explanation\": \"The duplicate check only looks at `labels`, which holds only labels already attached to an instruction. Names still in `pending` are missed. So `a: a: push 1`, or `a:` on one line followed by `a: push 1` on a later line, never reports `duplicate label a`. A program with this error is then run instead of exiting with code 2.\"}]}\n```",
+ "cost": 0.029312,
+ "found": true
+}

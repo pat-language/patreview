@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 101,
+   "explanation": "The neighbour order is D, R, L, U, but the required tie-break is ASCII order D < L < R < U. BFS only yields the lexicographically smallest shortest walk if children are enqueued in ascending letter order. Example: the 3x3 grid \".S.\" / \".#.\" / \".G.\" has shortest walks LDDR and RDDL (both 4 steps). The code expands R before L, finds RDDL first, and prints \"4 RDDL\" instead of \"4 LDDR\". Changing the order to D, L, R, U fixes this."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 101, \"explanation\": \"The neighbour order is D, R, L, U, but the required tie-break is ASCII order D < L < R < U. BFS only yields the lexicographically smallest shortest walk if children are enqueued in ascending letter order. Example: the 3x3 grid \\\".S.\\\" / \\\".#.\\\" / \\\".G.\\\" has shortest walks LDDR and RDDL (both 4 steps). The code expands R before L, finds RDDL first, and prints \\\"4 RDDL\\\" instead of \\\"4 LDDR\\\". Changing the order to D, L, R, U fixes this.\"}]}",
+ "cost": 0.0042461,
+ "found": true
+}

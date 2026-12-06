@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "12-csv-query",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 616,
+   "explanation": "The tie-break is `b.cmp(&a)`, which puts result rows that are equal on every key in reverse order. The task requires such rows to keep their step-2 order, so it should be `a.cmp(&b)`. For example, `SELECT name ORDER BY qty` on rows with equal qty prints them reversed."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 616, \"explanation\": \"The tie-break is `b.cmp(&a)`, which puts result rows that are equal on every key in reverse order. The task requires such rows to keep their step-2 order, so it should be `a.cmp(&b)`. For example, `SELECT name ORDER BY qty` on rows with equal qty prints them reversed.\"}]}\n```",
+ "cost": 0.064938,
+ "found": true
+}

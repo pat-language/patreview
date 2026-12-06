@@ -1,0 +1,8 @@
+{
+ "lang": "pat",
+ "task": "01-revcomp",
+ "which": "clean",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.0205529
+}

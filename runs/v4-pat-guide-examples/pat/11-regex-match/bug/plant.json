@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "11-regex-match",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 2,
+   "total": 10,
+   "cost": 0.04500289999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  322
+ ]
+}

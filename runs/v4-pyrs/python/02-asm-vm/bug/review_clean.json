@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "02-asm-vm",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.036442
+}

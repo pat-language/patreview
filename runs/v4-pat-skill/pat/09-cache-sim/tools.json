@@ -1,0 +1,18 @@
+[
+ [
+  "Skill",
+  "{\"skill\": \"pat\"}"
+ ],
+ [
+  "Read",
+  "{\"file_path\": \"/private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-09-cache-sim-7rjkslz8/task.md\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd .claude/skills/pat; cat guide.md; ls examples; wc -l examples/*.pat\"}"
+ ],
+ [
+  "Bash",
+  "{\"command\": \"cd /private/var/folders/k9/5np1qnqn4jj41sn7q7fxv93m0000gn/T/patreview-09-cache-sim-7rjkslz8\\ncat > sol.pat <<'EOF'\\n\\\"\\\"\\\"Size-aware cache simulator with LRU, LFU and FIFO eviction.\\\"\\\"\\\""
+ ]
+]

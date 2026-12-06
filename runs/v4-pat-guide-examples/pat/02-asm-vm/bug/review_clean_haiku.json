@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.011356590000000001
+}

@@ -1,0 +1,92 @@
+id,name,qty,lvl,mix
+617,b,214,5,8
+-712,10,-424,0,2
+-220," ",403,0,3
+-906,apple,-70,0,-6
+-64,plum,-55,4,3
+-109,plum,508,5,9
+-251,12a,-419,3,-5
+-198,"say ""hi""",45,2,2
+949,12a,"-530",5,7
+"-29",null,-62,"5","-5"
+99,"a,b",-693,0,4
+168,zed,-229,0,-7
+732,null,-893,3,-6
+217,kiwi,-584,3,"-8"
+-849,,181,2,-8
+-941,Zed,69,0,-1
+523,zed,360,"4",-4
+"-282",Zed,900,5,9
+-426,"a,b",795,0,n/a
+807,"say ""hi""",633,1,1
+-134,plum,-654,4,5
+-712,kiwi,-506,3,2
+"-49",o'neil,"-622",5,6
+324,"a,b",565,5,-5
+"464",b,-568,1,4
+678,x y,-379,3,"5"
+-195,abc,784,2,-7
+39,null,573,4,-7
+-666,"a,b",537,4,1
+277,kiwi,38,0,-6
+---
+SELECT name,mix,qty Where lvl != 0 LIMIT 3
+SELECT MAX(lvl),mix,COUNT(*) WHERE id<=-251 GROUP BY mix ORDER by mix Desc, mix Desc
+SELECT avg(qty) where lvl!=4
+SELECT mix,id,qty where mix > '-5' ORDER BY - 1 mix, mix, lvl
+SELECT id,lvl,id,mix WHERE lvl=5
+SELECT COUNT(*) WHERE id<=-712 ORDER BY SUM(lvl), COUNT(*), SUM(lvl) DESC LIMIT 6
+SELECT qty
+SELECT qty, COUNT(*), COUNT(*), qty group by qty Limit 0
+SELECT avg(id),Avg(lvl) where name>='b' ORDER BY avg(id) ASC, sum(qty) DESC
+SELECT Avg(id), Sum(id), AVG(id) where (lvl <= 11 ) LIMIT 5
+Select id, name, name, qty where -62 = qty AND (qty=-9) Order By qty, name
+SELECT min(lvl), Avg(name), AVG(qty), SUM(name) WHERE 0>lvl GROUP BY qty ORDER BY qty, MAX(qty) ASC, COUNT(*) desc LIMIT 2
+SELECT AVG(mix) GROUP by mix ORDER BY mix ASC limit 4
+SELECT name, mix where 'o''neil'<name ORDER By qty LIMIT 2
+SELECT COUNT(*),AVG(id),id,MAX(name) WHERE id > 464 Group by id ORDER BY id, max(lvl) LIMIT 3
+select name, mix, name, name where id = -251 ORDER BY name, name asc
+SELECT SUM(id),MAX(name),avg(lvl),name Where qty < -424 GROUP BY name LIMIT 0
+SELECT mix, mix, name, qty
+select mix, id, name ORDER by mix, mix, mix
+SELECT mix, qty WHERE name>'x y' LIMIT 2
+SELECT AVG(qty), name, mix, sum(id) GROUP by name ORDER By name DESC, SUM(id), name ASC
+select name,name,name,MIN(name),lvl WHERE lvl>3 GROUP by name ORDER by name, MIN(qty) ASC
+SELECT AVG(lvl),AVG(qty) GROUP BY lvl order BY lvl asc, AVG(id) asc, max(name)
+SELECT name, qty, name order by mix ASC, id, name ASC
+SELECT mix, qty Where NOT 'x y'<mix Order BY lvl, mix DESC, lvl desc LIMIT 5
+<> Select MIN(lvl),lvl,Min(id),mix,AVG(lvl) WHERE qty >= -424 GROUP BY mix
+Select AVG(id),AVG(lvl) ORDER BY COUNT(*) Desc, COUNT(*), SUM(lvl) Asc LIMIT 4
+select COUNT(*),lvl GROUP BY lvl LIMIT 3
+SELECT id, MIN(qty), name, SUM(id) GROUP By name
+SELECT lvl, SUM(lvl), lvl, SUM(id), AVG(lvl) WHERE lvl != 0 GROUP by lvl
+select name,qty,lvl,mix WHERE name <= 'null' ORDER BY lvl, lvl
+SELECT mix,id,mix WHERE id=-1 ORDER By name ASC, lvl DESC
+SELECT mix, mix, name, id ORDER BY id Desc
+select SUM(lvl) Group BY lvl limit 4
+select SUM(lvl),MIN(qty),SUM(name) WHERE (mix<-5 ) Group by lvl order by COUNT(*)
+select id WHERE mix < '-7' ORDER BY id limit 0
+SELECT mix WHERE ( qty!=-419 ) ORDER BY lvl desc, id, qty
+select id,lvl,name,id ORDER by qty DESC, name, id Asc
+SELECT mix, qty, id WHERE name!='null' ORDER BY name DESC
+SELECT id where NOT mix >= '-7' ORDER BY id ASC LIMIT 1
+SELECT SUM(id),sum(qty) WHERE -20 = id order BY COUNT(*) ASC, MIN(mix), min(name) LIMIT 6
+SELECT mix, name, lvl ORDER BY lvl
+SELECT qty, name, id WHERE -134>=id
+SELECT AVG(lvl), Sum(qty), Min(lvl) WHERE name=mix ORDER by AVG(id) asc
+select name, name WHERE NOT name<='Apple' limit 5
+SELECT MAX(mix), MAX(lvl), MAX(name)
+Select lvl, name, id ORDER By name ASC, lvl
+select name, lvl, name WHERE mix ORDER != '7' ORDER BY lvl ASC
+SELECT qty,lvl,qty ORDER by name DESC, mix
+select name,lvl where name != 'MAX' AND mix < '5' and name > ' ' or mix <= 4 ORDER BY id
+SELECT lvl WHERE name < -2 Order BY name asc
+select qty where id<807 GROUP BY qty order BY qty, avg(id) DESC LIMIT 4
+SELECT COUNT(*),AVG(id),count(*),MAX(lvl) Where id>464 qty < -229 Group BY mix ORDER BY mix DESC, mix ASC, mix LIMIT 6
+Select MAX(id), lvl, avg(id), AVG(id) WHERE name = 'o''neil' GROUP BY lvl LIMIT 3
+SELECT mix,lvl,lvl Where NOT lvl=3 LIMIT - 1 3
+Select max(mix),min(lvl),min(name) WHERE name = 'MAX' ORDER BY SUM(qty), AVG(id) LIMIT 6
+SELECT MIN(name),Sum(mix) group BY mix order BY MAX(lvl) DESC, COUNT(*) LIMIT 5
+SELECT name, qty WHERE ( lvl > 0) limit 5
+SELECT LIMIT 1
+SELECT qty, name, SUM name, id WHERE 'a,b' <= name Order BY mix, mix

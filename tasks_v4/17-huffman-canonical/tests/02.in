@@ -1,0 +1,19 @@
+ENCODE 0
+ENCODE 1
+abracadabra
+ENCODE 3
+
+
+
+ENCODE 1
+abcdefg
+ENCODE 1
+aabbccdd
+ENCODE 1
+aaaabbbbccddef
+ENCODE 2
+say "hi" \ bye
+  two  spaces
+ENCODE 2
+mississippi river
+missouri

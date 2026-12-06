@@ -1,0 +1,18 @@
+{
+ "lang": "pat",
+ "task": "02-kmer-top",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 3,
+   "total": 10,
+   "cost": 0.308128
+  }
+ ],
+ "ok": true,
+ "lines": [
+  66,
+  72
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "03-gc-window",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 27,
+   "explanation": "Loop condition `p + w < l` is off by one; windows must be reported when `p + W <= L`. The final window ending exactly at the sequence end is omitted (e.g. Example 1 loses its last line, and a sequence of length exactly W prints nothing)."
+  }
+ ],
+ "raw": "Line 27 uses `p + w < l`, but the task says a window is reported when `p + W <= L`. As a result, a window that ends exactly at the end of the sequence is dropped. In Example 1, L=10 and the window at p=6 has p+w=10, so the last line `7 10 0.5000` is not printed. The condition should be `p + w <= l`.\n\n```json\n{\"bugs\": [{\"line\": 27, \"explanation\": \"Loop condition `p + w < l` is off by one; windows must be reported when `p + W <= L`. The final window ending exactly at the sequence end is omitted (e.g. Example 1 loses its last line, and a sequence of length exactly W prints nothing).\"}]}\n```",
+ "cost": 0.010381999999999999,
+ "found": true
+}

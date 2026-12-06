@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "20-running-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 109,
+   "explanation": "The sum of squares is updated as `s0 + x * x`, which adds the old sum instead of the old sum of squares. It should be `q0 + x * x`. As written, `q0` is unused and the variance is wrong for any key with 2 or more values. For example, example 1 prints variance 7.0000 for `a` only by luck of the numbers, so the bug does not show there."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 109, \"explanation\": \"The sum of squares is updated as `s0 + x * x`, which adds the old sum instead of the old sum of squares. It should be `q0 + x * x`. As written, `q0` is unused and the variance is wrong for any key with 2 or more values. For example, example 1 prints variance 7.0000 for `a` only by luck of the numbers, so the bug does not show there.\"}]}\n```",
+ "cost": 0.0242309,
+ "found": true
+}

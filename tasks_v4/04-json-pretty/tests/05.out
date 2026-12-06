@@ -1,0 +1,101 @@
+error at line 1, column 2: invalid literal
+---
+error at line 21, column 22: expected key
+---
+error at line 25, column 7: trailing content
+---
+{
+  "0": []
+}
+---
+error at line 32, column 20: trailing content
+---
+error at line 35, column 1: expected value
+---
+error at line 38, column 23: duplicate key "0"
+---
+{
+  "9": 78242,
+  "Key": {
+    "B": "Z\",(\t",
+    "a b": "#c\b/a"
+  },
+  "a": 60520,
+  "a\\": {
+    "\n": "|\ny*9",
+    "a": "@|]",
+    "a b": "|"
+  }
+}
+---
+error at line 64, column 30: expected value
+---
+error at line 70, column 8: trailing content
+---
+error at line 80, column 6: duplicate key "a\\"
+---
+"/\b;"
+---
+error at line 89, column 2: expected ',' or ']'
+---
+[
+  {
+    " sp": false,
+    "ab": "_z|#\t^*"
+  },
+  false,
+  "'>ZZ=A}+",
+  59557,
+  ["=", "!.,B*%_a", "0", "", false]
+]
+---
+[]
+---
+error at line 118, column 17: duplicate key "\"q"
+---
+error at line 124, column 2: invalid number
+---
+[
+  {
+    "Key": "b\\|"
+  },
+  ["", "", "!"],
+  [41609, true, "", "\n(}1x", "/#$"]
+]
+---
+"`"
+---
+61005
+---
+[",'&=]"]
+---
+{
+  "\n": {
+    "/": "#?Z\b!",
+    "9": ",;{y)",
+    "a": true
+  },
+  "Key": [true]
+}
+---
+0
+---
+["!/y\r\f\nxa"]
+---
+error at line 161, column 1: expected value
+---
+error at line 163, column 6: trailing content
+---
+96868
+---
+[
+  {},
+  [false],
+  56738,
+  false,
+  "!,;"
+]
+---
+error at line 183, column 25: expected key
+---
+error at line 197, column 1: unexpected end of input

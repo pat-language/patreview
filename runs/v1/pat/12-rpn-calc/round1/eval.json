@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v1/pat/12-rpn-calc/round1/sol.pat: error: 95:16: `Result[str, IoError]` has no attribute or method `unwrap_or`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/12-rpn-calc"
+}

@@ -1,0 +1,36 @@
+cache  LFU 007 
+PUT a 3
+GET a
+GET a
+GET a
+PUT b 3
+PUT c 3
+GET c
+PUT b 6
+GET a
+PUT a 1
+PUT d 1
+GET d
+PUT e 2
+PUT d 3
+RESIZE 5
+PUT c 2
+GET c
+GET c
+PUT f 5
+STATS
+PUT g 1
+PUT h 1
+PUT i 1
+GET g
+PUT j 3
+RESIZE 010
+GET g
+GET g
+GET g
+PUT j 10
+GET i
+PUT j 11
+PUT g 4
+PUT G 5
+GET G

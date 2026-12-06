@@ -1,0 +1,18 @@
+{
+ "lang": "rust",
+ "task": "11-shortest-path",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.018602
+  }
+ ],
+ "ok": true,
+ "lines": [
+  49,
+  51
+ ]
+}

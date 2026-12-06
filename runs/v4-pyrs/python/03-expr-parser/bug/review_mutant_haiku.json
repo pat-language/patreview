@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "03-expr-parser",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 142,
+   "explanation": "The negative-exponent check uses `b < -1`, but the spec says `b < 0` is the error. For b == -1 the code computes `a ** -1`, which is a float in Python, and `%d` then prints a truncated value (e.g. `2 ^ -1` gives `0` instead of `error: negative exponent`)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 142, \"explanation\": \"The negative-exponent check uses `b < -1`, but the spec says `b < 0` is the error. For b == -1 the code computes `a ** -1`, which is a float in Python, and `%d` then prints a truncated value (e.g. `2 ^ -1` gives `0` instead of `error: negative exponent`).\"}]}",
+ "cost": 0.0033451,
+ "found": true
+}

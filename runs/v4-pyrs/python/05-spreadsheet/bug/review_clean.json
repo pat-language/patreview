@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "05-spreadsheet",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.044328
+}

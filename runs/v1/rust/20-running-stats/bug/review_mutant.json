@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "20-running-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 50,
+   "explanation": "The entry is inserted into the map before the value is validated. A malformed line with a valid key and an invalid value (e.g. `k 1.5` or `k abc`, where `k` is new) leaves `k` in the map with count 0. The final summary then prints it as `k\t0\tNaN\tNaN`, although keys with no values must not be listed. Queries on that key can also print NaN instead of `NA`. The value must be validated first, and the entry created only on success."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 50, \"explanation\": \"The entry is inserted into the map before the value is validated. A malformed line with a valid key and an invalid value (e.g. `k 1.5` or `k abc`, where `k` is new) leaves `k` in the map with count 0. The final summary then prints it as `k\\t0\\tNaN\\tNaN`, although keys with no values must not be listed. Queries on that key can also print NaN instead of `NA`. The value must be validated first, and the entry created only on success.\"}]}",
+ "cost": 0.016172,
+ "found": true
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "03-gc-window",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.008578,
+ "solved_round": 0
+}

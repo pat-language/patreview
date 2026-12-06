@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "12-csv-query",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 924,
+   "explanation": "The merge step takes the right element when `cmp_rows(right[j], left[i]) <= 0`, so on a tie the right element goes first. That makes the sort unstable. Rows equal on every key must keep their step-2 order, but they come out reordered, e.g. `ORDER BY qty` on rows with equal qty. The test should be `< 0`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 924, \"explanation\": \"The merge step takes the right element when `cmp_rows(right[j], left[i]) <= 0`, so on a tie the right element goes first. That makes the sort unstable. Rows equal on every key must keep their step-2 order, but they come out reordered, e.g. `ORDER BY qty` on rows with equal qty. The test should be `< 0`.\"}]}\n```",
+ "cost": 0.0931019,
+ "found": true
+}

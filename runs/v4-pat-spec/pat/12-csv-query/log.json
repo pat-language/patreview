@@ -1,0 +1,28 @@
+{
+ "lang": "pat",
+ "task": "12-csv-query",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 2.0652827,
+ "pat_context": "spec",
+ "solved_round": 2
+}

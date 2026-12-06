@@ -1,0 +1,141 @@
+line 1: unknown account D
+line 2: unknown account e_1
+line 3: unknown account c
+line 4: unknown account c
+line 5: unknown account b
+line 6: unknown account a
+line 7: bad command
+line 8: unknown account D
+line 9: unknown account e_1
+line 10: unknown account b
+line 11: unknown account c
+line 12: unknown account b
+line 13: unknown account b
+line 14: unknown account e_1
+line 15: unknown account b
+line 16: unknown account b
+line 17: unknown account e_1
+line 18: unknown account e_1
+line 19: unknown account D
+line 20: bad command
+line 21: unknown account b
+line 22: unknown account a
+line 23: unknown account a
+line 24: unknown account D
+line 25: unknown account c
+line 26: unknown account e_1
+line 27: unknown account b
+line 28: unknown account e_1
+line 29: unknown account e_1
+line 30: unknown account a
+line 31: unknown account D
+line 32: unknown account D
+line 33: unknown account c
+line 34: unknown account e_1
+line 35: bad command
+line 36: unknown account D
+line 37: unknown account a
+line 38: unknown account e_1
+line 39: unknown account b
+line 40: unknown account a
+line 41: unknown account e_1
+line 42: unknown account b
+line 43: unknown account a
+line 44: unknown account e_1
+line 45: unknown account D
+line 46: bad command
+line 47: unknown account D
+line 48: bad command
+line 49: unknown account D
+line 50: unknown account D
+line 51: unknown account e_1
+line 52: unknown account b
+line 53: unknown account D
+line 54: unknown account a
+line 55: unknown account e_1
+line 56: unknown account c
+line 58: unknown account a
+line 59: unknown account b
+line 60: unknown account a
+line 61: bad command
+line 62: unknown account a
+line 63: unknown account e_1
+line 64: unknown account D
+line 65: unknown account D
+line 66: account exists c
+line 67: unknown account D
+line 68: unknown account e_1
+line 69: same account
+line 70: unknown account b
+line 71: unknown account b
+line 72: bad command
+line 73: unknown account a
+line 74: unknown account a
+line 75: unknown account b
+line 76: bad command
+line 77: unknown account a
+line 79: bad command
+line 80: unknown account b
+line 81: account exists a
+line 83: bad command
+line 85: unknown account b
+line 86: unknown account b
+line 87: unknown account D
+line 88: unknown account b
+line 90: unknown account e_1
+line 91: unknown account D
+line 92: bad command
+line 93: unknown account e_1
+line 94: insufficient funds
+line 98: unknown account D
+line 99: unknown account D
+line 102: insufficient funds
+line 103: account exists c
+line 105: same account
+line 106: unknown account D
+line 107: unknown account D
+line 109: unknown account D
+line 111: unknown account D
+line 113: unknown account D
+line 117: unknown account D
+line 118: unknown account D
+e_1 75.80
+line 123: unknown account D
+line 124: same account
+line 126: account exists c
+line 127: same account
+line 128: bad command
+line 130: unknown account D
+line 131: account exists b
+line 132: account exists a
+line 134: account exists a
+line 136: account exists c
+line 138: unknown account D
+line 139: account exists c
+line 141: bad command
+line 145: unknown account D
+line 150: account exists b
+c 327.05
+line 156: account exists e_1
+e_1 245.52
+line 160: bad command
+line 164: insufficient funds
+line 173: account exists D
+line 174: bad command
+line 177: bad command
+line 180: insufficient funds
+D 14.50
+line 184: insufficient funds
+line 185: insufficient funds
+line 186: account exists c
+line 188: account exists a
+b 18.09
+b 18.09
+b 18.09
+line 200: same account
+---
+D 24.34
+a 180.09
+b 32.90
+c 209.76
+e_1 239.93

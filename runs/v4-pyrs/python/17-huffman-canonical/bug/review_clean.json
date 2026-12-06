@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "17-huffman-canonical",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.040028
+}

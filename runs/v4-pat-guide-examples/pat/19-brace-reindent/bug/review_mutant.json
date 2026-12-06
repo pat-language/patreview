@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 184,
+   "explanation": "The classification loop updates have_prev and prev_end for comment tokens too. A comment is never an operand end, so prev_end becomes false after it. Spacing is meant to depend on the previous code token, which is the closest earlier non-comment token. In `a[i]/*inline*/+1` the `+` is wrongly treated as unary, giving `+1` instead of `+ 1`. A comment before the first code token also sets have_prev, which should still be false. These updates (lines 184-185) must run only when kd >= 2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 184, \"explanation\": \"The classification loop updates have_prev and prev_end for comment tokens too. A comment is never an operand end, so prev_end becomes false after it. Spacing is meant to depend on the previous code token, which is the closest earlier non-comment token. In `a[i]/*inline*/+1` the `+` is wrongly treated as unary, giving `+1` instead of `+ 1`. A comment before the first code token also sets have_prev, which should still be false. These updates (lines 184-185) must run only when kd >= 2.\"}]}\n```",
+ "cost": 0.0485779,
+ "found": true
+}

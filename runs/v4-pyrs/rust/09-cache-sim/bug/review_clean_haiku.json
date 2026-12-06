@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "09-cache-sim",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0029232
+}

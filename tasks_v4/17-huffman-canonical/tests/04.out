@@ -1,0 +1,22 @@
+error: duplicate symbol 97
+error: oversubscribed code
+error: duplicate symbol 97
+error: oversubscribed code
+error: bit count mismatch
+error: bit count mismatch
+error: bit count mismatch
+text "aab"
+error: nonzero padding
+error: invalid code at bit 2
+error: invalid code at bit 0
+error: invalid code at bit 7
+text "ba"
+error: truncated code
+text "ab"
+text "ab"
+symbols 3
+111 1 0
+10 2 10
+107 2 11
+bits 5
+data 70

@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 473,
+   "explanation": "The clear-command test uses `len(toks) >= 2`, but the spec requires the line to be exactly the two tokens `clear CELL`. A line such as `clear A1 junk` is therefore executed as a clear instead of being rejected with `bad command`, which changes both the output and the exit code."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 473, \"explanation\": \"The clear-command test uses `len(toks) >= 2`, but the spec requires the line to be exactly the two tokens `clear CELL`. A line such as `clear A1 junk` is therefore executed as a clear instead of being rejected with `bad command`, which changes both the output and the exit code.\"}]}",
+ "cost": 0.0151914,
+ "found": true
+}

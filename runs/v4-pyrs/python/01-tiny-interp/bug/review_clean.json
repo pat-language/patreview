@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "01-tiny-interp",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.054366
+}

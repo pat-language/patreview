@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "03-expr-parser",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 227,
+   "explanation": "The assignment check requires more than 2 tokens, so a line that is just `name =` (optionally followed by spaces) is not treated as an assignment prefix. It is parsed as an expression instead and fails at the `=` token with `unexpected token '='` at column 3. The correct output is `unexpected end of input` at the line length plus 1, because `x =` is the beginning of a valid line. The condition should be `len(p.tkind) >= 2`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 227, \"explanation\": \"The assignment check requires more than 2 tokens, so a line that is just `name =` (optionally followed by spaces) is not treated as an assignment prefix. It is parsed as an expression instead and fails at the `=` token with `unexpected token '='` at column 3. The correct output is `unexpected end of input` at the line length plus 1, because `x =` is the beginning of a valid line. The condition should be `len(p.tkind) >= 2`.\"}]}\n```",
+ "cost": 0.116354,
+ "found": true
+}

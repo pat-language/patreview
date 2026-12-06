@@ -1,0 +1,3244 @@
+TRADE buy=o1 sell=2 qty=813 price=996
+UNFILLED id=2 qty=88
+line 3: unknown order 2
+line 7: duplicate id o1
+TRADE buy=x_9 sell=5 qty=180 price=997
+TRADE buy=o6 sell=o11 qty=748 price=983
+BOOK
+ASK 1014 o8:794
+ASK 1009 o7:330
+ASK 1002 o3:169
+ASK 1001 x_10:945
+ASK 997 5:224
+BID 983 o6:166
+line 17: unknown order zz3
+BOOK
+ASK 1014 o8:794
+ASK 1009 o7:330
+ASK 1002 o3:169
+ASK 1001 x_10:945
+ASK 997 5:224
+BID 983 o6:166
+line 19: unknown order 2
+line 23: unknown order 4
+line 24: unknown order 4
+TRADE buy=o6 sell=O17 qty=124 price=983
+line 32: unknown order zz4
+TRADE buy=o6 sell=x_20 qty=42 price=983
+TRADE buy=o13 sell=x_20 qty=817 price=971
+UNFILLED id=x_20 qty=9
+line 36: unknown order 2
+line 39: unknown order o15
+line 41: unknown order zz4
+line 42: duplicate id O17
+TRADE buy=22 sell=O23 qty=538 price=993
+TRADE buy=x_26 sell=O23 qty=195 price=993
+TRADE buy=x_26 sell=o14 qty=232 price=997
+TRADE buy=x_26 sell=o16 qty=167 price=999
+TRADE buy=O33 sell=o16 qty=76 price=999
+TRADE buy=O33 sell=o3 qty=169 price=1002
+line 53: unknown order x_20
+TRADE buy=x_37 sell=38 qty=292 price=1004
+TRADE buy=O33 sell=38 qty=117 price=1002
+TRADE buy=O33 sell=x_39 qty=248 price=1002
+TRADE buy=o34 sell=x_39 qty=11 price=1002
+line 62: unknown order 38
+line 64: duplicate id x_27
+TRADE buy=O42 sell=x_29 qty=397 price=1005
+TRADE buy=o34 sell=O43 qty=585 price=1002
+TRADE buy=o34 sell=o44 qty=378 price=1002
+TRADE buy=O45 sell=o44 qty=593 price=995
+TRADE buy=O45 sell=x_29 qty=167 price=1005
+TRADE buy=O47 sell=o46 qty=695 price=991
+TRADE buy=41 sell=O48 qty=138 price=990
+TRADE buy=x_35 sell=O48 qty=372 price=984
+TRADE buy=O52 sell=O48 qty=218 price=983
+TRADE buy=O52 sell=49 qty=343 price=983
+TRADE buy=o53 sell=49 qty=79 price=983
+TRADE buy=O54 sell=49 qty=77 price=983
+TRADE buy=O54 sell=o46 qty=161 price=991
+TRADE buy=O54 sell=50 qty=151 price=996
+line 80: unknown order o11
+line 82: unknown order O47
+TRADE buy=O51 sell=56 qty=417 price=993
+line 86: bad command
+line 87: unknown order o3
+TRADE buy=58 sell=56 qty=413 price=993
+TRADE buy=o61 sell=x_63 qty=860 price=991
+TRADE buy=O64 sell=56 qty=47 price=993
+TRADE buy=O64 sell=50 qty=251 price=996
+line 96: invalid quantity
+line 101: duplicate id O62
+TRADE buy=68 sell=O72 qty=127 price=995
+TRADE buy=73 sell=O72 qty=582 price=992
+TRADE buy=73 sell=50 qty=69 price=996
+line 106: unknown order 38
+TRADE buy=74 sell=50 qty=118 price=996
+TRADE buy=74 sell=x_55 qty=812 price=1001
+TRADE buy=O78 sell=x_55 qty=63 price=1001
+TRADE buy=O78 sell=x_66 qty=359 price=1002
+line 113: unknown order 58
+line 114: unknown order O72
+TRADE buy=x_80 sell=x_66 qty=391 price=1002
+TRADE buy=x_80 sell=x_29 qty=377 price=1005
+TRADE buy=x_80 sell=x_40 qty=129 price=1007
+line 117: duplicate id o34
+line 123: unknown order O45
+line 125: bad command
+TRADE buy=88 sell=x_82 qty=86 price=1002
+TRADE buy=x_76 sell=89 qty=418 price=998
+line 132: unknown order 41
+TRADE buy=O90 sell=x_82 qty=497 price=1002
+line 134: duplicate id O72
+line 135: duplicate id 36
+TRADE buy=x_76 sell=91 qty=276 price=998
+TRADE buy=x_76 sell=o31 qty=47 price=998
+TRADE buy=x_86 sell=o31 qty=667 price=996
+TRADE buy=93 sell=x_82 qty=16 price=1002
+TRADE buy=93 sell=O87 qty=137 price=1005
+TRADE buy=O94 sell=O87 qty=468 price=1005
+line 141: duplicate id O47
+TRADE buy=95 sell=O87 qty=190 price=1005
+TRADE buy=95 sell=x_40 qty=321 price=1007
+TRADE buy=x_86 sell=O97 qty=329 price=996
+TRADE buy=o98 sell=O97 qty=320 price=993
+TRADE buy=o81 sell=O100 qty=42 price=992
+TRADE buy=101 sell=O97 qty=7 price=993
+TRADE buy=101 sell=x_99 qty=134 price=996
+TRADE buy=101 sell=x_102 qty=19 price=997
+TRADE buy=o81 sell=x_102 qty=889 price=992
+BOOK
+ASK 1032 x_12:497
+ASK 1030 28:36 o65:711
+ASK 1021 O24:50
+ASK 1019 O67:915
+ASK 1015 o69:990 O75:576
+ASK 1014 o8:794 19:944
+ASK 1012 O84:197
+ASK 1010 x_25:927 o57:24
+ASK 1009 o7:330
+ASK 1008 79:298
+ASK 1007 x_40:19
+ASK 1003 103:460
+BID 992 o81:54
+BID 991 O62:800
+BID 990 O92:368
+BID 983 o83:608
+BID 980 o32:478
+BID 978 36:140
+BID 975 60:9
+BID 974 x_30:859
+BID 973 x_77:632 o85:96
+BID 968 x_96:416
+BID 967 59:878
+TRADE buy=o81 sell=104 qty=54 price=992
+TRADE buy=O62 sell=104 qty=637 price=991
+TRADE buy=O62 sell=x_25 qty=149 price=991
+TRADE buy=O106 sell=103 qty=40 price=1003
+TRADE buy=o105 sell=107 qty=482 price=1001
+TRADE buy=o105 sell=O112 qty=288 price=1001
+TRADE buy=o108 sell=O112 qty=52 price=998
+TRADE buy=o108 sell=x_116 qty=42 price=998
+line 168: unknown order 2
+line 170: bad command
+line 173: bad command
+TRADE buy=o108 sell=O124 qty=278 price=998
+TRADE buy=O62 sell=O124 qty=14 price=991
+TRADE buy=O92 sell=O124 qty=368 price=990
+TRADE buy=O114 sell=O124 qty=110 price=984
+line 179: unknown order o61
+line 180: unknown order O43
+line 182: unknown order 89
+line 184: unknown order x_21
+line 185: unknown order 38
+TRADE buy=O114 sell=O127 qty=7 price=984
+TRADE buy=O114 sell=x_128 qty=105 price=984
+line 189: unknown order o105
+TRADE buy=o131 sell=103 qty=420 price=1003
+TRADE buy=o131 sell=x_40 qty=19 price=1007
+TRADE buy=o131 sell=x_132 qty=488 price=1007
+line 194: unknown order o81
+line 196: unknown order o13
+line 198: unknown order O100
+TRADE buy=135 sell=o136 qty=28 price=988
+TRADE buy=O137 sell=O134 qty=634 price=995
+TRADE buy=O137 sell=x_132 qty=62 price=997
+TRADE buy=O137 sell=79 qty=220 price=1008
+TRADE buy=135 sell=o139 qty=332 price=988
+TRADE buy=o141 sell=o140 qty=198 price=1001
+line 205: bad command
+TRADE buy=135 sell=142 qty=245 price=988
+TRADE buy=x_143 sell=142 qty=265 price=986
+TRADE buy=x_143 sell=o140 qty=330 price=1001
+line 208: unknown order O124
+TRADE buy=O144 sell=o140 qty=147 price=1001
+TRADE buy=O144 sell=79 qty=78 price=1008
+TRADE buy=O144 sell=o7 qty=87 price=1009
+line 212: unknown order O18
+TRADE buy=149 sell=O148 qty=856 price=988
+TRADE buy=o150 sell=O148 qty=112 price=988
+TRADE buy=o150 sell=o146 qty=88 price=994
+line 218: unknown order o31
+line 219: unknown order o46
+TRADE buy=151 sell=O153 qty=289 price=989
+TRADE buy=O114 sell=O154 qty=432 price=984
+line 224: bad command
+line 226: unknown order 38
+TRADE buy=x_159 sell=O153 qty=475 price=989
+line 231: unknown order o6
+line 232: unknown order 142
+line 234: unknown order x_20
+TRADE buy=o162 sell=O153 qty=87 price=989
+TRADE buy=o162 sell=x_157 qty=86 price=990
+line 239: duplicate id o141
+TRADE buy=O167 sell=x_157 qty=69 price=990
+TRADE buy=O167 sell=166 qty=79 price=990
+line 244: unknown order zz5
+line 246: unknown order x_26
+line 247: unknown order 103
+line 248: unknown order x_9
+line 249: unknown order x_76
+line 251: unknown order 107
+BOOK
+ASK 1033 115:639
+ASK 1032 x_12:497 113:818
+ASK 1031 O163:112
+ASK 1030 28:36 o65:711 152:495
+ASK 1027 o111:363
+ASK 1023 109:391
+ASK 1021 O24:50
+ASK 1020 O121:651
+ASK 1019 O67:915
+ASK 1018 O119:852
+ASK 1017 130:11
+ASK 1016 122:464
+ASK 1015 o69:990 O75:576 x_133:839
+ASK 1014 o8:794 19:944 x_172:590
+ASK 1012 O84:197 117:262 125:846
+ASK 1010 o57:24
+ASK 1009 o7:243 o138:909
+ASK 1005 x_145:145
+ASK 1004 o161:742
+ASK 997 O170:395
+ASK 996 x_156:611
+ASK 995 O147:403 o165:611
+ASK 994 o146:584 o155:927
+ASK 993 x_171:790
+ASK 990 166:921
+BID 987 x_158:290 168:286
+BID 984 O114:112
+BID 983 o83:608
+BID 982 129:468 O164:441
+BID 981 O160:57
+BID 980 o32:478 o123:366
+BID 978 36:439
+BID 975 60:9
+BID 974 x_30:859 o110:777
+BID 973 x_77:632 o85:96
+BID 969 O118:818
+BID 968 x_96:416 O120:605
+BID 967 59:878
+line 256: unknown order x_116
+line 257: invalid quantity
+TRADE buy=x_174 sell=166 qty=370 price=990
+TRADE buy=x_178 sell=166 qty=551 price=990
+TRADE buy=x_178 sell=x_173 qty=22 price=990
+line 264: unknown order o131
+TRADE buy=x_158 sell=x_180 qty=265 price=987
+TRADE buy=181 sell=x_173 qty=869 price=990
+TRADE buy=x_158 sell=O183 qty=25 price=987
+TRADE buy=168 sell=O183 qty=286 price=987
+TRADE buy=O114 sell=O183 qty=112 price=984
+TRADE buy=o83 sell=O183 qty=574 price=983
+TRADE buy=o184 sell=x_173 qty=63 price=990
+TRADE buy=o184 sell=x_171 qty=297 price=993
+TRADE buy=o185 sell=x_171 qty=493 price=993
+TRADE buy=o185 sell=o146 qty=322 price=994
+TRADE buy=O186 sell=o146 qty=262 price=994
+TRADE buy=O186 sell=o155 qty=712 price=994
+line 273: unknown order zz4
+TRADE buy=x_188 sell=o155 qty=215 price=994
+TRADE buy=x_188 sell=O147 qty=403 price=995
+TRADE buy=x_188 sell=o165 qty=271 price=995
+TRADE buy=190 sell=o165 qty=48 price=995
+TRADE buy=193 sell=o165 qty=96 price=995
+TRADE buy=194 sell=o165 qty=196 price=995
+TRADE buy=194 sell=x_156 qty=282 price=996
+TRADE buy=195 sell=x_156 qty=329 price=996
+TRADE buy=195 sell=O170 qty=336 price=997
+TRADE buy=196 sell=O170 qty=59 price=997
+TRADE buy=196 sell=o161 qty=723 price=1004
+TRADE buy=o198 sell=o161 qty=19 price=1004
+TRADE buy=o198 sell=x_145 qty=145 price=1005
+TRADE buy=o198 sell=o7 qty=243 price=1009
+TRADE buy=o198 sell=o138 qty=559 price=1009
+line 289: unknown order x_86
+line 291: unknown order x_128
+line 295: unknown order O100
+line 298: unknown order 101
+TRADE buy=206 sell=o138 qty=303 price=1009
+line 303: bad command
+TRADE buy=O203 sell=o211 qty=123 price=1006
+TRADE buy=O203 sell=212 qty=221 price=1006
+line 307: unknown order O47
+TRADE buy=O214 sell=o138 qty=47 price=1009
+TRADE buy=O214 sell=o57 qty=24 price=1010
+TRADE buy=O214 sell=209 qty=101 price=1010
+line 310: unknown order O214
+TRADE buy=213 sell=215 qty=318 price=1008
+TRADE buy=x_216 sell=209 qty=390 price=1010
+TRADE buy=x_216 sell=O84 qty=197 price=1012
+TRADE buy=x_216 sell=117 qty=262 price=1012
+TRADE buy=x_216 sell=125 qty=64 price=1012
+TRADE buy=213 sell=217 qty=348 price=1008
+TRADE buy=O203 sell=217 qty=174 price=1006
+TRADE buy=O197 sell=217 qty=314 price=1003
+TRADE buy=O201 sell=217 qty=26 price=1001
+line 314: invalid price
+TRADE buy=x_220 sell=217 qty=16 price=997
+TRADE buy=x_221 sell=O219 qty=335 price=1005
+TRADE buy=x_220 sell=o223 qty=219 price=999
+TRADE buy=O208 sell=o223 qty=311 price=991
+line 321: duplicate id 103
+TRADE buy=O225 sell=x_224 qty=402 price=996
+line 323: unknown order x_128
+line 324: unknown order 41
+TRADE buy=O208 sell=x_226 qty=327 price=991
+TRADE buy=227 sell=x_224 qty=317 price=996
+line 327: unknown order 196
+line 328: unknown order x_39
+TRADE buy=228 sell=x_224 qty=116 price=996
+TRADE buy=228 sell=O219 qty=215 price=1005
+TRADE buy=228 sell=125 qty=84 price=1012
+line 331: duplicate id O114
+TRADE buy=O208 sell=x_231 qty=217 price=991
+TRADE buy=O192 sell=x_231 qty=334 price=987
+line 334: unknown order O219
+TRADE buy=o243 sell=O239 qty=514 price=993
+TRADE buy=O244 sell=O239 qty=387 price=993
+line 348: bad command
+line 349: duplicate id 68
+line 353: unknown order o165
+TRADE buy=x_247 sell=O239 qty=36 price=993
+TRADE buy=x_247 sell=x_246 qty=589 price=996
+TRADE buy=x_247 sell=O230 qty=240 price=1000
+TRADE buy=x_247 sell=O242 qty=55 price=1006
+line 355: unknown order o136
+TRADE buy=o249 sell=x_248 qty=285 price=994
+line 358: unknown order x_55
+TRADE buy=o249 sell=250 qty=643 price=998
+line 363: unknown order 135
+line 365: unknown order 142
+TRADE buy=255 sell=O251 qty=148 price=1004
+TRADE buy=x_256 sell=O251 qty=829 price=1004
+TRADE buy=x_256 sell=O242 qty=60 price=1006
+line 368: unknown order x_40
+line 372: unknown order O42
+line 373: unknown order x_25
+line 374: unknown order x_159
+line 379: unknown order zz7
+line 380: invalid quantity
+line 381: unknown order o16
+line 382: unknown order zz8
+TRADE buy=o249 sell=266 qty=39 price=998
+TRADE buy=x_258 sell=266 qty=577 price=998
+TRADE buy=x_258 sell=267 qty=50 price=998
+line 388: unknown order o6
+line 390: bad command
+line 394: unknown order zz1
+TRADE buy=O268 sell=x_259 qty=679 price=995
+TRADE buy=o236 sell=x_259 qty=26 price=990
+TRADE buy=275 sell=267 qty=173 price=996
+TRADE buy=x_277 sell=267 qty=224 price=996
+line 403: unknown order O87
+line 404: bad command
+TRADE buy=x_277 sell=x_283 qty=256 price=1002
+line 410: unknown order x_26
+line 417: unknown order 255
+line 418: duplicate id O242
+TRADE buy=O289 sell=x_283 qty=158 price=1002
+TRADE buy=279 sell=290 qty=806 price=999
+line 421: unknown order O126
+line 422: unknown order zz0
+TRADE buy=279 sell=O292 qty=173 price=999
+TRADE buy=o287 sell=O292 qty=777 price=996
+line 427: unknown order o136
+line 429: unknown order O170
+TRADE buy=o297 sell=x_283 qty=64 price=1002
+TRADE buy=o297 sell=281 qty=63 price=1004
+line 433: invalid price
+TRADE buy=x_301 sell=281 qty=141 price=1004
+TRADE buy=x_302 sell=281 qty=466 price=1004
+TRADE buy=x_302 sell=O282 qty=31 price=1005
+TRADE buy=o304 sell=O282 qty=195 price=1005
+line 440: unknown order o3
+TRADE buy=O308 sell=O282 qty=24 price=1005
+line 446: duplicate id o280
+line 447: unknown order 166
+TRADE buy=O305 sell=o312 qty=349 price=1002
+TRADE buy=o287 sell=o312 qty=79 price=996
+TRADE buy=276 sell=o312 qty=92 price=994
+TRADE buy=276 sell=x_316 qty=28 price=994
+TRADE buy=o236 sell=x_316 qty=14 price=990
+TRADE buy=260 sell=x_316 qty=191 price=990
+TRADE buy=O319 sell=o320 qty=178 price=1001
+TRADE buy=O319 sell=o326 qty=665 price=1001
+line 469: unknown order o13
+line 472: unknown order 117
+TRADE buy=O319 sell=O339 qty=30 price=1001
+TRADE buy=333 sell=O339 qty=829 price=1001
+TRADE buy=o318 sell=O339 qty=4 price=998
+TRADE buy=x_331 sell=x_205 qty=263 price=996
+line 485: unknown order o15
+TRADE buy=x_331 sell=342 qty=154 price=996
+TRADE buy=O330 sell=342 qty=394 price=995
+TRADE buy=334 sell=342 qty=430 price=993
+TRADE buy=o348 sell=344 qty=426 price=995
+TRADE buy=x_351 sell=O341 qty=421 price=997
+TRADE buy=353 sell=O341 qty=191 price=997
+TRADE buy=353 sell=O339 qty=51 price=998
+line 500: unknown order O225
+TRADE buy=353 sell=355 qty=472 price=998
+TRADE buy=o348 sell=355 qty=325 price=996
+TRADE buy=354 sell=355 qty=145 price=994
+line 502: unknown order o304
+TRADE buy=x_357 sell=O356 qty=339 price=998
+TRADE buy=x_357 sell=x_347 qty=415 price=1001
+line 505: unknown order zz7
+TRADE buy=O358 sell=x_347 qty=79 price=1001
+TRADE buy=O358 sell=o329 qty=644 price=1004
+line 512: unknown order x_20
+TRADE buy=o363 sell=x_362 qty=588 price=1003
+TRADE buy=354 sell=O252 qty=421 price=994
+line 524: duplicate id 264
+line 525: invalid quantity
+line 526: unknown order x_158
+TRADE buy=334 sell=O373 qty=529 price=993
+TRADE buy=O272 sell=O373 qty=397 price=990
+TRADE buy=x_374 sell=O252 qty=77 price=994
+line 529: unknown order o297
+TRADE buy=x_374 sell=376 qty=307 price=997
+line 532: invalid price
+TRADE buy=x_374 sell=o378 qty=81 price=997
+line 535: invalid quantity
+line 537: unknown order O144
+line 539: unknown order 276
+TRADE buy=x_374 sell=o384 qty=241 price=997
+TRADE buy=379 sell=O386 qty=102 price=991
+TRADE buy=O272 sell=O386 qty=129 price=990
+TRADE buy=O273 sell=O386 qty=407 price=990
+TRADE buy=264 sell=O386 qty=30 price=989
+TRADE buy=387 sell=o384 qty=23 price=994
+TRADE buy=387 sell=x_362 qty=315 price=1003
+TRADE buy=264 sell=o392 qty=368 price=989
+TRADE buy=o364 sell=o392 qty=328 price=989
+TRADE buy=o364 sell=x_397 qty=250 price=989
+TRADE buy=233 sell=x_397 qty=271 price=988
+TRADE buy=O192 sell=x_397 qty=145 price=987
+TRADE buy=237 sell=x_397 qty=70 price=987
+line 555: unknown order x_66
+line 556: bad command
+line 561: duplicate id 196
+TRADE buy=237 sell=x_405 qty=82 price=987
+TRADE buy=237 sell=406 qty=460 price=987
+TRADE buy=293 sell=406 qty=348 price=987
+TRADE buy=293 sell=x_284 qty=468 price=987
+TRADE buy=O310 sell=x_284 qty=396 price=987
+TRADE buy=x_410 sell=x_400 qty=118 price=988
+line 573: bad command
+line 574: unknown order 379
+TRADE buy=x_412 sell=x_400 qty=404 price=988
+TRADE buy=x_412 sell=x_404 qty=130 price=999
+TRADE buy=o414 sell=x_404 qty=478 price=999
+TRADE buy=x_415 sell=x_404 qty=95 price=999
+TRADE buy=x_415 sell=x_362 qty=16 price=1003
+TRADE buy=x_415 sell=O202 qty=23 price=1003
+TRADE buy=x_415 sell=o329 qty=40 price=1004
+TRADE buy=x_415 sell=O375 qty=522 price=1004
+TRADE buy=O310 sell=O416 qty=109 price=987
+TRADE buy=x_417 sell=O375 qty=109 price=1004
+TRADE buy=x_417 sell=x_399 qty=260 price=1004
+line 583: unknown order x_417
+line 586: unknown order 344
+line 587: unknown order zz5
+line 589: unknown order zz2
+TRADE buy=O423 sell=O421 qty=125 price=989
+TRADE buy=o429 sell=O421 qty=252 price=989
+line 600: unknown order x_301
+TRADE buy=o429 sell=x_432 qty=334 price=989
+TRADE buy=O210 sell=x_432 qty=67 price=988
+TRADE buy=o435 sell=x_399 qty=223 price=1004
+line 611: unknown order O319
+TRADE buy=O439 sell=o408 qty=688 price=997
+TRADE buy=x_440 sell=o408 qty=87 price=991
+TRADE buy=444 sell=x_399 qty=120 price=1004
+TRADE buy=444 sell=o413 qty=140 price=1004
+line 618: unknown order zz1
+line 619: unknown order 101
+line 620: unknown order zz1
+TRADE buy=O445 sell=o413 qty=7 price=1004
+TRADE buy=O445 sell=O282 qty=3 price=1005
+TRADE buy=O445 sell=x_307 qty=652 price=1005
+TRADE buy=O445 sell=O242 qty=24 price=1006
+TRADE buy=x_443 sell=x_446 qty=109 price=997
+TRADE buy=x_440 sell=x_446 qty=36 price=991
+TRADE buy=x_440 sell=O163 qty=130 price=991
+TRADE buy=448 sell=O242 qty=245 price=1006
+TRADE buy=448 sell=288 qty=319 price=1006
+line 626: unknown order x_102
+TRADE buy=o449 sell=288 qty=621 price=1006
+TRADE buy=o449 sell=x_269 qty=143 price=1007
+TRADE buy=x_451 sell=x_269 qty=676 price=1007
+line 632: unknown order 73
+TRADE buy=x_453 sell=x_269 qty=22 price=1007
+TRADE buy=x_453 sell=O278 qty=668 price=1007
+TRADE buy=x_453 sell=113 qty=224 price=1007
+TRADE buy=o455 sell=113 qty=92 price=1007
+TRADE buy=x_447 sell=x_457 qty=286 price=1001
+TRADE buy=x_447 sell=O458 qty=87 price=1001
+TRADE buy=x_450 sell=O458 qty=297 price=999
+line 639: duplicate id O51
+line 643: unknown order zz1
+TRADE buy=o460 sell=O24 qty=224 price=1003
+TRADE buy=x_461 sell=O24 qty=7 price=1003
+line 646: unknown order 169
+TRADE buy=x_461 sell=o462 qty=693 price=1003
+TRADE buy=x_450 sell=o462 qty=35 price=999
+TRADE buy=x_459 sell=o462 qty=95 price=999
+TRADE buy=x_459 sell=O463 qty=13 price=999
+TRADE buy=x_459 sell=468 qty=672 price=999
+TRADE buy=x_440 sell=468 qty=312 price=991
+line 655: unknown order 372
+line 657: unknown order O23
+TRADE buy=o474 sell=113 qty=639 price=1007
+TRADE buy=473 sell=o477 qty=337 price=1006
+line 666: unknown order 228
+line 670: invalid quantity
+line 671: unknown order x_257
+TRADE buy=o484 sell=o477 qty=134 price=993
+TRADE buy=O485 sell=o477 qty=229 price=993
+TRADE buy=O485 sell=x_486 qty=257 price=1005
+TRADE buy=O485 sell=489 qty=154 price=1005
+TRADE buy=O487 sell=489 qty=124 price=1002
+TRADE buy=O488 sell=489 qty=3 price=992
+TRADE buy=O488 sell=O490 qty=542 price=992
+line 681: unknown order zz6
+line 682: unknown order o98
+TRADE buy=O491 sell=113 qty=24 price=1007
+TRADE buy=O491 sell=o470 qty=593 price=1007
+TRADE buy=o85 sell=o470 qty=260 price=1007
+TRADE buy=O498 sell=x_496 qty=98 price=1001
+TRADE buy=O498 sell=o470 qty=63 price=1007
+TRADE buy=O498 sell=O291 qty=512 price=1008
+TRADE buy=O498 sell=O402 qty=310 price=1008
+line 692: unknown order O382
+TRADE buy=O488 sell=499 qty=394 price=992
+TRADE buy=x_440 sell=499 qty=341 price=991
+TRADE buy=465 sell=499 qty=19 price=991
+TRADE buy=465 sell=502 qty=423 price=991
+TRADE buy=509 sell=x_507 qty=161 price=998
+TRADE buy=509 sell=o503 qty=202 price=1003
+line 704: unknown order zz5
+line 706: unknown order x_180
+TRADE buy=465 sell=x_512 qty=27 price=991
+TRADE buy=x_433 sell=x_512 qty=113 price=989
+TRADE buy=O210 sell=x_512 qty=360 price=988
+TRADE buy=O310 sell=x_512 qty=132 price=987
+TRADE buy=o513 sell=511 qty=467 price=994
+TRADE buy=O310 sell=515 qty=196 price=987
+TRADE buy=o350 sell=515 qty=82 price=987
+line 714: unknown order O94
+line 717: unknown order zz2
+TRADE buy=519 sell=o524 qty=660 price=990
+line 728: unknown order 380
+line 736: unknown order 195
+TRADE buy=o532 sell=x_529 qty=202 price=992
+TRADE buy=o532 sell=O531 qty=293 price=993
+TRADE buy=o532 sell=511 qty=57 price=994
+TRADE buy=o533 sell=511 qty=389 price=994
+TRADE buy=o533 sell=o523 qty=173 price=994
+line 741: unknown order zz5
+TRADE buy=x_536 sell=o523 qty=342 price=994
+TRADE buy=x_537 sell=o523 qty=222 price=994
+TRADE buy=x_537 sell=521 qty=141 price=997
+TRADE buy=x_537 sell=O530 qty=507 price=997
+TRADE buy=x_537 sell=o503 qty=98 price=1003
+line 745: unknown order x_486
+TRADE buy=519 sell=O539 qty=168 price=990
+TRADE buy=o543 sell=O539 qty=97 price=990
+line 753: unknown order o413
+line 754: unknown order o312
+TRADE buy=O546 sell=O539 qty=405 price=990
+TRADE buy=O546 sell=O547 qty=226 price=997
+TRADE buy=O546 sell=o548 qty=208 price=997
+TRADE buy=O520 sell=o548 qty=651 price=988
+line 761: invalid price
+TRADE buy=555 sell=O554 qty=448 price=992
+TRADE buy=555 sell=553 qty=321 price=995
+line 767: unknown order zz8
+line 768: unknown order O551
+line 771: unknown order x_248
+line 772: invalid quantity
+line 773: duplicate id 540
+line 774: unknown order zz0
+line 777: duplicate id 426
+line 778: unknown order x_70
+TRADE buy=x_558 sell=562 qty=97 price=991
+TRADE buy=O520 sell=562 qty=176 price=988
+TRADE buy=o350 sell=562 qty=404 price=987
+line 780: unknown order o460
+TRADE buy=o563 sell=553 qty=180 price=995
+TRADE buy=o563 sell=O560 qty=414 price=995
+TRADE buy=o563 sell=o503 qty=104 price=1003
+TRADE buy=x_565 sell=x_564 qty=539 price=1001
+line 785: unknown order x_432
+line 790: unknown order x_307
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725
+ASK 1030 28:36 o65:711 152:495 o568:920
+ASK 1029 x_265:400 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304
+ASK 1026 o346:558 518:933
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136
+ASK 1023 109:391
+ASK 1022 x_270:885 O306:966 o322:376
+ASK 1021 426:37
+ASK 1020 O121:651 o229:889 x_294:467 o388:417 x_478:146
+ASK 1019 O67:915 x_207:451 x_394:43 O516:168 O528:608
+ASK 1018 O119:852 o403:441 o454:46 O464:267
+ASK 1017 130:11 x_323:101 O328:863 393:735
+ASK 1016 122:464 x_271:703 O396:78
+ASK 1015 o69:990 O75:576 O557:757
+ASK 1014 o8:794 19:944 x_172:590 x_177:106 o295:360 x_359:194 370:145
+ASK 1013 175:258 x_235:356 343:950 x_407:584
+ASK 1012 125:698 o245:904 o430:262
+ASK 1011 O263:116 O494:746
+ASK 1010 438:809 O501:203
+ASK 1009 x_411:571 O472:732
+ASK 1008 O402:659
+ASK 1006 O544:752
+ASK 1005 O538:726
+ASK 1003 o503:146 508:247 540:220
+ASK 1002 573:837
+ASK 1001 x_564:186
+BID 994 x_570:591
+BID 987 o350:237 o383:296
+BID 986 o349:987 O286:146 O409:745 434:301 436:229
+BID 985 O385:280 x_571:174
+BID 984 o261:995 361:226 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948
+BID 983 o83:34 O493:903 541:236 x_556:197
+BID 982 O164:441 x_240:530 x_317:6
+BID 981 O160:57 O176:467 x_340:375 x_550:875 566:899
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188
+BID 978 36:439 527:500 o535:794
+BID 977 x_274:363 x_368:821 x_422:898 x_506:478 o419:686
+BID 976 O324:784 492:647 O561:897
+BID 975 o360:596 x_390:220 505:989
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871
+BID 971 x_204:150 300:315 O313:218 O395:833 o497:585
+BID 970 222:456 o309:341 o369:79 o381:418
+BID 969 O118:818 o280:414 o298:808 o345:56
+BID 968 x_96:416 O120:605 x_418:247
+BID 967 59:878 x_189:997 o234:982 x_327:689 O427:980 469:748 517:397 545:783
+TRADE buy=x_570 sell=575 qty=331 price=994
+TRADE buy=o578 sell=x_564 qty=186 price=1001
+TRADE buy=o578 sell=573 qty=402 price=1002
+line 807: unknown order zz5
+line 809: unknown order x_433
+TRADE buy=x_570 sell=583 qty=260 price=994
+TRADE buy=o383 sell=583 qty=296 price=987
+TRADE buy=o579 sell=583 qty=122 price=987
+TRADE buy=o349 sell=583 qty=259 price=986
+line 811: unknown order 215
+line 814: unknown order o318
+line 816: unknown order o533
+TRADE buy=o349 sell=O593 qty=372 price=986
+line 826: unknown order O84
+TRADE buy=o597 sell=596 qty=110 price=989
+TRADE buy=o597 sell=584 qty=340 price=992
+line 829: unknown order O242
+line 833: unknown order zz3
+TRADE buy=O601 sell=584 qty=584 price=992
+TRADE buy=O601 sell=594 qty=222 price=992
+TRADE buy=x_605 sell=O602 qty=724 price=990
+TRADE buy=x_605 sell=594 qty=93 price=992
+TRADE buy=598 sell=608 qty=288 price=987
+TRADE buy=598 sell=o609 qty=314 price=987
+TRADE buy=o349 sell=o609 qty=153 price=986
+TRADE buy=x_610 sell=O607 qty=100 price=991
+TRADE buy=x_610 sell=594 qty=63 price=992
+TRADE buy=x_610 sell=O592 qty=450 price=993
+line 846: bad command
+line 849: unknown order o470
+TRADE buy=o349 sell=o613 qty=203 price=986
+TRADE buy=O286 sell=o613 qty=146 price=986
+TRADE buy=O409 sell=o613 qty=196 price=986
+TRADE buy=o615 sell=O592 qty=241 price=993
+TRADE buy=o615 sell=O611 qty=436 price=994
+line 853: unknown order o44
+line 855: unknown order zz9
+TRADE buy=o617 sell=O611 qty=207 price=994
+line 858: unknown order O593
+line 862: unknown order O208
+line 863: unknown order x_26
+TRADE buy=621 sell=O581 qty=285 price=1000
+TRADE buy=621 sell=573 qty=340 price=1002
+line 866: unknown order O242
+line 868: unknown order x_404
+line 870: unknown order zz0
+TRADE buy=o632 sell=622 qty=41 price=1001
+line 880: unknown order 594
+TRADE buy=o632 sell=o633 qty=256 price=1001
+TRADE buy=o617 sell=o633 qty=111 price=994
+TRADE buy=o629 sell=o633 qty=122 price=988
+TRADE buy=361 sell=o633 qty=93 price=987
+TRADE buy=o635 sell=573 qty=95 price=1002
+TRADE buy=o635 sell=o585 qty=852 price=1002
+TRADE buy=o635 sell=o595 qty=47 price=1002
+TRADE buy=361 sell=636 qty=185 price=987
+TRADE buy=O409 sell=636 qty=549 price=986
+TRADE buy=434 sell=636 qty=247 price=986
+TRADE buy=434 sell=639 qty=54 price=986
+TRADE buy=436 sell=639 qty=229 price=986
+TRADE buy=o603 sell=639 qty=633 price=986
+TRADE buy=O385 sell=639 qty=39 price=985
+line 889: bad command
+TRADE buy=O640 sell=o8 qty=485 price=992
+TRADE buy=O640 sell=o595 qty=72 price=1002
+TRADE buy=O641 sell=o595 qty=25 price=1002
+TRADE buy=O641 sell=o503 qty=146 price=1003
+TRADE buy=O641 sell=508 qty=247 price=1003
+TRADE buy=O641 sell=540 qty=220 price=1003
+TRADE buy=O641 sell=599 qty=229 price=1004
+line 894: duplicate id x_226
+line 899: unknown order 448
+TRADE buy=x_650 sell=x_648 qty=539 price=987
+TRADE buy=o651 sell=x_648 qty=246 price=987
+TRADE buy=o651 sell=o649 qty=286 price=992
+TRADE buy=x_654 sell=o649 qty=392 price=992
+TRADE buy=x_654 sell=x_644 qty=1 price=1001
+TRADE buy=x_654 sell=O647 qty=244 price=1002
+TRADE buy=x_654 sell=599 qty=100 price=1004
+TRADE buy=x_654 sell=625 qty=83 price=1004
+line 908: unknown order 213
+TRADE buy=o656 sell=625 qty=495 price=1004
+TRADE buy=o656 sell=O645 qty=41 price=1004
+TRADE buy=o655 sell=o657 qty=32 price=993
+TRADE buy=o658 sell=O645 qty=823 price=1004
+TRADE buy=o658 sell=O538 qty=103 price=1005
+line 912: unknown order o543
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725
+ASK 1030 28:36 o65:711 152:495 o568:920
+ASK 1029 x_265:400 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304
+ASK 1026 o346:558 518:933 589:109 o628:640 O642:611
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 O587:405
+ASK 1021 426:37
+ASK 1020 O121:651 o229:889 x_294:467 o388:417 x_478:146 o634:243
+ASK 1019 O67:915 x_207:451 x_394:43 O516:168 O528:608 x_606:920
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423
+ASK 1017 130:11 x_323:101 O328:863 393:735
+ASK 1016 122:464 x_271:703 O396:78
+ASK 1015 O75:576 O557:757
+ASK 1014 19:944 x_172:590 x_177:106 o295:360 x_359:194 370:145 o586:640 O653:21
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218
+ASK 1012 125:698 o245:904 o430:262 620:949
+ASK 1011 O263:116 O494:746
+ASK 1010 438:809 O501:203 O576:248
+ASK 1009 x_411:571 O472:732 o614:162
+ASK 1008 O402:659
+ASK 1007 o637:45
+ASK 1006 O544:752
+ASK 1005 O538:623
+BID 993 o655:32
+BID 989 x_652:444
+BID 985 O385:241 x_571:174 o646:247
+BID 984 o261:995 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948
+BID 983 o83:34 O493:903 541:236 x_556:197
+BID 982 O164:441 x_240:530 x_317:6 x_631:542
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_274:363 x_368:821 x_422:898 x_506:478 o419:686 619:145
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871
+BID 971 x_204:150 300:315 O313:218 O395:833 o497:585 643:187
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944
+BID 969 O118:818 o280:414 o298:808 o345:56
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 O427:980 469:748 517:397 545:783
+line 914: unknown order o16
+TRADE buy=x_660 sell=O538 qty=289 price=1005
+line 918: unknown order O62
+TRADE buy=o659 sell=o665 qty=20 price=1002
+TRADE buy=O666 sell=O538 qty=334 price=1005
+TRADE buy=O666 sell=O544 qty=617 price=1006
+line 924: unknown order x_447
+line 925: duplicate id o123
+line 928: unknown order o108
+TRADE buy=x_669 sell=O544 qty=135 price=1006
+TRADE buy=x_669 sell=o637 qty=42 price=1007
+TRADE buy=674 sell=o637 qty=3 price=1007
+TRADE buy=674 sell=O402 qty=319 price=1008
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725
+ASK 1030 28:36 o65:711 152:495 o568:920
+ASK 1029 x_265:400 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491
+ASK 1026 o346:558 518:933 589:109 o628:640 O642:611
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 O587:405
+ASK 1021 426:37
+ASK 1020 O121:651 o229:889 x_294:467 o388:417 x_478:146 o634:243
+ASK 1019 O67:915 x_207:451 x_394:43 O516:168 O528:608 x_606:920
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423
+ASK 1017 130:11 x_323:101 O328:863 393:735
+ASK 1016 122:464 x_271:703 O396:78
+ASK 1015 O75:576 O557:757
+ASK 1014 19:944 x_172:590 x_177:106 o295:360 x_359:194 370:145 o586:640 O653:21
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218
+ASK 1012 125:698 o245:904 o430:262 620:949
+ASK 1011 O263:116 O494:746
+ASK 1010 438:809 O501:203 O576:248 664:32
+ASK 1009 x_411:571 O472:732 o614:162
+ASK 1008 O402:340
+BID 1003 x_672:131
+BID 1002 o659:905
+BID 999 661:205 x_668:52
+BID 993 o655:32
+BID 992 O671:420 o673:926
+BID 990 O667:289
+BID 989 x_652:444 663:743
+BID 985 O385:241 x_571:174 o646:247
+BID 984 o261:995 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948
+BID 983 o83:34 O493:903 541:236 x_556:197
+BID 982 O164:441 x_240:530 x_317:6 x_631:542
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_274:363 x_368:821 x_422:898 x_506:478 o419:686 619:145
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871
+BID 971 x_204:150 300:315 O313:218 O395:833 o497:585 643:187
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944
+BID 969 O118:818 o280:414 o298:808 o345:56
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 O427:980 469:748 517:397 545:783
+line 939: invalid quantity
+line 940: unknown order x_433
+line 943: unknown order O114
+TRADE buy=682 sell=O402 qty=327 price=1008
+line 949: duplicate id o659
+line 953: unknown order 89
+line 955: unknown order 380
+TRADE buy=x_672 sell=o689 qty=131 price=1003
+TRADE buy=o659 sell=o689 qty=698 price=1002
+line 957: unknown order x_277
+TRADE buy=o659 sell=x_690 qty=207 price=1002
+TRADE buy=661 sell=x_690 qty=205 price=999
+TRADE buy=x_668 sell=x_690 qty=52 price=999
+TRADE buy=684 sell=x_690 qty=80 price=996
+TRADE buy=684 sell=518 qty=429 price=996
+TRADE buy=o676 sell=518 qty=115 price=995
+line 961: duplicate id 679
+line 967: duplicate id O244
+line 968: unknown order zz0
+TRADE buy=o655 sell=699 qty=32 price=993
+TRADE buy=O671 sell=699 qty=420 price=992
+TRADE buy=o673 sell=699 qty=65 price=992
+line 972: unknown order O225
+line 973: duplicate id O106
+TRADE buy=x_700 sell=518 qty=52 price=994
+TRADE buy=x_700 sell=O695 qty=154 price=1000
+line 976: unknown order x_347
+TRADE buy=704 sell=O695 qty=488 price=1000
+TRADE buy=704 sell=x_703 qty=401 price=1003
+TRADE buy=704 sell=o697 qty=69 price=1007
+line 986: unknown order O214
+TRADE buy=o712 sell=x_707 qty=126 price=993
+TRADE buy=o712 sell=o708 qty=269 price=998
+line 991: unknown order 636
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652
+ASK 1030 28:36 o65:711 152:495 o568:920 x_683:937
+ASK 1029 x_265:400 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491
+ASK 1026 o346:558 589:109 o628:640 O642:611
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 O587:405
+ASK 1021 426:37
+ASK 1020 O121:651 o229:889 x_294:467 o388:417 x_478:146 o634:243
+ASK 1019 O67:915 x_207:451 x_394:43 O516:168 O528:608 x_606:920
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423
+ASK 1017 130:11 x_323:101 O328:863 393:735
+ASK 1016 122:464 x_271:703 O396:78 706:489
+ASK 1015 O75:576 O557:757 x_685:888
+ASK 1014 19:944 x_172:590 x_177:106 o295:360 x_359:194 370:145 o586:640 O653:21
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91
+ASK 1012 125:698 o245:904 o430:262 620:949
+ASK 1011 O263:116 O494:746 O691:721 x_696:275 o702:126
+ASK 1010 438:809 O501:203 O576:248 664:32
+ASK 1009 x_411:571 O472:732 o614:162
+ASK 1007 o697:325
+BID 999 o712:293
+BID 998 714:467
+BID 995 o713:23
+BID 992 o673:861
+BID 990 O667:289 o83:590
+BID 989 x_652:444 663:743
+BID 985 O385:241 x_571:174 o646:247 x_710:821
+BID 984 o261:995 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948
+BID 983 O493:903 541:236 x_556:197 686:681
+BID 982 O164:441 x_240:530 x_317:6 x_631:542
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871
+BID 971 x_204:150 300:315 O313:218 O395:833 o497:585 643:187
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944 705:31
+BID 969 O118:818 o280:414 o298:808 o345:56
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 O427:980 469:748 517:397 545:783 o688:538
+line 997: unknown order o613
+line 1000: invalid price
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652 716:996
+ASK 1030 28:36 o65:711 152:495 o568:920 x_683:937
+ASK 1029 x_265:400 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491
+ASK 1026 o346:558 589:109 o628:640 O642:611
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 O587:405
+ASK 1021 426:37
+ASK 1020 O121:651 o229:889 x_294:467 o388:417 x_478:146 o634:243
+ASK 1019 O67:915 x_207:451 x_394:43 O516:168 O528:608 x_606:920
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423
+ASK 1017 130:11 x_323:101 O328:863 393:735
+ASK 1016 122:464 x_271:703 O396:78 706:489
+ASK 1015 O75:576 O557:757 x_685:888
+ASK 1014 19:944 x_172:590 x_177:106 o295:360 x_359:194 370:145 o586:640 O653:21
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91
+ASK 1012 125:698 o245:904 o430:262 620:949
+ASK 1011 O263:116 O494:746 O691:721 x_696:275 o702:126
+ASK 1010 438:809 O501:203 O576:248 664:32
+ASK 1009 x_411:571 O472:732 o614:162
+ASK 1007 o697:325
+ASK 1005 x_717:188
+BID 999 o712:293
+BID 998 714:467
+BID 995 o713:23
+BID 992 o673:861
+BID 990 O667:289 o83:590 O427:5
+BID 989 x_652:444 663:743
+BID 985 O385:241 x_571:174 o646:247 x_710:821
+BID 984 o261:995 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948
+BID 983 O493:903 541:236 x_556:197 686:681
+BID 982 O164:441 x_240:530 x_317:6 x_631:542
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871
+BID 971 x_204:150 300:315 O313:218 O395:833 o497:585 643:187
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944 705:31
+BID 969 O118:818 o280:414 o298:808 o345:56
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 469:748 517:397 545:783 o688:538
+line 1004: unknown order O416
+TRADE buy=721 sell=x_717 qty=188 price=1005
+TRADE buy=721 sell=o697 qty=325 price=1007
+TRADE buy=721 sell=x_411 qty=54 price=1009
+line 1007: duplicate id 621
+TRADE buy=o723 sell=x_411 qty=517 price=1009
+TRADE buy=o723 sell=O472 qty=79 price=1009
+line 1010: unknown order zz2
+TRADE buy=O395 sell=x_728 qty=151 price=1008
+TRADE buy=O395 sell=O729 qty=807 price=1008
+line 1018: unknown order x_269
+line 1019: unknown order o595
+line 1023: bad command
+line 1024: unknown order zz5
+line 1028: unknown order 190
+TRADE buy=o734 sell=O730 qty=225 price=1000
+TRADE buy=O735 sell=o568 qty=170 price=1005
+TRADE buy=x_738 sell=o568 qty=536 price=1005
+TRADE buy=x_738 sell=O729 qty=66 price=1007
+TRADE buy=x_738 sell=O472 qty=155 price=1009
+TRADE buy=o734 sell=739 qty=167 price=1004
+TRADE buy=o712 sell=739 qty=293 price=999
+TRADE buy=714 sell=739 qty=58 price=998
+TRADE buy=714 sell=x_172 qty=264 price=998
+TRADE buy=x_741 sell=O472 qty=498 price=1009
+TRADE buy=x_741 sell=o614 qty=162 price=1009
+TRADE buy=x_741 sell=O67 qty=340 price=1009
+TRADE buy=714 sell=742 qty=145 price=998
+TRADE buy=o713 sell=742 qty=23 price=995
+TRADE buy=o673 sell=742 qty=18 price=992
+line 1040: bad command
+line 1043: duplicate id x_365
+line 1044: unknown order x_700
+line 1045: duplicate id 91
+TRADE buy=O745 sell=O67 qty=441 price=1009
+TRADE buy=O745 sell=438 qty=84 price=1010
+line 1047: unknown order O321
+TRADE buy=743 sell=x_265 qty=789 price=999
+TRADE buy=o673 sell=x_265 qty=94 price=992
+line 1050: unknown order 50
+TRADE buy=747 sell=o749 qty=424 price=1009
+TRADE buy=o673 sell=o749 qty=53 price=992
+line 1055: unknown order O310
+line 1057: unknown order x_559
+line 1059: unknown order x_550
+line 1060: unknown order x_486
+TRADE buy=O752 sell=438 qty=75 price=1010
+TRADE buy=x_750 sell=o756 qty=57 price=1009
+TRADE buy=o497 sell=O757 qty=625 price=1004
+line 1070: unknown order zz7
+line 1073: bad command
+TRADE buy=o497 sell=x_762 qty=296 price=1004
+TRADE buy=o766 sell=x_762 qty=407 price=999
+TRADE buy=o766 sell=o756 qty=159 price=1005
+line 1079: unknown order 639
+TRADE buy=O767 sell=o756 qty=20 price=1005
+TRADE buy=O767 sell=x_759 qty=48 price=1009
+TRADE buy=O767 sell=438 qty=475 price=1010
+TRADE buy=x_769 sell=o388 qty=429 price=999
+line 1084: unknown order x_172
+TRADE buy=o771 sell=o388 qty=282 price=999
+TRADE buy=774 sell=o388 qty=20 price=999
+TRADE buy=774 sell=438 qty=175 price=1010
+TRADE buy=774 sell=O501 qty=203 price=1010
+TRADE buy=774 sell=O576 qty=248 price=1010
+TRADE buy=774 sell=664 qty=32 price=1010
+TRADE buy=774 sell=x_478 qty=67 price=1010
+line 1090: unknown order O587
+line 1092: unknown order 5
+line 1096: unknown order zz7
+line 1097: unknown order O306
+line 1099: unknown order O147
+line 1101: unknown order o484
+line 1102: unknown order 22
+line 1104: unknown order O735
+line 1106: unknown order 2
+line 1110: unknown order o659
+TRADE buy=x_783 sell=787 qty=674 price=1004
+TRADE buy=O778 sell=787 qty=257 price=1001
+TRADE buy=O778 sell=O789 qty=527 price=1001
+TRADE buy=O778 sell=791 qty=20 price=1001
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548 o763:167
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652 716:996 o733:636
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577
+ASK 1029 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244
+ASK 1026 o346:558 589:109 o628:640 O642:611 O751:901 x_764:366
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 O725:807 o760:829
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 x_775:686
+ASK 1021 426:37 O790:913
+ASK 1020 O121:651 o229:889 o634:243
+ASK 1019 x_207:451 x_394:43 O516:168 O528:608 x_606:920 o731:610
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423 755:5 O792:803
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452
+ASK 1016 122:464 x_271:703 O396:78 706:489
+ASK 1015 O75:576 O557:757 x_685:888 O776:991
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91
+ASK 1012 125:698 o430:262 620:949 744:741
+ASK 1011 O263:116 O494:746 O691:721 x_696:275 o702:126
+ASK 1010 x_478:316
+ASK 1009 o245:824
+ASK 1000 791:833
+BID 999 782:155
+BID 998 O781:561
+BID 995 O785:593
+BID 993 O779:343
+BID 992 o673:696 765:123 O784:837
+BID 990 O667:289 o83:590 O427:5 x_754:44 786:814
+BID 989 x_652:444 663:743 748:744
+BID 987 x_773:396
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292
+BID 984 o261:995 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 770:610
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319 O753:753
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503
+BID 971 x_204:150 300:315 O313:218 643:187 x_788:832
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944 705:31
+BID 969 O118:818 o280:414 o298:808 o345:56 x_722:551 736:508
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 469:748 517:397 545:783 o688:538
+TRADE buy=O781 sell=o793 qty=310 price=998
+TRADE buy=O781 sell=794 qty=251 price=998
+TRADE buy=x_800 sell=794 qty=289 price=997
+TRADE buy=x_800 sell=o798 qty=304 price=999
+TRADE buy=x_800 sell=791 qty=71 price=1000
+TRADE buy=O785 sell=O804 qty=593 price=995
+TRADE buy=O799 sell=O804 qty=214 price=994
+TRADE buy=o261 sell=O805 qty=73 price=997
+line 1137: bad command
+TRADE buy=O799 sell=808 qty=221 price=994
+TRADE buy=809 sell=O805 qty=151 price=997
+TRADE buy=O799 sell=814 qty=521 price=994
+TRADE buy=O779 sell=814 qty=245 price=993
+TRADE buy=O779 sell=o815 qty=70 price=993
+line 1147: unknown order x_564
+line 1153: unknown order 253
+TRADE buy=O779 sell=821 qty=28 price=993
+TRADE buy=o673 sell=821 qty=384 price=992
+line 1155: unknown order O289
+TRADE buy=O825 sell=O805 qty=419 price=997
+TRADE buy=O825 sell=813 qty=104 price=999
+line 1160: unknown order o449
+TRADE buy=o827 sell=813 qty=71 price=999
+TRADE buy=x_829 sell=813 qty=424 price=999
+TRADE buy=O826 sell=755 qty=505 price=998
+TRADE buy=o833 sell=755 qty=195 price=993
+TRADE buy=o833 sell=813 qty=70 price=999
+TRADE buy=o833 sell=791 qty=676 price=1000
+line 1172: unknown order zz3
+line 1173: duplicate id x_677
+TRADE buy=o673 sell=O776 qty=312 price=992
+TRADE buy=765 sell=O776 qty=123 price=992
+TRADE buy=O784 sell=O776 qty=505 price=992
+line 1178: duplicate id 215
+TRADE buy=x_839 sell=791 qty=66 price=1000
+line 1182: unknown order zz9
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548 o763:167 812:647
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652 716:996 o733:636 o820:500
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577
+ASK 1029 O285:899 O367:630 o797:370
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139
+ASK 1026 o346:558 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993
+ASK 1025 o191:142 o296:98 x_398:913 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 O725:807 o760:829
+ASK 1023 109:391
+ASK 1022 x_270:885 o322:376 x_775:686
+ASK 1021 426:37 O790:913
+ASK 1020 O121:651 o229:889 o634:243
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 o731:610
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423 O792:803 o816:976
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452
+ASK 1016 122:464 x_271:703 O396:78 706:489
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117
+ASK 1011 O263:116 O494:746 O691:721 x_696:275 o702:126 x_835:56 o838:862
+ASK 1010 x_478:316
+ASK 1009 o245:824
+ASK 1008 x_832:421
+ASK 1005 O810:227
+ASK 1000 791:20 o837:257
+ASK 996 841:371
+BID 992 O784:332
+BID 990 O667:289 o83:590 O427:5 x_754:44 786:814
+BID 989 x_652:444 663:743 748:744 803:955
+BID 988 o796:679 x_818:426
+BID 987 x_773:396
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 770:610 840:435
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319 O753:753
+BID 980 o32:478 o123:366 O332:636 o428:724 x_495:252 522:558 x_569:5
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931
+BID 978 36:439 527:500 o535:794 x_577:31
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64
+BID 976 O324:784 492:647 O561:897 623:893
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263
+BID 974 o110:777 O238:405 x_338:512 526:167 O534:235
+BID 973 x_77:632 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503
+BID 971 x_204:150 300:315 O313:218 643:187 x_788:832 836:931
+BID 970 222:456 o309:341 o369:79 o381:418 O580:858 638:944 705:31 x_807:987
+BID 969 O118:818 o280:414 o298:808 o345:56 736:508
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197
+BID 967 59:878 x_189:997 o234:982 x_327:689 469:748 517:397 545:783 o688:538
+TRADE buy=842 sell=841 qty=371 price=996
+TRADE buy=843 sell=791 qty=20 price=1000
+TRADE buy=843 sell=o837 qty=257 price=1000
+TRADE buy=843 sell=O810 qty=227 price=1005
+TRADE buy=843 sell=x_832 qty=421 price=1008
+TRADE buy=843 sell=O845 qty=70 price=1008
+TRADE buy=842 sell=O845 qty=178 price=996
+TRADE buy=o844 sell=O845 qty=60 price=994
+TRADE buy=O784 sell=O845 qty=332 price=992
+TRADE buy=O667 sell=O845 qty=119 price=990
+line 1190: unknown order zz1
+TRADE buy=O846 sell=x_398 qty=407 price=993
+TRADE buy=O846 sell=o848 qty=127 price=993
+line 1196: unknown order O278
+line 1199: unknown order x_174
+line 1201: invalid quantity
+TRADE buy=O846 sell=x_854 qty=237 price=993
+line 1210: bad command
+TRADE buy=O667 sell=860 qty=170 price=990
+TRADE buy=o83 sell=860 qty=311 price=990
+TRADE buy=O865 sell=x_854 qty=501 price=993
+line 1218: unknown order 584
+line 1219: unknown order 190
+line 1220: unknown order x_832
+line 1221: unknown order zz5
+TRADE buy=866 sell=x_854 qty=262 price=993
+TRADE buy=866 sell=O861 qty=44 price=993
+TRADE buy=o868 sell=O861 qty=108 price=993
+line 1230: bad command
+TRADE buy=O873 sell=o245 qty=708 price=1009
+TRADE buy=o868 sell=o879 qty=315 price=1006
+TRADE buy=o868 sell=o884 qty=287 price=1006
+TRADE buy=o885 sell=o884 qty=95 price=1004
+TRADE buy=O887 sell=o884 qty=407 price=1004
+line 1248: unknown order 704
+line 1250: duplicate id x_432
+line 1251: unknown order 149
+TRADE buy=O887 sell=891 qty=506 price=1004
+TRADE buy=o871 sell=891 qty=332 price=1000
+line 1255: unknown order x_759
+TRADE buy=893 sell=o245 qty=116 price=1009
+TRADE buy=893 sell=O855 qty=4 price=1009
+line 1259: unknown order o637
+line 1262: unknown order 721
+TRADE buy=897 sell=896 qty=39 price=1004
+TRADE buy=897 sell=x_895 qty=251 price=1007
+TRADE buy=897 sell=O855 qty=77 price=1009
+line 1265: unknown order O409
+line 1267: unknown order o793
+TRADE buy=o871 sell=o901 qty=34 price=1000
+line 1277: bad command
+TRADE buy=x_908 sell=905 qty=593 price=1001
+TRADE buy=o871 sell=x_910 qty=552 price=1000
+TRADE buy=o871 sell=o913 qty=57 price=1000
+TRADE buy=x_327 sell=o913 qty=158 price=996
+TRADE buy=x_882 sell=x_916 qty=263 price=995
+line 1290: unknown order O873
+line 1293: unknown order O167
+TRADE buy=O922 sell=o913 qty=406 price=996
+TRADE buy=o925 sell=o913 qty=367 price=996
+TRADE buy=o925 sell=o918 qty=33 price=1000
+TRADE buy=o927 sell=o918 qty=209 price=1000
+line 1300: unknown order 584
+TRADE buy=o929 sell=o918 qty=122 price=1000
+line 1303: unknown order zz7
+TRADE buy=x_937 sell=o918 qty=622 price=1000
+TRADE buy=x_937 sell=905 qty=10 price=1001
+TRADE buy=x_937 sell=934 qty=76 price=1002
+TRADE buy=x_882 sell=x_939 qty=712 price=995
+TRADE buy=x_888 sell=x_939 qty=134 price=992
+TRADE buy=O942 sell=x_941 qty=333 price=994
+TRADE buy=943 sell=x_941 qty=544 price=994
+line 1318: unknown order 682
+line 1319: unknown order o414
+line 1323: duplicate id O75
+TRADE buy=o234 sell=934 qty=365 price=1002
+line 1326: unknown order O887
+TRADE buy=943 sell=O949 qty=161 price=1000
+TRADE buy=x_948 sell=O949 qty=412 price=998
+TRADE buy=O951 sell=934 qty=146 price=1002
+line 1331: unknown order 596
+TRADE buy=O951 sell=954 qty=346 price=1003
+TRADE buy=x_948 sell=954 qty=44 price=998
+TRADE buy=x_948 sell=x_955 qty=281 price=998
+TRADE buy=x_888 sell=958 qty=425 price=992
+TRADE buy=x_888 sell=o960 qty=143 price=992
+TRADE buy=x_936 sell=o960 qty=288 price=991
+line 1344: unknown order o697
+line 1346: duplicate id 5
+line 1348: unknown order O785
+TRADE buy=o966 sell=x_955 qty=32 price=996
+TRADE buy=o966 sell=O928 qty=835 price=1004
+TRADE buy=o966 sell=o940 qty=1 price=1005
+TRADE buy=x_970 sell=o940 qty=184 price=1005
+TRADE buy=971 sell=o940 qty=317 price=1005
+TRADE buy=971 sell=x_902 qty=178 price=1006
+TRADE buy=O972 sell=O973 qty=750 price=995
+line 1360: unknown order o966
+TRADE buy=x_976 sell=x_902 qty=11 price=1006
+TRADE buy=x_976 sell=o917 qty=601 price=1006
+TRADE buy=O972 sell=O978 qty=1 price=995
+TRADE buy=x_977 sell=O978 qty=653 price=995
+TRADE buy=967 sell=O978 qty=104 price=993
+TRADE buy=o979 sell=o917 qty=9 price=1006
+TRADE buy=o979 sell=O855 qty=447 price=1009
+TRADE buy=O980 sell=O855 qty=188 price=1009
+TRADE buy=O980 sell=x_959 qty=56 price=1009
+TRADE buy=O980 sell=O974 qty=145 price=1009
+TRADE buy=O980 sell=o944 qty=38 price=1010
+TRADE buy=967 sell=x_981 qty=621 price=993
+TRADE buy=o962 sell=x_981 qty=224 price=992
+TRADE buy=x_936 sell=x_981 qty=93 price=991
+line 1367: unknown order x_327
+TRADE buy=x_936 sell=o982 qty=128 price=991
+TRADE buy=o83 sell=o982 qty=279 price=990
+TRADE buy=O427 sell=o982 qty=5 price=990
+TRADE buy=x_754 sell=o982 qty=44 price=990
+TRADE buy=786 sell=o982 qty=379 price=990
+line 1370: unknown order o234
+line 1371: duplicate id x_930
+TRADE buy=o984 sell=o944 qty=254 price=1010
+TRADE buy=o984 sell=O263 qty=116 price=1011
+TRADE buy=o984 sell=O494 qty=11 price=1011
+TRADE buy=786 sell=o985 qty=435 price=990
+TRADE buy=o890 sell=o985 qty=207 price=990
+TRADE buy=o890 sell=O987 qty=224 price=990
+TRADE buy=O965 sell=O987 qty=212 price=990
+TRADE buy=O969 sell=O987 qty=294 price=990
+TRADE buy=x_652 sell=O987 qty=241 price=989
+line 1381: duplicate id 129
+TRADE buy=x_992 sell=x_993 qty=7 price=995
+TRADE buy=994 sell=x_993 qty=23 price=993
+TRADE buy=994 sell=o995 qty=190 price=998
+line 1391: unknown order o414
+line 1392: unknown order 639
+line 1394: unknown order o108
+TRADE buy=x_652 sell=o1002 qty=203 price=989
+TRADE buy=663 sell=o1002 qty=486 price=989
+line 1397: duplicate id o384
+line 1398: unknown order x_977
+line 1399: unknown order o223
+TRADE buy=o1005 sell=o995 qty=255 price=990
+line 1402: unknown order x_486
+TRADE buy=1006 sell=o995 qty=517 price=990
+TRADE buy=x_1007 sell=o995 qty=38 price=990
+TRADE buy=x_1007 sell=x_1008 qty=275 price=995
+line 1409: unknown order 91
+TRADE buy=663 sell=1012 qty=86 price=989
+line 1411: unknown order 290
+line 1413: unknown order x_39
+line 1419: unknown order x_226
+line 1421: unknown order 22
+TRADE buy=o1020 sell=1009 qty=64 price=994
+TRADE buy=x_1023 sell=1009 qty=196 price=994
+TRADE buy=x_1023 sell=x_1008 qty=238 price=995
+line 1426: unknown order O278
+TRADE buy=O1024 sell=x_1022 qty=548 price=1001
+line 1429: unknown order o408
+line 1431: unknown order O242
+TRADE buy=x_1023 sell=O1027 qty=286 price=996
+TRADE buy=663 sell=O1027 qty=171 price=989
+TRADE buy=748 sell=O1027 qty=476 price=989
+line 1435: unknown order zz3
+TRADE buy=o1031 sell=o1028 qty=5 price=990
+TRADE buy=x_1036 sell=o1028 qty=193 price=990
+TRADE buy=x_1036 sell=x_1035 qty=516 price=992
+TRADE buy=O753 sell=x_1035 qty=52 price=992
+TRADE buy=O753 sell=O1025 qty=514 price=999
+TRADE buy=O753 sell=x_1022 qty=209 price=1001
+TRADE buy=O753 sell=x_1032 qty=22 price=1001
+TRADE buy=o381 sell=x_1032 qty=593 price=1001
+TRADE buy=x_1040 sell=x_1032 qty=71 price=1001
+TRADE buy=x_1040 sell=O986 qty=238 price=1004
+TRADE buy=x_1040 sell=x_1019 qty=339 price=1006
+TRADE buy=x_1040 sell=o1018 qty=150 price=1006
+line 1455: unknown order zz1
+line 1462: unknown order O134
+line 1463: unknown order O753
+line 1464: unknown order x_648
+TRADE buy=x_1046 sell=O1052 qty=162 price=1001
+TRADE buy=O1055 sell=o1018 qty=236 price=1006
+TRADE buy=O1055 sell=x_1056 qty=423 price=1006
+TRADE buy=x_1046 sell=x_1056 qty=219 price=1001
+line 1470: unknown order 380
+TRADE buy=x_1046 sell=1057 qty=216 price=1001
+TRADE buy=1037 sell=1057 qty=560 price=992
+line 1472: unknown order o917
+TRADE buy=1037 sell=x_1059 qty=89 price=992
+TRADE buy=x_1041 sell=x_1059 qty=221 price=992
+line 1475: unknown order x_759
+TRADE buy=1062 sell=x_1063 qty=510 price=999
+TRADE buy=1062 sell=x_1064 qty=196 price=999
+TRADE buy=x_1041 sell=x_1065 qty=58 price=992
+line 1485: unknown order x_738
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548 o763:167 812:647 x_921:465 x_1061:67 x_1067:581
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746
+ASK 1029 O285:899 O367:630 o797:370
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 O900:544 o1026:921
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324
+ASK 1026 o346:558 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 O725:807 o760:829 o852:639
+ASK 1023 109:391 O859:386 o872:451 O1050:859
+ASK 1022 x_270:885 o322:376 x_775:686 O906:381
+ASK 1021 426:37 O790:913 x_926:964 x_946:585
+ASK 1020 O121:651 o229:889 o634:243 x_909:501 x_932:503 950:853
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423 O792:803 o816:976 o899:940 1044:326
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 O1058:994
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445
+ASK 1011 O494:735 O691:721 x_696:275 o702:126 x_835:56 o838:862 o938:794 x_947:89 O1049:44
+ASK 1009 o1048:152
+ASK 1008 o1011:871
+ASK 996 x_1064:153
+ASK 992 x_1065:418
+BID 989 748:268 803:955
+BID 988 o796:679 x_818:426 O968:799 996:596 x_1001:976 O1013:929
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656
+BID 986 851:81 904:42 1038:552
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 770:610 840:435 o867:215 x_975:744 990:978
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319 999:379 o1051:579
+BID 980 o32:478 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 x_1015:657 O1017:222
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931 O1000:36
+BID 978 36:439 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966
+BID 976 O324:784 O561:897 623:893 O1066:537
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503 x_847:326 1043:293
+BID 971 x_204:150 300:315 O313:218 643:187 x_788:832 836:931 o877:137
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741
+BID 969 O118:818 o280:414 o298:808 o345:56 736:508 o912:945 O988:948
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197 O850:143 o915:258 1034:232
+BID 967 59:878 x_189:997 469:748 517:397 545:783 o688:538 x_880:429
+TRADE buy=1068 sell=x_1065 qty=418 price=992
+TRADE buy=1068 sell=x_1064 qty=153 price=996
+TRADE buy=1068 sell=o1011 qty=302 price=1008
+TRADE buy=o1069 sell=O1070 qty=272 price=991
+TRADE buy=748 sell=O1070 qty=268 price=989
+TRADE buy=803 sell=O1070 qty=111 price=989
+line 1490: unknown order 573
+TRADE buy=803 sell=1071 qty=507 price=989
+line 1492: duplicate id 1012
+line 1493: unknown order o658
+TRADE buy=1073 sell=x_1074 qty=410 price=1001
+TRADE buy=803 sell=x_1074 qty=136 price=989
+line 1497: unknown order O208
+line 1498: unknown order zz8
+TRADE buy=803 sell=1075 qty=201 price=989
+TRADE buy=o796 sell=1075 qty=193 price=988
+TRADE buy=o796 sell=o346 qty=486 price=988
+TRADE buy=x_818 sell=o346 qty=259 price=988
+line 1503: unknown order 4
+line 1504: unknown order x_327
+line 1505: invalid quantity
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o582:548 o763:167 812:647 x_921:465 x_1061:67 x_1067:581
+ASK 1031 O179:625 O232:722 x_254:145 336:585 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746
+ASK 1029 O285:899 O367:630 o797:370
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 O900:544 o1026:921
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 O725:807 o760:829 o852:639
+ASK 1023 109:391 O859:386 o872:451 O1050:859
+ASK 1022 x_270:885 o322:376 x_775:686 O906:381
+ASK 1021 426:37 O790:913 x_926:964 x_946:585
+ASK 1020 O121:651 o229:889 o634:243 x_909:501 x_932:503 950:853
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O590:423 O792:803 o816:976 o899:940 1044:326
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 O1058:994
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445
+ASK 1011 O494:735 O691:721 x_696:275 o702:126 x_835:56 o838:862 o938:794 x_947:89 O1049:44
+ASK 1009 o1048:152
+ASK 1008 o1011:569
+ASK 997 O1076:893
+BID 988 x_818:167 O968:799 996:596 x_1001:976 O1013:929
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656
+BID 986 851:81 904:42 1038:552
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 770:610 840:435 o867:215 x_975:744 990:978
+BID 981 O160:57 O176:467 x_340:375 566:899 O630:274 o701:989 x_711:319 999:379 o1051:579
+BID 980 o32:478 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 x_1015:657 O1017:222 x_1072:278
+BID 979 x_401:145 O420:188 O612:158 618:44 o662:499 680:931 O1000:36
+BID 978 36:439 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241
+BID 976 O324:784 O561:897 623:893 O1066:537
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503 x_847:326 1043:293
+BID 971 x_204:150 300:315 O313:218 643:187 x_788:832 836:931 o877:137
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741
+BID 969 O118:818 o280:414 o298:808 o345:56 736:508 o912:945 O988:948
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197 O850:143 o915:258 1034:232
+BID 967 59:878 x_189:997 469:748 517:397 545:783 o688:538 x_880:429
+TRADE buy=1079 sell=O1076 qty=893 price=997
+TRADE buy=1079 sell=o1011 qty=3 price=1008
+TRADE buy=o1083 sell=x_1084 qty=305 price=992
+line 1513: unknown order zz0
+TRADE buy=x_818 sell=x_1086 qty=167 price=988
+TRADE buy=O968 sell=x_1086 qty=28 price=988
+TRADE buy=o1087 sell=x_1084 qty=149 price=990
+TRADE buy=x_1089 sell=x_1084 qty=350 price=990
+line 1519: invalid quantity
+TRADE buy=O1091 sell=x_1084 qty=183 price=990
+TRADE buy=O1091 sell=x_1082 qty=635 price=1000
+TRADE buy=O968 sell=O1093 qty=711 price=988
+line 1524: unknown order zz2
+TRADE buy=o1095 sell=x_1082 qty=216 price=1000
+TRADE buy=o1095 sell=o1011 qty=522 price=1008
+TRADE buy=x_1015 sell=o1011 qty=44 price=1008
+TRADE buy=x_1015 sell=o1048 qty=152 price=1009
+TRADE buy=o1098 sell=O494 qty=718 price=1011
+TRADE buy=x_1015 sell=x_1099 qty=8 price=1010
+TRADE buy=x_1094 sell=x_1099 qty=165 price=995
+TRADE buy=O968 sell=1101 qty=60 price=988
+TRADE buy=996 sell=1101 qty=194 price=988
+line 1533: unknown order o384
+TRADE buy=o1106 sell=x_1099 qty=167 price=992
+TRADE buy=o1106 sell=1105 qty=167 price=1006
+TRADE buy=O1109 sell=1105 qty=701 price=1006
+TRADE buy=O1109 sell=O494 qty=17 price=1011
+TRADE buy=O1109 sell=O691 qty=231 price=1011
+line 1548: duplicate id 195
+TRADE buy=1118 sell=o1110 qty=59 price=1004
+TRADE buy=1118 sell=1119 qty=746 price=1004
+TRADE buy=1118 sell=1120 qty=184 price=1004
+TRADE buy=x_1117 sell=1120 qty=134 price=1002
+line 1558: unknown order 636
+line 1560: unknown order zz7
+line 1562: unknown order 994
+line 1563: unknown order 380
+line 1565: unknown order x_405
+line 1566: invalid price
+line 1569: invalid price
+line 1570: duplicate id x_937
+TRADE buy=O1128 sell=x_1114 qty=411 price=1009
+TRADE buy=O1128 sell=O691 qty=490 price=1011
+TRADE buy=O1128 sell=x_696 qty=19 price=1011
+TRADE buy=x_1126 sell=o1130 qty=3 price=1004
+line 1576: unknown order o533
+TRADE buy=x_1126 sell=x_1135 qty=378 price=1004
+TRADE buy=x_1117 sell=x_1135 qty=35 price=1002
+TRADE buy=O1115 sell=x_1135 qty=434 price=997
+TRADE buy=1131 sell=x_1135 qty=59 price=993
+line 1585: unknown order x_1089
+line 1589: unknown order o136
+TRADE buy=O1148 sell=x_1137 qty=44 price=1002
+TRADE buy=O1148 sell=x_696 qty=256 price=1011
+TRADE buy=O1148 sell=o702 qty=41 price=1011
+TRADE buy=1138 sell=o1149 qty=418 price=1001
+TRADE buy=1138 sell=o1152 qty=463 price=1001
+line 1603: unknown order O785
+TRADE buy=O1155 sell=1153 qty=173 price=1000
+line 1610: unknown order 1009
+TRADE buy=1160 sell=1153 qty=158 price=1000
+TRADE buy=O1162 sell=1153 qty=51 price=1000
+line 1614: unknown order 115
+TRADE buy=x_1157 sell=o1164 qty=365 price=997
+TRADE buy=O1142 sell=o1164 qty=270 price=994
+TRADE buy=1165 sell=x_254 qty=216 price=995
+TRADE buy=1165 sell=336 qty=300 price=995
+TRADE buy=o1169 sell=1153 qty=113 price=1000
+TRADE buy=o1169 sell=o1152 qty=170 price=1001
+TRADE buy=o1169 sell=o1158 qty=18 price=1004
+TRADE buy=1165 sell=1174 qty=83 price=995
+TRADE buy=O1142 sell=1174 qty=95 price=994
+line 1631: bad command
+line 1633: bad command
+line 1634: unknown order o982
+line 1635: unknown order zz2
+line 1637: unknown order x_76
+line 1646: unknown order O547
+TRADE buy=1185 sell=o1158 qty=484 price=1004
+line 1648: bad command
+line 1650: unknown order x_143
+TRADE buy=x_1187 sell=o582 qty=326 price=1000
+TRADE buy=1188 sell=o582 qty=101 price=1000
+TRADE buy=1188 sell=o1158 qty=378 price=1004
+TRADE buy=1188 sell=o1178 qty=203 price=1005
+TRADE buy=1188 sell=O1172 qty=44 price=1006
+TRADE buy=x_1189 sell=O1172 qty=518 price=1006
+line 1657: unknown order O671
+line 1660: unknown order o603
+line 1661: unknown order zz0
+TRADE buy=x_1190 sell=O1195 qty=725 price=1004
+TRADE buy=O1142 sell=o1200 qty=192 price=994
+line 1670: unknown order O1109
+line 1673: unknown order o595
+line 1675: unknown order o563
+TRADE buy=O612 sell=O1195 qty=50 price=1000
+TRADE buy=O612 sell=1197 qty=160 price=1001
+TRADE buy=O612 sell=O1172 qty=85 price=1006
+TRADE buy=O612 sell=1167 qty=285 price=1008
+TRADE buy=o1204 sell=1167 qty=267 price=1008
+TRADE buy=o1204 sell=O1202 qty=75 price=1009
+TRADE buy=o1205 sell=1208 qty=312 price=1008
+TRADE buy=O1142 sell=1208 qty=330 price=994
+TRADE buy=o1159 sell=1208 qty=113 price=994
+TRADE buy=1131 sell=1208 qty=160 price=993
+TRADE buy=1212 sell=o1210 qty=190 price=1000
+line 1687: invalid quantity
+TRADE buy=1131 sell=O725 qty=668 price=993
+line 1690: unknown order 342
+TRADE buy=1131 sell=1216 qty=18 price=993
+TRADE buy=1134 sell=1216 qty=450 price=990
+TRADE buy=x_1184 sell=1216 qty=8 price=989
+line 1693: duplicate id 907
+line 1694: unknown order o98
+TRADE buy=O1220 sell=o1210 qty=141 price=1000
+TRADE buy=O1220 sell=1219 qty=355 price=1002
+TRADE buy=1223 sell=1219 qty=436 price=1002
+TRADE buy=1223 sell=O1202 qty=22 price=1009
+TRADE buy=1223 sell=o1193 qty=57 price=1010
+line 1706: unknown order zz8
+TRADE buy=x_1184 sell=1226 qty=496 price=989
+TRADE buy=996 sell=1226 qty=287 price=988
+TRADE buy=996 sell=O1227 qty=115 price=988
+TRADE buy=x_1001 sell=O1227 qty=824 price=988
+line 1709: unknown order o595
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1067:581 x_1124:371 x_1141:531 x_1207:349
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640
+ASK 1029 O285:899 O367:630 o797:370
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 O900:544 o1026:921 O1100:829 o1143:228 1182:427
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 x_1211:127
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 o1107:757
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151
+ASK 1023 109:391 O859:386 o872:451 O1050:859
+ASK 1022 x_270:885 o322:376 x_775:686 O906:381
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 1044:326 O1080:339 x_1140:183
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 O1058:994 1166:506
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888
+ASK 1011 o702:85 x_835:56 o838:862 o938:794 x_947:89 O1049:44 O1222:602
+ASK 1010 o1193:416 x_1196:719 1206:665 o1214:109
+BID 988 x_1001:152 O1013:929
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918 x_1088:1 1122:904
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754
+BID 981 O160:57 O176:467 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151
+BID 978 36:439 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 o1224:475
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 1186:334
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503 x_847:326 1043:293 o1123:700
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222
+BID 968 x_96:416 O120:605 x_418:247 O591:832 o616:837 o624:197 O850:143 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550
+TRADE buy=x_1231 sell=O1232 qty=489 price=998
+TRADE buy=x_1231 sell=o1233 qty=144 price=998
+TRADE buy=x_1001 sell=o1233 qty=152 price=988
+TRADE buy=O1013 sell=o1233 qty=133 price=988
+line 1722: bad command
+TRADE buy=O1238 sell=1239 qty=720 price=991
+line 1725: unknown order O251
+TRADE buy=1240 sell=1239 qty=5 price=991
+line 1727: unknown order O441
+line 1728: unknown order x_188
+TRADE buy=1240 sell=1241 qty=147 price=1002
+TRADE buy=x_1243 sell=o1193 qty=416 price=1010
+TRADE buy=x_1243 sell=x_1196 qty=212 price=1010
+line 1734: unknown order O114
+line 1735: duplicate id o162
+TRADE buy=1242 sell=o1244 qty=293 price=1004
+line 1737: unknown order x_397
+line 1740: unknown order o985
+line 1742: unknown order o766
+line 1744: unknown order o533
+TRADE buy=x_1249 sell=x_1196 qty=507 price=1010
+TRADE buy=x_1249 sell=1206 qty=342 price=1010
+line 1747: unknown order 361
+TRADE buy=1242 sell=O1251 qty=30 price=1004
+TRADE buy=1240 sell=O1251 qty=597 price=1002
+TRADE buy=1240 sell=x_775 qty=54 price=1002
+TRADE buy=1246 sell=x_775 qty=438 price=999
+TRADE buy=x_1254 sell=1206 qty=323 price=1010
+TRADE buy=x_1254 sell=o1214 qty=109 price=1010
+TRADE buy=x_1254 sell=o702 qty=43 price=1011
+line 1753: unknown order o868
+line 1755: unknown order o378
+line 1756: unknown order O286
+line 1762: invalid quantity
+TRADE buy=o1261 sell=O1258 qty=161 price=1007
+TRADE buy=o1261 sell=o702 qty=42 price=1011
+TRADE buy=o1261 sell=x_835 qty=56 price=1011
+TRADE buy=o1261 sell=o838 qty=523 price=1011
+line 1766: unknown order x_644
+TRADE buy=x_1264 sell=o838 qty=339 price=1011
+TRADE buy=x_1264 sell=o938 qty=25 price=1011
+line 1769: unknown order 1242
+TRADE buy=1246 sell=1266 qty=424 price=999
+TRADE buy=x_1269 sell=o938 qty=34 price=1011
+line 1775: bad command
+line 1776: unknown order o962
+line 1781: duplicate id o702
+TRADE buy=o1274 sell=o938 qty=618 price=1011
+TRADE buy=1246 sell=1276 qty=77 price=999
+TRADE buy=O1253 sell=1276 qty=775 price=999
+line 1787: unknown order x_835
+TRADE buy=1279 sell=o1275 qty=310 price=1003
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60
+ASK 1029 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 O900:544 o1026:921 O1100:829 o1143:228 1182:427
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 o1107:757 o1234:508
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 1044:326 O1080:339 x_1140:183
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 O1058:994 1166:506
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214
+ASK 1011 o938:117 x_947:89 O1049:44 O1222:602 1247:422
+ASK 1003 o1275:131
+BID 999 O1253:135
+BID 997 o1277:990
+BID 996 o1271:278
+BID 993 x_1256:913 1265:851
+BID 991 x_1250:156
+BID 989 O1273:351
+BID 988 O1013:796 x_1255:261
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918 x_1088:1 1122:904 o1278:276
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754
+BID 981 O160:57 O176:467 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151
+BID 978 36:439 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 o1224:475
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 1186:334
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503 x_847:326 1043:293 o1123:700
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 O850:143 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550
+TRADE buy=O1253 sell=1282 qty=135 price=999
+TRADE buy=o1277 sell=1282 qty=156 price=997
+TRADE buy=1283 sell=o1275 qty=131 price=1003
+TRADE buy=1283 sell=o938 qty=117 price=1011
+TRADE buy=1283 sell=x_947 qty=72 price=1011
+line 1795: invalid quantity
+line 1801: duplicate id 1257
+TRADE buy=O1289 sell=O1292 qty=199 price=1007
+TRADE buy=o1291 sell=O1292 qty=391 price=1006
+TRADE buy=o1291 sell=O1293 qty=104 price=1006
+TRADE buy=o1277 sell=O1293 qty=616 price=997
+TRADE buy=x_1294 sell=x_947 qty=17 price=1011
+TRADE buy=x_1294 sell=O1049 qty=44 price=1011
+TRADE buy=x_1294 sell=O1222 qty=602 price=1011
+TRADE buy=x_1294 sell=1247 qty=151 price=1011
+line 1808: unknown order x_564
+TRADE buy=o1277 sell=O1299 qty=218 price=997
+TRADE buy=o1271 sell=O1299 qty=131 price=996
+line 1812: duplicate id x_96
+TRADE buy=1302 sell=1305 qty=199 price=1000
+line 1819: unknown order o837
+TRADE buy=1302 sell=O1307 qty=157 price=1000
+TRADE buy=o1271 sell=O1307 qty=147 price=996
+TRADE buy=1286 sell=O1307 qty=191 price=996
+TRADE buy=1296 sell=O1307 qty=151 price=995
+line 1825: unknown order zz2
+TRADE buy=O1309 sell=1310 qty=265 price=999
+TRADE buy=O1309 sell=1311 qty=215 price=999
+TRADE buy=O1309 sell=O1058 qty=56 price=999
+TRADE buy=x_1313 sell=O1058 qty=16 price=996
+TRADE buy=x_1313 sell=1315 qty=800 price=996
+line 1836: unknown order zz0
+line 1837: bad command
+TRADE buy=x_1313 sell=O1317 qty=144 price=996
+TRADE buy=1296 sell=O1317 qty=273 price=995
+TRADE buy=x_1256 sell=O1317 qty=197 price=993
+TRADE buy=x_1256 sell=o1318 qty=165 price=993
+TRADE buy=1320 sell=1301 qty=372 price=1007
+TRADE buy=1320 sell=O900 qty=363 price=1007
+line 1842: unknown order O458
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60
+ASK 1029 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 O801:221 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799
+ASK 1011 1247:271 o1234:931
+ASK 1010 o1300:987
+ASK 1009 1308:805
+ASK 1007 O900:293
+BID 993 x_1256:551 1265:851
+BID 991 x_1250:156
+BID 990 O1303:684
+BID 989 O1273:351
+BID 988 O1013:796 x_1255:261
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767
+BID 981 O160:57 O176:467 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 36:439 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 o1224:475
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 1186:334
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398
+BID 972 366:575 O424:667 O476:312 O504:412 x_525:871 O768:503 x_847:326 1043:293 o1123:700
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 O850:143 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550
+TRADE buy=x_1256 sell=o1321 qty=2 price=993
+line 1848: duplicate id x_690
+line 1851: unknown order O1055
+TRADE buy=o1326 sell=O900 qty=132 price=1007
+line 1857: invalid price
+line 1860: unknown order 1320
+line 1866: unknown order 1223
+line 1867: unknown order o484
+line 1869: unknown order O358
+line 1870: unknown order O1258
+TRADE buy=x_1338 sell=O1328 qty=355 price=998
+line 1872: unknown order 860
+line 1873: invalid quantity
+TRADE buy=1337 sell=o1343 qty=12 price=997
+TRADE buy=x_1342 sell=o1343 qty=486 price=996
+line 1879: bad command
+TRADE buy=x_1342 sell=o1345 qty=394 price=996
+line 1883: unknown order x_644
+line 1884: duplicate id x_1114
+TRADE buy=x_1342 sell=x_1349 qty=16 price=996
+BOOK
+ASK 1033 O314:776 O500:140 549:259 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60
+ASK 1029 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277
+ASK 1011 1247:271 o1234:931
+ASK 1010 o1300:987
+ASK 1009 1308:805
+ASK 1007 O900:161
+ASK 1000 o1348:879
+ASK 999 O801:896
+ASK 998 O1328:585
+ASK 994 x_1349:728 O1350:457
+BID 993 x_1256:549 1265:851
+BID 991 x_1250:156 36:52
+BID 990 O1303:684
+BID 989 O1273:351
+BID 988 O1013:796 x_1255:261
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656
+BID 985 O385:241 x_571:174 o646:247 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 907:838 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767
+BID 981 O160:57 O176:467 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 o1224:475
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 1186:334 O1332:267
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 O698:3 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398
+BID 972 366:575 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964
+BID 970 222:456 o309:341 o369:79 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969 o1341:700
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 O850:143 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718
+line 1894: unknown order zz6
+line 1896: unknown order 58
+TRADE buy=x_1256 sell=o1358 qty=549 price=993
+TRADE buy=1265 sell=o1358 qty=333 price=993
+TRADE buy=O1360 sell=x_1349 qty=728 price=994
+TRADE buy=O1360 sell=O1350 qty=6 price=994
+line 1904: bad command
+line 1909: unknown order zz4
+line 1910: duplicate id O968
+TRADE buy=1265 sell=o1366 qty=36 price=993
+line 1912: duplicate id x_1067
+line 1913: unknown order O42
+TRADE buy=o646 sell=O1350 qty=451 price=994
+TRADE buy=o646 sell=O1328 qty=425 price=998
+line 1915: unknown order O640
+TRADE buy=1265 sell=o1367 qty=159 price=993
+TRADE buy=1265 sell=O1368 qty=323 price=993
+TRADE buy=O1363 sell=O1368 qty=476 price=993
+TRADE buy=x_1370 sell=O1328 qty=160 price=998
+TRADE buy=x_1370 sell=O801 qty=213 price=999
+TRADE buy=x_1371 sell=O801 qty=337 price=999
+line 1922: unknown order o312
+TRADE buy=O1363 sell=o1373 qty=454 price=993
+TRADE buy=o1361 sell=o1373 qty=98 price=992
+line 1926: unknown order zz8
+TRADE buy=o1374 sell=O801 qty=156 price=999
+TRADE buy=1375 sell=O801 qty=190 price=999
+TRADE buy=1375 sell=o1348 qty=367 price=1000
+line 1930: unknown order o1271
+line 1933: unknown order zz9
+TRADE buy=O1378 sell=o1348 qty=140 price=1000
+line 1935: unknown order 1286
+TRADE buy=907 sell=O1381 qty=54 price=995
+TRADE buy=o1361 sell=O1381 qty=153 price=992
+TRADE buy=x_1250 sell=O1381 qty=156 price=991
+TRADE buy=36 sell=O1381 qty=52 price=991
+TRADE buy=x_1351 sell=O1381 qty=545 price=991
+TRADE buy=x_1351 sell=x_1382 qty=215 price=991
+TRADE buy=O1303 sell=x_1382 qty=360 price=990
+line 1941: unknown order x_1338
+TRADE buy=O1285 sell=o1348 qty=304 price=1000
+TRADE buy=O1303 sell=O1384 qty=324 price=990
+TRADE buy=O1273 sell=O1384 qty=105 price=989
+line 1947: bad command
+line 1950: unknown order 473
+line 1951: duplicate id O1285
+TRADE buy=1389 sell=o1348 qty=68 price=1000
+TRADE buy=1389 sell=x_1391 qty=656 price=1000
+TRADE buy=O1388 sell=x_1391 qty=61 price=996
+TRADE buy=O1273 sell=x_1391 qty=197 price=989
+line 1955: unknown order x_1250
+TRADE buy=O1392 sell=x_1353 qty=321 price=1001
+TRADE buy=O1392 sell=O900 qty=117 price=1007
+TRADE buy=x_1393 sell=O900 qty=44 price=1007
+TRADE buy=x_1393 sell=1308 qty=298 price=1009
+line 1959: unknown order x_1082
+line 1961: unknown order 438
+TRADE buy=O1273 sell=x_1395 qty=49 price=989
+TRADE buy=O1377 sell=x_1395 qty=239 price=989
+line 1963: unknown order o413
+TRADE buy=O1377 sell=1396 qty=632 price=989
+TRADE buy=O1013 sell=1396 qty=333 price=988
+line 1967: unknown order 755
+TRADE buy=1399 sell=x_1397 qty=173 price=1005
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 o1390:176
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60
+ASK 1029 O285:899 O367:630
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 O480:780 483:883 o600:892 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177 O1354:714
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277 x_1380:823
+ASK 1011 1247:271 o1234:931 1355:339
+ASK 1010 o1300:987
+ASK 1009 1308:507 1376:148
+ASK 1005 x_1397:220
+BID 999 o369:948
+BID 988 O1013:463 x_1255:261 1369:43
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126
+BID 981 O160:57 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 o1224:475
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398 x_1362:369
+BID 972 366:575 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964
+BID 970 222:456 o309:341 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 O850:143 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718
+line 1972: unknown order O1368
+line 1973: unknown order O544
+TRADE buy=1405 sell=x_1397 qty=220 price=1005
+TRADE buy=1405 sell=1308 qty=295 price=1009
+TRADE buy=1406 sell=x_1407 qty=183 price=1006
+line 1981: duplicate id x_216
+TRADE buy=1406 sell=x_1408 qty=168 price=1006
+TRADE buy=o369 sell=x_1408 qty=58 price=999
+TRADE buy=o369 sell=o600 qty=416 price=999
+TRADE buy=o369 sell=o1416 qty=79 price=999
+TRADE buy=o369 sell=o1417 qty=395 price=999
+TRADE buy=x_1401 sell=o1417 qty=224 price=999
+line 1994: bad command
+TRADE buy=x_1401 sell=x_1419 qty=5 price=999
+TRADE buy=O1422 sell=1418 qty=651 price=1000
+TRADE buy=x_1401 sell=x_1425 qty=180 price=999
+TRADE buy=1424 sell=x_1425 qty=81 price=998
+TRADE buy=O1402 sell=x_1425 qty=434 price=997
+line 2003: unknown order x_1371
+line 2006: unknown order 1240
+TRADE buy=o1428 sell=1418 qty=169 price=1000
+TRADE buy=o1428 sell=O1409 qty=194 price=1001
+line 2008: unknown order x_294
+line 2009: unknown order x_975
+TRADE buy=x_1429 sell=1308 qty=124 price=1009
+line 2012: unknown order O124
+line 2013: unknown order zz8
+line 2014: unknown order o392
+TRADE buy=o1428 sell=x_1431 qty=184 price=1008
+TRADE buy=o1434 sell=1308 qty=88 price=1009
+TRADE buy=o1434 sell=1376 qty=148 price=1009
+TRADE buy=o1434 sell=o1436 qty=117 price=1009
+line 2021: unknown order x_102
+TRADE buy=o1434 sell=x_1437 qty=165 price=1009
+TRADE buy=o1428 sell=x_1437 qty=35 price=1008
+TRADE buy=o1428 sell=1438 qty=295 price=1008
+TRADE buy=O1402 sell=1438 qty=466 price=997
+TRADE buy=o1404 sell=1438 qty=215 price=991
+line 2024: unknown order zz5
+TRADE buy=o1404 sell=1440 qty=549 price=991
+TRADE buy=O1441 sell=o1439 qty=461 price=992
+line 2029: unknown order o632
+line 2035: unknown order O922
+TRADE buy=1448 sell=1446 qty=241 price=997
+TRADE buy=1448 sell=O1444 qty=71 price=1001
+TRADE buy=o1447 sell=o1449 qty=474 price=994
+line 2043: unknown order 1012
+line 2044: duplicate id o655
+line 2046: unknown order O43
+TRADE buy=O1455 sell=O1444 qty=31 price=1001
+line 2052: unknown order x_992
+line 2054: unknown order O1055
+TRADE buy=1461 sell=O1444 qty=4 price=1001
+TRADE buy=1461 sell=1452 qty=23 price=1004
+TRADE buy=1461 sell=o1300 qty=539 price=1010
+line 2059: bad command
+line 2063: bad command
+TRADE buy=x_1458 sell=o1467 qty=170 price=997
+TRADE buy=o1447 sell=o1467 qty=429 price=994
+TRADE buy=O1441 sell=o1467 qty=76 price=993
+line 2067: unknown order x_1184
+line 2068: unknown order o1031
+TRADE buy=1472 sell=O1463 qty=629 price=1005
+TRADE buy=1472 sell=o1300 qty=286 price=1010
+TRADE buy=O1478 sell=o1300 qty=16 price=1010
+line 2079: unknown order O969
+line 2081: unknown order zz9
+TRADE buy=o1476 sell=1481 qty=486 price=1005
+TRADE buy=O1468 sell=1481 qty=432 price=1003
+line 2086: unknown order zz2
+line 2087: unknown order zz3
+line 2088: unknown order O865
+line 2089: unknown order 747
+line 2091: invalid quantity
+TRADE buy=O1468 sell=x_1486 qty=500 price=1003
+line 2093: unknown order 293
+line 2094: unknown order 436
+line 2096: unknown order O980
+TRADE buy=x_1470 sell=x_1488 qty=241 price=1002
+TRADE buy=o1482 sell=x_1488 qty=12 price=994
+TRADE buy=O1441 sell=x_1488 qty=109 price=993
+TRADE buy=x_1489 sell=x_1488 qty=357 price=993
+TRADE buy=x_1490 sell=x_1486 qty=62 price=1003
+line 2101: unknown order 260
+TRADE buy=x_1490 sell=o1491 qty=301 price=1004
+line 2103: unknown order x_1157
+TRADE buy=x_1493 sell=o1300 qty=146 price=1010
+TRADE buy=x_1493 sell=1414 qty=449 price=1010
+line 2106: unknown order x_1330
+TRADE buy=x_1490 sell=x_1496 qty=456 price=1004
+TRADE buy=o1494 sell=x_1496 qty=335 price=1001
+TRADE buy=o1494 sell=o1497 qty=228 price=1001
+line 2111: duplicate id o756
+line 2112: unknown order 856
+line 2113: unknown order zz8
+TRADE buy=o1494 sell=1498 qty=97 price=1001
+TRADE buy=x_1489 sell=1498 qty=41 price=997
+TRADE buy=O1500 sell=1414 qty=509 price=1010
+TRADE buy=O1500 sell=o1426 qty=264 price=1010
+TRADE buy=O1500 sell=O1451 qty=74 price=1010
+line 2121: unknown order o15
+TRADE buy=o1512 sell=O1502 qty=300 price=1001
+TRADE buy=o1514 sell=O1502 qty=207 price=1001
+TRADE buy=o1514 sell=o1511 qty=67 price=1004
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60 o1484:828
+ASK 1029 O285:899 O367:630 o1510:471
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 x_1411:494
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 1505:645 o1508:992
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177 O1354:714
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315 o1503:959
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408
+ASK 1011 1247:271 o1234:931 1355:339 o1457:822
+ASK 1010 O1451:200 1456:449
+ASK 1004 o1511:552
+BID 997 x_1489:261
+BID 994 x_1495:803
+BID 992 x_1483:403
+BID 991 o1404:207 1473:399 x_1475:274 O1504:513
+BID 990 o1487:686
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859 x_1430:338 o1474:459
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783
+BID 981 O160:57 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398 x_1362:369 x_1509:366
+BID 972 366:575 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181
+BID 970 222:456 o309:341 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60 o1484:828
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 x_1411:494
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 1505:645 o1508:992
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177 O1354:714 o1516:291
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315 o1503:959
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408
+ASK 1011 1247:271 o1234:931 1355:339 o1457:822
+ASK 1010 O1451:200 1456:449
+ASK 1004 o1511:552
+BID 997 x_1489:261
+BID 994 x_1495:803
+BID 992 x_1483:403
+BID 991 o1404:207 1473:399 x_1475:274 O1504:513
+BID 990 o1487:686
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859 x_1430:338 o1474:459
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783
+BID 981 O160:57 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398 x_1362:369 x_1509:366
+BID 972 366:575 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181
+BID 970 222:456 o309:341 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200
+TRADE buy=o1519 sell=o1511 qty=552 price=1004
+TRADE buy=o1519 sell=O1451 qty=78 price=1010
+TRADE buy=x_1489 sell=1521 qty=261 price=997
+TRADE buy=O1520 sell=1521 qty=218 price=996
+TRADE buy=x_1495 sell=1521 qty=156 price=994
+line 2144: unknown order zz0
+TRADE buy=O1525 sell=O1451 qty=122 price=1010
+TRADE buy=O1525 sell=1456 qty=449 price=1010
+TRADE buy=O1525 sell=1247 qty=96 price=1011
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976 1522:911
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60 o1484:828
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 x_1411:494
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 1505:645 o1508:992
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177 O1354:714 o1516:291
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427
+ASK 1013 175:258 x_235:356 343:950 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315 o1503:959
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408
+ASK 1011 1247:175 o1234:931 1355:339 o1457:822
+BID 994 x_1495:647
+BID 992 x_1483:403
+BID 991 o1404:207 1473:399 x_1475:274 O1504:513
+BID 990 o1487:686
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859 x_1430:338 o1474:459
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107
+BID 982 O164:441 x_240:530 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783
+BID 981 O160:57 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 o535:794 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398 x_1362:369 x_1509:366
+BID 972 366:575 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181
+BID 970 222:456 o309:341 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200
+line 2150: duplicate id 115
+line 2151: unknown order O1350
+line 2152: bad command
+line 2154: duplicate id o659
+TRADE buy=O1532 sell=1247 qty=175 price=1011
+TRADE buy=O1532 sell=o1234 qty=286 price=1011
+line 2162: unknown order 1167
+TRADE buy=O1530 sell=O1536 qty=342 price=1008
+TRADE buy=x_1495 sell=O1536 qty=425 price=994
+line 2166: unknown order o413
+line 2168: unknown order o917
+line 2170: unknown order x_832
+TRADE buy=x_1541 sell=o1234 qty=127 price=1011
+TRADE buy=o1542 sell=o1234 qty=416 price=1011
+TRADE buy=o1540 sell=O1543 qty=137 price=1007
+TRADE buy=x_240 sell=O1543 qty=293 price=1000
+TRADE buy=x_1495 sell=O1543 qty=222 price=994
+TRADE buy=x_1483 sell=O1543 qty=123 price=992
+line 2176: unknown order zz0
+line 2177: invalid quantity
+TRADE buy=O1547 sell=x_1544 qty=250 price=994
+TRADE buy=O1547 sell=x_1545 qty=61 price=1003
+TRADE buy=x_1483 sell=o1548 qty=280 price=992
+TRADE buy=o1404 sell=o1548 qty=207 price=991
+TRADE buy=1473 sell=o1548 qty=203 price=991
+line 2182: invalid price
+line 2183: unknown order 1276
+line 2188: unknown order 502
+TRADE buy=x_1551 sell=O1554 qty=44 price=1002
+line 2192: duplicate id O1500
+line 2193: unknown order 842
+TRADE buy=x_1551 sell=x_1556 qty=755 price=1002
+line 2197: unknown order 1375
+TRADE buy=x_1551 sell=343 qty=69 price=1002
+TRADE buy=o1552 sell=343 qty=180 price=998
+TRADE buy=o1552 sell=1559 qty=476 price=998
+line 2202: unknown order o460
+TRADE buy=x_1562 sell=x_1545 qty=358 price=1003
+TRADE buy=o1564 sell=x_1545 qty=433 price=1003
+TRADE buy=o1564 sell=x_1546 qty=412 price=1006
+line 2212: unknown order O805
+line 2213: duplicate id 963
+line 2215: unknown order x_133
+line 2218: unknown order x_1086
+line 2220: unknown order 281
+TRADE buy=O1561 sell=x_1574 qty=745 price=1002
+TRADE buy=O1570 sell=x_1574 qty=1 price=999
+line 2222: unknown order o1106
+TRADE buy=1575 sell=x_1546 qty=16 price=1006
+line 2226: unknown order O666
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 O1228:259 1248:302 o1324:976 1522:911
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_921:465 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 858:70 o869:746 o1096:240 1113:640 1252:60 o1484:828
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 1505:645 o1508:992
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1531:616
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298
+ASK 1015 O75:576 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 O1047:242 o1150:177 O1354:714 o1516:291
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315 o1503:959
+ASK 1012 125:698 o430:262 620:949 744:741 806:79 817:117 O997:288 1010:697 x_1033:445 1085:888 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408
+ASK 1011 o1234:102 1355:339 o1457:822 o1563:336
+ASK 1006 x_1546:233
+BID 999 O1570:126 o1579:492
+BID 998 o1552:178
+BID 996 1567:496 o1569:96
+BID 991 1473:196 x_1475:274 O1504:513
+BID 990 o1487:686 o1566:360
+BID 989 1533:637 x_1571:783
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1221:868 o1539:310
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656 x_1577:238
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 O1170:523 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531
+BID 982 O164:441 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580
+BID 981 O160:57 x_340:375 566:899 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838
+BID 978 527:500 x_577:31 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 1077:241 x_1175:810 x_1560:635
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82
+BID 975 o360:596 x_390:220 505:989 O588:142 o604:533 627:497 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 o1527:245
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1199:291 1257:187 1267:398 x_1362:369 x_1509:366
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480
+BID 970 222:456 o309:341 O580:858 638:944 705:31 x_807:987 o853:432 x_961:289 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o280:414 o298:808 o345:56 736:508 o912:945 O988:948 o1111:147 o1144:41 1192:625 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200
+line 2231: unknown order O23
+line 2232: unknown order 842
+TRADE buy=x_1581 sell=x_1546 qty=233 price=1006
+TRADE buy=x_1581 sell=o1234 qty=102 price=1011
+TRADE buy=x_1581 sell=1355 qty=339 price=1011
+TRADE buy=x_1581 sell=o1457 qty=83 price=1011
+line 2234: invalid quantity
+TRADE buy=x_1583 sell=x_1584 qty=253 price=1009
+line 2238: unknown order o766
+line 2239: unknown order x_738
+line 2240: duplicate id x_685
+TRADE buy=O1586 sell=o1457 qty=90 price=1011
+line 2244: duplicate id o1005
+line 2246: invalid quantity
+TRADE buy=O1591 sell=o1457 qty=53 price=1011
+TRADE buy=1595 sell=o1457 qty=480 price=1011
+TRADE buy=x_1583 sell=1598 qty=638 price=1009
+TRADE buy=1587 sell=1598 qty=157 price=1000
+line 2255: invalid price
+line 2257: unknown order O395
+TRADE buy=1587 sell=1604 qty=314 price=1000
+line 2267: unknown order O377
+line 2269: unknown order 103
+TRADE buy=o1609 sell=o1457 qty=116 price=1011
+TRADE buy=o1609 sell=o1563 qty=51 price=1011
+TRADE buy=1587 sell=1610 qty=396 price=1000
+TRADE buy=O1570 sell=1610 qty=126 price=999
+TRADE buy=o1579 sell=1610 qty=351 price=999
+line 2276: unknown order o53
+line 2280: unknown order x_221
+TRADE buy=o1579 sell=o1616 qty=98 price=999
+line 2285: unknown order o1149
+TRADE buy=x_577 sell=o1619 qty=17 price=1002
+TRADE buy=o1579 sell=o1619 qty=43 price=999
+TRADE buy=o1552 sell=o1619 qty=17 price=998
+TRADE buy=o1552 sell=x_1622 qty=161 price=998
+TRADE buy=o1617 sell=x_1622 qty=725 price=997
+TRADE buy=o1617 sell=O1623 qty=237 price=997
+TRADE buy=1567 sell=O1623 qty=270 price=996
+line 2293: unknown order o503
+TRADE buy=o1624 sell=o1621 qty=224 price=999
+TRADE buy=o1624 sell=x_1615 qty=433 price=1008
+line 2296: duplicate id 1460
+line 2299: duplicate id o659
+line 2300: unknown order 1006
+TRADE buy=x_1628 sell=x_1615 qty=224 price=1008
+TRADE buy=1630 sell=x_1615 qty=36 price=1008
+TRADE buy=1630 sell=1625 qty=341 price=1008
+TRADE buy=x_1629 sell=x_1632 qty=19 price=1006
+TRADE buy=x_1631 sell=x_1632 qty=189 price=997
+TRADE buy=1567 sell=x_1632 qty=42 price=996
+line 2310: bad command
+TRADE buy=1636 sell=o1641 qty=963 price=999
+TRADE buy=1567 sell=o1641 qty=4 price=996
+line 2326: unknown order 115
+line 2328: invalid quantity
+line 2329: bad command
+TRADE buy=x_1656 sell=o1647 qty=873 price=1003
+TRADE buy=x_1648 sell=O1658 qty=115 price=999
+TRADE buy=x_1648 sell=x_1659 qty=191 price=999
+TRADE buy=1567 sell=x_1660 qty=180 price=996
+TRADE buy=o1569 sell=x_1660 qty=96 price=996
+TRADE buy=o1613 sell=x_1660 qty=166 price=995
+TRADE buy=o1653 sell=x_1660 qty=255 price=994
+TRADE buy=O1664 sell=x_1659 qty=439 price=998
+TRADE buy=O1664 sell=1662 qty=164 price=998
+line 2343: unknown order zz7
+TRADE buy=O1671 sell=1662 qty=356 price=998
+TRADE buy=O1671 sell=x_1657 qty=87 price=1001
+TRADE buy=1673 sell=x_1657 qty=268 price=1001
+line 2355: duplicate id o348
+TRADE buy=o1653 sell=x_1676 qty=528 price=994
+line 2359: unknown order 583
+TRADE buy=o1653 sell=O1681 qty=68 price=994
+TRADE buy=O1670 sell=O1681 qty=615 price=994
+TRADE buy=O1670 sell=o1682 qty=284 price=994
+line 2370: unknown order o245
+TRADE buy=O1593 sell=O1688 qty=845 price=992
+TRADE buy=x_1649 sell=O1688 qty=123 price=992
+TRADE buy=x_1649 sell=O1689 qty=73 price=992
+TRADE buy=x_1694 sell=o1682 qty=10 price=994
+TRADE buy=x_1696 sell=o1682 qty=164 price=994
+line 2381: duplicate id x_926
+TRADE buy=O1697 sell=o1682 qty=48 price=994
+line 2385: unknown order 255
+TRADE buy=x_1649 sell=o1669 qty=156 price=992
+TRADE buy=o1674 sell=o1669 qty=380 price=992
+TRADE buy=1702 sell=o1682 qty=203 price=994
+TRADE buy=1702 sell=x_1657 qty=423 price=1001
+TRADE buy=1702 sell=1663 qty=139 price=1001
+line 2391: unknown order 209
+TRADE buy=O1703 sell=1663 qty=326 price=1001
+TRADE buy=1704 sell=1663 qty=248 price=1001
+TRADE buy=1704 sell=o1698 qty=202 price=1001
+TRADE buy=627 sell=o1698 qty=413 price=1001
+TRADE buy=O1706 sell=o1698 qty=213 price=1001
+TRADE buy=O1706 sell=o1647 qty=57 price=1003
+TRADE buy=O1706 sell=o1695 qty=583 price=1003
+TRADE buy=x_1707 sell=o1695 qty=84 price=1003
+TRADE buy=o1709 sell=o1695 qty=15 price=1003
+TRADE buy=o1709 sell=O1047 qty=136 price=1004
+TRADE buy=o1709 sell=o1640 qty=269 price=1005
+line 2401: duplicate id x_1622
+TRADE buy=x_1710 sell=o1640 qty=53 price=1005
+TRADE buy=x_1710 sell=1693 qty=646 price=1007
+TRADE buy=x_1710 sell=1625 qty=135 price=1008
+TRADE buy=O1712 sell=1625 qty=469 price=1008
+TRADE buy=O1712 sell=x_1675 qty=96 price=1009
+TRADE buy=o309 sell=1718 qty=351 price=1005
+TRADE buy=x_1719 sell=1718 qty=603 price=1005
+TRADE buy=x_1719 sell=1715 qty=169 price=1007
+TRADE buy=o1717 sell=x_921 qty=322 price=1004
+TRADE buy=O1724 sell=x_921 qty=84 price=1001
+TRADE buy=O1724 sell=1715 qty=267 price=1007
+TRADE buy=O1724 sell=x_1675 qty=426 price=1009
+TRADE buy=O1724 sell=o1708 qty=7 price=1010
+TRADE buy=o1721 sell=o1726 qty=365 price=1000
+line 2422: unknown order x_178
+TRADE buy=x_1728 sell=o1708 qty=485 price=1010
+line 2425: unknown order x_307
+TRADE buy=o1721 sell=o1730 qty=67 price=1000
+TRADE buy=o1721 sell=o1732 qty=249 price=1000
+TRADE buy=o1674 sell=o1732 qty=331 price=992
+TRADE buy=o1674 sell=1733 qty=25 price=992
+TRADE buy=1473 sell=1733 qty=66 price=991
+TRADE buy=O1740 sell=o1708 qty=368 price=1010
+TRADE buy=O1739 sell=x_1741 qty=144 price=999
+TRADE buy=1742 sell=o1708 qty=40 price=1010
+TRADE buy=1742 sell=O1713 qty=595 price=1010
+line 2443: unknown order O494
+TRADE buy=x_1743 sell=O1749 qty=779 price=1003
+line 2448: unknown order x_902
+line 2449: bad command
+line 2451: unknown order x_1391
+TRADE buy=1751 sell=O1713 qty=301 price=1010
+TRADE buy=1751 sell=o1563 qty=278 price=1011
+line 2454: unknown order 168
+TRADE buy=x_1743 sell=O1753 qty=84 price=1003
+line 2456: unknown order x_1719
+line 2457: unknown order 353
+line 2458: unknown order 1598
+TRADE buy=x_1743 sell=o1758 qty=81 price=1003
+TRADE buy=O1739 sell=o1758 qty=116 price=999
+TRADE buy=O1747 sell=o1758 qty=507 price=999
+line 2464: unknown order zz8
+TRADE buy=O1747 sell=858 qty=138 price=999
+TRADE buy=1752 sell=858 qty=488 price=998
+TRADE buy=1752 sell=x_1760 qty=21 price=998
+TRADE buy=o1759 sell=x_1760 qty=54 price=997
+TRADE buy=x_1761 sell=x_1760 qty=4 price=997
+TRADE buy=x_1761 sell=x_1754 qty=3 price=1005
+TRADE buy=O1746 sell=o1767 qty=230 price=994
+TRADE buy=O1746 sell=x_1768 qty=110 price=994
+TRADE buy=1770 sell=x_1764 qty=11 price=996
+TRADE buy=1770 sell=o1769 qty=539 price=1000
+TRADE buy=o1771 sell=o1769 qty=50 price=1000
+line 2480: unknown order o287
+line 2481: invalid quantity
+TRADE buy=1773 sell=x_1754 qty=493 price=1005
+TRADE buy=o1775 sell=x_1754 qty=61 price=1005
+TRADE buy=o1775 sell=o1563 qty=7 price=1011
+TRADE buy=o1775 sell=O1638 qty=209 price=1011
+TRADE buy=o1775 sell=x_1683 qty=602 price=1011
+line 2485: unknown order o901
+line 2486: unknown order x_1342
+line 2489: unknown order o702
+line 2490: unknown order o1512
+TRADE buy=o1771 sell=o1777 qty=374 price=1000
+TRADE buy=O1746 sell=o1777 qty=17 price=994
+TRADE buy=o1221 sell=o1777 qty=262 price=994
+TRADE buy=O1738 sell=o1777 qty=166 price=992
+TRADE buy=566 sell=x_1683 qty=390 price=1011
+TRADE buy=566 sell=O1736 qty=91 price=1011
+TRADE buy=566 sell=1776 qty=5 price=1011
+TRADE buy=566 sell=125 qty=235 price=1012
+TRADE buy=1199 sell=125 qty=463 price=1012
+TRADE buy=1199 sell=o430 qty=186 price=1012
+TRADE buy=O1738 sell=1778 qty=620 price=992
+TRADE buy=x_1744 sell=1778 qty=288 price=992
+TRADE buy=x_1744 sell=O1780 qty=215 price=992
+TRADE buy=1473 sell=O1780 qty=130 price=991
+TRADE buy=x_1475 sell=O1780 qty=230 price=991
+TRADE buy=x_1475 sell=O1781 qty=44 price=991
+TRADE buy=O1504 sell=O1781 qty=45 price=991
+TRADE buy=x_1783 sell=x_1782 qty=699 price=993
+line 2500: unknown order 943
+TRADE buy=x_1786 sell=x_1782 qty=247 price=993
+line 2505: unknown order zz8
+TRADE buy=x_1786 sell=1788 qty=19 price=1009
+line 2507: unknown order zz7
+TRADE buy=1790 sell=1788 qty=112 price=1005
+TRADE buy=O1504 sell=1791 qty=466 price=991
+line 2514: unknown order 376
+TRADE buy=O1504 sell=x_1795 qty=2 price=991
+TRADE buy=1711 sell=x_1795 qty=238 price=991
+TRADE buy=o1487 sell=x_1795 qty=416 price=990
+line 2520: bad command
+TRADE buy=1799 sell=x_1797 qty=862 price=993
+TRADE buy=1799 sell=o1794 qty=1 price=1000
+line 2523: unknown order x_145
+line 2524: invalid quantity
+TRADE buy=o1808 sell=o1807 qty=411 price=994
+line 2533: unknown order O695
+TRADE buy=1809 sell=o1807 qty=154 price=994
+TRADE buy=1801 sell=x_1810 qty=371 price=992
+TRADE buy=o1811 sell=o1807 qty=205 price=994
+TRADE buy=1813 sell=o1794 qty=549 price=1000
+TRADE buy=1813 sell=1788 qty=196 price=1005
+line 2539: unknown order 264
+line 2540: duplicate id x_450
+TRADE buy=o1811 sell=O1816 qty=187 price=998
+TRADE buy=1801 sell=O1816 qty=542 price=992
+TRADE buy=1806 sell=O1816 qty=74 price=991
+TRADE buy=x_1819 sell=x_1818 qty=407 price=997
+TRADE buy=1806 sell=O1821 qty=229 price=991
+TRADE buy=o1487 sell=O1821 qty=189 price=990
+TRADE buy=O1825 sell=O1826 qty=37 price=995
+line 2556: unknown order 1223
+TRADE buy=x_1829 sell=O1826 qty=617 price=992
+line 2558: unknown order o140
+TRADE buy=O1832 sell=O1826 qty=124 price=992
+TRADE buy=x_1833 sell=O1826 qty=59 price=992
+TRADE buy=x_1833 sell=x_1818 qty=46 price=997
+TRADE buy=o1835 sell=x_1818 qty=160 price=997
+TRADE buy=O1838 sell=1837 qty=283 price=996
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 1248:302 o1324:976 1522:911 o1679:955
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314 O1700:795
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802 o1642:609 1668:197 1691:491 o1766:723
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 o869:746 o1096:240 1113:640 o1484:828 o1705:111 O1762:4 1824:401 O1834:77
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207 x_1720:251 o1756:672 O1765:733
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540 x_1684:348 O1701:45 1734:609
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814 O1757:859 O1779:330 o1822:369
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163 1787:739 x_1814:210
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o924:277 o931:593 o1003:88 1505:645 o1508:992 o1585:81 x_1665:595 O1731:286 1763:462 O1817:837
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285 o1716:755 x_1803:828 o1828:977
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906 1605:115 1650:466
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302 o1627:992
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1637:130 o1727:570 o1729:546 x_1735:775 O1737:944
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2 o1685:694 o1748:29
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484 o1687:919 O1714:841
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134 o1596:857 1651:960
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298
+ASK 1015 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 o1150:177 O1354:714 o1516:291 o1645:937
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427 O75:163 1252:481 1634:303 o1654:302 1830:544 x_1836:324
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 x_1045:837 1147:797 o1225:845 O1306:318 1359:315 o1503:959 1678:62 x_1692:732 O1745:408
+ASK 1012 o430:76 620:949 744:741 806:79 817:117 O997:288 x_1033:445 1085:654 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408 1774:538
+ASK 1010 O1789:358
+ASK 1007 O1827:381
+ASK 1005 1788:640 1802:1000
+ASK 997 x_1818:164
+ASK 996 1837:668
+BID 990 o1487:81 o1566:360 O1618:247 1750:825 O1755:175
+BID 989 1533:637 x_1571:783 o1588:146 O1608:366 O1666:116 x_961:968 1796:627
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393 1614:296 1646:941 o912:24
+BID 987 x_773:396 x_923:275 1016:219 x_1029:79 x_1054:656 1191:198 o1539:310 o1602:679 1785:767 x_1798:447 O1823:664
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 1336:656 x_1577:238 x_1677:503 x_1812:765
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668 1606:844 505:392 1607:825 1626:177
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997 o1612:321
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531 1690:705 x_1699:705
+BID 982 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580 x_1667:297 1804:357
+BID 981 O160:57 x_340:375 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445 x_1600:899 o1620:996 1635:316
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659 O1603:959 O1639:808 o1661:618 1680:848 x_1723:95 1793:596 x_1831:950
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838 O1672:535
+BID 978 527:500 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 x_1175:810 x_1560:635 1589:89 O1594:727 x_1633:184 x_1644:466 1655:346
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82
+BID 975 o360:596 x_390:220 O588:142 o604:533 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 o1527:245 1580:669 x_1815:972
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124 O1592:414 o1597:388 1611:929 o1643:927
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1257:187 1267:398 x_1362:369 x_1509:366 O1792:13
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480 O1722:316
+BID 970 222:456 O580:858 638:944 705:31 x_807:987 o853:432 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969
+BID 969 o298:808 o345:56 736:508 O988:948 o1111:147 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120 o1686:658
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o32:512 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101 O1784:767 x_1805:716 o1820:328
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200 x_1601:37 o1725:529
+TRADE buy=o1840 sell=1837 qty=668 price=996
+TRADE buy=o1840 sell=x_1818 qty=164 price=997
+TRADE buy=o1840 sell=1788 qty=90 price=1005
+line 2572: unknown order zz6
+line 2574: unknown order 1199
+line 2577: unknown order O1593
+line 2580: unknown order O176
+TRADE buy=x_1846 sell=1844 qty=113 price=993
+TRADE buy=x_1846 sell=x_1842 qty=42 price=997
+line 2584: unknown order 1125
+TRADE buy=o1487 sell=1848 qty=81 price=990
+TRADE buy=o1566 sell=1848 qty=360 price=990
+TRADE buy=O1618 sell=1848 qty=164 price=990
+TRADE buy=O1618 sell=o1850 qty=83 price=990
+TRADE buy=1750 sell=o1850 qty=825 price=990
+TRADE buy=O1755 sell=o1850 qty=68 price=990
+TRADE buy=O1755 sell=1851 qty=107 price=990
+TRADE buy=1533 sell=1851 qty=101 price=989
+TRADE buy=x_1853 sell=o1847 qty=47 price=995
+TRADE buy=x_1853 sell=x_1842 qty=397 price=997
+TRADE buy=x_1854 sell=x_1842 qty=191 price=997
+TRADE buy=1533 sell=x_1855 qty=53 price=989
+TRADE buy=1533 sell=o1856 qty=72 price=989
+TRADE buy=1533 sell=1858 qty=411 price=989
+TRADE buy=x_1571 sell=1858 qty=514 price=989
+TRADE buy=x_1859 sell=x_1842 qty=28 price=997
+line 2598: unknown order o1512
+line 2600: unknown order 1077
+line 2601: unknown order 334
+TRADE buy=x_1860 sell=x_1861 qty=709 price=991
+TRADE buy=x_340 sell=x_1842 qty=26 price=997
+TRADE buy=x_340 sell=1788 qty=550 price=1005
+TRADE buy=x_340 sell=1802 qty=116 price=1005
+TRADE buy=O1862 sell=1802 qty=686 price=1005
+TRADE buy=x_1867 sell=1802 qty=198 price=1005
+TRADE buy=x_1867 sell=O1827 qty=344 price=1007
+line 2611: unknown order 509
+TRADE buy=o1871 sell=o1870 qty=211 price=998
+line 2617: unknown order o962
+TRADE buy=1874 sell=O1827 qty=37 price=1007
+TRADE buy=1874 sell=1845 qty=210 price=1007
+TRADE buy=o1871 sell=1876 qty=273 price=1006
+line 2622: invalid quantity
+line 2623: invalid price
+line 2625: unknown order 1208
+TRADE buy=o1871 sell=O1881 qty=89 price=1006
+line 2628: bad command
+line 2631: unknown order zz6
+line 2635: unknown order x_975
+TRADE buy=x_1888 sell=O1881 qty=91 price=1006
+TRADE buy=x_1888 sell=1845 qty=490 price=1007
+TRADE buy=o1884 sell=x_1889 qty=191 price=993
+TRADE buy=o1884 sell=o1893 qty=108 price=993
+TRADE buy=x_1860 sell=o1893 qty=124 price=991
+TRADE buy=x_1571 sell=o1893 qty=72 price=989
+line 2646: unknown order x_1486
+TRADE buy=1336 sell=o1890 qty=779 price=1006
+TRADE buy=1336 sell=1845 qty=64 price=1007
+line 2650: bad command
+line 2651: unknown order O78
+TRADE buy=O1902 sell=1901 qty=234 price=1004
+TRADE buy=O1902 sell=1845 qty=215 price=1007
+TRADE buy=O1902 sell=O1866 qty=148 price=1007
+line 2656: unknown order 1876
+TRADE buy=1896 sell=1907 qty=664 price=992
+TRADE buy=x_1571 sell=1907 qty=197 price=989
+TRADE buy=o1588 sell=1907 qty=106 price=989
+line 2665: unknown order o318
+line 2668: unknown order x_644
+line 2670: unknown order O1027
+line 2672: unknown order zz5
+TRADE buy=x_1914 sell=O1912 qty=659 price=995
+TRADE buy=O1908 sell=1916 qty=668 price=993
+TRADE buy=1917 sell=x_1919 qty=377 price=994
+line 2679: unknown order O472
+TRADE buy=1917 sell=o1920 qty=385 price=994
+TRADE buy=O1908 sell=o1920 qty=28 price=993
+TRADE buy=o1915 sell=1923 qty=231 price=990
+TRADE buy=o1924 sell=o1920 qty=16 price=991
+TRADE buy=o1924 sell=O1912 qty=207 price=995
+TRADE buy=o1924 sell=x_1910 qty=617 price=996
+line 2685: invalid quantity
+TRADE buy=x_1926 sell=x_1910 qty=30 price=996
+TRADE buy=x_1926 sell=O1905 qty=13 price=998
+line 2692: unknown order 379
+TRADE buy=x_1926 sell=x_1932 qty=418 price=1005
+BOOK
+ASK 1033 O314:776 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 1248:302 o1324:976 1522:911 o1679:955 1873:438
+ASK 1032 x_12:497 O182:538 O371:267 x_471:833 o763:167 812:647 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314 O1700:795 x_1931:222
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802 o1642:609 1668:197 1691:491 o1766:723 o1930:806
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 o869:746 o1096:240 1113:640 o1484:828 o1705:111 O1762:4 1824:401 O1834:77 o1880:44 x_1933:642
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207 x_1720:251 o1756:672 O1765:733 x_1872:611 1904:628
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540 x_1684:348 O1701:45 1734:609
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814 O1757:859 O1779:330 o1822:369 x_1934:945
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163 1787:739 x_1814:210 O1897:874 x_1911:500 x_1929:244
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o931:593 o1003:88 1505:645 o1508:992 o1585:81 x_1665:595 O1731:286 1763:462 O1817:837
+ASK 1024 x_262:790 O311:57 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285 o1716:755 x_1803:828 o1828:977
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906 1605:115 1650:466 O1906:76 O1935:775
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302 o1627:992 o1899:640 1918:249
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1637:130 o1727:570 o1729:546 x_1735:775 O1737:944 1868:540
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2 o1685:694 o1748:29
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234 O1883:945 1903:327
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484 o1687:919 O1714:841
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134 o1596:857 1651:960
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298 1909:52
+ASK 1015 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 o1150:177 O1354:714 o1516:291 o1645:937 O1843:910
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427 O75:163 1252:481 1634:303 o1654:302 1830:544 x_1836:324 1865:432
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 1147:797 o1225:845 O1306:318 1359:315 o1503:959 1678:62 x_1692:732 O1745:408
+ASK 1012 o430:76 620:949 744:741 806:79 817:117 O997:288 x_1033:445 1085:654 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408 1774:538 x_1927:206
+ASK 1010 O1789:358
+ASK 1009 O1895:507
+ASK 1008 o1875:885
+ASK 1007 O1866:274
+ASK 1004 x_1932:456
+BID 1003 1936:706
+BID 990 o1915:15
+BID 989 o1588:40 O1608:366 O1666:116 x_961:968 1796:627 1839:973 O1928:10
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393 1614:296 1646:941 o912:24
+BID 987 x_773:396 x_923:275 x_1029:79 x_1054:656 1191:198 o1539:310 o1602:679 1785:767 x_1798:447 O1823:664 O1863:936
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 x_1577:238 x_1677:503 x_1812:765 O1864:25 o1869:703
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668 1606:844 505:392 1607:825 1626:177 o1852:705
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997 o1612:321 O1857:779 x_1887:164 O1922:105
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531 1690:705 x_1699:705
+BID 982 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580 x_1667:297 1804:357 1913:586
+BID 981 O160:57 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445 x_1600:899 o1620:996 1635:316 O1885:694 O1921:343
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659 O1603:959 O1639:808 o1661:618 1680:848 x_1723:95 1793:596 x_1831:950 1891:424
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838 O1672:535
+BID 978 527:500 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 x_1175:810 x_1560:635 1589:89 O1594:727 x_1633:184 x_1644:466 1655:346 O1882:334
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82
+BID 975 o360:596 x_390:220 O588:142 o604:533 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 o1527:245 x_1815:972 o1849:360 x_1886:758 o1892:732
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124 O1592:414 o1597:388 1611:929 o1643:927
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1257:187 1267:398 x_1362:369 x_1509:366 O1792:13 x_1894:953
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480 O1722:316 1841:638
+BID 970 222:456 O580:858 638:944 705:31 x_807:987 o853:432 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969 o1877:2
+BID 969 o298:808 o345:56 736:508 O988:948 o1111:147 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120 o1686:658 o1898:369 x_1900:851
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101 O1784:767 x_1805:716 o1820:328
+BID 967 59:878 x_189:997 469:748 545:783 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200 x_1601:37 o1725:529
+line 2700: unknown order x_1065
+TRADE buy=1936 sell=o1946 qty=389 price=1003
+line 2711: unknown order x_158
+line 2712: duplicate id O386
+TRADE buy=1936 sell=O1949 qty=317 price=1003
+line 2718: duplicate id O1329
+TRADE buy=1944 sell=1952 qty=226 price=994
+TRADE buy=O1948 sell=1952 qty=173 price=991
+line 2721: unknown order 1693
+TRADE buy=o1953 sell=O1949 qty=291 price=1000
+TRADE buy=O1948 sell=1955 qty=124 price=991
+TRADE buy=o1915 sell=1955 qty=15 price=990
+TRADE buy=o1588 sell=1955 qty=40 price=989
+TRADE buy=O1608 sell=1955 qty=366 price=989
+TRADE buy=O1666 sell=1955 qty=116 price=989
+TRADE buy=x_961 sell=1955 qty=73 price=989
+TRADE buy=O1882 sell=O1949 qty=255 price=1000
+TRADE buy=O1882 sell=O1954 qty=251 price=1002
+TRADE buy=1956 sell=O1954 qty=74 price=1002
+TRADE buy=1956 sell=x_1932 qty=446 price=1004
+line 2730: unknown order x_1768
+TRADE buy=x_961 sell=x_1960 qty=211 price=989
+line 2733: unknown order O1821
+line 2735: unknown order o98
+line 2736: unknown order x_762
+TRADE buy=O1962 sell=O1959 qty=427 price=992
+TRADE buy=1964 sell=O1959 qty=113 price=992
+TRADE buy=x_961 sell=o1966 qty=400 price=989
+line 2745: unknown order zz8
+TRADE buy=x_961 sell=O1970 qty=90 price=989
+line 2749: unknown order zz4
+line 2751: unknown order x_301
+TRADE buy=O1973 sell=O1959 qty=169 price=992
+TRADE buy=O1973 sell=x_1972 qty=409 price=1001
+TRADE buy=O1973 sell=x_1932 qty=10 price=1004
+TRADE buy=O1973 sell=1942 qty=202 price=1004
+line 2755: unknown order 1917
+line 2756: unknown order o1291
+TRADE buy=x_1974 sell=1976 qty=115 price=999
+TRADE buy=x_961 sell=1976 qty=194 price=989
+TRADE buy=1796 sell=1976 qty=177 price=989
+TRADE buy=o1979 sell=1942 qty=399 price=1004
+TRADE buy=o1979 sell=o1941 qty=275 price=1005
+TRADE buy=o1979 sell=O1866 qty=274 price=1007
+TRADE buy=o1979 sell=o1875 qty=43 price=1008
+line 2761: unknown order 1186
+line 2770: duplicate id O197
+line 2773: duplicate id 215
+line 2775: unknown order 1131
+TRADE buy=1984 sell=x_1989 qty=180 price=1001
+TRADE buy=1987 sell=x_1989 qty=137 price=1001
+TRADE buy=x_1985 sell=x_1989 qty=663 price=1000
+TRADE buy=x_1985 sell=O1990 qty=18 price=1000
+line 2781: unknown order x_1910
+TRADE buy=x_1985 sell=O1993 qty=29 price=1000
+TRADE buy=1977 sell=O1993 qty=629 price=999
+line 2787: unknown order x_1545
+line 2788: unknown order O1536
+BOOK
+ASK 1033 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 1132:413 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 1248:302 o1324:976 1522:911 o1679:955 1873:438 o1961:294
+ASK 1032 x_12:497 O182:538 x_471:833 o763:167 812:647 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314 O1700:795
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802 o1642:609 1668:197 1691:491 o1766:723 o1930:806 1982:177 x_1986:493 x_1994:957 1995:646
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 o869:746 o1096:240 1113:640 o1484:828 o1705:111 O1762:4 1824:401 O1834:77 o1880:44 x_1933:642 O1967:647
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207 x_1720:251 O1765:733 x_1872:611 1904:628 O1938:193
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540 x_1684:348 O1701:45 1734:609
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814 O1757:859 O1779:330 o1822:369 x_1934:945
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163 1787:739 x_1814:210 O1897:874 x_1911:500 x_1929:244
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o931:593 o1003:88 1505:645 o1508:992 o1585:81 x_1665:595 O1731:286 1763:462 O1817:837
+ASK 1024 x_262:790 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285 o1716:755 x_1803:828 o1828:977
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906 1605:115 1650:466 O1906:76 O1935:775
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302 o1627:992 o1899:640 1918:249
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1637:130 o1727:570 o1729:546 x_1735:775 O1737:944 1868:540
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2 o1685:694 o1748:29
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234 O1883:945 1903:327
+ASK 1018 O119:852 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484 o1687:919 O1714:841 x_1937:369
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134 o1596:857 1651:960 1958:860
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298 1909:52 x_1968:682 o1978:389
+ASK 1015 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 o1150:177 O1354:714 o1516:291 o1645:937 O1843:910
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427 O75:163 1252:481 1634:303 o1654:302 1830:544 x_1836:324 1865:432
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 1147:797 o1225:845 O1306:318 1359:315 o1503:959 1678:62 x_1692:732 O1745:408
+ASK 1012 o430:76 620:949 744:741 806:79 817:117 O997:288 x_1033:445 1085:654 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408 1774:538 x_1927:206 o1939:174
+ASK 1011 x_1940:796
+ASK 1010 O1789:358 1969:753
+ASK 1009 O1895:507
+ASK 1008 o1875:842 1991:36
+ASK 1007 O1983:508
+ASK 1004 1980:866
+ASK 1002 x_1931:911
+BID 999 1977:115
+BID 993 1996:868
+BID 989 1796:450 1839:973 O1928:10
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393 1614:296 1646:941 o912:24
+BID 987 x_773:396 x_923:275 x_1029:79 x_1054:656 1191:198 o1539:310 o1602:679 1785:767 x_1798:447 O1823:664 O1863:936 1943:157
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 x_1577:238 x_1677:503 x_1812:765 O1864:25 o1869:703 o1981:219
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668 1606:844 505:392 1607:825 1626:177 o1852:705 1947:678
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997 o1612:321 O1857:779 x_1887:164 O1922:105 o1988:947 x_1998:372
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531 1690:705 x_1699:705 x_1945:559 o1997:450
+BID 982 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580 x_1667:297 1804:357 1913:586
+BID 981 O160:57 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445 x_1600:899 o1620:996 1635:316 O1885:694 O1921:343 o1957:677 1963:857
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1413:633 o1499:659 O1603:959 O1639:808 o1661:618 1680:848 x_1723:95 1793:596 x_1831:950 1891:424
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838 O1672:535 1971:514
+BID 978 527:500 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 x_1175:810 x_1560:635 1589:89 O1594:727 x_1633:184 x_1644:466 1655:346
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82
+BID 975 o360:596 x_390:220 O588:142 o604:533 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 o1527:245 x_1815:972 o1849:360 x_1886:758 o1892:732
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124 O1592:414 o1597:388 1611:929 o1643:927
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 O1179:142 1257:187 1267:398 x_1362:369 x_1509:366 O1792:13 x_1894:953 O1950:136
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480 O1722:316 1841:638 1951:122 1975:940 x_1992:414
+BID 970 222:456 O580:858 638:944 705:31 x_807:987 o853:432 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969 o1877:2 O1965:845
+BID 969 o298:808 o345:56 736:508 O988:948 o1111:147 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120 o1686:658 o1898:369 x_1900:851
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101 O1784:767 x_1805:716 o1820:328
+BID 967 59:878 x_189:997 469:748 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200 x_1601:37 o1725:529
+line 2792: unknown order 813
+line 2794: unknown order x_171
+TRADE buy=1977 sell=x_2002 qty=115 price=999
+TRADE buy=o2001 sell=x_2002 qty=473 price=995
+TRADE buy=2005 sell=x_1931 qty=357 price=1002
+TRADE buy=O2006 sell=x_1931 qty=178 price=1002
+TRADE buy=x_2008 sell=O2009 qty=378 price=999
+line 2804: duplicate id x_157
+line 2805: bad command
+TRADE buy=x_2008 sell=2011 qty=395 price=999
+TRADE buy=x_2004 sell=2011 qty=170 price=998
+TRADE buy=O1179 sell=x_1931 qty=290 price=1002
+TRADE buy=x_2004 sell=O2013 qty=470 price=998
+TRADE buy=x_2007 sell=O2013 qty=377 price=998
+line 2811: invalid quantity
+line 2813: unknown order O825
+line 2814: unknown order x_1294
+TRADE buy=o1413 sell=x_1931 qty=86 price=1002
+TRADE buy=o1413 sell=1980 qty=711 price=1004
+line 2818: unknown order zz7
+TRADE buy=O1864 sell=1980 qty=155 price=1004
+TRADE buy=O1864 sell=O1983 qty=508 price=1007
+TRADE buy=O1864 sell=o1875 qty=273 price=1008
+line 2826: unknown order zz4
+TRADE buy=O2027 sell=2025 qty=640 price=1002
+TRADE buy=O2027 sell=o1875 qty=222 price=1008
+line 2832: unknown order 1944
+TRADE buy=x_2007 sell=o2031 qty=338 price=998
+TRADE buy=o2001 sell=o2031 qty=3 price=995
+TRADE buy=o2001 sell=2032 qty=313 price=995
+TRADE buy=1996 sell=2032 qty=465 price=993
+line 2838: bad command
+TRADE buy=1996 sell=x_2033 qty=403 price=993
+TRADE buy=2017 sell=x_2033 qty=242 price=991
+TRADE buy=2017 sell=O2034 qty=369 price=991
+line 2841: invalid quantity
+TRADE buy=o2036 sell=o1875 qty=347 price=1008
+TRADE buy=o2036 sell=1991 qty=36 price=1008
+TRADE buy=o2036 sell=O2023 qty=366 price=1008
+TRADE buy=O2037 sell=O2023 qty=453 price=1008
+TRADE buy=O2037 sell=O1895 qty=89 price=1009
+TRADE buy=2017 sell=x_2038 qty=325 price=991
+line 2849: duplicate id 1446
+line 2851: bad command
+line 2854: unknown order zz7
+TRADE buy=x_2045 sell=O2043 qty=736 price=1008
+line 2856: unknown order 56
+TRADE buy=2046 sell=O2043 qty=243 price=1008
+TRADE buy=2046 sell=2044 qty=422 price=1008
+TRADE buy=x_2042 sell=o2047 qty=851 price=1007
+TRADE buy=x_2042 sell=o2048 qty=141 price=1007
+TRADE buy=2039 sell=o2048 qty=10 price=994
+TRADE buy=2017 sell=o2048 qty=41 price=991
+TRADE buy=1796 sell=o2048 qty=402 price=989
+line 2863: invalid price
+line 2864: invalid price
+TRADE buy=x_2049 sell=2055 qty=579 price=996
+TRADE buy=o2054 sell=2055 qty=280 price=990
+line 2868: unknown order O491
+line 2870: unknown order 1037
+TRADE buy=2057 sell=2056 qty=44 price=991
+line 2875: unknown order x_1495
+line 2878: bad command
+line 2879: unknown order 227
+TRADE buy=x_2065 sell=2044 qty=136 price=1008
+TRADE buy=x_2065 sell=O1895 qty=418 price=1009
+TRADE buy=x_2065 sell=O2015 qty=73 price=1009
+TRADE buy=2063 sell=O2068 qty=459 price=1007
+TRADE buy=o2058 sell=O2068 qty=1 price=998
+line 2888: unknown order 1521
+TRADE buy=O1863 sell=O2015 qty=138 price=1009
+TRADE buy=O1863 sell=2029 qty=1 price=1009
+line 2894: unknown order x_939
+TRADE buy=o2058 sell=O2074 qty=604 price=998
+TRADE buy=2057 sell=O2074 qty=320 price=997
+line 2899: duplicate id x_648
+TRADE buy=O2077 sell=o2079 qty=487 price=1002
+TRADE buy=O2077 sell=2080 qty=174 price=1002
+TRADE buy=2057 sell=2080 qty=477 price=997
+TRADE buy=o2060 sell=2080 qty=27 price=997
+line 2905: unknown order O427
+line 2906: invalid quantity
+TRADE buy=x_2085 sell=x_2083 qty=669 price=1001
+TRADE buy=x_2085 sell=O2086 qty=63 price=1003
+line 2912: unknown order 465
+line 2913: duplicate id x_703
+TRADE buy=o2088 sell=O2086 qty=348 price=1003
+TRADE buy=o2088 sell=O182 qty=88 price=1006
+line 2915: unknown order zz1
+TRADE buy=o2060 sell=o2089 qty=548 price=997
+TRADE buy=o2054 sell=o2089 qty=6 price=990
+TRADE buy=o2054 sell=x_2091 qty=574 price=990
+TRADE buy=x_2067 sell=x_2091 qty=274 price=990
+TRADE buy=1796 sell=x_2091 qty=48 price=989
+TRADE buy=1839 sell=x_2091 qty=57 price=989
+line 2919: bad command
+TRADE buy=O2093 sell=x_2092 qty=378 price=995
+line 2922: unknown order o1048
+TRADE buy=O2096 sell=x_2092 qty=186 price=995
+TRADE buy=1839 sell=2101 qty=251 price=989
+TRADE buy=2104 sell=x_2103 qty=529 price=993
+TRADE buy=2107 sell=x_2103 qty=13 price=993
+line 2943: unknown order o2031
+TRADE buy=2112 sell=O2110 qty=104 price=991
+TRADE buy=2112 sell=x_2092 qty=22 price=995
+TRADE buy=2112 sell=O182 qty=154 price=1006
+line 2949: unknown order o346
+BOOK
+ASK 1033 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 1248:302 o1324:976 1522:911 o1679:955 1873:438 o1961:294
+ASK 1032 x_12:497 x_471:833 o763:167 812:647 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314 O1700:795 2090:656
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802 o1642:609 1668:197 1691:491 o1766:723 o1930:806 1982:177 x_1986:493 x_1994:957 1995:646 o2059:599 x_2098:777 O2106:25
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 o869:746 o1096:240 1113:640 o1484:828 o1705:111 O1762:4 1824:401 O1834:77 o1880:44 x_1933:642 O1967:647
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207 x_1720:251 O1765:733 x_1872:611 1904:628 O1938:193
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540 x_1684:348 O1701:45 1734:609 o2062:714
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814 O1757:859 O1779:330 o1822:369 x_1934:945
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163 1787:739 x_1814:210 O1897:874 x_1911:500 x_1929:244 o2066:557 x_2111:283
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o931:593 o1003:88 1505:645 o1508:992 o1585:81 x_1665:595 O1731:286 1763:462 O1817:837
+ASK 1024 x_262:790 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285 o1716:755 x_1803:828 o1828:977 o2084:367
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906 1650:466 O1906:76 O1935:775 O2061:742
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302 o1627:992 o1899:640 1918:249 2019:620 O2041:557
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1637:130 o1727:570 o1729:546 x_1735:775 O1737:944 1868:540
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2 o1685:694 o1748:29 o2028:676 O2105:957
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234 O1883:945 1903:327 x_1999:68
+ASK 1018 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484 o1687:919 O1714:841 x_1937:369 O2018:338
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134 o1596:857 1651:960 1958:860 O2030:166 2102:927
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298 1909:52 x_1968:682 o1978:389 x_2100:173
+ASK 1015 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 o1150:177 O1354:714 o1516:291 o1645:937 O1843:910
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427 O75:163 1252:481 1634:303 o1654:302 1830:544 x_1836:324 1865:432 x_2071:475 x_2073:661 o2097:973
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 1147:797 o1225:845 O1306:318 1359:315 o1503:959 1678:62 x_1692:732 O1745:408 2109:636
+ASK 1012 o430:76 620:949 744:741 806:79 817:117 O997:288 x_1033:445 1085:654 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408 1774:538 x_1927:206 o1939:174 2069:179 2099:993 1605:506
+ASK 1011 x_1940:796
+ASK 1010 O1789:358 1969:753 1132:947
+ASK 1009 2029:814
+ASK 1008 o2078:901
+ASK 1006 O182:316
+ASK 992 O2114:508
+ASK 991 o2118:40
+ASK 990 O2116:722
+BID 989 1839:665 O1928:10 o2021:374
+BID 988 O1013:463 x_1255:261 1369:43 O1442:761 o1480:393 1614:296 1646:941 o912:24 o2000:824
+BID 987 x_773:396 x_923:275 x_1054:656 1191:198 o1539:310 o1602:679 1785:767 x_1798:447 O1823:664 1943:157
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 x_1577:238 x_1677:503 x_1812:765 o1869:703 o1981:219 x_2113:813
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668 1606:844 505:392 1607:825 1626:177 o1852:705 1947:678 x_2072:986
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997 o1612:321 O1857:779 x_1887:164 O1922:105 o1988:947 x_1998:372 x_2016:919 x_2024:814 o1527:343
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531 1690:705 x_1699:705 x_1945:559 o1997:450 o2010:949
+BID 982 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580 x_1667:297 1804:357 1913:586
+BID 981 O160:57 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445 x_1600:899 o1620:996 1635:316 O1885:694 O1921:343 o1957:677 1963:857
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1499:659 O1603:959 O1639:808 o1661:618 1680:848 x_1723:95 1793:596 x_1831:950 1891:424
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838 O1672:535 1971:514 o2040:133 o2087:520 2117:151
+BID 978 527:500 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 x_1175:810 x_1560:635 1589:89 O1594:727 x_1633:184 x_1644:466 1655:346 o2095:796 o2108:386
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82 o2081:842
+BID 975 o360:596 x_390:220 O588:142 o604:533 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 x_1815:972 o1849:360 x_1886:758 o1892:732 O2020:338 x_2070:646
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124 O1592:414 o1597:388 1611:929 o1643:927 O2053:975 o2076:746
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 1257:187 1267:398 x_1362:369 x_1509:366 O1792:13 x_1894:953 O1950:136 x_2026:100 x_2064:47
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105 2022:35 2075:922
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480 O1722:316 1841:638 1951:122 1975:940 x_1992:414
+BID 970 222:456 O580:858 638:944 705:31 x_807:987 o853:432 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969 o1877:2 O1965:845 x_2115:891
+BID 969 o298:808 o345:56 736:508 O988:948 o1111:147 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120 o1686:658 o1898:369 x_1900:851 O2094:606
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101 O1784:767 x_1805:716 o1820:328 x_2003:825 o2012:988
+BID 967 59:878 x_189:997 469:748 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200 x_1601:37 o1725:529 o2050:978
+TRADE buy=1839 sell=O2120 qty=428 price=989
+line 2957: duplicate id o161
+TRADE buy=1839 sell=2124 qty=237 price=989
+TRADE buy=O1928 sell=2124 qty=10 price=989
+TRADE buy=o2021 sell=2124 qty=374 price=989
+TRADE buy=O1013 sell=2124 qty=163 price=988
+TRADE buy=x_2128 sell=O2116 qty=722 price=990
+TRADE buy=x_2128 sell=o2118 qty=40 price=991
+TRADE buy=x_2128 sell=O2114 qty=62 price=992
+TRADE buy=O1013 sell=O2130 qty=126 price=988
+TRADE buy=x_2131 sell=O2114 qty=446 price=992
+TRADE buy=x_2131 sell=o2126 qty=404 price=995
+line 2967: duplicate id 1071
+TRADE buy=o2133 sell=o2126 qty=50 price=995
+TRADE buy=o2133 sell=O182 qty=316 price=1006
+TRADE buy=o2133 sell=2123 qty=108 price=1007
+TRADE buy=O1013 sell=O2134 qty=174 price=988
+TRADE buy=x_1255 sell=O2134 qty=261 price=988
+TRADE buy=1369 sell=O2134 qty=43 price=988
+TRADE buy=O1442 sell=O2134 qty=385 price=988
+TRADE buy=o2136 sell=2123 qty=481 price=1007
+TRADE buy=o2136 sell=o2078 qty=267 price=1008
+TRADE buy=x_2145 sell=x_2139 qty=524 price=995
+TRADE buy=O2148 sell=2146 qty=62 price=992
+TRADE buy=x_2151 sell=2146 qty=628 price=992
+TRADE buy=x_2151 sell=x_2139 qty=350 price=995
+TRADE buy=o2152 sell=x_2139 qty=87 price=995
+TRADE buy=o2152 sell=x_2141 qty=457 price=1007
+TRADE buy=o2152 sell=o2078 qty=230 price=1008
+line 2993: unknown order x_357
+TRADE buy=O2157 sell=o2155 qty=190 price=1000
+TRADE buy=O2157 sell=o2078 qty=404 price=1008
+TRADE buy=O2157 sell=2029 qty=313 price=1009
+line 2996: unknown order 958
+line 2999: unknown order O538
+BOOK
+ASK 1033 O500:140 o572:810 O574:135 O780:60 o795:471 o911:663 O1156:735 o1163:625 1168:56 x_1177:886 O1181:588 1248:302 o1324:976 1522:911 o1679:955 1873:438 o1961:294 x_2119:239
+ASK 1032 x_12:497 x_471:833 o763:167 812:647 x_1061:67 x_1124:371 x_1141:531 x_1207:349 1323:464 1385:492 x_1492:314 O1700:795 2090:656
+ASK 1031 O179:625 O232:722 o456:725 o681:652 716:996 o733:636 o820:500 x_881:94 o956:602 o1365:576 O1412:886 x_1450:258 1477:802 o1642:609 1668:197 1691:491 o1766:723 o1930:806 1982:177 x_1986:493 x_1994:957 1995:646 o2059:599 x_2098:777 O2106:25
+ASK 1030 28:36 o65:711 152:495 x_683:937 o727:577 o869:746 o1096:240 1113:640 o1484:828 o1705:111 O1762:4 1824:401 O1834:77 o1880:44 x_1933:642 O1967:647 O2121:564
+ASK 1029 O285:899 O367:630 o1510:471 O1515:143 x_1535:207 x_1720:251 O1765:733 x_1872:611 1904:628 O1938:193
+ASK 1028 o315:371 O514:153 O542:308 o692:352 o831:690 o1026:921 O1100:829 o1143:228 1182:427 o1288:277 o1340:547 O1568:540 x_1684:348 O1701:45 1734:609 o2062:714 2125:594
+ASK 1027 o111:363 x_303:795 x_479:399 x_567:304 670:491 x_719:224 O724:244 811:677 o819:892 x_822:139 O889:515 o989:324 x_1129:814 O1757:859 O1779:330 o1822:369 x_1934:945
+ASK 1026 589:109 o628:640 O642:611 O751:901 x_764:366 O516:993 o875:34 x_894:973 x_898:727 914:744 x_930:210 x_1161:56 O1333:61 1347:708 x_1379:777 x_1464:187 o1518:163 1787:739 x_1814:210 O1897:874 x_1911:500 x_1929:244 o2066:557 x_2111:283
+ASK 1025 o191:142 o296:98 x_442:794 O475:205 483:883 x_675:267 o687:727 O740:634 863:519 o931:593 o1003:88 1505:645 o1508:992 o1585:81 x_1665:595 O1731:286 1763:462 O1817:837
+ASK 1024 x_262:790 x_325:606 O352:164 o467:136 o760:829 o852:639 x_1116:151 1387:419 O1462:285 o1716:755 x_1803:828 o1828:977 o2084:367
+ASK 1023 109:391 O859:386 o872:451 O1050:859 o1237:716 1263:653 O1314:282 x_1443:646 1469:906 1650:466 O1906:76 O1935:775 O2061:742 O2153:661
+ASK 1022 x_270:885 o322:376 O906:381 x_1262:563 O1364:431 o1394:769 x_1453:604 o1524:302 o1627:992 o1899:640 1918:249 2019:620 O2041:557
+ASK 1021 426:37 O790:913 x_926:964 x_946:585 x_1194:630 o1287:642 o1517:116 O1526:354 x_1528:623 x_1637:130 o1727:570 o1729:546 x_1735:775 O1737:944 1868:540
+ASK 1020 o229:889 o634:243 x_909:501 x_932:503 950:853 x_1171:131 O1203:283 O1290:666 o1578:2 o1685:694 o1748:29 o2028:676 O2105:957
+ASK 1019 x_207:451 x_394:43 O528:608 x_606:920 x_864:145 892:73 O1104:388 O1329:833 O1372:24 o1576:234 O1883:945 1903:327 x_1999:68 o2147:413
+ASK 1018 o403:441 o454:46 O464:267 O792:803 o816:976 o899:940 O1080:339 x_1140:183 1459:672 o1572:484 o1687:919 O1714:841 x_1937:369 O2018:338
+ASK 1017 130:11 x_323:101 O328:863 393:735 772:452 x_886:603 O952:499 1166:506 o1352:134 o1421:766 O1534:134 o1596:857 1651:960 1958:860 O2030:166 2102:927
+ASK 1016 122:464 x_271:703 O396:78 706:489 991:230 x_1081:795 x_1506:298 1909:52 x_1968:682 o1978:389 x_2100:173
+ASK 1015 O557:757 x_685:888 o823:847 o834:411 870:375 O883:539 o1150:177 O1354:714 o1516:291 o1645:937 O1843:910 o2144:108
+ASK 1014 19:944 o295:360 x_359:194 370:145 o586:640 O653:21 x_802:710 O1201:776 O1230:701 1236:141 x_1260:775 x_1316:963 O1445:984 x_1479:353 O1501:427 O75:163 1252:481 1634:303 o1654:302 1830:544 x_1836:324 1865:432 x_2071:475 x_2073:661 o2097:973
+ASK 1013 175:258 x_235:356 x_407:584 626:218 O402:457 x_709:91 o828:127 o830:192 o919:114 o953:675 1039:447 1147:797 o1225:845 O1306:318 1359:315 o1503:959 1678:62 x_1692:732 O1745:408 2109:636 O2158:437
+ASK 1012 o430:76 620:949 744:741 806:79 817:117 O997:288 x_1033:445 1085:654 O1272:214 x_1319:799 O1322:277 x_1380:823 x_1410:48 O1433:408 1774:538 x_1927:206 o1939:174 2069:179 2099:993 1605:506
+ASK 1011 x_1940:796 2156:745
+ASK 1010 O1789:358 1969:753 1132:947
+ASK 1009 2029:501
+ASK 997 2160:713
+BID 990 x_2159:859
+BID 989 x_2140:522
+BID 988 O1442:376 o1480:393 1614:296 1646:941 o912:24 o2000:824 O2137:922
+BID 987 x_773:396 x_923:275 x_1054:656 1191:198 o1539:310 o1602:679 1785:767 x_1798:447 O1823:664 1943:157
+BID 986 851:81 904:42 1038:552 o1154:932 O1259:592 1312:238 x_1577:238 x_1677:503 x_1812:765 o1869:703 o1981:219 x_2113:813
+BID 985 O385:241 x_571:174 x_710:821 x_777:292 O903:470 x_1042:506 x_1053:623 O1108:182 O1215:496 x_1386:683 O1423:668 1606:844 505:392 1607:825 1626:177 o1852:705 1947:678 x_2072:986
+BID 984 x_365:304 o389:893 o391:752 O437:794 o452:458 O510:948 746:103 O758:965 1151:594 1281:118 x_1344:859 x_1430:338 o1474:459 o535:997 o1612:321 O1857:779 x_1887:164 O1922:105 o1988:947 x_1998:372 x_2016:919 x_2024:814 o1527:343 2127:320 2143:1
+BID 983 O493:903 541:236 x_556:197 686:681 x_732:440 O935:154 O1060:918 x_1088:1 1122:904 o1278:276 x_1298:868 O1400:147 o1471:107 O1550:266 x_1555:531 1690:705 x_1699:705 x_1945:559 o1997:450 o2010:949 o2154:751
+BID 982 x_317:6 x_631:542 O737:547 840:435 o867:215 990:978 o1097:964 1133:230 1145:754 o1297:767 1398:126 x_1507:783 O1557:580 x_1667:297 1804:357 1913:586 x_2142:989
+BID 981 O160:57 o701:989 x_711:319 999:379 o1051:579 1176:459 o1466:738 O1529:445 x_1600:899 o1620:996 1635:316 O1885:694 O1921:343 o1957:677 1963:857
+BID 980 O332:636 o428:724 x_495:252 522:558 x_569:5 o849:641 o983:586 O1017:222 x_1072:278 1146:378 o1499:659 O1603:959 O1639:808 o1661:618 1680:848 x_1723:95 1793:596 x_1831:950 1891:424 o2138:864
+BID 979 x_401:145 O420:188 618:44 o662:499 680:931 O1000:36 1092:670 x_1112:151 o1295:838 O1672:535 1971:514 o2040:133 o2087:520 2117:151 x_2129:398 2135:366
+BID 978 527:500 874:375 o878:376 x_933:290 x_998:71 O1217:908 x_1284:355 o1335:593 x_1427:980
+BID 977 x_368:821 x_422:898 x_506:478 o419:686 619:145 x_693:920 o824:64 O1021:966 x_1175:810 x_1560:635 1589:89 O1594:727 x_1633:184 x_1644:466 1655:346 o2095:796 o2108:386 2122:124
+BID 976 O324:784 O561:897 623:893 O1066:537 o1121:144 O1332:267 O1538:735 x_1565:82 o2081:842
+BID 975 o360:596 x_390:220 O588:142 o604:533 o715:264 o720:693 O761:263 x_862:610 492:764 1304:74 x_1815:972 o1849:360 x_1886:758 o1892:732 O2020:338 x_2070:646 x_2149:784
+BID 974 o110:777 x_338:512 526:167 O534:235 o876:222 945:990 O957:985 o1229:604 O1357:124 O1592:414 o1597:388 1611:929 o1643:927 O2053:975 o2076:746
+BID 973 O335:406 O431:729 x_482:414 O552:585 x_677:611 679:720 694:559 o726:625 x_920:650 963:752 964:516 1004:913 1257:187 1267:398 x_1362:369 x_1509:366 O1792:13 x_1894:953 O1950:136 x_2026:100 x_2064:47 2132:263
+BID 972 O424:667 O476:312 O504:412 O768:503 x_847:326 1043:293 o1123:700 1325:679 x_1327:849 1331:504 x_1415:970 1432:551 o1523:196 o1553:264 O1573:105 2022:35 2075:922
+BID 971 x_204:150 300:315 643:187 x_788:832 x_1218:964 1454:181 x_1558:480 O1722:316 1841:638 1951:122 1975:940 x_1992:414
+BID 970 222:456 O580:858 638:944 705:31 x_807:987 o853:432 x_1014:925 O1030:741 O1102:558 o1103:92 o1173:698 1270:359 O1280:969 o1877:2 O1965:845 x_2115:891
+BID 969 o298:808 o345:56 736:508 O988:948 o1111:147 1209:222 1235:467 x_1245:399 x_1268:342 O1356:465 o1383:204 1513:709 o1537:120 o1686:658 o1898:369 x_1900:851 O2094:606
+BID 968 x_96:416 O120:605 x_418:247 o616:837 o624:197 o915:258 1034:232 o1136:362 x_1139:869 o1180:86 o1183:743 1334:836 x_1403:883 o1465:101 O1784:767 x_1805:716 o1820:328 x_2003:825 o2012:988 o2150:700
+BID 967 59:878 x_189:997 469:748 o688:538 x_880:429 x_1198:550 O1346:718 o1420:286 1435:242 1460:200 x_1601:37 o2050:978
+TRADES 1313 VOLUME 337284 NOTIONAL 336728134

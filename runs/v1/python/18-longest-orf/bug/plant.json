@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "18-longest-orf",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.018084000000000003
+  }
+ ],
+ "ok": true,
+ "lines": [
+  28
+ ]
+}

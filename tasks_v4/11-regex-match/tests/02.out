@@ -1,0 +1,71 @@
+//
+0 0 []
+0 0 []
+/a\/
+error: column 2: trailing backslash
+/\q/
+error: column 1: bad escape
+/\d/
+error: column 1: bad escape
+/*a/
+error: column 1: nothing to repeat
+/a**/
+error: column 3: nothing to repeat
+/a+?/
+error: column 3: nothing to repeat
+/(*a)/
+error: column 2: nothing to repeat
+/a|*/
+error: column 3: nothing to repeat
+/^*/
+error: column 2: nothing to repeat
+/$+/
+error: column 2: nothing to repeat
+/a)/
+error: column 2: unmatched )
+/())/
+error: column 3: unmatched )
+/(a/
+error: column 1: unmatched (
+/((a)|b/
+error: column 1: unmatched (
+/(a(b)c/
+error: column 1: unmatched (
+/[/
+error: column 1: unterminated class
+/[a/
+error: column 1: unterminated class
+/[]/
+error: column 1: empty class
+/[^]/
+error: column 1: empty class
+/[a-/
+error: column 1: unterminated class
+/[a-]/
+error: column 3: bad class
+/[-a]/
+error: column 2: bad class
+/[a--b]/
+error: column 4: bad class
+/[a-b-c]/
+error: column 5: bad class
+/[z-a]/
+error: column 2: bad range
+/[b-a-]/
+error: column 2: bad range
+/[\/
+error: column 2: trailing backslash
+/[a\q]/
+error: column 3: bad escape
+/[\]-\[]/
+error: column 2: bad range
+/a(b|[c)/
+error: column 5: unterminated class
+/[a](/
+error: column 4: unmatched (
+/a|b)c(/
+error: column 4: unmatched )
+/x\/
+error: column 2: trailing backslash
+/a|b/
+1 2 [a]

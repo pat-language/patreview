@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "08-edit-align",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 44,
+   "explanation": "The 'up' move has an extra condition, `(j == 0 || D[i][j] != D[i][j-1] + 1)`, that is not in the task's traceback rule. The rule says to take 'up' whenever i > 0 and D[i][j] == D[i-1][j] + 1, regardless of the left cell. When 'up' and 'left' are both valid, the program takes 'left' and produces a different alignment from the specified one. I did not construct a concrete failing input."
+  }
+ ],
+ "raw": "```json\n{\"bugs\":[{\"line\":44,\"explanation\":\"The 'up' move has an extra condition, `(j == 0 || D[i][j] != D[i][j-1] + 1)`, that is not in the task's traceback rule. The rule says to take 'up' whenever i > 0 and D[i][j] == D[i-1][j] + 1, regardless of the left cell. When 'up' and 'left' are both valid, the program takes 'left' and produces a different alignment from the specified one. I did not construct a concrete failing input.\"}]}\n```",
+ "cost": 0.022076,
+ "found": true
+}

@@ -1,0 +1,4089 @@
+added W copies 1
+added X copies 1
+joined al limit 3
+joined bo limit 4
+joined ci limit 1
+joined du limit 3
+line 8: available
+line 9: exceeds balance 0.00
+line 10: exceeds balance 0.00
+line 11: available
+borrowed du X due 31
+returned du X
+borrowed du W due 32
+line 15: exceeds balance 0.00
+borrowed bo X due 32
+line 17: exceeds balance 0.00
+line 18: bad command
+line 19: unavailable
+added X copies 2
+line 21: exceeds balance 0.00
+reserved ci W position 1
+renewed bo X due 34
+reserved al W position 2
+returned bo X
+line 26: holds pending
+returned du W
+hold W for ci until 28
+report day 25
+member al owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member du owes 0.00 loans 0
+book W total 1 shelf 0 loaned 0 aside 1 queue 1
+book X total 2 shelf 2 loaned 0 aside 0 queue 0
+borrowed ci X due 40
+renewed ci X due 41
+line 31: exceeds balance 0.00
+expired W for ci
+hold W for al until 32
+expired W for al
+borrowed bo W due 66
+line 33: unavailable
+renewed bo W due 67
+borrowed al X due 68
+line 36: exceeds balance 0.00
+line 37: unavailable
+line 38: overdue loan
+line 39: overdue loan
+line 40: bad command
+returned al X fee 1.25
+line 42: already borrowed
+line 43: overdue loan
+line 44: exceeds balance 0.00
+returned ci X fee 5.00
+line 46: overdue loan
+returned bo W fee 2.25
+line 49: member exists al
+line 50: not borrowed
+borrowed du X due 93
+returned du X
+added NX copies 1
+borrowed du W due 95
+borrowed bo X due 95
+renewed du W due 95
+renewed du W due 103
+line 58: fees owed 5.00
+line 59: already borrowed
+reserved bo W position 1
+returned du W
+hold W for bo until 105
+paid al 0.62 balance 0.63
+line 63: overdue loan
+line 64: not borrowed
+reserved du W position 1
+expired W for bo
+hold W for du until 109
+expired W for du
+line 66: overdue loan
+line 67: available
+borrowed al X due 145
+added X copies 3
+added NX copies 2
+line 71: overdue loan
+line 72: member exists ci
+borrowed du W due 146
+renewed du W due 146
+paid al 0.63 balance 0.00
+line 76: day out of order
+renewed du W due 146
+reserved bo W position 1
+line 79: not borrowed
+line 80: overdue loan
+line 81: already borrowed
+renewed al X due 148
+line 83: not borrowed
+returned bo X fee 5.00
+returned du W fee 1.75
+hold W for bo until 156
+reserved al W position 1
+returned al X fee 2.00
+line 88: fees owed 7.25
+expired W for bo
+hold W for al until 160
+line 89: not borrowed
+borrowed al W due 171
+line 91: already borrowed
+paid ci 5.00 balance 0.00
+report day 158
+member al owes 2.00 loans 1
+loan al W due 171 renewals 0
+member bo owes 7.25 loans 0
+member ci owes 0.00 loans 0
+member du owes 1.75 loans 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 0
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+borrowed al X due 172
+paid al 2.00 balance 0.00
+line 96: not borrowed
+reserved du W position 1
+paid bo 2.84 balance 4.41
+line 99: exceeds balance 4.41
+renewed al X due 172
+returned al X
+borrowed ci X due 172
+line 103: already borrowed
+line 104: holds pending
+line 105: fees owed 4.41
+line 106: bad command
+line 107: fees owed 4.41
+line 108: fees owed 4.41
+line 109: bad command
+borrowed du X due 174
+line 111: holds pending
+returned ci X
+line 113: already reserved
+line 114: not borrowed
+line 115: already borrowed
+renewed du X due 174
+report day 160
+member al owes 0.00 loans 1
+loan al W due 171 renewals 0
+member bo owes 4.41 loans 0
+member ci owes 0.00 loans 0
+member du owes 1.75 loans 1
+loan du X due 174 renewals 1
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 1
+book X total 3 shelf 2 loaned 1 aside 0 queue 0
+returned al W
+hold W for du until 163
+line 119: exceeds balance 1.75
+line 120: fees owed 4.41
+returned du X
+line 122: already reserved
+line 123: member exists al
+expired W for du
+line 124: not borrowed
+borrowed al X due 182
+returned al X
+borrowed du W due 193
+report day 179
+member al owes 0.00 loans 0
+member bo owes 4.41 loans 0
+member ci owes 0.00 loans 0
+member du owes 1.75 loans 1
+loan du W due 193 renewals 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 0
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+report day 179
+member al owes 0.00 loans 0
+member bo owes 4.41 loans 0
+member ci owes 0.00 loans 0
+member du owes 1.75 loans 1
+loan du W due 193 renewals 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 0
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+returned du W
+line 131: not borrowed
+line 132: not borrowed
+paid du 0.87 balance 0.88
+line 134: exceeds balance 0.88
+paid du 0.88 balance 0.00
+line 136: not borrowed
+borrowed al X due 194
+borrowed al W due 194
+paid bo 2.20 balance 2.21
+report day 184
+member al owes 0.00 loans 2
+loan al W due 194 renewals 0
+loan al X due 194 renewals 0
+member bo owes 2.21 loans 0
+member ci owes 0.00 loans 0
+member du owes 0.00 loans 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 0
+book X total 3 shelf 2 loaned 1 aside 0 queue 0
+returned al X
+line 143: already borrowed
+line 144: already borrowed
+paid bo 2.21 balance 0.00
+renewed al W due 200
+line 147: unavailable
+borrowed bo X due 201
+report day 189
+member al owes 0.00 loans 1
+loan al W due 200 renewals 1
+member bo owes 0.00 loans 1
+loan bo X due 201 renewals 0
+member ci owes 0.00 loans 0
+member du owes 0.00 loans 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 0
+book X total 3 shelf 2 loaned 1 aside 0 queue 0
+joined box limit 3
+line 151: already borrowed
+returned bo X
+reserved bo W position 1
+line 154: unavailable
+line 155: exceeds balance 0.00
+borrowed ci X due 205
+reserved ci W position 2
+line 158: unavailable
+returned ci X
+line 160: already reserved
+returned al W
+hold W for bo until 203
+borrowed bo W due 216
+returned bo W
+hold W for ci until 213
+reserved al W position 1
+expired W for ci
+hold W for al until 217
+expired W for al
+borrowed ci W due 246
+line 166: overdue loan
+line 167: member exists al
+line 168: overdue loan
+returned ci W fee 1.25
+line 170: available
+line 171: not borrowed
+line 172: not borrowed
+line 173: not borrowed
+line 174: not borrowed
+borrowed bo W due 268
+line 176: already borrowed
+borrowed ci X due 270
+returned ci X
+renewed bo W due 272
+reserved al W position 1
+report day 286
+member al owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 272 renewals 1
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member du owes 0.00 loans 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 1 shelf 0 loaned 1 aside 0 queue 1
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+reserved ci W position 2
+line 184: exceeds balance 1.25
+reserved du W position 3
+line 186: unavailable
+line 187: already reserved
+line 188: exceeds balance 1.25
+added W copies 2
+hold W for al until 299
+line 190: overdue loan
+expired W for al
+hold W for ci until 303
+expired W for ci
+hold W for du until 307
+expired W for du
+line 191: available
+line 192: available
+line 193: available
+returned bo W fee 5.00
+paid bo 5.00 balance 0.00
+line 196: not borrowed
+borrowed al W due 332
+returned al W
+line 199: not borrowed
+borrowed al W due 335
+renewed al W due 336
+returned al W
+added NW copies 1
+report day 324
+member al owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member du owes 0.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+line 205: day out of order
+line 206: exceeds balance 0.00
+line 207: not borrowed
+paid ci 0.62 balance 0.63
+borrowed ci W due 342
+line 210: available
+renewed ci W due 345
+borrowed du W due 346
+line 213: already borrowed
+renewed ci W due 347
+line 216: limit reached
+returned ci W
+borrowed al W due 349
+added X copies 4
+reserved bo W position 1
+line 221: unavailable
+borrowed ci X due 368
+line 223: already borrowed
+line 224: already borrowed
+line 225: limit reached
+line 226: overdue loan
+returned ci X
+returned du W fee 2.25
+hold W for bo until 358
+borrowed bo W due 371
+paid du 2.25 balance 0.00
+line 231: day out of order
+line 232: bad command
+line 233: not borrowed
+joined alx limit 3
+reserved ci W position 1
+line 236: exceeds balance 0.63
+returned bo W fee 1.00
+hold W for ci until 378
+returned al W fee 5.00
+line 239: not borrowed
+expired W for ci
+line 240: available
+line 241: exceeds balance 5.00
+borrowed ci X due 410
+line 243: available
+renewed ci X due 412
+line 246: available
+returned ci X
+line 248: member exists du
+borrowed du W due 424
+returned du W
+line 251: exceeds balance 1.00
+line 252: not borrowed
+paid al 5.00 balance 0.00
+line 254: not borrowed
+line 255: not borrowed
+borrowed al W due 425
+paid bo 1.00 balance 0.00
+borrowed du W due 425
+renewed al W due 425
+paid ci 0.63 balance 0.00
+returned al W
+borrowed ci W due 426
+returned du W
+line 265: available
+line 266: not borrowed
+line 267: limit reached
+returned ci W fee 0.25
+line 269: available
+line 270: available
+borrowed al X due 441
+paid ci 0.12 balance 0.13
+report day 427
+member al owes 0.00 loans 1
+loan al X due 441 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.13 loans 0
+member du owes 0.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 2 shelf 2 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 4 shelf 3 loaned 1 aside 0 queue 0
+returned al X
+borrowed du X due 441
+returned du X
+line 277: not borrowed
+line 278: not borrowed
+line 279: available
+line 280: not borrowed
+borrowed bo W due 443
+borrowed du W due 455
+renewed bo W due 455
+added NX copies 3
+renewed du W due 456
+line 288: overdue loan
+line 289: unavailable
+borrowed al X due 471
+renewed al X due 471
+line 292: exceeds balance 0.13
+paid ci 0.06 balance 0.07
+reserved ci W position 1
+paid ci 0.07 balance 0.00
+line 296: already borrowed
+reserved al W position 2
+line 298: already borrowed
+line 299: overdue loan
+returned bo W fee 5.00
+hold W for ci until 489
+expired W for ci
+hold W for al until 493
+returned al X fee 5.00
+returned du W fee 5.00
+line 303: available
+line 304: not borrowed
+line 305: fees owed 5.00
+line 306: fees owed 5.00
+line 307: fees owed 5.00
+expired W for al
+line 308: fees owed 5.00
+line 309: exceeds balance 5.00
+line 310: not borrowed
+line 311: bad command
+paid al 2.50 balance 2.50
+borrowed al X due 533
+line 314: fees owed 5.00
+line 315: fees owed 5.00
+added X copies 5
+line 317: fees owed 5.00
+returned al X
+line 320: not borrowed
+line 321: bad command
+line 322: not borrowed
+line 323: not borrowed
+line 324: available
+line 325: not borrowed
+line 326: fees owed 5.00
+line 327: not borrowed
+line 328: not borrowed
+line 329: not borrowed
+borrowed ci X due 569
+line 331: fees owed 5.00
+renewed ci X due 570
+line 333: fees owed 5.00
+borrowed al X due 594
+returned ci X fee 2.75
+returned al X
+line 337: available
+line 338: available
+line 339: exceeds balance 5.00
+borrowed ci W due 597
+paid al 1.25 balance 1.25
+line 342: fees owed 5.00
+paid ci 1.37 balance 1.38
+line 344: fees owed 5.00
+line 345: exceeds balance 5.00
+line 346: fees owed 5.00
+returned ci W
+line 348: fees owed 5.00
+line 349: exceeds balance 5.00
+line 350: not borrowed
+report day 613
+member al owes 1.25 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.38 loans 0
+member du owes 5.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 3 shelf 3 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 5 shelf 5 loaned 0 aside 0 queue 0
+line 352: fees owed 5.00
+line 353: not borrowed
+line 354: fees owed 5.00
+line 355: not borrowed
+line 356: fees owed 5.00
+line 357: not borrowed
+line 358: exceeds balance 1.25
+line 359: not borrowed
+line 360: not borrowed
+added X copies 6
+line 362: fees owed 5.00
+line 363: not borrowed
+paid ci 0.69 balance 0.69
+line 365: bad command
+line 366: member exists bo
+line 367: fees owed 5.00
+line 368: exceeds balance 0.69
+line 369: not borrowed
+paid du 5.00 balance 0.00
+line 371: not borrowed
+line 372: available
+borrowed ci W due 635
+line 374: day out of order
+borrowed al W due 665
+joined cix limit 3
+line 377: not borrowed
+returned ci W fee 4.50
+borrowed du X due 668
+renewed du X due 670
+line 382: already borrowed
+renewed al W due 670
+line 384: fees owed 5.19
+line 385: fees owed 5.00
+line 386: already borrowed
+returned al W
+line 388: fees owed 5.00
+paid bo 5.00 balance 0.00
+returned du X
+borrowed al X due 676
+line 392: exceeds balance 5.19
+line 393: already borrowed
+returned al X
+line 395: fees owed 5.19
+line 396: not borrowed
+line 397: bad command
+line 398: not borrowed
+line 399: not borrowed
+line 400: not borrowed
+paid al 0.62 balance 0.63
+line 402: available
+line 403: available
+line 404: not borrowed
+borrowed bo W due 711
+line 406: member exists du
+renewed bo W due 719
+borrowed du X due 720
+renewed bo W due 720
+report day 706
+member al owes 0.63 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 720 renewals 2
+member box owes 0.00 loans 0
+member ci owes 5.19 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 720 renewals 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 3 shelf 3 loaned 0 aside 0 queue 0
+book W total 2 shelf 1 loaned 1 aside 0 queue 0
+book X total 6 shelf 5 loaned 1 aside 0 queue 0
+borrowed al W due 720
+returned al W
+returned bo W
+returned du X
+report day 706
+member al owes 0.63 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.19 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 3 shelf 3 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 6 shelf 6 loaned 0 aside 0 queue 0
+paid al 0.63 balance 0.00
+line 417: day out of order
+line 418: fees owed 5.19
+borrowed du X due 721
+line 420: exceeds balance 0.00
+line 421: available
+added NX copies 4
+paid ci 5.19 balance 0.00
+line 424: already borrowed
+line 425: exceeds balance 0.00
+line 426: overdue loan
+borrowed al W due 752
+borrowed bo W due 752
+reserved ci W position 1
+line 430: member exists cix
+line 431: already borrowed
+line 432: overdue loan
+line 433: unavailable
+borrowed ci X due 772
+line 435: exceeds balance 0.00
+line 436: exceeds balance 0.00
+line 437: exceeds balance 0.00
+line 438: exceeds balance 0.00
+line 439: exceeds balance 0.00
+line 440: overdue loan
+returned al W fee 5.00
+hold W for ci until 779
+line 442: overdue loan
+returned ci X fee 1.25
+expired W for ci
+line 445: overdue loan
+returned du X fee 5.00
+returned bo W fee 5.00
+line 448: fees owed 5.00
+line 449: not borrowed
+line 450: fees owed 5.00
+line 451: available
+line 452: fees owed 5.00
+line 453: available
+borrowed ci X due 831
+renewed ci X due 832
+returned ci X
+line 457: fees owed 5.00
+line 458: not borrowed
+line 459: fees owed 5.00
+line 460: not borrowed
+line 461: bad command
+borrowed ci X due 836
+line 463: member exists du
+line 464: fees owed 5.00
+report day 823
+member al owes 5.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 1
+loan ci X due 836 renewals 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 6 shelf 5 loaned 1 aside 0 queue 0
+line 466: limit reached
+line 467: fees owed 5.00
+line 468: member exists ci
+report day 823
+member al owes 5.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 1
+loan ci X due 836 renewals 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 6 shelf 5 loaned 1 aside 0 queue 0
+line 470: fees owed 5.00
+returned ci X
+added X copies 7
+paid al 5.00 balance 0.00
+paid bo 5.00 balance 0.00
+line 475: not borrowed
+line 476: available
+line 477: not borrowed
+report day 854
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+line 479: not borrowed
+report day 864
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 2 loaned 0 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+line 481: not borrowed
+line 482: not borrowed
+borrowed bo W due 905
+line 484: available
+paid du 2.50 balance 2.50
+report day 894
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 905 renewals 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 2.50 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 1 loaned 1 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+line 487: available
+renewed bo W due 909
+renewed bo W due 909
+line 490: bad command
+line 491: already borrowed
+report day 921
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 909 renewals 2
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 2.50 loans 0
+book NW total 1 shelf 1 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 1 loaned 1 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+added NW copies 2
+line 494: overdue loan
+returned bo W fee 3.75
+borrowed ci W due 939
+line 497: member exists box
+returned ci W
+borrowed ci W due 939
+line 500: available
+line 501: fees owed 3.75
+line 502: overdue loan
+line 503: overdue loan
+returned ci W fee 1.75
+line 505: not borrowed
+line 506: not borrowed
+line 507: not borrowed
+line 508: not borrowed
+line 509: not borrowed
+line 510: available
+paid ci 3.00 balance 0.00
+line 512: not borrowed
+borrowed du W due 964
+returned du W
+line 515: available
+borrowed ci X due 965
+returned ci X
+line 518: day out of order
+line 519: fees owed 3.75
+paid du 2.50 balance 0.00
+line 521: bad command
+line 522: not borrowed
+borrowed al W due 991
+report day 977
+member al owes 0.00 loans 1
+loan al W due 991 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 3.75 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+book NW total 2 shelf 2 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 1 loaned 1 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+returned al W
+line 526: available
+line 527: member exists al
+line 528: available
+line 529: fees owed 3.75
+line 530: not borrowed
+line 531: not borrowed
+borrowed al W due 993
+renewed al W due 993
+line 534: not borrowed
+report day 980
+member al owes 0.00 loans 1
+loan al W due 993 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 3.75 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+book NW total 2 shelf 2 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 2 shelf 1 loaned 1 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+paid bo 2.55 balance 1.20
+returned al W
+line 538: exceeds balance 1.20
+line 539: exceeds balance 1.20
+paid bo 1.20 balance 0.00
+borrowed al X due 997
+returned al X
+line 544: available
+borrowed al X due 999
+returned al X
+borrowed ci X due 999
+borrowed du X due 999
+line 549: already borrowed
+line 550: overdue loan
+line 551: overdue loan
+line 552: already borrowed
+borrowed al X due 1026
+line 554: overdue loan
+added W copies 3
+borrowed bo W due 1027
+line 557: exceeds balance 0.00
+returned ci X fee 3.75
+line 559: already borrowed
+line 560: overdue loan
+returned du X fee 4.25
+renewed al X due 1032
+line 563: available
+paid ci 1.49 balance 2.26
+returned al X
+returned bo W
+line 567: fees owed 4.25
+line 568: available
+line 569: not borrowed
+report day 1031
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 2.26 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.25 loans 0
+book NW total 2 shelf 2 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 3 shelf 3 loaned 0 aside 0 queue 0
+book X total 7 shelf 7 loaned 0 aside 0 queue 0
+line 571: fees owed 4.25
+paid du 0.93 balance 3.32
+line 573: not borrowed
+line 574: not borrowed
+line 575: not borrowed
+line 576: not borrowed
+borrowed bo W due 1050
+added X copies 8
+returned bo W fee 3.75
+paid ci 1.67 balance 0.59
+line 581: member exists al
+line 582: not borrowed
+line 583: member exists alx
+line 584: bad command
+line 585: not borrowed
+line 586: fees owed 3.32
+line 587: available
+added X copies 9
+line 589: available
+line 590: fees owed 3.32
+line 591: not borrowed
+borrowed ci W due 1117
+returned ci W
+line 594: fees owed 3.75
+line 595: not borrowed
+line 596: not borrowed
+line 597: not borrowed
+added W copies 4
+line 599: fees owed 3.32
+joined dux limit 3
+line 601: exceeds balance 3.32
+line 602: not borrowed
+line 603: not borrowed
+line 605: available
+line 606: available
+line 607: not borrowed
+line 608: available
+line 609: member exists ci
+line 610: fees owed 3.75
+line 611: fees owed 3.32
+line 613: not borrowed
+line 614: not borrowed
+borrowed al W due 1180
+line 616: fees owed 3.32
+renewed al W due 1180
+borrowed ci W due 1180
+paid bo 1.87 balance 1.88
+line 620: limit reached
+line 621: limit reached
+renewed al W due 1181
+line 623: fees owed 3.32
+borrowed bo W due 1181
+line 625: limit reached
+line 626: bad command
+renewed ci W due 1182
+line 628: already borrowed
+added W copies 5
+line 630: available
+line 631: already borrowed
+returned al W fee 5.00
+line 633: fees owed 3.32
+paid du 3.32 balance 0.00
+line 635: fees owed 5.00
+paid al 5.00 balance 0.00
+line 637: overdue loan
+borrowed al W due 1241
+line 639: exceeds balance 0.00
+line 640: overdue loan
+returned bo W fee 5.00
+line 642: fees owed 6.88
+line 643: overdue loan
+report day 1229
+member al owes 0.00 loans 1
+loan al W due 1241 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 6.88 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.59 loans 1
+loan ci W due 1182 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 2 shelf 2 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 5 shelf 3 loaned 2 aside 0 queue 0
+book X total 9 shelf 9 loaned 0 aside 0 queue 0
+line 645: available
+line 646: member exists cix
+paid bo 3.44 balance 3.44
+line 648: already borrowed
+line 649: fees owed 3.44
+report day 1257
+member al owes 0.00 loans 1
+loan al W due 1241 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 3.44 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.59 loans 1
+loan ci W due 1182 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 2 shelf 2 loaned 0 aside 0 queue 0
+book NX total 4 shelf 4 loaned 0 aside 0 queue 0
+book W total 5 shelf 3 loaned 2 aside 0 queue 0
+book X total 9 shelf 9 loaned 0 aside 0 queue 0
+line 652: not borrowed
+returned al W fee 4.25
+returned ci W fee 5.00
+line 655: fees owed 4.25
+line 656: fees owed 4.25
+paid al 4.25 balance 0.00
+line 658: not borrowed
+line 660: available
+line 661: not borrowed
+paid ci 5.59 balance 0.00
+borrowed ci W due 1279
+returned ci W
+line 665: not borrowed
+line 666: not borrowed
+line 667: fees owed 3.44
+added NW copies 3
+added X copies 10
+line 670: not borrowed
+added X copies 11
+borrowed ci W due 1283
+returned ci W
+line 674: exceeds balance 3.44
+line 675: exceeds balance 3.44
+borrowed al W due 1287
+line 677: exceeds balance 3.44
+borrowed du W due 1313
+line 679: fees owed 3.44
+added W copies 6
+paid bo 3.44 balance 0.00
+returned al W fee 4.25
+added NW copies 4
+borrowed bo W due 1335
+line 686: exceeds balance 4.25
+returned bo W
+returned du W fee 2.00
+paid du 1.00 balance 1.00
+paid du 1.00 balance 0.00
+line 691: not borrowed
+line 692: not borrowed
+line 693: not borrowed
+line 694: not borrowed
+line 695: bad command
+line 696: not borrowed
+line 697: exceeds balance 0.00
+line 698: exceeds balance 0.00
+borrowed bo W due 1359
+returned bo W
+borrowed du X due 1359
+added W copies 7
+returned du X fee 0.25
+line 705: not borrowed
+borrowed ci W due 1374
+line 707: exceeds balance 0.00
+line 708: not borrowed
+borrowed du W due 1374
+returned ci W
+renewed du W due 1374
+returned du W
+line 713: not borrowed
+paid al 2.12 balance 2.13
+line 715: not borrowed
+line 716: not borrowed
+borrowed ci W due 1388
+line 718: available
+line 719: available
+line 720: available
+returned ci W fee 2.75
+line 722: available
+borrowed ci W due 1413
+renewed ci W due 1413
+line 725: not borrowed
+returned ci W
+line 727: not borrowed
+line 728: member exists al
+line 729: not borrowed
+borrowed ci W due 1413
+line 731: day out of order
+line 732: exceeds balance 2.75
+borrowed al X due 1415
+paid ci 2.75 balance 0.00
+line 735: not borrowed
+line 736: not borrowed
+renewed al X due 1417
+added NX copies 5
+line 739: not borrowed
+line 740: exceeds balance 0.25
+line 741: limit reached
+line 742: available
+line 743: already borrowed
+returned al X
+borrowed bo W due 1422
+line 746: already borrowed
+report day 1411
+member al owes 2.13 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 1422 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 1413 renewals 0
+member cix owes 0.00 loans 0
+member du owes 0.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 4 shelf 4 loaned 0 aside 0 queue 0
+book NX total 5 shelf 5 loaned 0 aside 0 queue 0
+book W total 7 shelf 5 loaned 2 aside 0 queue 0
+book X total 11 shelf 11 loaned 0 aside 0 queue 0
+returned bo W
+line 750: not borrowed
+line 751: exceeds balance 0.00
+paid al 1.06 balance 1.07
+borrowed du W due 1426
+line 754: limit reached
+returned du W
+renewed ci W due 1427
+paid al 0.53 balance 0.54
+borrowed du W due 1427
+paid al 0.54 balance 0.00
+added X copies 12
+line 761: limit reached
+borrowed du X due 1429
+added NW copies 5
+report day 1415
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 1427 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.25 loans 2
+loan du W due 1427 renewals 0
+loan du X due 1429 renewals 0
+member dux owes 0.00 loans 0
+book NW total 5 shelf 5 loaned 0 aside 0 queue 0
+book NX total 5 shelf 5 loaned 0 aside 0 queue 0
+book W total 7 shelf 5 loaned 2 aside 0 queue 0
+book X total 12 shelf 11 loaned 1 aside 0 queue 0
+line 765: available
+renewed du W due 1430
+returned du W
+renewed du X due 1432
+returned du X
+borrowed al X due 1433
+line 771: day out of order
+borrowed du W due 1447
+returned du W
+line 775: already borrowed
+line 776: already borrowed
+report day 1435
+member al owes 0.00 loans 1
+loan al X due 1433 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 1427 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 5 shelf 5 loaned 0 aside 0 queue 0
+book NX total 5 shelf 5 loaned 0 aside 0 queue 0
+book W total 7 shelf 6 loaned 1 aside 0 queue 0
+book X total 12 shelf 11 loaned 1 aside 0 queue 0
+line 778: available
+borrowed bo W due 1450
+line 780: overdue loan
+line 781: available
+line 782: not borrowed
+returned ci W fee 2.25
+borrowed ci W due 1452
+report day 1438
+member al owes 0.00 loans 1
+loan al X due 1433 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 1450 renewals 0
+member box owes 0.00 loans 0
+member ci owes 2.25 loans 1
+loan ci W due 1452 renewals 0
+member cix owes 0.00 loans 0
+member du owes 0.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 5 shelf 5 loaned 0 aside 0 queue 0
+book NX total 5 shelf 5 loaned 0 aside 0 queue 0
+book W total 7 shelf 5 loaned 2 aside 0 queue 0
+book X total 12 shelf 11 loaned 1 aside 0 queue 0
+line 786: already borrowed
+line 787: available
+paid du 0.25 balance 0.00
+borrowed du X due 1453
+line 790: available
+line 791: available
+line 792: overdue loan
+line 794: already borrowed
+returned ci W fee 4.25
+returned du X fee 5.00
+line 797: overdue loan
+paid du 5.00 balance 0.00
+line 799: already borrowed
+returned bo W fee 5.00
+paid ci 3.25 balance 3.25
+line 802: member exists dux
+returned al X fee 5.00
+borrowed du W due 1510
+line 806: exceeds balance 0.00
+added NW copies 6
+returned du W
+added X copies 13
+line 810: fees owed 5.00
+paid al 5.00 balance 0.00
+line 812: bad command
+added W copies 8
+line 814: not borrowed
+line 815: exceeds balance 0.00
+line 816: not borrowed
+line 817: not borrowed
+line 818: not borrowed
+paid bo 5.00 balance 0.00
+paid ci 1.62 balance 1.63
+line 821: exceeds balance 0.00
+line 822: not borrowed
+borrowed du W due 1559
+borrowed al W due 1561
+borrowed bo W due 1562
+line 826: exceeds balance 1.63
+added W copies 9
+line 829: overdue loan
+line 830: exceeds balance 1.63
+line 831: available
+returned al W fee 5.00
+paid ci 1.63 balance 0.00
+added NX copies 6
+line 835: available
+returned du W fee 5.00
+line 837: available
+added X copies 14
+line 839: fees owed 5.00
+line 840: overdue loan
+paid du 2.50 balance 2.50
+line 842: available
+line 843: fees owed 5.00
+line 844: fees owed 5.00
+paid al 2.50 balance 2.50
+borrowed ci X due 1628
+returned bo W fee 5.00
+borrowed al W due 1628
+line 849: available
+returned ci X
+renewed al W due 1630
+returned al W
+borrowed al W due 1642
+paid bo 5.00 balance 0.00
+borrowed al X due 1644
+borrowed bo W due 1644
+line 857: day out of order
+borrowed ci W due 1652
+returned bo W
+renewed al X due 1653
+line 861: already borrowed
+returned ci W
+borrowed bo W due 1654
+renewed bo W due 1654
+borrowed ci X due 1654
+paid al 2.50 balance 0.00
+line 867: already borrowed
+line 868: already borrowed
+returned al W fee 0.25
+returned bo W
+line 871: already borrowed
+line 872: available
+borrowed al W due 1658
+paid al 0.25 balance 0.00
+returned al X
+borrowed al X due 1658
+returned al W
+line 878: member exists al
+line 879: already borrowed
+returned ci X
+borrowed al W due 1668
+renewed al W due 1670
+line 883: already borrowed
+line 884: already borrowed
+borrowed ci W due 1671
+line 886: exceeds balance 2.50
+line 887: already borrowed
+line 888: member exists cix
+line 889: already borrowed
+report day 1675
+member al owes 0.00 loans 2
+loan al W due 1670 renewals 1
+loan al X due 1658 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 1671 renewals 0
+member cix owes 0.00 loans 0
+member du owes 2.50 loans 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 9 shelf 7 loaned 2 aside 0 queue 0
+book X total 14 shelf 13 loaned 1 aside 0 queue 0
+line 891: already borrowed
+line 893: not borrowed
+returned al X fee 4.75
+line 895: not borrowed
+line 896: fees owed 4.75
+line 897: overdue loan
+line 898: overdue loan
+paid al 2.37 balance 2.38
+line 900: available
+returned al W fee 2.00
+line 902: overdue loan
+added W copies 10
+paid al 1.83 balance 2.55
+returned ci W fee 1.75
+borrowed al W due 1693
+returned al W
+line 909: exceeds balance 1.75
+paid al 2.55 balance 0.00
+line 911: not borrowed
+line 912: available
+line 913: available
+line 914: available
+line 915: not borrowed
+line 916: available
+line 917: available
+paid ci 1.75 balance 0.00
+line 919: not borrowed
+borrowed bo W due 1735
+renewed bo W due 1735
+paid du 2.50 balance 0.00
+line 924: not borrowed
+line 925: available
+borrowed ci W due 1736
+line 927: not borrowed
+line 928: already borrowed
+added X copies 15
+borrowed du W due 1737
+returned du W
+returned ci W fee 3.50
+returned bo W fee 4.00
+added W copies 11
+line 935: not borrowed
+borrowed du X due 1765
+returned du X
+line 938: fees owed 3.50
+line 940: fees owed 3.50
+line 941: fees owed 4.00
+line 942: available
+borrowed al W due 1804
+paid ci 3.50 balance 0.00
+report day 1790
+member al owes 0.00 loans 1
+loan al W due 1804 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 4.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 11 shelf 10 loaned 1 aside 0 queue 0
+book X total 15 shelf 15 loaned 0 aside 0 queue 0
+added X copies 16
+returned al W fee 2.75
+line 948: not borrowed
+line 949: available
+paid al 2.75 balance 0.00
+borrowed du W due 1849
+borrowed al W due 1849
+line 953: fees owed 4.00
+renewed al W due 1849
+line 955: available
+line 956: fees owed 4.00
+line 957: already borrowed
+returned du W
+returned al W
+line 960: available
+line 961: fees owed 4.00
+line 962: available
+line 963: not borrowed
+line 964: fees owed 4.00
+line 965: fees owed 4.00
+line 966: not borrowed
+borrowed ci W due 1861
+line 968: limit reached
+report day 1849
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 4.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 1861 renewals 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 11 shelf 10 loaned 1 aside 0 queue 0
+book X total 16 shelf 16 loaned 0 aside 0 queue 0
+line 971: available
+borrowed al W due 1868
+renewed ci W due 1868
+returned al W
+returned ci W
+paid bo 4.00 balance 0.00
+added W copies 12
+line 978: member exists al
+line 979: available
+line 980: available
+line 981: not borrowed
+borrowed ci W due 1873
+line 983: exceeds balance 0.00
+line 984: bad command
+line 985: bad command
+renewed ci W due 1877
+added X copies 17
+line 988: not borrowed
+line 989: exceeds balance 0.00
+returned ci W
+borrowed ci X due 1878
+line 993: limit reached
+line 994: exceeds balance 0.00
+borrowed du W due 1878
+line 996: limit reached
+returned du W
+line 998: exceeds balance 0.00
+line 999: day out of order
+returned ci X fee 5.00
+line 1001: available
+line 1002: not borrowed
+line 1003: not borrowed
+borrowed du W due 1922
+returned du W
+line 1006: not borrowed
+line 1007: not borrowed
+line 1008: fees owed 5.00
+borrowed du W due 1935
+line 1010: fees owed 5.00
+report day 1921
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 1935 renewals 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 12 shelf 11 loaned 1 aside 0 queue 0
+book X total 17 shelf 17 loaned 0 aside 0 queue 0
+line 1012: already borrowed
+line 1013: available
+line 1014: exceeds balance 5.00
+returned du W
+line 1016: available
+borrowed bo W due 1937
+paid ci 5.00 balance 0.00
+borrowed al X due 1948
+renewed bo W due 1948
+line 1021: exceeds balance 0.00
+renewed al X due 1949
+borrowed du X due 1949
+report day 1935
+member al owes 0.00 loans 1
+loan al X due 1949 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 1948 renewals 1
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 1949 renewals 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 12 shelf 11 loaned 1 aside 0 queue 0
+book X total 17 shelf 15 loaned 2 aside 0 queue 0
+line 1025: available
+added W copies 13
+line 1027: available
+line 1028: already borrowed
+line 1029: already borrowed
+renewed bo W due 1956
+line 1031: exceeds balance 0.00
+line 1032: already borrowed
+line 1033: member exists ci
+line 1034: exceeds balance 0.00
+report day 1944
+member al owes 0.00 loans 1
+loan al X due 1949 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 1956 renewals 2
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 1949 renewals 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 6 shelf 6 loaned 0 aside 0 queue 0
+book W total 13 shelf 12 loaned 1 aside 0 queue 0
+book X total 17 shelf 15 loaned 2 aside 0 queue 0
+line 1036: exceeds balance 0.00
+added NX copies 7
+returned al X
+line 1039: not borrowed
+line 1040: exceeds balance 0.00
+borrowed du W due 1958
+line 1042: already borrowed
+line 1043: already borrowed
+renewed du W due 1958
+line 1045: day out of order
+line 1046: available
+line 1047: exceeds balance 0.00
+line 1048: day out of order
+line 1049: overdue loan
+returned bo W fee 4.75
+returned du W fee 4.25
+line 1052: exceeds balance 4.25
+line 1053: fees owed 4.25
+line 1054: already borrowed
+line 1055: member exists dux
+line 1056: available
+line 1057: exceeds balance 4.75
+line 1058: fees owed 4.25
+line 1059: fees owed 4.75
+line 1060: fees owed 4.75
+line 1061: fees owed 4.75
+line 1062: fees owed 4.25
+line 1063: member exists du
+paid bo 4.75 balance 0.00
+line 1066: member exists alx
+line 1067: available
+line 1068: available
+line 1069: fees owed 4.25
+line 1070: available
+returned du X fee 5.00
+line 1072: not borrowed
+line 1073: exceeds balance 9.25
+line 1074: not borrowed
+report day 2048
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 9.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 7 shelf 7 loaned 0 aside 0 queue 0
+book W total 13 shelf 13 loaned 0 aside 0 queue 0
+book X total 17 shelf 17 loaned 0 aside 0 queue 0
+line 1076: not borrowed
+line 1077: not borrowed
+line 1078: not borrowed
+paid du 9.25 balance 0.00
+line 1080: not borrowed
+borrowed du X due 2077
+borrowed ci W due 2077
+line 1083: already borrowed
+line 1084: already borrowed
+line 1085: bad command
+borrowed bo W due 2079
+returned du X
+returned ci W
+returned bo W
+borrowed bo W due 2080
+line 1091: available
+borrowed du X due 2082
+renewed du X due 2082
+line 1094: exceeds balance 0.00
+line 1095: available
+returned du X
+line 1097: available
+borrowed al X due 2085
+line 1099: available
+returned al X
+line 1101: available
+line 1102: available
+renewed bo W due 2094
+borrowed bo X due 2094
+line 1105: available
+returned bo X
+line 1108: available
+line 1109: member exists du
+line 1110: exceeds balance 0.00
+line 1111: exceeds balance 0.00
+borrowed ci W due 2097
+renewed bo W due 2098
+line 1114: renewal limit
+returned bo W
+renewed ci W due 2098
+borrowed du X due 2100
+report day 2113
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 2098 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 2100 renewals 0
+member dux owes 0.00 loans 0
+book NW total 6 shelf 6 loaned 0 aside 0 queue 0
+book NX total 7 shelf 7 loaned 0 aside 0 queue 0
+book W total 13 shelf 12 loaned 1 aside 0 queue 0
+book X total 17 shelf 16 loaned 1 aside 0 queue 0
+line 1119: available
+borrowed al W due 2127
+line 1121: overdue loan
+returned al W
+line 1123: overdue loan
+line 1124: exceeds balance 0.00
+line 1125: available
+line 1126: available
+line 1127: already borrowed
+line 1128: available
+borrowed al X due 2129
+line 1130: already borrowed
+line 1131: member exists ci
+returned ci W fee 5.00
+returned du X fee 5.00
+line 1134: available
+added NW copies 7
+paid ci 2.50 balance 2.50
+borrowed ci W due 2144
+added NW copies 8
+line 1140: already borrowed
+line 1141: available
+renewed ci W due 2146
+returned al X fee 0.75
+returned ci W fee 3.25
+line 1145: not borrowed
+report day 2161
+member al owes 0.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.75 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 8 shelf 8 loaned 0 aside 0 queue 0
+book NX total 7 shelf 7 loaned 0 aside 0 queue 0
+book W total 13 shelf 13 loaned 0 aside 0 queue 0
+book X total 17 shelf 17 loaned 0 aside 0 queue 0
+line 1147: fees owed 5.75
+line 1148: fees owed 5.75
+line 1149: not borrowed
+line 1150: fees owed 5.75
+line 1151: not borrowed
+line 1152: fees owed 5.00
+borrowed bo W due 2222
+line 1154: not borrowed
+line 1155: fees owed 5.75
+line 1156: available
+returned bo W
+line 1158: not borrowed
+line 1159: not borrowed
+borrowed bo X due 2233
+returned bo X
+line 1162: not borrowed
+line 1164: not borrowed
+added W copies 14
+line 1166: fees owed 5.75
+line 1167: not borrowed
+borrowed bo W due 2260
+borrowed al W due 2260
+returned al W
+returned bo W
+borrowed al X due 2262
+line 1173: exceeds balance 0.75
+line 1174: not borrowed
+line 1175: fees owed 5.00
+borrowed bo X due 2263
+paid ci 1.84 balance 3.91
+line 1178: not borrowed
+renewed bo X due 2263
+renewed al X due 2263
+paid du 5.00 balance 0.00
+line 1182: already borrowed
+line 1183: available
+line 1184: member exists box
+added X copies 18
+line 1186: available
+line 1187: member exists dux
+line 1188: day out of order
+line 1190: fees owed 3.91
+borrowed du X due 2286
+line 1192: overdue loan
+line 1193: already borrowed
+returned al X fee 2.25
+returned du X
+line 1196: overdue loan
+returned bo X fee 2.50
+added NX copies 8
+paid ci 1.95 balance 1.96
+line 1200: member exists dux
+paid bo 1.25 balance 1.25
+line 1202: not borrowed
+line 1203: available
+line 1204: fees owed 3.00
+line 1205: fees owed 3.00
+line 1206: fees owed 3.00
+line 1207: not borrowed
+line 1208: available
+borrowed bo X due 2303
+line 1210: already borrowed
+renewed bo X due 2303
+line 1212: exceeds balance 1.96
+returned bo X
+line 1214: not borrowed
+line 1215: member exists al
+line 1216: available
+line 1217: fees owed 3.00
+line 1218: available
+line 1219: not borrowed
+line 1220: day out of order
+line 1221: not borrowed
+line 1222: not borrowed
+borrowed du W due 2310
+borrowed ci W due 2334
+returned ci W
+paid bo 1.25 balance 0.00
+returned du W fee 2.50
+line 1228: available
+line 1229: available
+line 1230: member exists alx
+line 1231: not borrowed
+line 1232: available
+paid al 1.50 balance 1.50
+line 1234: available
+line 1235: available
+line 1236: available
+borrowed du X due 2362
+borrowed ci W due 2362
+returned ci W
+borrowed bo X due 2363
+line 1241: already borrowed
+line 1242: overdue loan
+returned du X fee 1.50
+added X copies 19
+added NW copies 9
+line 1246: not borrowed
+line 1247: exceeds balance 1.50
+line 1248: fees owed 4.00
+line 1249: exceeds balance 1.96
+report day 2370
+member al owes 1.50 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo X due 2363 renewals 0
+member box owes 0.00 loans 0
+member ci owes 1.96 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 9 shelf 9 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 14 shelf 14 loaned 0 aside 0 queue 0
+book X total 19 shelf 18 loaned 1 aside 0 queue 0
+line 1251: fees owed 4.00
+line 1252: bad command
+line 1253: fees owed 4.00
+paid du 4.00 balance 0.00
+returned bo X fee 5.00
+line 1256: not borrowed
+line 1257: not borrowed
+line 1258: not borrowed
+line 1259: not borrowed
+borrowed du W due 2425
+line 1261: already borrowed
+returned du W
+borrowed ci W due 2446
+returned ci W
+line 1265: available
+borrowed du X due 2446
+renewed du X due 2447
+line 1268: available
+returned du X
+line 1270: not borrowed
+borrowed du X due 2448
+borrowed ci X due 2450
+line 1273: limit reached
+renewed du X due 2450
+line 1275: fees owed 5.00
+paid bo 5.00 balance 0.00
+renewed du X due 2460
+line 1278: already borrowed
+line 1279: limit reached
+returned ci X fee 0.75
+returned du X
+added W copies 15
+borrowed al W due 2467
+added NW copies 10
+line 1285: exceeds balance 1.50
+returned al W
+paid al 1.50 balance 0.00
+paid ci 2.71 balance 0.00
+line 1290: not borrowed
+borrowed du X due 2467
+line 1292: available
+line 1293: available
+line 1294: available
+returned du X
+line 1296: not borrowed
+borrowed al X due 2470
+borrowed du W due 2470
+borrowed al W due 2470
+returned du W
+renewed al W due 2471
+line 1302: available
+report day 2457
+member al owes 0.00 loans 2
+loan al W due 2471 renewals 1
+loan al X due 2470 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 15 shelf 14 loaned 1 aside 0 queue 0
+book X total 19 shelf 18 loaned 1 aside 0 queue 0
+line 1304: already borrowed
+borrowed bo W due 2472
+line 1306: member exists ci
+returned al W
+renewed bo W due 2473
+line 1309: exceeds balance 0.00
+line 1310: exceeds balance 0.00
+borrowed bo X due 2475
+line 1312: available
+line 1313: exceeds balance 0.00
+line 1314: exceeds balance 0.00
+line 1315: bad command
+returned al X
+line 1317: exceeds balance 0.00
+borrowed ci W due 2475
+line 1319: bad command
+line 1321: exceeds balance 0.00
+line 1322: already borrowed
+line 1323: already borrowed
+line 1324: bad command
+borrowed al W due 2475
+report day 2461
+member al owes 0.00 loans 1
+loan al W due 2475 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 2
+loan bo W due 2473 renewals 1
+loan bo X due 2475 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 2475 renewals 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 15 shelf 12 loaned 3 aside 0 queue 0
+book X total 19 shelf 18 loaned 1 aside 0 queue 0
+line 1327: available
+line 1328: already borrowed
+line 1329: limit reached
+borrowed du X due 2476
+borrowed al X due 2477
+returned bo X
+renewed ci W due 2479
+line 1334: exceeds balance 0.00
+line 1335: already borrowed
+line 1336: already borrowed
+borrowed bo X due 2480
+line 1338: already borrowed
+returned bo X
+added W copies 16
+line 1341: exceeds balance 0.00
+line 1342: exceeds balance 0.00
+line 1343: already borrowed
+line 1344: already borrowed
+report day 2474
+member al owes 0.00 loans 2
+loan al W due 2475 renewals 0
+loan al X due 2477 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 2473 renewals 1
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 2479 renewals 1
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 2476 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 16 shelf 13 loaned 3 aside 0 queue 0
+book X total 19 shelf 17 loaned 2 aside 0 queue 0
+added X copies 20
+returned du X
+line 1348: member exists du
+line 1349: already borrowed
+line 1350: overdue loan
+returned bo W fee 0.75
+returned ci W
+borrowed du W due 2490
+added W copies 17
+report day 2476
+member al owes 0.00 loans 2
+loan al W due 2475 renewals 0
+loan al X due 2477 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.75 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 2490 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 17 shelf 15 loaned 2 aside 0 queue 0
+book X total 20 shelf 19 loaned 1 aside 0 queue 0
+line 1356: already borrowed
+line 1357: available
+line 1358: already borrowed
+report day 2477
+member al owes 0.00 loans 2
+loan al W due 2475 renewals 0
+loan al X due 2477 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.75 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 2490 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 17 shelf 15 loaned 2 aside 0 queue 0
+book X total 20 shelf 19 loaned 1 aside 0 queue 0
+renewed du W due 2491
+added X copies 21
+line 1362: already borrowed
+line 1363: bad command
+line 1364: bad command
+returned al W fee 1.25
+line 1366: overdue loan
+added X copies 22
+line 1368: already borrowed
+paid al 0.62 balance 0.63
+borrowed ci X due 2520
+line 1371: day out of order
+line 1372: overdue loan
+line 1373: overdue loan
+returned al X fee 5.00
+line 1375: overdue loan
+line 1376: already borrowed
+returned du W fee 5.00
+line 1378: fees owed 5.00
+line 1379: already borrowed
+line 1380: fees owed 5.63
+line 1381: not borrowed
+line 1382: already borrowed
+line 1383: overdue loan
+line 1384: already borrowed
+borrowed bo W due 2566
+returned bo W
+returned ci X fee 5.00
+line 1388: fees owed 5.63
+line 1389: fees owed 5.00
+line 1390: fees owed 5.00
+line 1391: fees owed 5.63
+line 1392: not borrowed
+line 1393: not borrowed
+line 1394: not borrowed
+paid du 5.00 balance 0.00
+line 1396: fees owed 5.00
+line 1397: fees owed 5.63
+line 1398: not borrowed
+line 1399: exceeds balance 5.00
+borrowed bo W due 2582
+renewed bo W due 2583
+line 1402: fees owed 5.63
+renewed bo W due 2584
+returned bo W fee 3.00
+line 1405: fees owed 5.00
+paid ci 2.50 balance 2.50
+line 1407: exceeds balance 0.00
+line 1408: exceeds balance 5.63
+line 1409: not borrowed
+line 1410: not borrowed
+paid bo 1.87 balance 1.88
+added W copies 18
+line 1413: not borrowed
+line 1415: not borrowed
+line 1416: not borrowed
+line 1418: fees owed 5.63
+added X copies 23
+line 1420: not borrowed
+borrowed ci X due 2626
+returned ci X
+paid ci 2.50 balance 0.00
+line 1424: available
+borrowed du X due 2649
+borrowed du W due 2650
+returned du X
+line 1428: member exists dux
+paid bo 1.88 balance 0.00
+borrowed ci X due 2652
+added W copies 19
+renewed ci X due 2652
+line 1433: limit reached
+paid al 5.63 balance 0.00
+line 1435: not borrowed
+line 1436: available
+returned ci X fee 0.50
+borrowed bo W due 2668
+line 1439: not borrowed
+line 1440: already borrowed
+borrowed ci W due 2668
+line 1442: exceeds balance 0.50
+returned ci W
+line 1444: already borrowed
+borrowed bo X due 2675
+borrowed al W due 2675
+returned du W fee 2.75
+paid ci 0.25 balance 0.25
+report day 2663
+member al owes 0.00 loans 1
+loan al W due 2675 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 2
+loan bo W due 2668 renewals 0
+loan bo X due 2675 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 2.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 19 shelf 17 loaned 2 aside 0 queue 0
+book X total 23 shelf 22 loaned 1 aside 0 queue 0
+line 1450: already borrowed
+paid ci 0.25 balance 0.00
+renewed bo W due 2677
+line 1453: bad command
+line 1454: already borrowed
+line 1455: available
+returned bo W
+line 1457: already borrowed
+line 1458: exceeds balance 2.75
+paid du 1.37 balance 1.38
+line 1460: available
+returned al W
+paid du 1.38 balance 0.00
+borrowed al W due 2696
+line 1464: overdue loan
+line 1465: already borrowed
+returned bo X fee 1.75
+returned al W
+line 1468: exceeds balance 1.75
+borrowed al W due 2696
+paid bo 1.75 balance 0.00
+returned al W
+line 1472: not borrowed
+borrowed bo X due 2697
+borrowed al X due 2697
+borrowed al W due 2697
+line 1476: member exists bo
+returned al X
+line 1478: exceeds balance 0.00
+line 1479: exceeds balance 0.00
+line 1480: already borrowed
+renewed bo X due 2697
+borrowed bo W due 2697
+returned bo X
+borrowed du X due 2697
+line 1485: available
+line 1486: not borrowed
+line 1487: bad command
+line 1488: already borrowed
+line 1489: member exists bo
+report day 2683
+member al owes 0.00 loans 1
+loan al W due 2697 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 2697 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 2697 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 19 shelf 17 loaned 2 aside 0 queue 0
+book X total 23 shelf 22 loaned 1 aside 0 queue 0
+borrowed du W due 2697
+returned du X
+report day 2683
+member al owes 0.00 loans 1
+loan al W due 2697 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo W due 2697 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 2697 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 19 shelf 16 loaned 3 aside 0 queue 0
+book X total 23 shelf 23 loaned 0 aside 0 queue 0
+line 1494: overdue loan
+borrowed ci X due 2724
+added X copies 24
+renewed ci X due 2724
+returned du W fee 3.50
+line 1499: day out of order
+line 1500: available
+returned al W fee 4.50
+line 1502: fees owed 3.50
+line 1503: member exists alx
+returned bo W fee 5.00
+returned ci X
+line 1507: member exists dux
+line 1508: not borrowed
+line 1509: fees owed 4.50
+paid du 3.50 balance 0.00
+line 1511: member exists bo
+line 1512: not borrowed
+line 1514: not borrowed
+line 1515: not borrowed
+line 1516: fees owed 5.00
+borrowed ci X due 2745
+line 1518: fees owed 4.50
+line 1519: limit reached
+borrowed du W due 2755
+paid al 4.50 balance 0.00
+returned ci X
+paid bo 2.50 balance 2.50
+borrowed ci W due 2756
+renewed ci W due 2757
+line 1526: member exists bo
+line 1527: bad command
+paid bo 1.25 balance 1.25
+borrowed du X due 2757
+borrowed al X due 2759
+renewed du W due 2759
+line 1532: already borrowed
+borrowed bo X due 2759
+line 1534: bad command
+renewed al X due 2759
+borrowed al W due 2768
+line 1537: already borrowed
+line 1538: already borrowed
+paid bo 0.62 balance 0.63
+line 1540: already borrowed
+line 1541: already borrowed
+added W copies 20
+returned al X
+line 1544: available
+line 1545: bad command
+returned ci W fee 0.25
+renewed al W due 2772
+returned du W
+borrowed bo W due 2773
+line 1550: already borrowed
+line 1551: overdue loan
+line 1552: already borrowed
+paid bo 0.63 balance 0.00
+returned bo X fee 5.00
+report day 2786
+member al owes 0.00 loans 1
+loan al W due 2772 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 1
+loan bo W due 2773 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 2757 renewals 0
+member dux owes 0.00 loans 0
+book NW total 10 shelf 10 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 20 shelf 18 loaned 2 aside 0 queue 0
+book X total 24 shelf 23 loaned 1 aside 0 queue 0
+line 1557: overdue loan
+paid ci 0.12 balance 0.13
+line 1559: already borrowed
+line 1560: overdue loan
+added NW copies 11
+returned bo W fee 3.25
+borrowed ci W due 2800
+line 1564: overdue loan
+line 1565: overdue loan
+returned du X fee 5.00
+line 1567: overdue loan
+line 1568: not borrowed
+line 1569: available
+line 1570: exceeds balance 8.25
+line 1571: fees owed 5.00
+line 1572: member exists al
+line 1573: overdue loan
+line 1574: already borrowed
+line 1575: already borrowed
+returned ci W fee 5.00
+line 1577: available
+paid bo 8.25 balance 0.00
+line 1579: day out of order
+returned al W fee 5.00
+line 1581: fees owed 5.00
+line 1582: fees owed 5.00
+line 1583: fees owed 5.00
+paid du 5.00 balance 0.00
+line 1585: member exists dux
+line 1586: fees owed 5.13
+line 1587: not borrowed
+paid al 3.42 balance 1.58
+line 1589: not borrowed
+line 1590: not borrowed
+borrowed bo X due 2927
+paid ci 2.56 balance 2.57
+paid ci 2.57 balance 0.00
+borrowed ci W due 2940
+line 1596: already borrowed
+borrowed al X due 2941
+line 1598: already borrowed
+borrowed al W due 2942
+line 1600: member exists bo
+renewed ci W due 2943
+renewed al W due 2945
+line 1604: already borrowed
+line 1605: overdue loan
+returned ci W
+borrowed du W due 2948
+line 1608: not borrowed
+returned al W
+paid al 0.79 balance 0.79
+renewed al X due 2951
+returned du W fee 2.25
+returned bo X fee 5.00
+line 1614: exceeds balance 0.79
+line 1615: exceeds balance 2.25
+paid al 0.79 balance 0.00
+line 1617: overdue loan
+line 1618: available
+borrowed du X due 3018
+line 1620: already borrowed
+line 1621: already borrowed
+line 1622: fees owed 5.00
+added X copies 25
+line 1624: fees owed 5.00
+borrowed ci W due 3020
+line 1626: already borrowed
+renewed ci W due 3025
+added X copies 26
+line 1629: available
+line 1630: exceeds balance 5.00
+borrowed du W due 3029
+line 1632: already borrowed
+line 1633: fees owed 5.00
+line 1634: overdue loan
+line 1635: already borrowed
+line 1636: already borrowed
+line 1637: overdue loan
+returned ci W fee 5.00
+returned du X fee 5.00
+paid du 7.25 balance 0.00
+line 1641: fees owed 5.00
+line 1642: fees owed 5.00
+line 1643: exceeds balance 0.00
+line 1645: not borrowed
+added X copies 27
+line 1647: day out of order
+line 1648: available
+returned du W fee 5.00
+returned al X fee 5.00
+line 1651: fees owed 5.00
+line 1652: not borrowed
+paid bo 4.21 balance 0.79
+line 1654: not borrowed
+line 1655: not borrowed
+line 1656: member exists bo
+report day 3064
+member al owes 5.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.79 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 20 shelf 20 loaned 0 aside 0 queue 0
+book X total 27 shelf 27 loaned 0 aside 0 queue 0
+line 1658: not borrowed
+line 1659: bad command
+line 1660: fees owed 5.00
+line 1661: fees owed 5.00
+paid ci 2.50 balance 2.50
+line 1663: fees owed 5.00
+line 1664: fees owed 5.00
+paid du 3.92 balance 1.08
+line 1666: not borrowed
+line 1667: available
+borrowed ci W due 3119
+line 1669: not borrowed
+line 1670: member exists du
+line 1671: exceeds balance 0.79
+renewed ci W due 3119
+renewed ci W due 3119
+line 1674: fees owed 5.00
+line 1675: available
+line 1676: available
+line 1677: renewal limit
+line 1678: not borrowed
+borrowed du X due 3122
+borrowed du W due 3123
+paid du 0.02 balance 1.06
+line 1682: already borrowed
+paid du 1.06 balance 0.00
+line 1684: available
+line 1685: exceeds balance 0.79
+added X copies 28
+line 1687: fees owed 5.00
+borrowed bo X due 3133
+line 1689: exceeds balance 2.50
+returned ci W fee 0.25
+returned bo X
+borrowed ci W due 3142
+borrowed bo X due 3142
+line 1694: day out of order
+line 1695: overdue loan
+returned bo X fee 2.50
+line 1697: already borrowed
+returned ci W fee 2.50
+line 1699: fees owed 3.29
+returned du W fee 5.00
+added W copies 21
+returned du X fee 5.00
+line 1703: fees owed 10.00
+line 1704: fees owed 3.29
+added X copies 29
+line 1706: fees owed 10.00
+line 1707: fees owed 3.29
+line 1708: not borrowed
+line 1709: fees owed 5.00
+line 1710: not borrowed
+line 1711: fees owed 10.00
+line 1712: fees owed 5.25
+line 1713: fees owed 3.29
+line 1715: fees owed 3.29
+line 1716: fees owed 3.29
+line 1717: fees owed 5.25
+line 1718: fees owed 5.25
+line 1719: not borrowed
+line 1720: not borrowed
+line 1721: exceeds balance 5.00
+line 1722: not borrowed
+added X copies 30
+line 1724: fees owed 3.29
+paid al 2.30 balance 2.70
+borrowed al W due 3218
+line 1727: already borrowed
+line 1728: fees owed 3.29
+renewed al W due 3218
+renewed al W due 3218
+report day 3205
+member al owes 2.70 loans 1
+loan al W due 3218 renewals 2
+member alx owes 0.00 loans 0
+member bo owes 3.29 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 10.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 21 shelf 20 loaned 1 aside 0 queue 0
+book X total 30 shelf 30 loaned 0 aside 0 queue 0
+line 1732: fees owed 5.25
+line 1733: member exists cix
+line 1734: fees owed 5.25
+paid du 10.00 balance 0.00
+line 1737: fees owed 3.29
+line 1738: fees owed 5.25
+line 1739: available
+line 1740: fees owed 3.29
+line 1741: fees owed 3.29
+line 1743: already borrowed
+line 1744: exceeds balance 2.70
+line 1745: exceeds balance 2.70
+line 1747: fees owed 3.29
+line 1748: fees owed 5.25
+added W copies 22
+returned al W fee 5.00
+line 1752: not borrowed
+borrowed du W due 3260
+line 1754: fees owed 7.70
+returned du W
+line 1756: fees owed 3.29
+line 1757: not borrowed
+line 1758: fees owed 5.25
+line 1759: fees owed 5.25
+paid bo 0.48 balance 2.81
+line 1761: available
+line 1762: not borrowed
+report day 3282
+member al owes 7.70 loans 0
+member alx owes 0.00 loans 0
+member bo owes 2.81 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 22 shelf 22 loaned 0 aside 0 queue 0
+book X total 30 shelf 30 loaned 0 aside 0 queue 0
+line 1764: fees owed 7.70
+line 1765: day out of order
+paid al 7.70 balance 0.00
+line 1767: not borrowed
+line 1768: available
+line 1769: member exists du
+line 1771: not borrowed
+line 1772: available
+line 1773: member exists bo
+line 1774: fees owed 5.25
+borrowed al X due 3300
+returned al X
+line 1777: not borrowed
+line 1778: available
+line 1779: not borrowed
+line 1780: fees owed 5.25
+line 1781: not borrowed
+added X copies 31
+line 1783: not borrowed
+line 1784: available
+line 1785: bad command
+line 1786: not borrowed
+line 1787: exceeds balance 5.25
+line 1788: member exists dux
+line 1789: fees owed 5.25
+line 1790: available
+added W copies 23
+line 1792: available
+line 1793: member exists cix
+line 1794: not borrowed
+line 1795: exceeds balance 5.25
+line 1796: not borrowed
+line 1797: available
+paid bo 1.40 balance 1.41
+line 1799: available
+line 1800: available
+line 1801: day out of order
+line 1802: not borrowed
+report day 3373
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 1.41 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 23 shelf 23 loaned 0 aside 0 queue 0
+book X total 31 shelf 31 loaned 0 aside 0 queue 0
+line 1804: fees owed 5.25
+line 1805: available
+line 1806: not borrowed
+borrowed bo W due 3401
+line 1808: available
+returned bo W
+line 1810: fees owed 5.25
+line 1811: not borrowed
+borrowed bo W due 3401
+renewed bo W due 3401
+paid bo 0.70 balance 0.71
+report day 3413
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.71 loans 1
+loan bo W due 3401 renewals 1
+member box owes 0.00 loans 0
+member ci owes 5.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 23 shelf 22 loaned 1 aside 0 queue 0
+book X total 31 shelf 31 loaned 0 aside 0 queue 0
+line 1816: overdue loan
+borrowed al X due 3429
+line 1818: overdue loan
+line 1819: fees owed 5.25
+line 1820: available
+added X copies 32
+returned bo W fee 3.75
+line 1824: fees owed 5.25
+line 1825: fees owed 4.46
+line 1826: fees owed 5.25
+line 1827: exceeds balance 0.00
+line 1828: already borrowed
+line 1829: exceeds balance 5.25
+borrowed du X due 3435
+line 1831: exceeds balance 0.00
+line 1832: fees owed 4.46
+renewed al X due 3439
+renewed al X due 3439
+line 1836: renewal limit
+line 1837: renewal limit
+returned al X
+line 1839: fees owed 4.46
+returned du X fee 0.75
+borrowed al X due 3454
+returned al X
+line 1844: fees owed 5.25
+line 1845: not borrowed
+paid bo 4.46 balance 0.00
+line 1847: exceeds balance 5.25
+paid ci 0.24 balance 5.01
+borrowed du W due 3456
+line 1850: fees owed 5.01
+line 1851: exceeds balance 0.75
+paid ci 5.01 balance 0.00
+report day 3443
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.75 loans 1
+loan du W due 3456 renewals 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 23 shelf 22 loaned 1 aside 0 queue 0
+book X total 32 shelf 32 loaned 0 aside 0 queue 0
+returned du W
+line 1855: not borrowed
+line 1856: available
+line 1857: not borrowed
+borrowed al X due 3458
+line 1859: already borrowed
+borrowed al W due 3459
+returned al X
+line 1862: exceeds balance 0.00
+renewed al W due 3459
+line 1864: available
+paid du 0.75 balance 0.00
+borrowed ci W due 3470
+borrowed bo W due 3470
+renewed ci W due 3471
+returned bo W
+line 1870: exceeds balance 0.00
+returned ci W fee 2.75
+returned al W fee 5.00
+borrowed du W due 3496
+line 1874: not borrowed
+added X copies 33
+renewed du W due 3498
+line 1877: already borrowed
+returned du W
+line 1879: not borrowed
+borrowed ci X due 3500
+line 1881: member exists cix
+borrowed du X due 3517
+returned du X
+line 1884: overdue loan
+paid al 5.00 balance 0.00
+returned ci X fee 2.25
+line 1888: not borrowed
+line 1889: not borrowed
+report day 3513
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 23 shelf 23 loaned 0 aside 0 queue 0
+book X total 33 shelf 33 loaned 0 aside 0 queue 0
+line 1891: fees owed 5.00
+borrowed al W due 3529
+line 1894: not borrowed
+paid ci 3.40 balance 1.60
+returned al W fee 4.00
+line 1897: not borrowed
+line 1898: exceeds balance 0.00
+line 1899: not borrowed
+paid al 4.00 balance 0.00
+borrowed al W due 3560
+report day 3546
+member al owes 0.00 loans 1
+loan al W due 3560 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.60 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 11 shelf 11 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 23 shelf 22 loaned 1 aside 0 queue 0
+book X total 33 shelf 33 loaned 0 aside 0 queue 0
+borrowed al X due 3562
+returned al W
+line 1905: available
+line 1906: exceeds balance 0.00
+returned al X
+line 1908: available
+line 1909: member exists dux
+line 1910: member exists bo
+borrowed bo W due 3566
+returned bo W
+line 1913: available
+added W copies 24
+line 1915: not borrowed
+line 1916: member exists ci
+line 1917: exceeds balance 0.00
+borrowed ci X due 3567
+borrowed al X due 3567
+borrowed du W due 3567
+paid ci 1.60 balance 0.00
+returned ci X
+borrowed bo W due 3572
+line 1924: exceeds balance 0.00
+borrowed al W due 3572
+line 1926: exceeds balance 0.00
+line 1928: exceeds balance 0.00
+line 1929: already borrowed
+line 1930: member exists bo
+added NW copies 12
+line 1932: available
+renewed al W due 3575
+returned bo W
+borrowed ci W due 3577
+line 1936: already borrowed
+borrowed bo W due 3596
+line 1938: overdue loan
+line 1939: already borrowed
+returned bo W
+line 1941: overdue loan
+line 1942: already borrowed
+borrowed bo X due 3634
+line 1944: already borrowed
+returned ci W fee 5.00
+line 1946: already borrowed
+returned du W fee 5.00
+line 1948: not borrowed
+line 1949: overdue loan
+line 1950: fees owed 5.00
+line 1951: exceeds balance 0.00
+line 1952: not borrowed
+returned al X fee 5.00
+line 1955: fees owed 5.00
+paid du 5.00 balance 0.00
+returned al W fee 5.00
+line 1959: fees owed 5.00
+report day 3655
+member al owes 10.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo X due 3634 renewals 0
+member box owes 0.00 loans 0
+member ci owes 5.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 12 shelf 12 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 24 shelf 24 loaned 0 aside 0 queue 0
+book X total 33 shelf 32 loaned 1 aside 0 queue 0
+paid ci 5.00 balance 0.00
+line 1962: already borrowed
+line 1963: fees owed 10.00
+line 1964: fees owed 10.00
+returned bo X fee 5.00
+line 1966: fees owed 5.00
+line 1967: not borrowed
+line 1968: not borrowed
+report day 3659
+member al owes 10.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 12 shelf 12 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 24 shelf 24 loaned 0 aside 0 queue 0
+book X total 33 shelf 33 loaned 0 aside 0 queue 0
+added X copies 34
+borrowed du W due 3673
+paid al 5.00 balance 5.00
+line 1973: already borrowed
+line 1974: fees owed 5.00
+line 1975: fees owed 5.00
+line 1976: fees owed 5.00
+line 1977: fees owed 5.00
+added W copies 25
+paid al 5.00 balance 0.00
+borrowed al X due 3675
+line 1981: fees owed 5.00
+line 1982: overdue loan
+line 1983: already borrowed
+line 1984: overdue loan
+returned du W fee 4.50
+returned al X fee 4.00
+line 1987: not borrowed
+line 1988: not borrowed
+line 1989: exceeds balance 4.50
+line 1990: not borrowed
+line 1991: not borrowed
+line 1992: fees owed 5.00
+line 1993: fees owed 4.50
+report day 3698
+member al owes 4.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.50 loans 0
+member dux owes 0.00 loans 0
+book NW total 12 shelf 12 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 25 shelf 25 loaned 0 aside 0 queue 0
+book X total 34 shelf 34 loaned 0 aside 0 queue 0
+line 1995: fees owed 4.00
+line 1996: not borrowed
+added W copies 26
+line 1998: not borrowed
+line 1999: fees owed 5.00
+line 2000: not borrowed
+line 2001: fees owed 4.00
+line 2002: not borrowed
+line 2003: fees owed 5.00
+line 2004: not borrowed
+paid du 2.25 balance 2.25
+line 2006: fees owed 4.00
+line 2007: fees owed 4.00
+added W copies 27
+line 2010: not borrowed
+borrowed ci X due 3741
+line 2012: fees owed 5.00
+paid al 4.00 balance 0.00
+report day 3750
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci X due 3741 renewals 0
+member cix owes 0.00 loans 0
+member du owes 2.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 12 shelf 12 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 27 shelf 27 loaned 0 aside 0 queue 0
+book X total 34 shelf 33 loaned 1 aside 0 queue 0
+returned ci X fee 2.50
+line 2016: not borrowed
+line 2017: not borrowed
+line 2018: not borrowed
+line 2019: fees owed 5.00
+line 2020: available
+paid bo 5.00 balance 0.00
+borrowed al W due 3794
+renewed al W due 3794
+line 2024: already borrowed
+returned al W
+report day 3791
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 2.50 loans 0
+member cix owes 0.00 loans 0
+member du owes 2.25 loans 0
+member dux owes 0.00 loans 0
+book NW total 12 shelf 12 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 27 shelf 27 loaned 0 aside 0 queue 0
+book X total 34 shelf 34 loaned 0 aside 0 queue 0
+borrowed al X due 3815
+line 2028: overdue loan
+line 2029: available
+added NW copies 13
+borrowed ci X due 3842
+line 2032: available
+borrowed bo X due 3842
+line 2034: overdue loan
+line 2035: already borrowed
+line 2036: already borrowed
+line 2037: already borrowed
+line 2038: bad command
+line 2039: already borrowed
+returned al X fee 3.75
+line 2041: available
+line 2042: available
+line 2043: fees owed 3.75
+line 2044: limit reached
+line 2045: available
+line 2046: available
+line 2047: already borrowed
+returned ci X
+line 2049: not borrowed
+returned bo X
+added X copies 35
+paid ci 1.25 balance 1.25
+line 2053: not borrowed
+line 2054: not borrowed
+line 2055: exceeds balance 1.25
+line 2056: not borrowed
+line 2057: not borrowed
+line 2058: available
+added W copies 28
+line 2060: available
+line 2061: exceeds balance 2.25
+line 2062: not borrowed
+line 2063: not borrowed
+line 2064: exceeds balance 2.25
+line 2065: not borrowed
+line 2066: not borrowed
+line 2067: fees owed 3.75
+borrowed ci X due 3858
+borrowed bo X due 3858
+line 2070: limit reached
+borrowed du W due 3858
+line 2072: not borrowed
+returned bo X
+returned ci X
+returned du W
+borrowed ci W due 3861
+line 2077: fees owed 3.75
+returned ci W
+line 2079: not borrowed
+paid du 2.25 balance 0.00
+line 2081: fees owed 3.75
+line 2082: exceeds balance 3.75
+borrowed du X due 3864
+line 2084: available
+returned du X
+line 2086: not borrowed
+borrowed ci X due 3870
+returned ci X
+line 2089: member exists alx
+paid al 3.75 balance 0.00
+borrowed al W due 3907
+line 2092: member exists dux
+line 2093: member exists dux
+renewed al W due 3907
+report day 3895
+member al owes 0.00 loans 1
+loan al W due 3907 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 13 shelf 13 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 28 shelf 27 loaned 1 aside 0 queue 0
+book X total 35 shelf 35 loaned 0 aside 0 queue 0
+borrowed al X due 3910
+returned al X
+paid ci 1.25 balance 0.00
+borrowed bo W due 3911
+line 2101: bad command
+line 2102: available
+added X copies 36
+added W copies 29
+line 2105: overdue loan
+line 2106: bad command
+line 2107: exceeds balance 0.00
+line 2108: already borrowed
+line 2109: available
+line 2110: overdue loan
+line 2111: overdue loan
+line 2113: overdue loan
+added X copies 37
+line 2115: available
+borrowed ci X due 3937
+line 2117: overdue loan
+line 2118: exceeds balance 0.00
+returned ci X fee 2.25
+line 2120: exceeds balance 2.25
+line 2121: not borrowed
+line 2122: available
+line 2123: overdue loan
+paid ci 0.78 balance 1.47
+returned al W fee 5.00
+line 2126: already borrowed
+returned bo W fee 5.00
+line 2129: not borrowed
+borrowed du X due 3995
+returned du X
+added W copies 30
+line 2133: fees owed 5.00
+paid al 2.50 balance 2.50
+added W copies 31
+borrowed al X due 4014
+line 2138: fees owed 5.00
+renewed al X due 4014
+line 2140: not borrowed
+line 2141: available
+line 2142: available
+line 2143: fees owed 5.00
+returned al X
+borrowed du W due 4016
+paid ci 1.47 balance 0.00
+report day 4037
+member al owes 2.50 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 4016 renewals 0
+member dux owes 0.00 loans 0
+book NW total 13 shelf 13 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 31 shelf 30 loaned 1 aside 0 queue 0
+book X total 37 shelf 37 loaned 0 aside 0 queue 0
+returned du W fee 5.00
+line 2149: not borrowed
+line 2150: not borrowed
+line 2151: not borrowed
+paid du 3.36 balance 1.64
+report day 4040
+member al owes 2.50 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 1.64 loans 0
+member dux owes 0.00 loans 0
+book NW total 13 shelf 13 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 31 shelf 31 loaned 0 aside 0 queue 0
+book X total 37 shelf 37 loaned 0 aside 0 queue 0
+line 2154: not borrowed
+line 2155: not borrowed
+borrowed ci X due 4057
+renewed ci X due 4058
+line 2158: available
+paid al 1.25 balance 1.25
+line 2160: available
+line 2161: available
+report day 4060
+member al owes 1.25 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci X due 4058 renewals 1
+member cix owes 0.00 loans 0
+member du owes 1.64 loans 0
+member dux owes 0.00 loans 0
+book NW total 13 shelf 13 loaned 0 aside 0 queue 0
+book NX total 8 shelf 8 loaned 0 aside 0 queue 0
+book W total 31 shelf 31 loaned 0 aside 0 queue 0
+book X total 37 shelf 36 loaned 1 aside 0 queue 0
+line 2163: fees owed 5.00
+line 2164: available
+borrowed al W due 4078
+returned ci X fee 1.50
+borrowed du W due 4078
+renewed du W due 4078
+paid bo 5.00 balance 0.00
+paid al 0.62 balance 0.63
+borrowed bo X due 4078
+line 2172: available
+line 2173: already borrowed
+line 2174: bad command
+renewed du W due 4081
+line 2176: already borrowed
+returned du W
+returned bo X
+returned al W
+line 2182: not borrowed
+borrowed ci X due 4084
+paid ci 0.75 balance 0.75
+paid du 1.64 balance 0.00
+added NX copies 9
+line 2187: available
+paid ci 0.37 balance 0.38
+line 2189: overdue loan
+returned ci X fee 1.25
+line 2191: not borrowed
+line 2192: exceeds balance 0.63
+added NX copies 10
+line 2194: not borrowed
+borrowed bo W due 4107
+borrowed du X due 4107
+borrowed ci X due 4107
+line 2198: overdue loan
+paid ci 0.81 balance 0.82
+paid ci 0.82 balance 0.00
+returned ci X fee 5.00
+added NW copies 14
+returned bo W fee 5.00
+report day 4138
+member al owes 0.63 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 4107 renewals 0
+member dux owes 0.00 loans 0
+book NW total 14 shelf 14 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 31 shelf 31 loaned 0 aside 0 queue 0
+book X total 37 shelf 36 loaned 1 aside 0 queue 0
+returned du X fee 5.00
+line 2206: bad command
+line 2207: not borrowed
+line 2208: not borrowed
+line 2209: fees owed 5.00
+paid bo 4.02 balance 0.98
+line 2211: fees owed 5.00
+line 2212: fees owed 5.00
+paid ci 4.18 balance 0.82
+line 2214: member exists dux
+line 2215: available
+line 2216: available
+added W copies 32
+line 2219: member exists dux
+line 2220: not borrowed
+line 2221: not borrowed
+line 2222: member exists dux
+line 2223: not borrowed
+borrowed bo W due 4201
+line 2225: fees owed 5.00
+returned bo W
+line 2227: not borrowed
+line 2228: not borrowed
+line 2229: available
+line 2230: fees owed 5.00
+borrowed al X due 4205
+borrowed al W due 4206
+line 2233: available
+borrowed ci W due 4206
+added X copies 38
+paid du 5.00 balance 0.00
+returned ci W
+line 2238: available
+returned al W fee 1.50
+borrowed bo X due 4226
+returned bo X
+borrowed du W due 4226
+line 2243: member exists bo
+line 2244: overdue loan
+returned al X fee 5.00
+renewed du W due 4240
+report day 4226
+member al owes 7.13 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.98 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.82 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du W due 4240 renewals 1
+member dux owes 0.00 loans 0
+book NW total 14 shelf 14 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 32 shelf 31 loaned 1 aside 0 queue 0
+book X total 38 shelf 38 loaned 0 aside 0 queue 0
+renewed du W due 4240
+line 2249: fees owed 7.13
+borrowed ci W due 4240
+line 2251: bad command
+line 2252: already borrowed
+line 2253: fees owed 7.13
+paid ci 0.82 balance 0.00
+added W copies 33
+returned ci W
+borrowed ci W due 4244
+line 2258: member exists du
+paid al 3.56 balance 3.57
+line 2260: day out of order
+borrowed bo X due 4268
+line 2262: bad command
+line 2263: member exists dux
+line 2264: overdue loan
+line 2265: available
+line 2266: fees owed 3.57
+paid bo 0.49 balance 0.49
+returned ci W fee 5.00
+line 2269: overdue loan
+line 2270: available
+line 2271: fees owed 5.00
+line 2272: day out of order
+line 2273: overdue loan
+returned du W fee 5.00
+added W copies 34
+line 2276: overdue loan
+line 2277: fees owed 5.00
+line 2278: member exists bo
+paid bo 0.49 balance 0.00
+paid ci 2.75 balance 2.25
+report day 4296
+member al owes 3.57 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo X due 4268 renewals 0
+member box owes 0.00 loans 0
+member ci owes 2.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 14 shelf 14 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 34 shelf 34 loaned 0 aside 0 queue 0
+book X total 38 shelf 37 loaned 1 aside 0 queue 0
+paid al 1.78 balance 1.79
+borrowed al W due 4310
+paid ci 0.84 balance 1.41
+returned bo X fee 5.00
+returned al W
+line 2287: not borrowed
+borrowed ci X due 4313
+borrowed al W due 4314
+returned al W
+renewed ci X due 4314
+renewed ci X due 4314
+line 2293: already borrowed
+returned ci X
+line 2295: not borrowed
+borrowed al X due 4328
+line 2297: already borrowed
+added X copies 39
+added W copies 35
+borrowed ci W due 4331
+returned al X
+returned ci W
+line 2303: fees owed 5.00
+line 2304: fees owed 5.00
+line 2305: not borrowed
+line 2306: available
+borrowed al W due 4333
+paid ci 1.41 balance 0.00
+line 2309: fees owed 5.00
+returned al W
+line 2311: not borrowed
+line 2312: not borrowed
+line 2313: not borrowed
+borrowed al X due 4336
+line 2315: available
+line 2316: fees owed 5.00
+line 2317: member exists al
+line 2318: fees owed 5.00
+line 2319: available
+paid du 2.50 balance 2.50
+returned al X fee 4.00
+line 2323: fees owed 5.00
+line 2324: not borrowed
+line 2325: available
+line 2326: fees owed 5.79
+line 2327: exceeds balance 5.79
+line 2328: not borrowed
+borrowed ci X due 4384
+line 2330: member exists dux
+returned ci X
+line 2334: exceeds balance 5.79
+line 2335: available
+line 2336: day out of order
+line 2337: not borrowed
+line 2338: fees owed 5.79
+line 2339: not borrowed
+line 2340: fees owed 5.00
+line 2341: fees owed 5.00
+line 2342: not borrowed
+added NW copies 15
+paid al 4.08 balance 1.71
+line 2345: not borrowed
+line 2346: not borrowed
+line 2347: bad command
+line 2348: not borrowed
+line 2349: not borrowed
+paid du 2.50 balance 0.00
+added W copies 36
+line 2352: not borrowed
+report day 4426
+member al owes 1.71 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 15 shelf 15 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 36 shelf 36 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+added W copies 37
+line 2355: available
+line 2356: available
+line 2357: not borrowed
+line 2358: not borrowed
+line 2359: day out of order
+line 2360: fees owed 5.00
+line 2361: fees owed 5.00
+line 2362: not borrowed
+line 2363: bad command
+borrowed al X due 4447
+returned al X
+line 2366: not borrowed
+line 2367: not borrowed
+borrowed al W due 4449
+borrowed ci X due 4449
+line 2370: already borrowed
+renewed ci X due 4449
+line 2372: day out of order
+borrowed al X due 4452
+returned ci X
+returned al W fee 1.50
+line 2376: fees owed 3.21
+line 2377: not borrowed
+report day 4455
+member al owes 3.21 loans 1
+loan al X due 4452 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 15 shelf 15 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 38 loaned 1 aside 0 queue 0
+line 2379: fees owed 3.21
+line 2380: fees owed 3.21
+returned al X fee 1.25
+line 2382: fees owed 4.46
+line 2383: fees owed 5.00
+borrowed du X due 4497
+returned du X
+borrowed ci W due 4499
+renewed ci W due 4500
+added NW copies 16
+returned ci W
+line 2391: fees owed 4.46
+line 2392: not borrowed
+line 2393: fees owed 5.00
+borrowed ci W due 4500
+returned ci W
+report day 4524
+member al owes 4.46 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 16 shelf 16 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2397: not borrowed
+line 2398: bad command
+line 2399: available
+line 2400: not borrowed
+line 2401: not borrowed
+line 2402: not borrowed
+line 2403: fees owed 5.00
+line 2404: fees owed 4.46
+line 2405: exceeds balance 0.00
+line 2406: fees owed 5.00
+line 2407: not borrowed
+line 2408: not borrowed
+line 2409: fees owed 4.46
+line 2410: not borrowed
+line 2411: exceeds balance 4.46
+line 2412: fees owed 5.00
+line 2413: fees owed 4.46
+line 2414: available
+line 2415: not borrowed
+line 2416: fees owed 4.46
+paid al 4.46 balance 0.00
+line 2418: not borrowed
+line 2419: fees owed 5.00
+borrowed al X due 4607
+line 2421: available
+borrowed ci W due 4607
+returned ci W fee 0.50
+report day 4609
+member al owes 0.00 loans 1
+loan al X due 4607 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.50 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 16 shelf 16 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 38 loaned 1 aside 0 queue 0
+line 2425: already borrowed
+line 2426: exceeds balance 0.50
+line 2427: day out of order
+returned al X fee 3.25
+line 2429: not borrowed
+paid al 3.25 balance 0.00
+line 2431: not borrowed
+borrowed al X due 4635
+paid ci 0.50 balance 0.00
+line 2434: fees owed 5.00
+renewed al X due 4636
+returned al X fee 0.50
+line 2437: not borrowed
+paid al 0.50 balance 0.00
+line 2439: not borrowed
+line 2440: not borrowed
+line 2441: not borrowed
+line 2442: not borrowed
+line 2443: not borrowed
+line 2444: not borrowed
+borrowed du X due 4667
+line 2446: fees owed 5.00
+renewed du X due 4668
+returned du X
+line 2449: not borrowed
+borrowed al X due 4668
+borrowed ci X due 4668
+line 2452: fees owed 5.00
+returned al X
+line 2454: member exists box
+line 2455: available
+borrowed du X due 4670
+line 2457: available
+renewed du X due 4670
+line 2459: already borrowed
+renewed ci X due 4671
+line 2461: limit reached
+borrowed al W due 4676
+returned al W
+line 2464: overdue loan
+returned du X fee 5.00
+line 2466: fees owed 5.00
+line 2467: overdue loan
+line 2468: overdue loan
+line 2469: already borrowed
+line 2470: fees owed 5.00
+report day 4694
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci X due 4671 renewals 1
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 16 shelf 16 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 38 loaned 1 aside 0 queue 0
+line 2472: fees owed 5.00
+line 2473: fees owed 5.00
+line 2474: overdue loan
+borrowed al W due 4710
+renewed al W due 4711
+borrowed al X due 4713
+line 2478: fees owed 5.00
+report day 4702
+member al owes 0.00 loans 2
+loan al W due 4711 renewals 1
+loan al X due 4713 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci X due 4671 renewals 1
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 16 shelf 16 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 36 loaned 1 aside 0 queue 0
+book X total 39 shelf 37 loaned 2 aside 0 queue 0
+line 2480: already borrowed
+returned al X
+returned ci X fee 5.00
+line 2483: member exists ci
+line 2484: already borrowed
+returned al W fee 3.75
+line 2486: bad command
+line 2487: fees owed 5.00
+line 2488: member exists cix
+line 2489: fees owed 5.00
+line 2490: not borrowed
+line 2491: fees owed 5.00
+line 2492: not borrowed
+line 2493: not borrowed
+line 2494: member exists alx
+line 2495: fees owed 5.00
+line 2496: fees owed 5.00
+line 2497: fees owed 5.00
+line 2498: fees owed 5.00
+line 2499: fees owed 3.75
+line 2500: fees owed 5.00
+line 2501: not borrowed
+paid ci 5.00 balance 0.00
+report day 4768
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 16 shelf 16 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2505: not borrowed
+line 2506: not borrowed
+line 2507: fees owed 5.00
+line 2509: not borrowed
+line 2510: fees owed 5.00
+line 2511: not borrowed
+line 2512: not borrowed
+line 2513: fees owed 5.00
+line 2514: not borrowed
+added NW copies 17
+line 2516: fees owed 5.00
+borrowed ci W due 4827
+line 2518: not borrowed
+returned ci W
+line 2520: bad command
+report day 4814
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2522: not borrowed
+line 2523: fees owed 3.75
+line 2524: fees owed 5.00
+line 2525: fees owed 3.75
+line 2526: not borrowed
+line 2527: fees owed 5.00
+line 2528: not borrowed
+line 2529: fees owed 5.00
+line 2530: not borrowed
+line 2531: not borrowed
+line 2532: bad command
+line 2533: bad command
+line 2534: not borrowed
+borrowed ci W due 4832
+line 2536: member exists ci
+line 2537: fees owed 3.75
+returned ci W
+line 2540: not borrowed
+line 2541: not borrowed
+line 2542: member exists du
+line 2543: fees owed 5.00
+line 2544: not borrowed
+line 2545: not borrowed
+line 2546: not borrowed
+line 2547: fees owed 3.75
+line 2548: not borrowed
+line 2549: member exists cix
+line 2550: available
+line 2551: not borrowed
+line 2552: available
+line 2554: fees owed 3.75
+line 2555: not borrowed
+borrowed ci X due 4837
+returned ci X
+line 2558: not borrowed
+line 2559: not borrowed
+line 2561: member exists cix
+line 2563: available
+report day 4827
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2565: not borrowed
+line 2566: member exists alx
+line 2567: not borrowed
+line 2568: exceeds balance 5.00
+line 2569: fees owed 5.00
+line 2570: not borrowed
+borrowed ci W due 4858
+line 2572: not borrowed
+report day 4844
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 4858 renewals 0
+member cix owes 0.00 loans 0
+member du owes 5.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 36 loaned 1 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2574: already borrowed
+line 2575: fees owed 5.00
+paid bo 5.00 balance 0.00
+paid du 5.00 balance 0.00
+line 2578: bad command
+line 2579: member exists dux
+line 2580: bad command
+line 2581: fees owed 3.75
+returned ci W fee 1.50
+line 2583: not borrowed
+borrowed bo W due 4880
+line 2585: not borrowed
+borrowed du X due 4910
+line 2587: fees owed 3.75
+line 2588: exceeds balance 0.00
+line 2589: overdue loan
+line 2590: overdue loan
+line 2591: day out of order
+line 2592: fees owed 3.75
+line 2593: already borrowed
+line 2594: already borrowed
+line 2595: overdue loan
+line 2596: exceeds balance 1.50
+returned bo W fee 5.00
+line 2598: fees owed 3.75
+line 2599: fees owed 3.75
+returned du X fee 4.75
+line 2601: fees owed 3.75
+line 2602: fees owed 5.00
+line 2603: bad command
+report day 4929
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.50 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 39 shelf 39 loaned 0 aside 0 queue 0
+line 2605: fees owed 4.75
+added X copies 40
+report day 4931
+member al owes 3.75 loans 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 1.50 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 10 shelf 10 loaned 0 aside 0 queue 0
+book W total 37 shelf 37 loaned 0 aside 0 queue 0
+book X total 40 shelf 40 loaned 0 aside 0 queue 0
+paid al 1.87 balance 1.88
+line 2610: not borrowed
+line 2612: not borrowed
+borrowed al X due 4947
+renewed al X due 4947
+renewed al X due 4947
+line 2617: overdue loan
+paid du 4.75 balance 0.00
+returned al X fee 5.00
+line 2620: fees owed 6.88
+line 2621: not borrowed
+line 2622: fees owed 6.88
+borrowed du X due 5030
+added NX copies 11
+returned du X
+line 2626: fees owed 5.00
+paid ci 0.75 balance 0.75
+line 2628: not borrowed
+paid bo 5.00 balance 0.00
+borrowed ci W due 5057
+borrowed bo X due 5057
+line 2632: already borrowed
+line 2633: already borrowed
+line 2634: not borrowed
+paid al 3.44 balance 3.44
+line 2636: overdue loan
+line 2637: overdue loan
+returned ci W fee 5.00
+line 2639: already borrowed
+line 2640: available
+line 2641: bad command
+paid al 3.44 balance 0.00
+line 2643: available
+returned bo X fee 5.00
+line 2645: not borrowed
+borrowed du X due 5097
+renewed du X due 5097
+line 2648: fees owed 5.75
+renewed du X due 5097
+line 2650: renewal limit
+line 2651: fees owed 5.00
+returned du X
+line 2653: fees owed 5.00
+borrowed al W due 5098
+line 2655: member exists box
+report day 5085
+member al owes 0.00 loans 1
+loan al W due 5098 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 5.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 5.75 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 37 shelf 36 loaned 1 aside 0 queue 0
+book X total 40 shelf 40 loaned 0 aside 0 queue 0
+line 2657: fees owed 5.00
+returned al W
+line 2659: day out of order
+line 2660: fees owed 5.75
+line 2661: fees owed 5.00
+borrowed al W due 5101
+renewed al W due 5101
+line 2664: available
+borrowed du W due 5101
+renewed du W due 5103
+line 2667: already borrowed
+returned du W
+line 2669: day out of order
+paid bo 5.00 balance 0.00
+line 2672: not borrowed
+line 2673: fees owed 5.75
+added W copies 38
+renewed al W due 5107
+line 2676: fees owed 5.75
+line 2677: overdue loan
+line 2678: available
+returned al W fee 1.50
+added X copies 41
+line 2681: exceeds balance 5.75
+line 2682: not borrowed
+line 2683: not borrowed
+borrowed al X due 5130
+returned al X
+line 2686: not borrowed
+line 2687: not borrowed
+line 2688: fees owed 5.75
+line 2689: not borrowed
+line 2690: not borrowed
+line 2691: fees owed 5.75
+line 2692: fees owed 5.75
+line 2693: not borrowed
+line 2694: not borrowed
+line 2695: exceeds balance 1.50
+paid al 1.50 balance 0.00
+borrowed bo W due 5134
+line 2698: available
+line 2699: member exists bo
+line 2700: available
+line 2702: not borrowed
+borrowed bo X due 5138
+renewed bo X due 5141
+returned bo W
+report day 5128
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo X due 5141 renewals 1
+member box owes 0.00 loans 0
+member ci owes 5.75 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 38 shelf 38 loaned 0 aside 0 queue 0
+book X total 41 shelf 40 loaned 1 aside 0 queue 0
+line 2708: not borrowed
+line 2709: day out of order
+line 2710: already borrowed
+line 2711: available
+borrowed al W due 5144
+returned al W
+paid ci 3.05 balance 2.70
+line 2715: available
+paid ci 2.70 balance 0.00
+line 2717: available
+added W copies 39
+returned bo X
+line 2720: available
+line 2721: available
+borrowed du X due 5182
+returned du X
+report day 5196
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 39 shelf 39 loaned 0 aside 0 queue 0
+book X total 41 shelf 41 loaned 0 aside 0 queue 0
+line 2725: not borrowed
+line 2726: exceeds balance 0.00
+borrowed ci W due 5213
+borrowed du X due 5213
+returned du X
+added W copies 40
+renewed ci W due 5213
+line 2732: available
+line 2733: available
+line 2734: available
+returned ci W
+line 2736: not borrowed
+borrowed bo W due 5216
+borrowed du X due 5217
+returned du X
+line 2740: already borrowed
+borrowed bo X due 5220
+returned bo W
+returned bo X
+line 2744: available
+line 2745: not borrowed
+borrowed bo W due 5222
+line 2747: available
+line 2748: exceeds balance 0.00
+line 2749: member exists ci
+line 2750: member exists al
+line 2751: already borrowed
+line 2752: exceeds balance 0.00
+borrowed du W due 5242
+renewed du W due 5244
+line 2755: available
+line 2756: bad command
+line 2757: exceeds balance 0.00
+line 2758: available
+line 2759: available
+line 2760: exceeds balance 0.00
+line 2761: bad command
+returned bo W fee 5.00
+line 2763: fees owed 5.00
+borrowed ci X due 5275
+line 2765: already borrowed
+line 2766: day out of order
+line 2767: overdue loan
+returned ci X
+line 2769: fees owed 5.00
+returned du W fee 4.75
+line 2771: not borrowed
+line 2772: not borrowed
+line 2773: not borrowed
+line 2775: not borrowed
+line 2776: fees owed 5.00
+line 2777: fees owed 4.75
+borrowed al W due 5297
+renewed al W due 5297
+paid bo 5.00 balance 0.00
+returned al W
+line 2782: not borrowed
+line 2783: member exists bo
+borrowed bo W due 5322
+line 2786: member exists bo
+added X copies 42
+borrowed bo X due 5335
+borrowed ci W due 5335
+line 2790: fees owed 4.75
+line 2791: fees owed 4.75
+borrowed al W due 5342
+line 2793: fees owed 4.75
+line 2794: overdue loan
+line 2795: exceeds balance 4.75
+returned ci W
+report day 5339
+member al owes 0.00 loans 1
+loan al W due 5342 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 2
+loan bo W due 5322 renewals 0
+loan bo X due 5335 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 38 loaned 2 aside 0 queue 0
+book X total 42 shelf 41 loaned 1 aside 0 queue 0
+line 2798: exceeds balance 0.00
+borrowed al X due 5353
+renewed al X due 5353
+line 2801: fees owed 4.75
+report day 5342
+member al owes 0.00 loans 2
+loan al W due 5342 renewals 0
+loan al X due 5353 renewals 1
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 2
+loan bo W due 5322 renewals 0
+loan bo X due 5335 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 38 loaned 2 aside 0 queue 0
+book X total 42 shelf 40 loaned 2 aside 0 queue 0
+line 2804: already borrowed
+added X copies 43
+returned bo X fee 2.00
+line 2807: overdue loan
+borrowed ci W due 5359
+returned al X
+returned bo W fee 5.00
+line 2811: fees owed 7.00
+line 2812: fees owed 4.75
+line 2813: available
+added X copies 44
+line 2815: member exists ci
+line 2816: already borrowed
+line 2817: fees owed 7.00
+line 2818: limit reached
+report day 5372
+member al owes 0.00 loans 1
+loan al W due 5342 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 7.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci W due 5359 renewals 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 38 loaned 2 aside 0 queue 0
+book X total 44 shelf 44 loaned 0 aside 0 queue 0
+returned ci W fee 3.75
+line 2821: overdue loan
+line 2822: already borrowed
+line 2823: fees owed 4.75
+line 2824: not borrowed
+line 2825: fees owed 3.75
+returned al W fee 5.00
+line 2827: exceeds balance 7.00
+line 2828: fees owed 3.75
+line 2829: exceeds balance 4.75
+line 2830: fees owed 4.75
+line 2831: not borrowed
+line 2832: not borrowed
+paid al 5.00 balance 0.00
+line 2834: fees owed 7.00
+line 2835: not borrowed
+line 2836: fees owed 4.75
+line 2837: not borrowed
+line 2838: not borrowed
+line 2839: fees owed 4.75
+line 2840: fees owed 4.75
+line 2841: not borrowed
+line 2842: not borrowed
+line 2843: not borrowed
+line 2844: fees owed 4.75
+line 2845: available
+borrowed al X due 5434
+line 2847: already borrowed
+line 2848: fees owed 7.00
+returned al X
+line 2850: fees owed 7.00
+report day 5425
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 7.00 loans 0
+member box owes 0.00 loans 0
+member ci owes 3.75 loans 0
+member cix owes 0.00 loans 0
+member du owes 4.75 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 40 loaned 0 aside 0 queue 0
+book X total 44 shelf 44 loaned 0 aside 0 queue 0
+line 2852: not borrowed
+line 2853: member exists alx
+line 2854: not borrowed
+line 2855: day out of order
+line 2856: exceeds balance 7.00
+line 2857: fees owed 4.75
+line 2858: fees owed 3.75
+line 2859: not borrowed
+borrowed al W due 5454
+line 2862: fees owed 3.75
+returned al W
+line 2864: not borrowed
+line 2865: exceeds balance 4.75
+line 2866: not borrowed
+line 2867: not borrowed
+line 2868: day out of order
+line 2869: fees owed 4.75
+line 2870: fees owed 3.75
+borrowed al W due 5494
+paid ci 3.75 balance 0.00
+line 2873: fees owed 4.75
+borrowed ci X due 5520
+paid bo 3.50 balance 3.50
+line 2876: not borrowed
+line 2877: already borrowed
+returned al W fee 5.00
+line 2879: fees owed 4.75
+line 2880: already borrowed
+line 2881: fees owed 5.00
+line 2882: overdue loan
+line 2883: overdue loan
+line 2884: overdue loan
+line 2885: fees owed 5.00
+line 2886: fees owed 4.75
+line 2887: already borrowed
+paid du 4.75 balance 0.00
+line 2889: overdue loan
+line 2890: fees owed 3.50
+returned ci X fee 3.25
+added X copies 45
+borrowed du W due 5548
+line 2894: member exists dux
+line 2895: fees owed 5.00
+line 2896: member exists box
+line 2897: fees owed 3.50
+line 2898: fees owed 5.00
+returned du W
+line 2900: fees owed 3.50
+report day 5536
+member al owes 5.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 3.50 loans 0
+member box owes 0.00 loans 0
+member ci owes 3.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 40 loaned 0 aside 0 queue 0
+book X total 45 shelf 45 loaned 0 aside 0 queue 0
+line 2902: fees owed 3.25
+line 2903: fees owed 3.25
+line 2904: fees owed 5.00
+line 2905: not borrowed
+line 2906: bad command
+line 2907: day out of order
+line 2909: not borrowed
+line 2910: not borrowed
+line 2911: fees owed 3.25
+line 2912: not borrowed
+borrowed du W due 5583
+line 2914: already borrowed
+line 2915: fees owed 3.50
+line 2916: fees owed 5.00
+added X copies 46
+renewed du W due 5583
+renewed du W due 5583
+line 2920: renewal limit
+line 2921: fees owed 5.00
+returned du W
+line 2923: fees owed 5.00
+line 2924: not borrowed
+line 2925: not borrowed
+line 2926: fees owed 3.25
+line 2927: not borrowed
+paid al 5.00 balance 0.00
+line 2929: available
+line 2930: not borrowed
+line 2931: not borrowed
+borrowed al W due 5611
+line 2933: fees owed 3.50
+returned al W
+borrowed al X due 5615
+returned al X
+borrowed al W due 5615
+line 2938: fees owed 3.25
+line 2939: fees owed 3.50
+borrowed du X due 5615
+line 2941: already borrowed
+borrowed du W due 5615
+line 2943: fees owed 3.50
+report day 5601
+member al owes 0.00 loans 1
+loan al W due 5615 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 3.50 loans 0
+member box owes 0.00 loans 0
+member ci owes 3.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 2
+loan du W due 5615 renewals 0
+loan du X due 5615 renewals 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 38 loaned 2 aside 0 queue 0
+book X total 46 shelf 45 loaned 1 aside 0 queue 0
+report day 5601
+member al owes 0.00 loans 1
+loan al W due 5615 renewals 0
+member alx owes 0.00 loans 0
+member bo owes 3.50 loans 0
+member box owes 0.00 loans 0
+member ci owes 3.25 loans 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 2
+loan du W due 5615 renewals 0
+loan du X due 5615 renewals 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 38 loaned 2 aside 0 queue 0
+book X total 46 shelf 45 loaned 1 aside 0 queue 0
+line 2946: already borrowed
+line 2947: member exists alx
+returned du W
+paid ci 3.25 balance 0.00
+line 2950: fees owed 3.50
+line 2951: not borrowed
+returned du X
+returned al W
+paid bo 3.50 balance 0.00
+line 2955: exceeds balance 0.00
+line 2956: exceeds balance 0.00
+borrowed ci X due 5623
+borrowed bo X due 5623
+line 2959: available
+borrowed al W due 5643
+returned al W
+line 2962: member exists alx
+borrowed du X due 5671
+line 2964: already borrowed
+line 2965: exceeds balance 0.00
+line 2966: available
+line 2967: overdue loan
+line 2968: available
+report day 5672
+member al owes 0.00 loans 0
+member alx owes 0.00 loans 0
+member bo owes 0.00 loans 1
+loan bo X due 5623 renewals 0
+member box owes 0.00 loans 0
+member ci owes 0.00 loans 1
+loan ci X due 5623 renewals 0
+member cix owes 0.00 loans 0
+member du owes 0.00 loans 1
+loan du X due 5671 renewals 0
+member dux owes 0.00 loans 0
+book NW total 17 shelf 17 loaned 0 aside 0 queue 0
+book NX total 11 shelf 11 loaned 0 aside 0 queue 0
+book W total 40 shelf 40 loaned 0 aside 0 queue 0
+book X total 46 shelf 43 loaned 3 aside 0 queue 0
+returned ci X fee 5.00
+borrowed al X due 5686
+returned du X fee 0.25
+line 2973: member exists bo
+line 2974: member exists cix
+line 2975: already borrowed
+line 2976: available
+line 2977: available
+line 2978: bad command
+returned bo X fee 5.00
+added NX copies 12
+added W copies 41
+borrowed al W due 5691
+line 2983: already borrowed
+line 2984: already borrowed
+line 2985: already borrowed
+line 2986: available
+paid bo 5.00 balance 0.00
+added X copies 47
+added X copies 48
+borrowed bo X due 5698
+line 2991: already borrowed
+line 2992: already borrowed
+renewed al W due 5701
+renewed bo X due 5703
+added W copies 42
+paid ci 5.00 balance 0.00
+line 2997: available
+line 2998: member exists cix
+line 2999: available
+line 3000: already borrowed
+line 3001: available
+borrowed bo W due 5706
+line 3003: available
+line 3004: member exists dux
+returned al W fee 2.25
+line 3006: overdue loan

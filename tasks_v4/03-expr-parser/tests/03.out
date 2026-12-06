@@ -1,0 +1,40 @@
+error at column 7: unexpected end of input
+error at column 1: unexpected token ')'
+error at column 2: unexpected end of input
+error at column 1: unexpected token '='
+error at column 4: unexpected end of input
+error at column 1: unexpected token '='
+error at column 5: unexpected token '='
+error at column 2: unexpected token ')'
+error at column 3: unexpected token '('
+error at column 2: unexpected token '('
+error at column 2: unexpected end of input
+error at column 4: unexpected end of input
+error at column 3: unexpected end of input
+error at column 1: unexpected token '^'
+error at column 5: unexpected token '^'
+error at column 2: unexpected character '	'
+error at column 1: unexpected character '#'
+error at column 3: unexpected token '2'
+error at column 7: unexpected character '$'
+error at column 2: unexpected token 'x'
+error at column 4: unexpected token '='
+error at column 9: unexpected end of input
+error at column 2: unexpected token ')'
+error at column 7: unexpected token '*'
+error at column 9: unexpected token '('
+error at column 3: unexpected token 'y'
+error at column 4: unexpected token 'abc'
+error at column 6: unexpected end of input
+error at column 9: unexpected end of input
+error at column 4: unexpected end of input
+error at column 15: unexpected token ')'
+error at column 5: unexpected end of input
+error at column 12: unexpected token '34'
+error at column 3: unexpected token '='
+error at column 5: unexpected token '='
+error at column 4: unexpected token '='
+error at column 5: unexpected token '='
+error at column 1: unexpected character '@'
+error at column 6: unexpected character ';'
+error at column 2: unexpected character ','

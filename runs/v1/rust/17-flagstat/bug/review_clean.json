@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "17-flagstat",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.01711
+}

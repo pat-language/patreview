@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "07-bed-merge",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 30,
+   "explanation": "Merge condition uses `s < ce` but touching intervals (s == ce) must also merge per spec (`<=`). E.g. [100,250) and [250,300) are left unmerged, so Example 1 gives wrong output."
+  }
+ ],
+ "raw": "Line 30 uses `s < ce`, but the task says to merge when the next start is `<=` the current end, so touching intervals must merge too. With `s < ce`, `[1,5)` and `[5,8)` stay separate. Example 1 expects `chr1 100 300 3`, but this code would output `chr1 100 250 2` and `chr1 250 300 1`.\n\nEverything else matches the spec. The validation covers the tab count, empty chrom, spaces in chrom, digit-only start and end, and `start <= end`. Because `.isascii()` is checked and the input is decoded as ASCII, `isdigit` is safe. Sorting and the output format are also correct.\n\n```json\n{\"bugs\": [{\"line\": 30, \"explanation\": \"Merge condition uses `s < ce` but touching intervals (s == ce) must also merge per spec (`<=`). E.g. [100,250) and [250,300) are left unmerged, so Example 1 gives wrong output.\"}]}\n```",
+ "cost": 0.011928000000000001,
+ "found": true
+}

@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "20-mini-fs",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.0939731
+  }
+ ],
+ "ok": true,
+ "lines": [
+  243
+ ]
+}

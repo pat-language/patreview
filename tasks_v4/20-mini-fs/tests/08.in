@@ -1,0 +1,401 @@
+mkdir -p ./a/d
+ mkdir /a
+rm -r /a/f.txt
+ cd a/e
+rmdir /a/d/d
+mv  /a//d/g  /./a/d/c
+mv /a/d/c a
+ mkdir  a
+ cat  /
+ write a/d/a a-b
+ pwd
+mv /a /a/d
+write  a/f.txt
+rm  a/f.txt
+touch .
+mv . /a
+pwd
+ ls  .
+rm a/d
+cat  /a/d/e
+mv  a  a
+ cd  /a/d
+cat a
+write  /a/d  Hi  Hi  a-b  x
+ cat a
+cd /
+ mkdir  a
+ cp -r a ../..
+cp -r a/e .
+ cat /a/d/./a
+ls  a/a
+ cat a/d/a
+rmdir .
+touch .//a/g
+mkdir -p a/d/a/d/c
+cp -r a/b a/b
+cp -r a/d/g .
+ cat a/d/./a/f.txt/g
+write  a/d/a  Hi
+mkdir  -p  a/d/a
+cp -r /a/d/e a/g
+rm a
+ touch a/./d/c
+touch  a/d
+ rm ./d/g
+mv  /a/d/a  a/d
+cat /a//./d/a/a/g
+rmdir a/c
+cd a
+ cp ../ g
+mkdir /b
+ mkdir /a/c
+ cat g
+cd  d
+write a
+cd  /a/c
+ rm -r ../d/g
+cp  -r  /a  ..
+touch ../d/g
+cp -r /a/c /a/g/d/a
+pwd
+cd /
+cd  /a/c
+mkdir -p ../../e
+write ../c q
+write /a/d/c a-b !? !? x
+cp -r ../g ..//d/g/f.txt/a
+ pwd
+ rmdir  ../..
+mv .. /a/d/g
+mkdir -p /a/g
+mv /e/ /a/d/g
+cp -r .. ../d/b
+ pwd
+cp  ../../e/d/b  /
+ mkdir  -p  ../d/g
+touch  /a/d/d
+mv /a /./a/d/c
+ mv /a//./d/c ..//../b
+ mv ../.. ../d/g
+mkdir /b
+ mkdir .
+cp  ../../b/e  /a/c
+ ls ../d/g
+mv  a
+ rmdir  /
+mv /a/d/d ..
+ write /b/g 42
+ls
+mv  /..  ../d/a
+ touch ../d
+mkdir /a/c
+cp -r ..//d/d ../../a/f.txt/c
+ mv ./.. .
+mkdir -p ../../b/g
+mkdir
+ touch ../../b/c/e/e
+rm ../../a/d/g/g/a
+cp ../../b .././d/d
+mkdir /a/c/g
+ cd ../.././b
+mv  /b  ../a/d/a
+touch ../a/d/g/a/e
+mv ./../a/d/g .././e
+cp ..//./a/c ..
+mkdir /e
+cat  ../a/d/a
+ mv ../a/d/d ../e/g
+ mv  /a//g  /a/c/g
+ mv /a/d/f.txt g
+ write  ../a  hello
+pwd
+ls .
+cp -r /b ../a/c/g/g/e/b
+ write /a/c/g/g x x Hi q
+mv  /e  /b/g
+cp -r / /a/c/g/g
+mkdir -p /a/c/g
+ cd ./../a/d
+cat ../c/g/g
+ touch ..//./c/g/g
+mv . /a/c/d/b
+mkdir -p ../../b/f.txt/d
+cp -r /b /b//g
+mkdir  /b
+mkdir -p ../g
+touch  ../../b
+mkdir -p -p a
+mv /e/g /a/d
+ cd  ..
+mkdir  -p  /
+pwd
+write /e x 42 x
+cd  /b/f.txt/d
+ mv -r a b
+pwd
+pwd
+cp ../../.. ../../d
+rmdir ../../../a/c/g/
+mv  /b/f.txt  /b/f.txt
+write  ../../../a/d  Hi
+cp -r /b/g ../../../a
+rmdir d
+ cat /b/./c
+ mkdir ../../../a/./d/a
+cat /./b/c/d/e
+cat /a/c/g/a
+mv ../../a ..//../../a/d
+ cp  -r  ../../../a/g  ../../../a
+ls /
+ mkdir -p /a/d
+touch /a/c/g/g
+ mv /a/d ../../.././b/g
+write ../../../a/g !? x
+ mv  ../../../a/d/b  /a
+rmdir  ../..
+write
+touch  ../../../a/d/a
+write  ../../c/g/d  Hi  42  42
+rm  -r  /a/
+rmdir  /e
+touch ../../d
+ cp -r /b/./d .
+mv /b/f.txt/d/d /b/f.txt/a/g
+mv ../../.. d
+ mkdir ../e
+mv ../../d /b/g
+ cat  /b/c
+cp ./../.. e
+cat  /b/f.txt/d/g
+ls /./b/c/
+rmdir  ../../../c/b
+ mv  /b/./f.txt/d/./d  .
+mv /b/g e
+mkdir /
+ pwd
+cd /b/a
+mkdir -p /b/f.txt/d/f.txt/f.txt
+rm  /./b/f.txt/d/
+ mv ../f.txt /
+cat  e
+ rmdir .
+touch /b/f.txt/d/f.txt
+ pwd
+touch  .
+mkdir -p f.txt
+mv /b/f.txt/d/f.txt /b/./f.txt/d/e
+ mkdir
+cp /b/f.txt/d/f.txt/f.txt ../../f.txt
+cp f.txt//f.txt/f.txt d
+mv  /b  /b/f.txt/d
+write -r x
+cp -r ../../.. e
+ mkdir  -p  ../e/
+ pwd
+ mkdir f.txt/f.txt/c/c
+ cp  -r  /  /b/f.txt/d/./f.txt/f.txt/a
+ mv  /b/f.txt/e/e  /b/f.txt
+ ls /b/f.txt/d/f.txt/f.txt
+ mkdir e
+mv ..//../f.txt /..
+ cp  -r  /b/f.txt/d/f.txt/f.txt  /b/f.txt/./d/f.txt/f.txt/g
+mv /b/f.txt/d/f.txt/f.txt ../../..
+rm -r ../../
+ cat d
+cd ..//c
+cp -r /./b/f.txt/d/e e
+ pwd
+mkdir -p /./b/f.txt/b
+ cat  ../../../b/c/
+cp  ../../../f.txt  .
+ cp -r ../.. /b/f.txt/d
+touch  /b/f.txt/e
+ mv ../b .
+cp  -r  /../.  /b/f.txt/e
+ cat  d
+touch /b/f.txt/e
+cp -r ../.. ..//../a
+touch ../../../f.txt
+ mkdir ..//./..
+rm b/a
+ cat d
+ ls  ../../..
+ mkdir -p b/a
+ls
+cd ../d/b
+cp  -r  ../d  ../f.txt/d/g
+mkdir ../../e
+rm -r ../../..
+mkdir -p ../../../..
+cd .
+write /
+ pwd
+mkdir ..//../../../f.txt
+rmdir ..//../../..
+ cp  -r  ../../../../c  /f.txt/f.txt
+ pwd
+ touch  .././../../c/
+mv  /b/f.txt/d/d  ./a/b
+mv / /b/f.txt/d/e
+ mkdir -p ../../../e
+cat /b/f.txt/./d/e
+mv /b/f.txt/d/b/a/b /b/./f.txt/d/f.txt/e/d
+mkdir /..
+write .. q x hello hello
+mkdir .
+cp -r ../.. ../f.txt/f.txt
+cd /f.txt
+ ls ../b/f.txt/d/b
+mkdir ../b/f.txt/a
+ mv /b/f.txt/./d ../b
+cp  -r  .././b/f.txt/e  /b/e/
+ cp -r ..//b/f.txt/a /b/e/e
+pwd
+mv /b/d/f.txt/g ../b/d/f.txt
+cd ../b/d/f.txt/f.txt
+ cp -r ../b ../b/e
+pwd
+cat ../b/c
+cp -r ../b/d/b /b/c
+tree
+cp -r ../b/d /b/e/e/a
+mkdir .././b/d/d
+touch ../b/d/e
+cd  ../b/e/e/a/d/
+ cp f.txt /b/f.txt
+mv e ../../.././../f.txt/a/b
+mkdir /./b/d/b/a
+ cp  -r  .  ../../../../d/b
+touch  ..//../../../c
+rmdir ../../../../../f.txt/a
+ cp -r ./../../../../d/b/d/b /b/e/e/a/d/b/a
+mkdir ../c
+ touch ../.././../../../c
+rm -r ..//../.././.././d/b/a/b
+ cat ../../../../../c
+cp  ../../../../d  /f.txt
+cat  /b/d/b/d/b/a/c
+mkdir ../../../../d/b/d/b
+mv /b/d b/a/b
+rm .././../../..
+ write /b/e/e/a/e
+mkdir /b/d/b/d/f.txt
+ mkdir -p ../../../e/e
+cp -r ./../../../../../b/f.txt/a/f.txt /./b/e
+write  ../../../../d/b/d/c  q  hello
+ls ./g/e
+touch /b/f.txt/a/d
+ mv  /b/e/e/a/d/b/a  /../.
+ ls  ..//../a/a
+cp -r ../../../../d/b/d/f.txt ../..
+cat .././e
+mv ../c ../../../../f.txt/a/d/f.txt
+ mkdir  ../..
+mkdir -p /b/./d/e
+ write  ../../../../d/f.txt/a  x  Hi  a-b  hello
+ cd  ../../../../d/d
+ pwd
+ pwd
+mv  /  ../e
+mkdir  -p  ..//b/d/b/a/a
+ write /f.txt/d
+cp  ../e  ../../../a
+ mkdir -p /a/e
+ write  ../../../b/f.txt/a  hello  42  !?  hello
+cat /b/f.txt/a/b
+ touch /b/e/e/a/d/b
+ mkdir  -p  /b/d/d/d
+ write ../f.txt/a/f.txt x
+ls ../../e/e/f.txt
+cp g ../.././..
+pwd
+mkdir /e
+ mv  /a/c  /
+ mkdir a\b
+ write  /b/e/e/a/d/b  hello  a-b
+ cd  /b/e/e/a/c/a
+touch /b/f.txt/a/b
+cp -r /./b/d /./b/d/b/d
+mv ../../../b/f.txt/e ../../e/e/./e/a
+ mv /b/e/e/a/c/d /b/d/d
+cp -r d .
+cd /a/d
+ ls ..//d/d
+mkdir ../../a
+pwd
+touch /b//d/g/g
+mkdir -p ../../f.txt/a
+ cd ./../../e/e/a/d/b
+ rm  -r  /b/e
+mkdir ../../../../../d/d/d
+ cd  /b/e/e/f.txt
+cp  -r  /a/./e  .././../../../f.txt/d
+write /b/e/e/e/g/a a-b q
+ rm ../../.././../b/c
+touch  ../../../../a/e
+ write ../../../../b/./d/b/d/b/a/a 42
+ cp  -r  /b/d/b/./d  ../a/d
+mv /b/e/e/e/a /b/e/e/a/g
+ mv /b/e/e/e/g ../../..
+ pwd
+mkdir  -p  ../../../../b/d/b/d/f.txt
+ls ..//../../../f.txt/d
+mkdir  -p  /b/e/e/a/c/c
+rmdir  /../.
+cp  -r  /f.txt/e  .././../../../a/c
+cat ../../../d/b/d/b/a/b
+cd /e
+write ..//b/d/f.txt/a 42 a-b hello
+ mkdir  ../b/e
+cat  /b/d/f.txt/a/g/b
+rm /b/e/e/a/g/c
+ mkdir  -p  -p  a
+touch  ../b/e/e/a/d/f.txt
+mkdir -p ../b/e/e/a/c
+cd  /b/d/b/d/b/a/a/f.txt
+mv  /b/e/e/./a/c/c/d  /b/e/e/a/d/d/b/a/e
+ ls
+mv /b/e/e/d/d /b/d/b/d/b/a
+mv /a/ ..//b/d/e
+ mv ../f.txt/d/ /b/e/e/a/d/d/b/a/b
+ cat ..//c
+cat ../b/d/e
+cd ../b/d/f.txt/
+ rm -r /b/e/e/a/d/d
+write /../. a-b
+cp -r ../../e/e/./a/c/d /b/d/b/d/b/a/b
+mv ../../f.txt/a/d ../../f.txt/a/f.txt
+write /b/e/e/e/d hello hello 42 a-b
+mkdir -p -p a
+cat  ../../../a/b
+mv ../../e/e/a/b /b/e/e/f.txt
+rm -r ../..
+ls  ../../f.txt
+cd  ../b/d/b/a/a/a/a
+mv ..//../f.txt/a/f.txt /b/./e/e/a/d
+mv  ../b/./d/b/a/a  ../b/./a/b
+write /./b/d/b Hi
+mv ../.. /b/d/b/d/b/./a/b
+ rmdir /b//d/d
+cd /b/e/e/a/c/c/f.txt
+rmdir  ../..
+ mv ../../e/e/a/d /b/f.txt/a/b
+ cd  .
+ touch ..//.././e/e/e
+cd  ..//../../b/e/e/a/d/f.txt
+ touch  /./b/d/b
+mkdir  /b/f.txt/./a
+pwd
+mv ../../../../../d/b/d/b/a ./e/f.txt
+ rm /b/d/d/g
+touch ./../../../.././../../a/b
+ mkdir ../../../../../../f.txt/d
+ cat  ../../../../../../b/d/e
+mv ../../../../../../b/a ../../../../../../b/f.txt
+ cat  /b/d/./f.txt/a
+cat ../../../../../f.txt/a/b
+ mkdir -p ../../../../../../g
+ pwd
+cd .././../../../../../a
+tree

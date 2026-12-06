@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "06-order-book",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.0948488,
+ "pat_context": "spec",
+ "solved_round": 0
+}

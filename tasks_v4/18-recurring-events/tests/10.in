@@ -1,0 +1,16 @@
+event lunch 2100-07-26 23:30 60 yearly until 2100-07-26
+event Sync_257 2099-09-22 21:30 90
+event bday88 2099-05-15 23:30 60 monthly count 2257
+event lunch_3 2100-04-03 23:59 10080 yearly count 6119
+event review 2099-02-01 00:00 30 yearly count 5502
+agenda 2100-12-31 2100-12-31
+cancel lunch 2100-07-26
+conflicts 2099-06-21
+agenda 2099-01-30 2100-10-01
+cancel lunch_3 2100-08-06
+cancel review 2100-06-14
+event daily1900 1900-01-01 06:00 30 daily until 2100-12-31
+agenda 1999-12-30 2000-01-02
+cancel daily1900 2000-02-29
+conflicts 2000-02-29
+agenda 2100-12-30 2100-12-31

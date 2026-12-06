@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 53,
+   "explanation": "The patience check `p.unwrap() <= 1` rejects PATIENCE = 1, but the task allows any number \u2265 1. Valid input such as `2 eve 6 reg 1` (in Example 1) is wrongly reported as `bad fields` with exit code 2. The condition should be `p.unwrap() < 1`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 53, \"explanation\": \"The patience check `p.unwrap() <= 1` rejects PATIENCE = 1, but the task allows any number \u2265 1. Valid input such as `2 eve 6 reg 1` (in Example 1) is wrongly reported as `bad fields` with exit code 2. The condition should be `p.unwrap() < 1`.\"}]}\n```",
+ "cost": 0.027291999999999997,
+ "found": true
+}

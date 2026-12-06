@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 102,
+   "explanation": "The unsorted-arrival check uses `t <= last`, but the spec allows equal arrival times. `last` also starts at 0, so the first customer line with T = 0 is wrongly rejected as `unsorted arrival`. Example 1 (`0 ann ...`) and Example 2's equal times at 4 would both be mis-validated. The check should be `t < last`, with the first customer not compared against an artificial 0."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 102, \"explanation\": \"The unsorted-arrival check uses `t <= last`, but the spec allows equal arrival times. `last` also starts at 0, so the first customer line with T = 0 is wrongly rejected as `unsorted arrival`. Example 1 (`0 ann ...`) and Example 2's equal times at 4 would both be mis-validated. The check should be `t < last`, with the first customer not compared against an artificial 0.\"}]}",
+ "cost": 0.00277629,
+ "found": true
+}

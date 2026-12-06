@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "02-kmer-top",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 66,
+   "explanation": "The sort key's low part is `16777215 - code`, so after an ascending sort, k-mers with equal counts come out in descending code order. The spec requires k-mer ascending (ASCII), and the 2-bit codes follow A<C<G<T order. Example 1 gives `AC 2, TA 1, CG 1` instead of `AC 2, AA 1, CG 1`. The low part should be `code`, and line 72 should decode it as `key & 16777215`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 66, \"explanation\": \"The sort key's low part is `16777215 - code`, so after an ascending sort, k-mers with equal counts come out in descending code order. The spec requires k-mer ascending (ASCII), and the 2-bit codes follow A<C<G<T order. Example 1 gives `AC 2, TA 1, CG 1` instead of `AC 2, AA 1, CG 1`. The low part should be `code`, and line 72 should decode it as `key & 16777215`.\"}]}\n```",
+ "cost": 0.30365,
+ "found": true
+}

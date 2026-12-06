@@ -1,0 +1,18 @@
+{
+ "lang": "rust",
+ "task": "06-order-book",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.065666
+  }
+ ],
+ "ok": true,
+ "lines": [
+  53,
+  54
+ ]
+}

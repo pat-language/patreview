@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "10-line-diff",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 59,
+   "explanation": "The grouping test uses `< 2 * c`, but the spec merges changes separated by at most 2c keeps, so it should be `<= 2 * c`. With c=0, adjacent changes (a delete immediately followed by an insert) are split into separate hunks instead of one. With c=1, two changes separated by exactly 2 keeps are split, producing hunks that touch, which the spec forbids."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 59, \"explanation\": \"The grouping test uses `< 2 * c`, but the spec merges changes separated by at most 2c keeps, so it should be `<= 2 * c`. With c=0, adjacent changes (a delete immediately followed by an insert) are split into separate hunks instead of one. With c=1, two changes separated by exactly 2 keeps are split, producing hunks that touch, which the spec forbids.\"}]}",
+ "cost": 0.0030156000000000002,
+ "found": true
+}

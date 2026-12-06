@@ -1,0 +1,10 @@
+{
+ "lang": "rust",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.024019699999999998,
+ "found": false
+}

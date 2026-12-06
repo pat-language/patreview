@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "11-shortest-path",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 126,
+   "explanation": "The canonical path takes the smallest-numbered next vertex, but `u > best` keeps the largest. In Example 1, vertices 2 and 3 both lie on a shortest path from 1. The program prints `1 3 4 5` instead of `1 2 4 5`. The condition should be `u < best`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 126, \"explanation\": \"The canonical path takes the smallest-numbered next vertex, but `u > best` keeps the largest. In Example 1, vertices 2 and 3 both lie on a shortest path from 1. The program prints `1 3 4 5` instead of `1 2 4 5`. The condition should be `u < best`.\"}]}",
+ "cost": 0.023768900000000003,
+ "found": true
+}

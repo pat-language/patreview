@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-spec/pat/04-json-pretty/round0/sol.pat: error: 72:17: cannot mutably borrow `self`: it is already borrowed by a call",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/04-json-pretty"
+}

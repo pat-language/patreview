@@ -1,0 +1,116 @@
+/-/
+no match
+no match
+no match
+no match
+/\-[\]x]/
+no match
+no match
+no match
+no match
+/(([\]x]|[.*])|${)/
+2 3 [*]
+0 1 [x]
+0 1 [x]
+no match
+/([^ ]|b)|\\/
+0 1 [x]
+0 1 [{]
+1 2 []]
+0 1 [1]
+/b*/
+0 0 []
+0 0 []
+0 0 []
+0 0 []
+/\\x(|b[^a])/
+no match
+no match
+no match
+no match
+/[^a]$(/
+error: column 6: unmatched (
+/([[])+([[.*])*/
+no match
+no match
+no match
+no match
+/(-)/
+no match
+no match
+3 4 [-]
+no match
+/[a-a]{/
+no match
+no match
+no match
+no match
+/[a-a\]/
+error: column 1: unterminated class
+/([\]x]?)?(a|[^ ])/
+0 1 [b]
+0 1 [*]
+0 1 [b]
+0 1 [.]
+/([^ ]?)*/
+0 4 [{///]
+0 5 [11]\1]
+0 2 [.]]
+0 0 []
+/(([a-c])| )/
+no match
+no match
+no match
+1 2 [a]
+/(a)+/
+3 4 [a]
+1 2 [a]
+no match
+no match
+/1+/
+no match
+no match
+2 3 [1]
+2 3 [1]
+/[\]x]/
+no match
+1 2 [x]
+3 4 []]
+no match
+/\\/
+no match
+no match
+no match
+0 1 [\]
+/((a|[\]\x]))+/
+error: column 8: bad escape
+/$[\-a-b]/
+no match
+no match
+no match
+no match
+/ /
+no match
+no match
+no match
+no match
+/([0-9]|[a-c])[\-a-b]|c/
+no match
+no match
+no match
+2 3 [c]
+/ |[\-a-b][.*]//
+no match
+no match
+0 1 [ ]
+no match
+/[a-c]/
+4 5 [c]
+6 7 [a]
+5 6 [c]
+no match
+/[\-a-b]{[\]x]/
+no match
+no match
+no match
+no match

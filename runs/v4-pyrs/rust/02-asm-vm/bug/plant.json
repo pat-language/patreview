@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "02-asm-vm",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.05656799999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  94
+ ]
+}

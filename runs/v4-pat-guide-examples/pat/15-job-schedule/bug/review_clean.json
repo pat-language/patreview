@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "15-job-schedule",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0498479
+}

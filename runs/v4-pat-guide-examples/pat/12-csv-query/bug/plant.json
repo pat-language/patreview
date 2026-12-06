@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "12-csv-query",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.1240902
+  }
+ ],
+ "ok": true,
+ "lines": [
+  924
+ ]
+}

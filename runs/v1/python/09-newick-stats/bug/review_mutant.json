@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "09-newick-stats",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 38,
+   "explanation": "When the length is exactly '0' (e.g. `A:0;` or `(A:0,B);`), the condition `m.group(1) != '0'` is false, so `pos` is not advanced past the match. The leftover `:0` then fails the later checks, and a valid tree is reported as `error`. The match should be consumed whenever it succeeds, whatever its value."
+  }
+ ],
+ "raw": "{\"bugs\":[{\"line\":38,\"explanation\":\"When the length is exactly '0' (e.g. `A:0;` or `(A:0,B);`), the condition `m.group(1) != '0'` is false, so `pos` is not advanced past the match. The leftover `:0` then fails the later checks, and a valid tree is reported as `error`. The match should be consumed whenever it succeeds, whatever its value.\"}]}",
+ "cost": 0.013254,
+ "found": true
+}

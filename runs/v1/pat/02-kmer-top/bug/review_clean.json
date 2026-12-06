@@ -1,0 +1,8 @@
+{
+ "lang": "pat",
+ "task": "02-kmer-top",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.025012899999999998
+}

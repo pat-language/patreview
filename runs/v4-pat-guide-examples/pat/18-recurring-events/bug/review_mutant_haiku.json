@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 387,
+   "explanation": "The active-occurrence test uses `o_end[i] >= lo`, so an occurrence that ends exactly at DATE 00:00 is wrongly counted as active. The spec requires ending strictly after the day's start (`> lo`), so such an occurrence must be excluded."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 387, \"explanation\": \"The active-occurrence test uses `o_end[i] >= lo`, so an occurrence that ends exactly at DATE 00:00 is wrongly counted as active. The spec requires ending strictly after the day's start (`> lo`), so such an occurrence must be excluded.\"}]}",
+ "cost": 0.00674919,
+ "found": true
+}

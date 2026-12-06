@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.17009129999999997,
+ "turns": 9,
+ "pat_context": "skill+tools",
+ "solved_round": 0
+}

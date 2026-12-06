@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 27,
+   "explanation": "valid_cell accepts cell names with leading zeros such as `A01`, which the task says are not cell names. Consequences: `print A01` / `clear A01` / `A01 = 5` act on A1 instead of giving `bad command`, and in formulas a `A01` reference evaluates as A1 instead of producing `#REF`. The check needs to reject a row part that starts with '0'."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 27, \"explanation\": \"valid_cell accepts cell names with leading zeros such as `A01`, which the task says are not cell names. Consequences: `print A01` / `clear A01` / `A01 = 5` act on A1 instead of giving `bad command`, and in formulas a `A01` reference evaluates as A1 instead of producing `#REF`. The check needs to reject a row part that starts with '0'.\"}]}",
+ "cost": 0.0061279,
+ "found": true
+}

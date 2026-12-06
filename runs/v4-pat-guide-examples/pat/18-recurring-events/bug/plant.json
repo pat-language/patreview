@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "18-recurring-events",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.08693109999999998
+  }
+ ],
+ "ok": true,
+ "lines": [
+  387
+ ]
+}

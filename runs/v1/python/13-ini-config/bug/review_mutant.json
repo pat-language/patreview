@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "13-ini-config",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 46,
+   "explanation": "The entry is stored before the port and boolean checks run. A rejected entry (invalid port or boolean) therefore stays in the section. It is printed in the output, and a later valid entry with the same key is wrongly reported as 'duplicate key'. In Example 2, `db_port = 70000` is stored, so `db_port = 5432` on line 6 gets a duplicate-key error and the stored value stays 70000. The store should happen only after all validations pass, which line 58 already does."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 46, \"explanation\": \"The entry is stored before the port and boolean checks run. A rejected entry (invalid port or boolean) therefore stays in the section. It is printed in the output, and a later valid entry with the same key is wrongly reported as 'duplicate key'. In Example 2, `db_port = 70000` is stored, so `db_port = 5432` on line 6 gets a duplicate-key error and the stored value stays 70000. The store should happen only after all validations pass, which line 58 already does.\"}]}",
+ "cost": 0.015022,
+ "found": true
+}

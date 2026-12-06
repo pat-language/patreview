@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "15-rle",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.018762,
+ "solved_round": 0
+}

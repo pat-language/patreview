@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "06-matmul",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.016908
+}

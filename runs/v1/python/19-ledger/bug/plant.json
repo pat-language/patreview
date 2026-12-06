@@ -1,0 +1,18 @@
+{
+ "lang": "python",
+ "task": "19-ledger",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.027334
+  }
+ ],
+ "ok": true,
+ "lines": [
+  69,
+  76
+ ]
+}

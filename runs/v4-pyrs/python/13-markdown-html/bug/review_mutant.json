@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "13-markdown-html",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 159,
+   "explanation": "Steps 2 and 3 of the list algorithm are applied in the wrong order. The code does the type check (step 3) before closing lists down to depth L+1 (step 2). When the depth is greater than L+1, the type check is skipped after the closing loop. Example: `- a`, `  - b`, `1. c`. At `1. c` the stack has depth 2 and L=0. The loop closes the inner list and leaves the `ul` open, so the ordered item is appended to the `ul`. The spec says to close the `ul` and start a new `ol`. The while loop should run first, then the type check."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 159, \"explanation\": \"Steps 2 and 3 of the list algorithm are applied in the wrong order. The code does the type check (step 3) before closing lists down to depth L+1 (step 2). When the depth is greater than L+1, the type check is skipped after the closing loop. Example: `- a`, `  - b`, `1. c`. At `1. c` the stack has depth 2 and L=0. The loop closes the inner list and leaves the `ul` open, so the ordered item is appended to the `ul`. The spec says to close the `ul` and start a new `ol`. The while loop should run first, then the type check.\"}]}\n```",
+ "cost": 0.034022000000000004,
+ "found": true
+}

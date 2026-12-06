@@ -1,0 +1,2574 @@
+line 6: invalid port value '/var/log'
+line 9: invalid port value ''
+line 11: syntax error
+line 14: duplicate key name
+line 19: duplicate key db_port
+line 20: duplicate key user
+line 22: invalid boolean 'a=b'
+line 23: duplicate key name
+line 27: syntax error
+line 29: invalid boolean 'True'
+line 31: syntax error
+line 33: invalid port value '8o'
+line 37: invalid boolean 'True'
+line 38: invalid port value 'yes'
+line 39: invalid boolean '80'
+line 41: duplicate key name
+line 42: invalid port value '65536'
+line 45: invalid boolean 'padded'
+line 46: invalid port value 'true'
+line 50: syntax error
+line 52: invalid boolean '1'
+line 53: duplicate key user
+line 55: duplicate key path
+line 60: duplicate key name
+line 61: duplicate key name
+line 62: invalid boolean '65536'
+line 64: duplicate key user
+line 65: invalid port value '/var/log'
+line 66: duplicate key enabled
+line 67: invalid boolean 'x y z'
+line 68: invalid port value ';semi'
+line 73: invalid port value 'x y z'
+line 74: invalid port value '#notcomment'
+line 77: invalid port value ''
+line 79: duplicate key _port
+line 80: invalid port value 'true'
+line 83: duplicate key db_port
+line 85: duplicate key db_port
+line 89: duplicate key db_port
+line 90: duplicate key name
+line 91: syntax error
+line 93: duplicate key k_2
+line 97: invalid port value 'a=b'
+line 100: syntax error
+line 102: invalid port value '#notcomment'
+line 103: invalid port value '#notcomment'
+line 104: invalid boolean 'True'
+line 107: syntax error
+line 109: duplicate key x_port_
+line 112: invalid boolean '1'
+line 114: invalid port value '-1'
+line 116: invalid port value '65536'
+line 120: syntax error
+line 123: duplicate key host
+line 124: syntax error
+line 127: invalid port value ';semi'
+line 131: duplicate key Key
+line 134: duplicate key path
+line 135: duplicate key Key
+line 138: invalid port value '65536'
+line 139: duplicate key user
+line 140: invalid port value 'padded'
+line 144: duplicate key enabled
+line 145: duplicate key port
+line 146: duplicate key port
+line 149: duplicate key Key
+line 150: duplicate key name
+line 151: duplicate key port
+line 152: duplicate key enabled
+line 153: syntax error
+line 156: duplicate key db_port
+line 157: duplicate key enabled
+line 158: duplicate key port
+line 159: syntax error
+line 161: duplicate key db_port
+line 162: duplicate key path
+line 163: syntax error
+line 165: duplicate key name
+line 166: duplicate key name
+line 167: duplicate key k_2
+line 169: duplicate key path
+line 170: duplicate key port
+line 171: duplicate key user
+line 172: duplicate key name
+line 173: syntax error
+line 176: duplicate key path
+line 177: duplicate key enabled
+line 178: duplicate key path
+line 179: duplicate key enabled
+line 181: syntax error
+line 182: duplicate key host
+line 183: invalid port value ''
+line 184: syntax error
+line 185: duplicate key name
+line 186: duplicate key user
+line 188: syntax error
+line 189: duplicate key tls_enabled
+line 190: duplicate key port
+line 191: duplicate key x_port_
+line 192: duplicate key debug_enabled
+line 194: invalid port value '8o'
+line 195: duplicate key tls_enabled
+line 196: duplicate key debug_enabled
+line 197: duplicate key key143
+line 198: syntax error
+line 200: duplicate key x_port_
+line 205: duplicate key Key
+line 207: duplicate key name
+line 208: duplicate key http_port
+line 209: invalid boolean '0'
+line 212: duplicate key Key
+line 213: duplicate key port
+line 221: duplicate key Key
+line 222: duplicate key x_port_
+line 224: duplicate key path
+line 225: duplicate key x_port_
+line 228: duplicate key port
+line 229: duplicate key user
+line 230: duplicate key host
+line 231: syntax error
+line 232: invalid boolean 'a=b'
+line 233: duplicate key Key
+line 234: duplicate key path
+line 235: duplicate key Key
+line 236: duplicate key enabled
+line 238: invalid boolean 'x y z'
+line 239: duplicate key Key
+line 240: duplicate key x_port_
+line 241: duplicate key name
+line 242: invalid boolean '80'
+line 244: duplicate key http_port
+line 245: duplicate key http_port
+line 246: duplicate key http_port
+line 251: invalid port value 'a=b'
+line 253: duplicate key enabled
+line 254: duplicate key tls_enabled
+line 257: duplicate key port
+line 259: invalid port value ';semi'
+line 260: duplicate key port
+line 261: duplicate key Key
+line 262: duplicate key port
+line 263: syntax error
+line 266: duplicate key user
+line 267: invalid port value '#notcomment'
+line 268: invalid boolean '#notcomment'
+line 269: duplicate key host
+line 271: syntax error
+line 273: invalid boolean '1'
+line 274: invalid boolean 'yes'
+line 276: duplicate key k_2
+line 277: duplicate key Key
+line 278: invalid port value 'padded'
+line 279: duplicate key k_2
+line 280: duplicate key x_port_
+line 283: duplicate key Key
+line 284: duplicate key http_port
+line 285: syntax error
+line 286: duplicate key http_port
+line 288: syntax error
+line 291: duplicate key Key
+line 293: duplicate key x_port_
+line 294: invalid port value ';semi'
+line 297: duplicate key enabled
+line 298: duplicate key host
+line 299: duplicate key k_2
+line 300: invalid boolean 'yes'
+line 301: duplicate key port
+line 303: duplicate key _port
+line 304: invalid boolean '80'
+line 305: syntax error
+line 306: duplicate key http_port
+line 307: duplicate key k_2
+line 308: duplicate key user
+line 309: invalid boolean '#notcomment'
+line 311: duplicate key _port
+line 312: duplicate key host
+line 313: syntax error
+line 319: invalid port value '0'
+line 321: invalid boolean 'padded'
+line 322: duplicate key http_port
+line 323: duplicate key enabled
+line 324: duplicate key port
+line 325: duplicate key enabled
+line 326: duplicate key port
+line 327: invalid port value 'true'
+line 328: duplicate key x_port_
+line 331: duplicate key _port
+line 336: duplicate key http_port
+line 337: duplicate key name
+line 339: duplicate key x_port_
+line 342: duplicate key host
+line 343: duplicate key k_2
+line 344: duplicate key path
+line 346: duplicate key path
+line 347: duplicate key debug_enabled
+line 350: duplicate key db_port
+line 351: duplicate key path
+line 352: duplicate key db_port
+line 353: duplicate key user
+line 354: duplicate key _port
+line 355: duplicate key host
+line 356: duplicate key enabled
+line 357: duplicate key key143
+line 358: duplicate key tls_enabled
+line 360: duplicate key path
+line 361: duplicate key db_port
+line 363: duplicate key Key
+line 364: duplicate key debug_enabled
+line 365: duplicate key enabled
+line 366: duplicate key tls_enabled
+line 367: duplicate key path
+line 368: duplicate key k_2
+line 369: duplicate key Key
+line 371: duplicate key _port
+line 372: syntax error
+line 373: duplicate key debug_enabled
+line 375: duplicate key enabled
+line 376: invalid boolean ';semi'
+line 381: invalid boolean 'x y z'
+line 382: duplicate key user
+line 390: duplicate key _port
+line 391: syntax error
+line 392: invalid port value 'True'
+line 393: invalid port value 'true'
+line 395: duplicate key port
+line 396: duplicate key path
+line 397: duplicate key name
+line 398: duplicate key k_2
+line 399: duplicate key _port
+line 400: syntax error
+line 401: duplicate key k_2
+line 402: duplicate key port
+line 403: invalid port value 'a=b'
+line 404: duplicate key path
+line 407: invalid port value 'true'
+line 410: invalid boolean 'padded'
+line 412: duplicate key x_port_
+line 415: duplicate key enabled
+line 416: duplicate key x_port_
+line 418: duplicate key _port
+line 420: duplicate key _port
+line 423: duplicate key user
+line 425: duplicate key enabled
+line 427: duplicate key debug_enabled
+line 428: duplicate key k_2
+line 429: duplicate key user
+line 431: duplicate key k_2
+line 432: duplicate key name
+line 433: duplicate key debug_enabled
+line 436: duplicate key key277
+line 438: duplicate key _port
+line 439: duplicate key path
+line 440: duplicate key port
+line 442: duplicate key tls_enabled
+line 446: duplicate key _port
+line 449: duplicate key path
+line 450: duplicate key path
+line 454: invalid port value '#notcomment'
+line 457: duplicate key enabled
+line 458: invalid boolean '8o'
+line 460: duplicate key x_port_
+line 469: duplicate key k_2
+line 471: invalid boolean '1'
+line 472: duplicate key http_port
+line 475: invalid boolean '0'
+line 477: duplicate key port
+line 478: invalid port value 'true'
+line 479: duplicate key k_2
+line 480: duplicate key user
+line 482: invalid port value 'True'
+line 484: duplicate key port
+line 485: duplicate key k_2
+line 488: duplicate key debug_enabled
+line 489: invalid boolean 'yes'
+line 490: invalid port value 'false'
+line 491: duplicate key host
+line 493: invalid boolean ';semi'
+line 497: syntax error
+line 498: invalid port value '/var/log'
+line 502: duplicate key name
+line 503: duplicate key x_port_
+line 504: duplicate key Key
+line 505: duplicate key x_port_
+line 506: invalid boolean '-1'
+line 507: invalid port value ';semi'
+line 508: invalid boolean 'x y z'
+line 509: duplicate key x_port_
+line 510: duplicate key k_2
+line 511: duplicate key name
+line 512: invalid port value ';semi'
+line 513: invalid port value 'x y z'
+line 515: duplicate key _port
+line 516: duplicate key path
+line 517: duplicate key user
+line 518: invalid port value '65536'
+line 519: duplicate key enabled
+line 522: duplicate key name
+line 524: invalid port value ';semi'
+line 525: duplicate key host
+line 528: duplicate key x_port_
+line 530: invalid port value '65536'
+line 531: invalid port value '/var/log'
+line 532: duplicate key http_port
+line 535: duplicate key enabled
+line 538: duplicate key port
+line 539: duplicate key port
+line 541: duplicate key user
+line 542: duplicate key tls_enabled
+line 543: duplicate key user
+line 544: syntax error
+line 545: duplicate key Key
+line 546: duplicate key Key
+line 547: duplicate key _port
+line 549: invalid port value 'x y z'
+line 552: invalid port value 'a=b'
+line 553: duplicate key name
+line 554: invalid port value '0'
+line 556: duplicate key k_2
+line 557: duplicate key debug_enabled
+line 559: invalid port value '8o'
+line 560: invalid boolean 'padded'
+line 562: duplicate key x_port_
+line 563: duplicate key k_2
+line 564: syntax error
+line 565: duplicate key x_port_
+line 568: duplicate key k_2
+line 569: duplicate key port
+line 571: duplicate key x_port_
+line 572: duplicate key path
+line 574: duplicate key path
+line 575: duplicate key k_2
+line 578: duplicate key Key
+line 581: duplicate key user
+line 582: duplicate key _port
+line 583: duplicate key name
+line 584: duplicate key Key
+line 585: syntax error
+line 586: invalid port value '-1'
+line 588: duplicate key Key
+line 589: duplicate key name
+line 590: duplicate key Key
+line 592: duplicate key name
+line 594: duplicate key path
+line 595: duplicate key name
+line 597: duplicate key user
+line 598: duplicate key user
+line 599: duplicate key port
+line 600: duplicate key k_2
+line 601: duplicate key x_port_
+line 605: duplicate key x_port_
+line 606: duplicate key x_port_
+line 608: duplicate key host
+line 609: duplicate key host
+line 610: invalid port value 'padded'
+line 611: duplicate key port
+line 612: duplicate key name
+line 615: duplicate key _port
+line 617: syntax error
+line 619: duplicate key x_port_
+line 621: duplicate key http_port
+line 622: duplicate key k_2
+line 623: duplicate key path
+line 624: duplicate key enabled
+line 625: duplicate key enabled
+line 627: invalid port value 'yes'
+line 628: duplicate key path
+line 629: duplicate key path
+line 630: invalid port value 'True'
+line 633: duplicate key k_2
+line 634: duplicate key host
+line 636: duplicate key x_port_
+line 637: duplicate key http_port
+line 639: duplicate key enabled
+line 642: duplicate key name
+line 645: duplicate key http_port
+line 647: duplicate key Key
+line 648: duplicate key k_2
+line 649: duplicate key tls_enabled
+line 650: duplicate key k_2
+line 651: duplicate key db_port
+line 652: duplicate key _port
+line 653: syntax error
+line 654: duplicate key k_2
+line 655: duplicate key db_port
+line 656: duplicate key user
+line 660: duplicate key enabled
+line 662: duplicate key user
+line 664: duplicate key http_port
+line 665: duplicate key enabled
+line 666: duplicate key x_port_
+line 668: duplicate key x_port_
+line 669: duplicate key http_port
+line 671: duplicate key db_port
+line 672: duplicate key port
+line 673: duplicate key host
+line 674: syntax error
+line 675: duplicate key name
+line 677: duplicate key enabled
+line 678: duplicate key _port
+line 679: syntax error
+line 682: duplicate key x_port_
+line 683: invalid boolean 'a=b'
+line 685: duplicate key user
+line 686: duplicate key enabled
+line 687: duplicate key path
+line 688: duplicate key enabled
+line 694: syntax error
+line 697: duplicate key _port
+line 698: syntax error
+line 701: duplicate key name
+line 703: duplicate key name
+line 704: duplicate key _port
+line 705: duplicate key x_port_
+line 712: duplicate key k_2
+line 714: duplicate key Key
+line 716: invalid boolean '65536'
+line 718: invalid port value 'a=b'
+line 719: duplicate key port
+line 720: syntax error
+line 722: duplicate key x_port_
+line 725: duplicate key k_2
+line 726: duplicate key k_2
+line 727: invalid boolean '80'
+line 728: invalid port value '65536'
+line 729: duplicate key name
+line 732: syntax error
+line 735: invalid boolean '0'
+line 736: duplicate key enabled
+line 737: duplicate key x_port_
+line 739: duplicate key path
+line 741: syntax error
+line 742: syntax error
+line 743: duplicate key http_port
+line 744: duplicate key port
+line 745: invalid boolean '#notcomment'
+line 746: invalid boolean 'yes'
+line 748: invalid boolean '80'
+line 749: duplicate key name
+line 750: duplicate key x_port_
+line 751: duplicate key key117
+line 752: invalid boolean '#notcomment'
+line 753: invalid port value 'yes'
+line 754: duplicate key enabled
+line 756: duplicate key enabled
+line 757: invalid boolean '8o'
+line 758: invalid boolean '00080'
+line 759: duplicate key port
+line 760: invalid port value 'True'
+line 761: invalid boolean 'a=b'
+line 764: invalid port value 'a=b'
+line 766: duplicate key Key
+line 767: duplicate key k_2
+line 768: duplicate key Key
+line 769: duplicate key enabled
+line 770: duplicate key path
+line 772: duplicate key k_2
+line 773: duplicate key _port
+line 774: duplicate key k_2
+line 775: duplicate key host
+line 776: duplicate key x_port_
+line 777: duplicate key _port
+line 778: duplicate key k_2
+line 779: duplicate key _port
+line 783: duplicate key x_port_
+line 785: duplicate key enabled
+line 786: syntax error
+line 788: duplicate key user
+line 790: invalid boolean '-1'
+line 791: duplicate key port
+line 792: duplicate key port
+line 793: duplicate key http_port
+line 794: duplicate key _port
+line 795: duplicate key http_port
+line 800: duplicate key db_port
+line 801: duplicate key x_port_
+line 805: duplicate key k_2
+line 806: duplicate key user
+line 809: duplicate key enabled
+line 811: duplicate key name
+line 813: duplicate key port
+line 814: invalid boolean ''
+line 815: duplicate key x_port_
+line 816: duplicate key db_port
+line 817: invalid boolean '-1'
+line 818: invalid boolean 'True'
+line 819: duplicate key k_2
+line 820: invalid port value 'True'
+line 821: duplicate key user
+line 822: duplicate key path
+line 824: duplicate key Key
+line 825: duplicate key name
+line 829: syntax error
+line 832: duplicate key k_2
+line 833: duplicate key port
+line 834: duplicate key port
+line 835: duplicate key k_2
+line 837: duplicate key Key
+line 838: duplicate key port
+line 839: syntax error
+line 840: invalid boolean '00080'
+line 841: duplicate key name
+line 843: duplicate key enabled
+line 844: invalid boolean ''
+line 845: duplicate key Key
+line 846: invalid boolean 'padded'
+line 848: syntax error
+line 849: duplicate key host
+line 850: duplicate key x_port_
+line 853: duplicate key host
+line 855: duplicate key x_port_
+line 856: duplicate key user
+line 857: invalid boolean 'x y z'
+line 860: duplicate key k_2
+line 861: duplicate key name
+line 862: duplicate key port
+line 864: duplicate key Key
+line 866: duplicate key user
+line 867: duplicate key x_port_
+line 869: duplicate key host
+line 871: invalid boolean '00080'
+line 874: duplicate key _port
+line 876: duplicate key name
+line 877: invalid port value 'x y z'
+line 878: duplicate key debug_enabled
+line 879: duplicate key path
+line 882: duplicate key host
+line 883: duplicate key host
+line 884: invalid port value '#notcomment'
+line 885: duplicate key x_port_
+line 886: syntax error
+line 887: duplicate key x_port_
+line 888: duplicate key host
+line 889: duplicate key db_port
+line 890: duplicate key name
+line 894: duplicate key path
+line 895: duplicate key host
+line 897: duplicate key host
+line 899: duplicate key name
+line 901: duplicate key name
+line 903: duplicate key x_port_
+line 905: syntax error
+line 906: duplicate key debug_enabled
+line 907: duplicate key db_port
+line 908: duplicate key enabled
+line 910: duplicate key debug_enabled
+line 912: duplicate key name
+line 915: duplicate key name
+line 916: duplicate key debug_enabled
+line 917: duplicate key enabled
+line 918: duplicate key enabled
+line 923: duplicate key debug_enabled
+line 924: duplicate key path
+line 925: syntax error
+line 926: duplicate key db_port
+line 927: duplicate key name
+line 929: duplicate key db_port
+line 931: duplicate key db_port
+line 932: duplicate key _port
+line 933: duplicate key Key
+line 935: duplicate key port
+line 937: invalid boolean '65535'
+line 938: duplicate key _port
+line 939: syntax error
+line 941: syntax error
+line 942: duplicate key host
+line 943: duplicate key db_port
+line 945: syntax error
+line 946: duplicate key name
+line 947: syntax error
+line 948: duplicate key user
+line 949: duplicate key port
+line 950: duplicate key Key
+line 951: duplicate key debug_enabled
+line 952: duplicate key host
+line 953: syntax error
+line 954: syntax error
+line 959: duplicate key x_port_
+line 960: duplicate key enabled
+line 962: duplicate key Key
+line 963: duplicate key host
+line 964: duplicate key host
+line 965: duplicate key x_port_
+line 967: duplicate key user
+line 968: duplicate key db_port
+line 969: duplicate key user
+line 970: duplicate key path
+line 972: duplicate key Key
+line 973: duplicate key enabled
+line 974: duplicate key path
+line 975: duplicate key x_port_
+line 976: duplicate key debug_enabled
+line 977: duplicate key db_port
+line 978: duplicate key http_port
+line 979: duplicate key name
+line 980: duplicate key db_port
+line 981: duplicate key user
+line 982: duplicate key _port
+line 983: duplicate key user
+line 984: duplicate key path
+line 985: duplicate key path
+line 986: duplicate key _port
+line 988: syntax error
+line 990: duplicate key tls_enabled
+line 993: duplicate key db_port
+line 995: duplicate key x_port_
+line 996: duplicate key enabled
+line 998: duplicate key x_port_
+line 1000: duplicate key user
+line 1001: duplicate key enabled
+line 1003: duplicate key http_port
+line 1004: duplicate key x_port_
+line 1005: duplicate key user
+line 1006: syntax error
+line 1007: duplicate key Key
+line 1008: duplicate key enabled
+line 1009: duplicate key http_port
+line 1010: syntax error
+line 1011: duplicate key http_port
+line 1012: duplicate key host
+line 1013: duplicate key path
+line 1014: duplicate key user
+line 1016: duplicate key name
+line 1017: syntax error
+line 1018: duplicate key host
+line 1019: duplicate key user
+line 1020: syntax error
+line 1021: duplicate key _port
+line 1022: syntax error
+line 1023: duplicate key Key
+line 1024: duplicate key name
+line 1025: duplicate key debug_enabled
+line 1027: duplicate key Key
+line 1028: duplicate key db_port
+line 1031: duplicate key x_port_
+line 1033: duplicate key Key
+line 1034: duplicate key name
+line 1035: duplicate key k_2
+line 1036: syntax error
+line 1038: duplicate key enabled
+line 1039: invalid port value 'false'
+line 1041: duplicate key name
+line 1042: invalid boolean 'yes'
+line 1044: duplicate key path
+line 1046: duplicate key port
+line 1047: duplicate key Key
+line 1048: duplicate key x_port_
+line 1049: duplicate key path
+line 1050: duplicate key enabled
+line 1052: duplicate key debug_enabled
+line 1054: duplicate key db_port
+line 1055: invalid port value 'false'
+line 1057: duplicate key k_2
+line 1058: duplicate key user
+line 1059: invalid boolean '80'
+line 1060: duplicate key host
+line 1061: duplicate key db_port
+line 1066: duplicate key name
+line 1068: duplicate key user
+line 1073: duplicate key debug_enabled
+line 1075: duplicate key Key
+line 1077: duplicate key _port
+line 1079: duplicate key enabled
+line 1081: duplicate key k_2
+line 1083: duplicate key user
+line 1085: syntax error
+line 1086: syntax error
+line 1088: duplicate key tls_enabled
+line 1089: duplicate key x_port_
+line 1090: syntax error
+line 1093: duplicate key host
+line 1095: invalid port value 'a=b'
+line 1096: duplicate key debug_enabled
+line 1097: duplicate key key333
+line 1098: duplicate key path
+line 1099: duplicate key tls_enabled
+line 1100: duplicate key host
+line 1103: duplicate key k_2
+line 1105: duplicate key x_port_
+line 1106: duplicate key _port
+line 1107: duplicate key _port
+line 1108: duplicate key name
+line 1109: duplicate key port
+line 1110: invalid boolean ''
+line 1111: duplicate key k_2
+line 1112: duplicate key http_port
+line 1113: duplicate key host
+line 1114: syntax error
+line 1115: duplicate key enabled
+line 1116: duplicate key host
+line 1118: duplicate key path
+line 1119: duplicate key http_port
+line 1120: duplicate key http_port
+line 1121: duplicate key Key
+line 1122: invalid boolean 'True'
+line 1123: duplicate key x_port_
+line 1124: duplicate key _port
+line 1125: duplicate key k_2
+line 1126: duplicate key path
+line 1129: invalid boolean 'True'
+line 1130: syntax error
+line 1131: duplicate key _port
+line 1132: duplicate key enabled
+line 1133: invalid port value 'padded'
+line 1134: duplicate key Key
+line 1136: duplicate key Key
+line 1137: duplicate key path
+line 1138: syntax error
+line 1139: duplicate key Key
+line 1140: duplicate key user
+line 1141: duplicate key _port
+line 1142: duplicate key tls_enabled
+line 1145: duplicate key path
+line 1146: duplicate key tls_enabled
+line 1147: duplicate key _port
+line 1149: invalid boolean '00080'
+line 1150: duplicate key debug_enabled
+line 1152: duplicate key http_port
+line 1153: syntax error
+line 1154: duplicate key Key
+line 1155: duplicate key port
+line 1156: duplicate key Key
+line 1157: duplicate key debug_enabled
+line 1158: duplicate key db_port
+line 1159: syntax error
+line 1160: duplicate key enabled
+line 1161: syntax error
+line 1162: duplicate key _port
+line 1164: duplicate key _port
+line 1165: duplicate key debug_enabled
+line 1167: invalid boolean '-1'
+line 1168: duplicate key k_2
+line 1169: duplicate key name
+line 1171: duplicate key path
+line 1172: duplicate key Key
+line 1174: duplicate key debug_enabled
+line 1175: duplicate key _port
+line 1177: duplicate key host
+line 1178: invalid boolean '1'
+line 1179: duplicate key Key
+line 1182: duplicate key enabled
+line 1183: invalid boolean '80'
+line 1184: duplicate key x_port_
+line 1185: duplicate key k_2
+line 1186: invalid boolean ';semi'
+line 1187: duplicate key host
+line 1188: duplicate key name
+line 1192: duplicate key Key
+line 1193: duplicate key enabled
+line 1194: duplicate key enabled
+line 1195: duplicate key _port
+line 1196: duplicate key Key
+line 1198: duplicate key port
+line 1199: duplicate key debug_enabled
+line 1200: duplicate key Key
+line 1202: duplicate key port
+line 1203: duplicate key port
+line 1205: duplicate key http_port
+line 1206: duplicate key db_port
+line 1207: invalid boolean 'a=b'
+line 1208: duplicate key port
+line 1209: duplicate key Key
+line 1210: invalid boolean 'padded'
+line 1213: duplicate key name
+line 1214: duplicate key name
+line 1215: duplicate key tls_enabled
+line 1217: duplicate key enabled
+line 1219: duplicate key path
+line 1220: duplicate key x_port_
+line 1221: duplicate key user
+line 1223: duplicate key path
+line 1224: duplicate key name
+line 1227: invalid port value ';semi'
+line 1229: duplicate key enabled
+line 1230: duplicate key k_2
+line 1231: duplicate key host
+line 1232: duplicate key user
+line 1234: syntax error
+line 1235: duplicate key key443
+line 1236: duplicate key _port
+line 1237: duplicate key port
+line 1238: invalid boolean 'yes'
+line 1239: duplicate key db_port
+line 1242: duplicate key host
+line 1243: duplicate key path
+line 1246: duplicate key port
+line 1247: duplicate key db_port
+line 1248: duplicate key name
+line 1249: duplicate key name
+line 1252: duplicate key host
+line 1253: duplicate key _port
+line 1256: duplicate key Key
+line 1257: syntax error
+line 1267: duplicate key k_2
+line 1268: duplicate key name
+line 1269: duplicate key Key
+line 1270: duplicate key db_port
+line 1271: duplicate key k_2
+line 1272: duplicate key path
+line 1273: duplicate key k_2
+line 1274: duplicate key user
+line 1275: duplicate key path
+line 1278: duplicate key http_port
+line 1279: duplicate key port
+line 1281: duplicate key k_2
+line 1283: duplicate key path
+line 1284: syntax error
+line 1285: duplicate key host
+line 1287: duplicate key host
+line 1289: duplicate key _port
+line 1290: syntax error
+line 1291: duplicate key Key
+line 1292: duplicate key x_port_
+line 1296: invalid boolean '65535'
+line 1297: invalid boolean '#notcomment'
+line 1299: invalid boolean 'yes'
+line 1300: duplicate key x_port_
+line 1303: duplicate key _port
+line 1305: duplicate key Key
+line 1306: duplicate key user
+line 1307: duplicate key path
+line 1308: duplicate key x_port_
+line 1309: duplicate key tls_enabled
+line 1310: syntax error
+line 1311: duplicate key _port
+line 1313: duplicate key enabled
+line 1314: duplicate key k_2
+line 1317: duplicate key db_port
+line 1318: duplicate key enabled
+line 1319: duplicate key port
+line 1320: duplicate key http_port
+line 1322: invalid boolean 'a=b'
+line 1323: duplicate key debug_enabled
+line 1324: duplicate key k_2
+line 1325: duplicate key http_port
+line 1327: duplicate key http_port
+line 1328: duplicate key x_port_
+line 1329: duplicate key name
+line 1330: duplicate key tls_enabled
+line 1331: syntax error
+line 1332: duplicate key Key
+line 1333: duplicate key x_port_
+line 1338: duplicate key db_port
+line 1340: duplicate key debug_enabled
+line 1341: duplicate key Key
+line 1342: duplicate key host
+line 1343: duplicate key path
+line 1344: duplicate key port
+line 1345: duplicate key port
+line 1346: invalid boolean '65536'
+line 1347: invalid port value 'padded'
+line 1348: duplicate key Key
+line 1350: duplicate key name
+line 1351: duplicate key _port
+line 1353: duplicate key k_2
+line 1354: duplicate key name
+line 1355: duplicate key path
+line 1356: duplicate key enabled
+line 1357: syntax error
+line 1359: syntax error
+line 1360: duplicate key debug_enabled
+line 1363: duplicate key user
+line 1366: syntax error
+line 1368: duplicate key name
+line 1369: duplicate key path
+line 1370: duplicate key db_port
+line 1371: duplicate key db_port
+line 1373: duplicate key host
+line 1374: duplicate key _port
+line 1377: duplicate key user
+line 1379: duplicate key db_port
+line 1380: duplicate key key115
+line 1381: duplicate key x_port_
+line 1382: duplicate key _port
+line 1383: duplicate key port
+line 1384: duplicate key k_2
+line 1385: duplicate key enabled
+line 1386: duplicate key port
+line 1387: duplicate key Key
+line 1388: invalid boolean 'True'
+line 1389: duplicate key user
+line 1390: duplicate key k_2
+line 1391: duplicate key enabled
+line 1392: duplicate key k_2
+line 1395: duplicate key key193
+line 1396: duplicate key db_port
+line 1397: duplicate key name
+line 1398: duplicate key x_port_
+line 1399: duplicate key path
+line 1400: duplicate key port
+line 1402: duplicate key port
+line 1403: duplicate key debug_enabled
+line 1404: duplicate key x_port_
+line 1405: duplicate key port
+line 1406: duplicate key enabled
+line 1407: duplicate key x_port_
+line 1408: duplicate key port
+line 1411: duplicate key host
+line 1413: duplicate key x_port_
+line 1414: duplicate key debug_enabled
+line 1415: duplicate key host
+line 1416: duplicate key k_2
+line 1417: duplicate key debug_enabled
+line 1418: duplicate key http_port
+line 1419: duplicate key http_port
+line 1420: duplicate key _port
+line 1422: duplicate key db_port
+line 1423: duplicate key http_port
+line 1425: syntax error
+line 1426: duplicate key debug_enabled
+line 1427: syntax error
+line 1428: duplicate key debug_enabled
+line 1430: duplicate key host
+line 1432: invalid boolean '/var/log'
+line 1433: duplicate key port
+line 1434: duplicate key port
+line 1435: duplicate key k_2
+line 1439: duplicate key Key
+line 1440: duplicate key enabled
+line 1442: duplicate key name
+line 1443: duplicate key k_2
+line 1444: duplicate key enabled
+line 1445: duplicate key _port
+line 1446: syntax error
+line 1447: duplicate key path
+line 1448: duplicate key port
+line 1449: duplicate key db_port
+line 1450: duplicate key http_port
+line 1451: duplicate key db_port
+line 1452: syntax error
+line 1453: duplicate key debug_enabled
+line 1456: duplicate key path
+line 1459: syntax error
+line 1460: duplicate key name
+line 1461: duplicate key user
+line 1463: invalid boolean '80'
+line 1465: duplicate key path
+line 1468: duplicate key host
+line 1469: invalid boolean '80'
+line 1470: duplicate key k_2
+line 1471: duplicate key host
+line 1472: duplicate key name
+line 1473: duplicate key enabled
+line 1475: syntax error
+line 1476: duplicate key debug_enabled
+line 1479: duplicate key db_port
+line 1480: duplicate key path
+line 1481: duplicate key x_port_
+line 1482: duplicate key path
+line 1487: duplicate key host
+line 1488: syntax error
+line 1489: duplicate key host
+line 1490: duplicate key x_port_
+line 1491: duplicate key db_port
+line 1492: duplicate key http_port
+line 1494: duplicate key host
+line 1495: invalid boolean 'x y z'
+line 1496: duplicate key name
+line 1497: duplicate key _port
+line 1498: duplicate key k_2
+line 1499: duplicate key Key
+line 1501: duplicate key _port
+line 1502: duplicate key x_port_
+line 1503: syntax error
+line 1504: duplicate key x_port_
+line 1505: duplicate key host
+line 1506: duplicate key port
+line 1507: duplicate key x_port_
+line 1508: duplicate key user
+line 1509: duplicate key path
+line 1510: duplicate key k_2
+line 1511: duplicate key host
+line 1512: duplicate key db_port
+line 1513: invalid boolean 'a=b'
+line 1514: duplicate key k_2
+line 1516: duplicate key Key
+line 1519: duplicate key _port
+line 1521: duplicate key port
+line 1522: duplicate key enabled
+line 1524: duplicate key _port
+line 1525: duplicate key user
+line 1527: duplicate key path
+line 1528: duplicate key k_2
+line 1529: duplicate key path
+line 1531: duplicate key host
+line 1532: duplicate key path
+line 1534: duplicate key path
+line 1536: duplicate key port
+line 1537: duplicate key enabled
+line 1539: duplicate key Key
+line 1540: syntax error
+line 1541: duplicate key db_port
+line 1543: duplicate key user
+line 1544: duplicate key enabled
+line 1545: duplicate key debug_enabled
+line 1546: duplicate key _port
+line 1547: duplicate key _port
+line 1548: duplicate key user
+line 1550: syntax error
+line 1551: duplicate key enabled
+line 1552: invalid boolean ';semi'
+line 1553: duplicate key Key
+line 1554: invalid boolean '/var/log'
+line 1556: duplicate key k_2
+line 1557: duplicate key _port
+line 1561: duplicate key path
+line 1563: syntax error
+line 1564: duplicate key enabled
+line 1565: duplicate key port
+line 1567: duplicate key port
+line 1568: invalid boolean '80'
+line 1569: syntax error
+line 1570: duplicate key port
+line 1571: duplicate key db_port
+line 1572: duplicate key x_port_
+line 1573: invalid boolean '-1'
+line 1574: duplicate key name
+line 1575: duplicate key k_2
+line 1577: duplicate key host
+line 1578: duplicate key http_port
+line 1579: duplicate key _port
+line 1580: invalid boolean '1'
+line 1581: duplicate key _port
+line 1582: duplicate key http_port
+line 1583: invalid boolean 'yes'
+line 1585: syntax error
+line 1586: duplicate key http_port
+line 1587: duplicate key enabled
+line 1588: duplicate key http_port
+line 1589: duplicate key x_port_
+line 1591: duplicate key Key
+line 1592: duplicate key path
+line 1593: syntax error
+line 1595: duplicate key path
+line 1597: duplicate key k_2
+line 1598: duplicate key user
+line 1599: syntax error
+line 1600: duplicate key x_port_
+line 1601: invalid boolean '65536'
+line 1602: duplicate key host
+line 1604: invalid boolean '8o'
+line 1605: syntax error
+line 1606: duplicate key name
+line 1607: duplicate key _port
+line 1608: duplicate key _port
+line 1609: duplicate key k_2
+line 1610: duplicate key path
+line 1611: duplicate key Key
+line 1612: duplicate key key117
+line 1613: duplicate key db_port
+line 1614: duplicate key enabled
+line 1615: syntax error
+line 1616: duplicate key Key
+line 1617: duplicate key Key
+line 1619: duplicate key port
+line 1622: duplicate key k_2
+line 1623: duplicate key x_port_
+line 1624: duplicate key Key
+line 1625: duplicate key db_port
+line 1626: duplicate key user
+line 1627: duplicate key enabled
+line 1630: syntax error
+line 1631: duplicate key http_port
+line 1632: duplicate key path
+line 1634: duplicate key port
+line 1635: duplicate key db_port
+line 1636: duplicate key k_2
+line 1637: duplicate key k_2
+line 1638: duplicate key x_port_
+line 1639: duplicate key path
+line 1640: invalid boolean '00080'
+line 1645: duplicate key k_2
+line 1648: duplicate key x_port_
+line 1649: duplicate key host
+line 1650: duplicate key port
+line 1652: duplicate key http_port
+line 1653: duplicate key user
+line 1655: duplicate key http_port
+line 1656: duplicate key http_port
+line 1658: duplicate key db_port
+line 1659: duplicate key user
+line 1660: duplicate key k_2
+line 1663: duplicate key db_port
+line 1664: duplicate key name
+line 1665: duplicate key db_port
+line 1666: duplicate key http_port
+line 1668: duplicate key enabled
+line 1669: duplicate key user
+line 1670: duplicate key _port
+line 1671: duplicate key port
+line 1672: duplicate key path
+line 1673: duplicate key debug_enabled
+line 1675: duplicate key Key
+line 1676: duplicate key Key
+line 1677: invalid port value '/var/log'
+line 1678: duplicate key db_port
+line 1679: invalid port value 'padded'
+line 1681: duplicate key k_2
+line 1682: syntax error
+line 1683: duplicate key path
+line 1685: duplicate key path
+line 1687: duplicate key db_port
+line 1688: duplicate key k_2
+line 1689: duplicate key enabled
+line 1690: duplicate key host
+line 1691: invalid boolean '65535'
+line 1693: duplicate key db_port
+line 1694: invalid boolean '-1'
+line 1695: duplicate key db_port
+line 1698: duplicate key _port
+line 1700: syntax error
+line 1701: duplicate key k_2
+line 1702: duplicate key port
+line 1707: duplicate key user
+line 1708: duplicate key Key
+line 1709: duplicate key enabled
+line 1710: duplicate key _port
+line 1711: duplicate key Key
+line 1713: duplicate key db_port
+line 1714: duplicate key Key
+line 1716: duplicate key user
+line 1718: duplicate key debug_enabled
+line 1720: duplicate key port
+line 1721: duplicate key port
+line 1725: invalid boolean 'True'
+line 1726: duplicate key path
+line 1728: invalid boolean ''
+line 1729: duplicate key debug_enabled
+line 1731: duplicate key host
+line 1733: invalid boolean '80'
+line 1735: duplicate key x_port_
+line 1736: duplicate key http_port
+line 1740: duplicate key host
+line 1741: duplicate key debug_enabled
+line 1742: duplicate key user
+line 1743: syntax error
+line 1744: duplicate key Key
+line 1745: duplicate key path
+line 1746: duplicate key name
+line 1747: duplicate key debug_enabled
+line 1749: duplicate key path
+line 1750: duplicate key host
+line 1751: duplicate key x_port_
+line 1753: invalid port value '0'
+line 1754: duplicate key name
+line 1755: duplicate key enabled
+line 1757: duplicate key x_port_
+line 1758: invalid port value 'a=b'
+line 1760: duplicate key x_port_
+line 1763: duplicate key _port
+line 1764: duplicate key port
+line 1765: invalid port value 'false'
+line 1767: duplicate key _port
+line 1772: duplicate key user
+line 1773: duplicate key db_port
+line 1774: duplicate key port
+line 1776: duplicate key http_port
+line 1778: duplicate key path
+line 1779: duplicate key name
+line 1781: duplicate key name
+line 1784: duplicate key db_port
+line 1785: duplicate key _port
+line 1787: duplicate key debug_enabled
+line 1788: duplicate key tls_enabled
+line 1790: duplicate key host
+line 1791: duplicate key name
+line 1793: duplicate key path
+line 1794: duplicate key debug_enabled
+line 1797: duplicate key k_2
+line 1798: invalid port value 'yes'
+line 1799: duplicate key k_2
+line 1800: duplicate key enabled
+line 1802: duplicate key k_2
+line 1804: duplicate key debug_enabled
+line 1805: invalid boolean 'a=b'
+line 1807: duplicate key name
+line 1808: duplicate key k_2
+line 1809: duplicate key _port
+line 1810: duplicate key key471
+line 1812: duplicate key path
+line 1814: duplicate key db_port
+line 1815: duplicate key db_port
+line 1816: duplicate key debug_enabled
+line 1818: duplicate key x_port_
+line 1819: duplicate key db_port
+line 1820: duplicate key Key
+line 1822: duplicate key _port
+line 1823: syntax error
+line 1825: invalid boolean ';semi'
+line 1828: duplicate key enabled
+line 1829: duplicate key _port
+line 1830: duplicate key port
+line 1831: duplicate key user
+line 1833: duplicate key port
+line 1835: duplicate key tls_enabled
+line 1837: duplicate key db_port
+line 1838: duplicate key name
+line 1839: duplicate key k_2
+line 1840: duplicate key host
+line 1842: duplicate key user
+line 1843: duplicate key k_2
+line 1844: syntax error
+line 1845: duplicate key enabled
+line 1846: duplicate key tls_enabled
+line 1848: duplicate key key446
+line 1849: duplicate key Key
+line 1850: duplicate key Key
+line 1851: duplicate key user
+line 1852: duplicate key user
+line 1853: duplicate key name
+line 1854: duplicate key db_port
+line 1855: duplicate key db_port
+line 1856: duplicate key path
+line 1857: duplicate key path
+line 1858: duplicate key x_port_
+line 1860: duplicate key host
+line 1862: invalid port value 'padded'
+line 1864: duplicate key x_port_
+line 1865: duplicate key Key
+line 1867: duplicate key Key
+line 1870: duplicate key key86
+line 1871: syntax error
+line 1872: invalid port value 'x y z'
+line 1873: syntax error
+line 1875: duplicate key user
+line 1876: syntax error
+line 1878: duplicate key path
+line 1879: duplicate key Key
+line 1880: duplicate key _port
+line 1881: duplicate key path
+line 1882: duplicate key Key
+line 1884: duplicate key port
+line 1886: duplicate key db_port
+line 1887: duplicate key port
+line 1888: duplicate key k_2
+line 1889: duplicate key name
+line 1890: duplicate key x_port_
+line 1891: duplicate key http_port
+line 1893: duplicate key _port
+line 1896: duplicate key port
+line 1897: duplicate key path
+line 1898: duplicate key key52
+line 1899: duplicate key tls_enabled
+line 1900: duplicate key port
+line 1901: duplicate key name
+line 1902: duplicate key tls_enabled
+line 1903: syntax error
+line 1905: duplicate key tls_enabled
+line 1907: duplicate key debug_enabled
+line 1908: duplicate key tls_enabled
+line 1909: syntax error
+line 1910: syntax error
+line 1913: duplicate key tls_enabled
+line 1914: duplicate key debug_enabled
+line 1916: duplicate key k_2
+line 1917: duplicate key enabled
+line 1918: duplicate key Key
+line 1921: duplicate key _port
+line 1922: duplicate key port
+line 1923: duplicate key host
+line 1925: duplicate key k_2
+line 1926: duplicate key k_2
+line 1928: duplicate key tls_enabled
+line 1929: duplicate key Key
+line 1930: duplicate key debug_enabled
+line 1932: syntax error
+line 1933: duplicate key http_port
+line 1934: syntax error
+line 1936: duplicate key x_port_
+line 1937: duplicate key db_port
+line 1938: duplicate key debug_enabled
+line 1939: duplicate key name
+line 1940: syntax error
+line 1941: duplicate key port
+line 1942: duplicate key enabled
+line 1943: duplicate key enabled
+line 1946: duplicate key debug_enabled
+line 1947: duplicate key db_port
+line 1948: duplicate key port
+line 1949: invalid boolean 'a=b'
+line 1951: duplicate key Key
+line 1956: duplicate key host
+line 1958: duplicate key user
+line 1960: duplicate key db_port
+line 1963: duplicate key http_port
+line 1964: duplicate key k_2
+line 1965: duplicate key enabled
+line 1967: duplicate key debug_enabled
+line 1968: duplicate key db_port
+line 1969: duplicate key host
+line 1971: duplicate key user
+line 1972: invalid boolean '8o'
+line 1973: syntax error
+line 1974: duplicate key Key
+line 1975: invalid port value '65536'
+line 1976: invalid boolean '80'
+line 1977: duplicate key host
+line 1978: duplicate key Key
+line 1979: syntax error
+line 1980: syntax error
+line 1981: duplicate key enabled
+line 1986: duplicate key Key
+line 1987: duplicate key name
+line 1988: duplicate key Key
+line 1989: duplicate key _port
+line 1991: duplicate key port
+line 1993: duplicate key x_port_
+line 1996: duplicate key enabled
+line 1997: duplicate key k_2
+line 1999: duplicate key tls_enabled
+line 2000: duplicate key name
+line 2002: duplicate key port
+line 2003: duplicate key key368
+line 2005: duplicate key k_2
+line 2006: duplicate key k_2
+line 2007: duplicate key path
+line 2009: duplicate key user
+line 2011: duplicate key _port
+line 2013: duplicate key user
+line 2016: duplicate key tls_enabled
+line 2017: duplicate key _port
+line 2018: syntax error
+line 2019: duplicate key http_port
+line 2021: duplicate key name
+line 2022: duplicate key key115
+line 2023: duplicate key tls_enabled
+line 2025: duplicate key http_port
+line 2027: duplicate key db_port
+line 2028: duplicate key x_port_
+line 2029: duplicate key http_port
+line 2030: invalid boolean '80'
+line 2031: syntax error
+line 2032: syntax error
+line 2033: duplicate key x_port_
+line 2034: duplicate key host
+line 2035: duplicate key name
+line 2036: duplicate key host
+line 2037: duplicate key x_port_
+line 2038: duplicate key x_port_
+line 2039: duplicate key name
+line 2040: duplicate key enabled
+line 2041: duplicate key http_port
+line 2042: duplicate key db_port
+line 2043: duplicate key http_port
+line 2044: syntax error
+line 2046: duplicate key name
+line 2047: duplicate key k_2
+line 2049: duplicate key Key
+line 2050: duplicate key key268
+line 2051: syntax error
+line 2052: duplicate key _port
+line 2054: duplicate key user
+line 2055: duplicate key port
+line 2056: duplicate key _port
+line 2059: duplicate key path
+line 2060: duplicate key db_port
+line 2063: duplicate key enabled
+line 2064: duplicate key path
+line 2065: duplicate key tls_enabled
+line 2066: duplicate key enabled
+line 2068: duplicate key host
+line 2070: duplicate key port
+line 2073: duplicate key name
+line 2074: duplicate key debug_enabled
+line 2075: duplicate key db_port
+line 2076: duplicate key debug_enabled
+line 2078: duplicate key _port
+line 2079: duplicate key debug_enabled
+line 2080: duplicate key Key
+line 2083: duplicate key _port
+line 2084: duplicate key name
+line 2085: duplicate key host
+line 2086: duplicate key tls_enabled
+line 2087: duplicate key host
+line 2088: duplicate key path
+line 2089: duplicate key Key
+line 2091: duplicate key Key
+line 2092: duplicate key k_2
+line 2093: duplicate key k_2
+line 2095: duplicate key host
+line 2096: invalid port value '/var/log'
+line 2097: duplicate key host
+line 2100: duplicate key debug_enabled
+line 2101: duplicate key user
+line 2103: duplicate key Key
+line 2105: duplicate key Key
+line 2106: duplicate key enabled
+line 2108: duplicate key _port
+line 2109: duplicate key x_port_
+line 2112: duplicate key path
+line 2114: duplicate key k_2
+line 2117: duplicate key _port
+line 2118: duplicate key http_port
+line 2119: duplicate key enabled
+line 2120: duplicate key tls_enabled
+line 2122: duplicate key port
+line 2124: duplicate key tls_enabled
+line 2125: duplicate key name
+line 2126: duplicate key db_port
+line 2128: duplicate key enabled
+line 2129: duplicate key db_port
+line 2130: duplicate key debug_enabled
+line 2131: duplicate key user
+line 2132: syntax error
+line 2133: duplicate key name
+line 2135: duplicate key _port
+line 2137: duplicate key Key
+line 2138: duplicate key name
+line 2140: duplicate key port
+line 2142: duplicate key enabled
+line 2143: duplicate key port
+line 2144: duplicate key host
+line 2145: duplicate key http_port
+line 2147: duplicate key db_port
+line 2150: invalid boolean 'True'
+line 2151: duplicate key debug_enabled
+line 2152: duplicate key debug_enabled
+line 2153: duplicate key path
+line 2154: duplicate key host
+line 2155: duplicate key path
+line 2156: duplicate key db_port
+line 2157: duplicate key enabled
+line 2158: duplicate key enabled
+line 2160: duplicate key name
+line 2161: duplicate key port
+line 2162: duplicate key x_port_
+line 2163: duplicate key _port
+line 2164: duplicate key port
+line 2165: duplicate key path
+line 2166: duplicate key db_port
+line 2167: duplicate key user
+line 2168: duplicate key k_2
+line 2169: duplicate key x_port_
+line 2170: duplicate key http_port
+line 2171: duplicate key Key
+line 2172: duplicate key enabled
+line 2174: duplicate key path
+line 2175: duplicate key name
+line 2176: duplicate key port
+line 2178: duplicate key port
+line 2179: duplicate key name
+line 2180: duplicate key enabled
+line 2181: duplicate key x_port_
+line 2182: duplicate key name
+line 2184: duplicate key port
+line 2185: duplicate key host
+line 2186: duplicate key debug_enabled
+line 2187: duplicate key host
+line 2189: duplicate key enabled
+line 2191: duplicate key x_port_
+line 2192: duplicate key db_port
+line 2194: duplicate key k_2
+line 2197: duplicate key http_port
+line 2198: duplicate key port
+line 2199: syntax error
+line 2200: duplicate key path
+line 2202: duplicate key name
+line 2203: duplicate key tls_enabled
+line 2204: invalid port value '8o'
+line 2205: duplicate key _port
+line 2206: duplicate key port
+line 2207: duplicate key k_2
+line 2208: duplicate key Key
+line 2209: duplicate key Key
+line 2210: duplicate key tls_enabled
+line 2213: duplicate key x_port_
+line 2214: duplicate key Key
+line 2215: duplicate key name
+line 2216: invalid boolean 'padded'
+line 2217: duplicate key port
+line 2218: duplicate key Key
+line 2219: duplicate key name
+line 2220: duplicate key port
+line 2221: duplicate key x_port_
+line 2222: duplicate key enabled
+line 2223: duplicate key key418
+line 2225: invalid port value '0'
+line 2227: syntax error
+line 2229: duplicate key user
+line 2231: duplicate key _port
+line 2232: duplicate key http_port
+line 2233: duplicate key x_port_
+line 2234: duplicate key db_port
+line 2236: duplicate key db_port
+line 2237: duplicate key debug_enabled
+line 2238: duplicate key _port
+line 2241: duplicate key debug_enabled
+line 2242: duplicate key x_port_
+line 2243: syntax error
+line 2244: duplicate key Key
+line 2245: duplicate key x_port_
+line 2248: duplicate key port
+line 2250: duplicate key Key
+line 2251: duplicate key k_2
+line 2252: duplicate key port
+line 2253: duplicate key debug_enabled
+line 2254: duplicate key x_port_
+line 2255: duplicate key path
+line 2256: duplicate key key353
+line 2258: duplicate key k_2
+line 2259: duplicate key host
+line 2261: duplicate key enabled
+line 2262: duplicate key Key
+line 2263: duplicate key http_port
+line 2264: duplicate key debug_enabled
+line 2265: duplicate key path
+line 2267: duplicate key http_port
+line 2268: duplicate key enabled
+line 2269: duplicate key http_port
+line 2271: duplicate key port
+line 2272: duplicate key path
+line 2274: duplicate key host
+line 2277: duplicate key x_port_
+line 2279: duplicate key port
+line 2281: duplicate key http_port
+line 2282: duplicate key Key
+line 2283: syntax error
+line 2286: duplicate key debug_enabled
+line 2287: duplicate key http_port
+line 2289: duplicate key name
+line 2290: duplicate key Key
+line 2294: duplicate key name
+line 2295: duplicate key path
+line 2296: duplicate key user
+line 2300: duplicate key Key
+line 2303: duplicate key _port
+line 2304: duplicate key host
+line 2306: duplicate key key308
+line 2307: duplicate key db_port
+line 2310: duplicate key http_port
+line 2311: syntax error
+line 2313: duplicate key name
+line 2319: duplicate key x_port_
+line 2320: duplicate key debug_enabled
+line 2323: invalid boolean '8o'
+line 2324: duplicate key path
+line 2327: syntax error
+line 2328: duplicate key path
+line 2329: duplicate key _port
+line 2331: duplicate key port
+line 2332: duplicate key name
+line 2334: duplicate key _port
+line 2335: duplicate key x_port_
+line 2336: duplicate key path
+line 2337: duplicate key port
+line 2338: duplicate key user
+line 2339: duplicate key x_port_
+line 2340: duplicate key path
+line 2341: duplicate key name
+line 2346: duplicate key user
+line 2347: duplicate key http_port
+line 2349: duplicate key http_port
+line 2351: duplicate key port
+line 2352: syntax error
+line 2353: duplicate key host
+line 2357: duplicate key db_port
+line 2358: duplicate key enabled
+line 2359: duplicate key user
+line 2360: duplicate key db_port
+line 2362: duplicate key _port
+line 2363: duplicate key path
+line 2364: duplicate key path
+line 2365: duplicate key host
+line 2366: duplicate key tls_enabled
+line 2367: duplicate key path
+line 2369: syntax error
+line 2370: duplicate key name
+line 2371: duplicate key path
+line 2372: duplicate key host
+line 2374: duplicate key Key
+line 2376: duplicate key path
+line 2377: duplicate key db_port
+line 2379: duplicate key Key
+line 2381: duplicate key host
+line 2382: invalid port value 'yes'
+line 2384: duplicate key Key
+line 2386: duplicate key user
+line 2387: duplicate key name
+line 2388: duplicate key Key
+line 2390: duplicate key debug_enabled
+line 2391: duplicate key user
+line 2393: duplicate key x_port_
+line 2395: duplicate key x_port_
+line 2397: duplicate key host
+line 2399: duplicate key host
+line 2400: duplicate key key201
+line 2401: duplicate key http_port
+line 2402: syntax error
+line 2403: duplicate key x_port_
+line 2406: duplicate key http_port
+line 2407: duplicate key k_2
+line 2410: duplicate key path
+line 2411: invalid port value 'yes'
+line 2412: duplicate key Key
+line 2414: duplicate key enabled
+line 2415: duplicate key enabled
+line 2417: duplicate key x_port_
+line 2418: duplicate key enabled
+line 2419: duplicate key name
+line 2420: duplicate key enabled
+line 2421: duplicate key path
+line 2423: syntax error
+line 2424: duplicate key debug_enabled
+line 2425: duplicate key port
+line 2427: duplicate key user
+line 2428: duplicate key db_port
+line 2430: duplicate key Key
+line 2431: duplicate key tls_enabled
+line 2432: duplicate key port
+line 2433: invalid port value 'true'
+line 2435: syntax error
+line 2438: duplicate key x_port_
+line 2439: invalid port value ';semi'
+line 2440: syntax error
+line 2441: duplicate key user
+line 2442: duplicate key path
+line 2443: duplicate key k_2
+line 2444: duplicate key debug_enabled
+line 2445: duplicate key debug_enabled
+line 2447: duplicate key Key
+line 2448: invalid port value 'a=b'
+line 2449: duplicate key debug_enabled
+line 2450: duplicate key k_2
+line 2451: duplicate key port
+line 2455: duplicate key user
+line 2456: duplicate key _port
+line 2457: duplicate key path
+line 2458: duplicate key port
+line 2459: duplicate key name
+line 2460: duplicate key user
+line 2463: duplicate key x_port_
+line 2464: duplicate key http_port
+line 2465: duplicate key Key
+line 2466: duplicate key tls_enabled
+line 2467: syntax error
+line 2468: duplicate key db_port
+line 2469: duplicate key port
+line 2470: syntax error
+line 2471: duplicate key port
+line 2472: duplicate key tls_enabled
+line 2473: duplicate key host
+line 2474: duplicate key name
+line 2476: duplicate key port
+line 2478: duplicate key name
+line 2479: duplicate key name
+line 2480: duplicate key port
+line 2482: duplicate key x_port_
+line 2483: duplicate key _port
+line 2484: duplicate key user
+line 2485: duplicate key user
+line 2488: duplicate key name
+line 2489: duplicate key name
+line 2490: duplicate key port
+line 2492: duplicate key http_port
+line 2493: duplicate key db_port
+line 2495: duplicate key k_2
+line 2497: duplicate key k_2
+line 2499: duplicate key name
+line 2500: duplicate key db_port
+line 2501: duplicate key user
+line 2502: duplicate key db_port
+line 2503: duplicate key path
+line 2505: duplicate key debug_enabled
+line 2506: duplicate key http_port
+line 2508: duplicate key user
+line 2509: duplicate key db_port
+line 2513: duplicate key k_2
+line 2515: duplicate key key198
+line 2517: invalid port value 'yes'
+line 2518: duplicate key _port
+line 2520: duplicate key port
+line 2521: duplicate key k_2
+line 2523: duplicate key x_port_
+line 2524: invalid port value ''
+line 2527: duplicate key path
+line 2528: duplicate key _port
+line 2529: duplicate key debug_enabled
+line 2531: duplicate key x_port_
+line 2532: duplicate key user
+line 2536: duplicate key k_2
+line 2537: duplicate key x_port_
+line 2538: duplicate key path
+line 2540: duplicate key user
+line 2541: duplicate key port
+line 2542: duplicate key k_2
+line 2543: duplicate key http_port
+line 2544: duplicate key k_2
+line 2545: invalid boolean 'True'
+line 2546: duplicate key k_2
+line 2547: duplicate key port
+line 2548: syntax error
+line 2550: invalid boolean 'x y z'
+line 2552: duplicate key key30
+line 2553: syntax error
+line 2556: duplicate key db_port
+line 2558: syntax error
+line 2560: duplicate key _port
+line 2561: duplicate key Key
+line 2563: duplicate key _port
+line 2564: syntax error
+line 2566: duplicate key db_port
+line 2567: duplicate key user
+line 2569: duplicate key enabled
+line 2570: duplicate key k_2
+line 2571: duplicate key http_port
+line 2572: duplicate key tls_enabled
+line 2573: duplicate key port
+line 2575: syntax error
+line 2576: duplicate key Key
+line 2579: duplicate key enabled
+line 2581: duplicate key x_port_
+line 2582: invalid port value ''
+line 2583: invalid port value ''
+line 2584: invalid port value 'a=b'
+line 2586: duplicate key path
+line 2587: duplicate key name
+line 2588: duplicate key name
+line 2591: syntax error
+line 2592: duplicate key user
+line 2593: duplicate key Key
+line 2594: duplicate key name
+line 2595: duplicate key Key
+line 2596: duplicate key port
+line 2600: duplicate key x_port_
+line 2601: duplicate key user
+line 2603: duplicate key user
+line 2607: duplicate key _port
+line 2608: invalid port value 'True'
+line 2610: duplicate key name
+line 2612: invalid port value ''
+line 2614: duplicate key path
+line 2616: duplicate key _port
+line 2617: syntax error
+line 2620: duplicate key k_2
+line 2622: duplicate key name
+line 2623: duplicate key Key
+line 2624: duplicate key user
+line 2627: duplicate key Key
+line 2628: duplicate key path
+line 2629: duplicate key port
+line 2632: syntax error
+line 2633: duplicate key host
+line 2635: duplicate key user
+line 2636: duplicate key db_port
+line 2637: duplicate key port
+line 2639: duplicate key name
+line 2641: duplicate key http_port
+line 2642: duplicate key user
+line 2644: invalid boolean '/var/log'
+line 2646: duplicate key Key
+line 2647: duplicate key Key
+line 2651: duplicate key key30
+line 2652: duplicate key key221
+line 2653: duplicate key db_port
+line 2654: duplicate key name
+line 2655: duplicate key http_port
+line 2656: duplicate key db_port
+line 2657: duplicate key name
+line 2658: duplicate key http_port
+line 2661: duplicate key name
+line 2663: duplicate key enabled
+line 2664: duplicate key name
+line 2666: duplicate key enabled
+line 2667: duplicate key key61
+line 2668: duplicate key name
+line 2670: syntax error
+line 2671: duplicate key debug_enabled
+line 2672: duplicate key enabled
+line 2673: duplicate key x_port_
+line 2674: invalid boolean 'a=b'
+line 2675: duplicate key path
+line 2676: syntax error
+line 2678: duplicate key k_2
+line 2679: duplicate key Key
+line 2680: duplicate key path
+line 2682: duplicate key enabled
+line 2683: duplicate key path
+line 2684: syntax error
+line 2686: duplicate key enabled
+line 2687: duplicate key x_port_
+line 2688: invalid boolean '65535'
+line 2691: duplicate key x_port_
+line 2692: duplicate key _port
+line 2695: syntax error
+line 2697: duplicate key enabled
+line 2700: duplicate key user
+line 2701: syntax error
+line 2703: duplicate key host
+line 2706: duplicate key host
+line 2707: duplicate key port
+line 2708: duplicate key _port
+line 2709: duplicate key x_port_
+line 2711: duplicate key k_2
+line 2715: duplicate key http_port
+line 2716: duplicate key host
+line 2719: duplicate key tls_enabled
+line 2720: duplicate key http_port
+line 2721: duplicate key Key
+line 2722: duplicate key http_port
+line 2724: duplicate key port
+line 2725: duplicate key user
+line 2726: duplicate key port
+line 2728: duplicate key host
+line 2729: duplicate key enabled
+line 2730: duplicate key http_port
+line 2731: duplicate key _port
+line 2732: duplicate key db_port
+line 2733: duplicate key name
+line 2735: duplicate key user
+line 2737: duplicate key http_port
+line 2738: duplicate key x_port_
+line 2739: duplicate key host
+line 2740: duplicate key tls_enabled
+line 2741: duplicate key x_port_
+line 2743: syntax error
+line 2744: duplicate key x_port_
+line 2745: duplicate key tls_enabled
+line 2748: duplicate key port
+line 2750: duplicate key k_2
+line 2752: duplicate key debug_enabled
+line 2753: duplicate key host
+line 2754: duplicate key enabled
+line 2755: duplicate key http_port
+line 2756: duplicate key path
+line 2757: duplicate key name
+line 2758: duplicate key k_2
+line 2761: duplicate key enabled
+line 2762: duplicate key name
+line 2763: duplicate key x_port_
+line 2764: duplicate key _port
+line 2765: duplicate key http_port
+line 2766: duplicate key host
+line 2767: duplicate key name
+line 2768: duplicate key user
+line 2769: duplicate key port
+line 2770: duplicate key path
+line 2771: duplicate key key366
+line 2772: duplicate key port
+line 2773: duplicate key host
+line 2777: duplicate key x_port_
+line 2778: duplicate key user
+line 2779: invalid boolean 'padded'
+line 2780: duplicate key enabled
+line 2783: duplicate key enabled
+line 2784: duplicate key host
+line 2785: duplicate key Key
+line 2786: duplicate key _port
+line 2787: duplicate key host
+line 2788: duplicate key port
+line 2789: duplicate key debug_enabled
+line 2792: duplicate key enabled
+line 2793: duplicate key x_port_
+line 2797: duplicate key path
+line 2798: duplicate key http_port
+line 2801: duplicate key http_port
+line 2802: duplicate key path
+line 2803: invalid boolean '00080'
+line 2804: duplicate key debug_enabled
+line 2805: duplicate key http_port
+line 2807: duplicate key port
+line 2808: duplicate key _port
+line 2809: duplicate key debug_enabled
+line 2810: duplicate key host
+line 2811: duplicate key path
+line 2812: duplicate key k_2
+line 2814: syntax error
+line 2815: duplicate key user
+line 2819: duplicate key x_port_
+line 2820: duplicate key path
+line 2822: duplicate key user
+line 2823: duplicate key user
+line 2824: duplicate key path
+line 2825: invalid boolean '80'
+line 2827: duplicate key x_port_
+line 2828: duplicate key _port
+line 2829: duplicate key _port
+line 2831: duplicate key debug_enabled
+line 2832: duplicate key path
+line 2833: duplicate key http_port
+line 2835: duplicate key _port
+line 2836: invalid boolean '8o'
+line 2837: duplicate key debug_enabled
+line 2838: duplicate key db_port
+line 2839: duplicate key Key
+line 2840: invalid boolean '8o'
+line 2842: duplicate key user
+line 2844: duplicate key name
+line 2845: duplicate key key303
+line 2847: duplicate key debug_enabled
+line 2848: duplicate key debug_enabled
+line 2849: duplicate key debug_enabled
+line 2850: duplicate key debug_enabled
+line 2852: duplicate key db_port
+line 2853: duplicate key debug_enabled
+line 2854: duplicate key x_port_
+line 2857: duplicate key path
+line 2858: duplicate key k_2
+line 2859: duplicate key port
+line 2860: duplicate key k_2
+line 2861: duplicate key Key
+line 2863: syntax error
+line 2864: invalid boolean 'x y z'
+line 2866: duplicate key http_port
+line 2867: duplicate key path
+line 2869: duplicate key k_2
+line 2870: duplicate key key249
+line 2871: duplicate key path
+line 2872: duplicate key path
+line 2874: syntax error
+line 2876: duplicate key debug_enabled
+line 2877: duplicate key tls_enabled
+line 2878: duplicate key enabled
+line 2880: duplicate key _port
+line 2882: duplicate key _port
+line 2883: duplicate key user
+line 2885: duplicate key debug_enabled
+line 2886: duplicate key k_2
+line 2887: syntax error
+line 2889: duplicate key tls_enabled
+line 2890: duplicate key host
+line 2892: duplicate key user
+line 2894: duplicate key port
+line 2895: duplicate key port
+line 2896: syntax error
+line 2897: duplicate key path
+line 2899: duplicate key path
+line 2900: syntax error
+line 2902: duplicate key x_port_
+line 2903: duplicate key enabled
+line 2904: duplicate key host
+line 2905: syntax error
+line 2906: syntax error
+line 2907: duplicate key k_2
+line 2908: duplicate key name
+line 2909: duplicate key http_port
+line 2912: duplicate key k_2
+line 2913: duplicate key k_2
+line 2915: duplicate key k_2
+line 2916: duplicate key enabled
+line 2917: duplicate key x_port_
+line 2918: duplicate key tls_enabled
+line 2919: duplicate key db_port
+line 2920: duplicate key path
+line 2921: duplicate key db_port
+line 2922: duplicate key name
+line 2923: duplicate key http_port
+line 2924: duplicate key http_port
+line 2925: duplicate key port
+line 2926: duplicate key _port
+line 2928: duplicate key http_port
+line 2929: duplicate key port
+line 2931: duplicate key key342
+line 2933: duplicate key db_port
+line 2937: duplicate key port
+line 2938: duplicate key k_2
+line 2940: duplicate key _port
+line 2941: duplicate key x_port_
+line 2942: duplicate key name
+line 2945: duplicate key key256
+line 2946: duplicate key enabled
+line 2947: duplicate key tls_enabled
+line 2948: duplicate key http_port
+line 2949: duplicate key tls_enabled
+line 2950: duplicate key host
+line 2951: duplicate key host
+line 2952: invalid port value 'true'
+line 2953: duplicate key key363
+line 2954: syntax error
+line 2956: duplicate key enabled
+line 2957: duplicate key path
+line 2958: duplicate key x_port_
+line 2959: duplicate key enabled
+line 2960: duplicate key k_2
+line 2961: duplicate key path
+line 2963: duplicate key db_port
+line 2964: duplicate key enabled
+line 2965: syntax error
+line 2966: duplicate key db_port
+line 2968: duplicate key k_2
+line 2969: duplicate key user
+line 2970: duplicate key port
+line 2971: duplicate key Key
+line 2972: duplicate key enabled
+line 2973: duplicate key x_port_
+line 2974: duplicate key _port
+line 2975: invalid boolean '65536'
+line 2976: duplicate key k_2
+line 2977: duplicate key name
+line 2978: duplicate key debug_enabled
+line 2979: duplicate key port
+line 2980: duplicate key enabled
+line 2981: duplicate key path
+line 2983: duplicate key host
+line 2987: syntax error
+line 2989: duplicate key user
+line 2990: duplicate key path
+line 2991: duplicate key host
+line 2992: duplicate key k_2
+line 2994: duplicate key _port
+line 2995: duplicate key x_port_
+line 2998: duplicate key tls_enabled
+line 3000: syntax error
+line 3001: duplicate key name
+[A]
+Key=1
+_port=80
+debug_enabled=false
+enabled=false
+host=65535
+http_port=1
+k_2=yes
+key10=True
+key102=0
+key109=false
+key115=8o
+key118=
+key122=false
+key124=yes
+key140=65535
+key145=65536
+key153=1
+key159=#notcomment
+key166=8o
+key169=0
+key170=1
+key174=false
+key179=0
+key198=false
+key205=0
+key213=65536
+key222=#notcomment
+key224=x y z
+key227=false
+key228=true
+key232=True
+key240=false
+key250=padded
+key252=65536
+key256=1
+key267=/var/log
+key278=00080
+key290=true
+key296=-1
+key30=8o
+key325=80
+key329=#notcomment
+key330=#notcomment
+key331=padded
+key339=padded
+key355=00080
+key357=a=b
+key36=1
+key363=True
+key366=false
+key371=#notcomment
+key394=x y z
+key395=65536
+key397=#notcomment
+key414=a=b
+key418=8o
+key42=8o
+key424=65535
+key434=;semi
+key440=x y z
+key444=a=b
+key449=00080
+key451=True
+key469=#notcomment
+key478=65535
+key483=#notcomment
+key486=True
+key499=65535
+key50=yes
+key500=x y z
+key82=
+key86=;semi
+key9=a=b
+key92=yes
+key95=8o
+name=80
+path=-1
+port=80
+tls_enabled=false
+user=a=b
+x_port_=True
+[Z.z]
+Key=#notcomment
+_port=1
+db_port=00080
+debug_enabled=false
+enabled=/var/log
+host=/var/log
+http_port=1
+k_2=True
+key106=padded
+key116=-1
+key132=a=b
+key140=65536
+key153=65536
+key156=True
+key157=0
+key160=80
+key177=#notcomment
+key178=0
+key182=#notcomment
+key186=1
+key187=00080
+key190=/var/log
+key196=a=b
+key205=;semi
+key208=80
+key219=00080
+key220=80
+key221=x y z
+key229=65536
+key233=/var/log
+key240=0
+key252=true
+key273=padded
+key280=x y z
+key288=-1
+key30=0
+key309=0
+key321=00080
+key333=x y z
+key344=8o
+key345=/var/log
+key348=1
+key354=x y z
+key356=80
+key361=8o
+key366=#notcomment
+key378=0
+key379=80
+key390=True
+key397=00080
+key402=true
+key415=1
+key432=#notcomment
+key477=65536
+key61=true
+key92=8o
+key95=true
+key97=1
+name=00080
+path=-1
+port=1
+user=0
+x_port_=#notcomment
+[_x]
+Key=True
+_port=00080
+db_port=65535
+enabled=-1
+host=65535
+http_port=65535
+k_2=false
+key110=
+key114=#notcomment
+key115=a=b
+key117=;semi
+key119=True
+key124=;semi
+key126=a=b
+key13=/var/log
+key138=0
+key142=x y z
+key166=0
+key170=padded
+key193=True
+key198=65536
+key216=yes
+key220=#notcomment
+key222=8o
+key231=80
+key263=;semi
+key268=00080
+key274=false
+key277=a=b
+key280=
+key296=True
+key298=00080
+key304=padded
+key305=00080
+key309=padded
+key313=padded
+key320=65536
+key332=a=b
+key333=a=b
+key342=65536
+key372=x y z
+key378=65536
+key383=yes
+key391=true
+key410=/var/log
+key418=1
+key434=a=b
+key436=true
+key443=-1
+key466=false
+key47=#notcomment
+key474=false
+key483=false
+key484=00080
+key496=-1
+key497=65536
+key54=8o
+key62=65535
+key87=80
+key95=8o
+name=a=b
+path=false
+port=false
+tls_enabled=true
+user=x y z
+x_port_=8o
+[a.b]
+Key=true
+_port=65535
+db_port=65535
+debug_enabled=true
+enabled=80
+host=yes
+http_port=1
+k_2=65535
+key102=true
+key117=65535
+key122=True
+key127=false
+key136=0
+key139=padded
+key141=0
+key145=0
+key167=;semi
+key171=padded
+key173=80
+key175=-1
+key183=00080
+key197=65535
+key215=0
+key22=yes
+key232=padded
+key235=false
+key241=1
+key243=65535
+key258=00080
+key259=True
+key301=true
+key308=00080
+key311=x y z
+key322=padded
+key333=true
+key339=-1
+key341=true
+key348=8o
+key351=/var/log
+key353=/var/log
+key354=false
+key37=8o
+key395=1
+key404=/var/log
+key405=padded
+key412=true
+key426=false
+key469=8o
+key477=#notcomment
+key488=8o
+key495=
+key54=8o
+key62=1
+key8=false
+key83=;semi
+key95=true
+key97=x y z
+name=
+path=0
+port=65535
+tls_enabled=true
+user=1
+x_port_=;semi
+[cache2]
+Key=-1
+_port=65535
+db_port=80
+debug_enabled=true
+enabled=True
+host=/var/log
+http_port=80
+k_2=padded
+key115=80
+key119=True
+key125=true
+key129=00080
+key137=1
+key158=padded
+key176=65535
+key180=0
+key183=65536
+key187=True
+key189=#notcomment
+key19=
+key194=a=b
+key2=#notcomment
+key205=8o
+key217=1
+key219=yes
+key227=/var/log
+key236=0
+key249=00080
+key262=1
+key266=00080
+key271=yes
+key273=True
+key276=false
+key292=true
+key30=#notcomment
+key303=padded
+key308=;semi
+key316=a=b
+key323=-1
+key349=
+key35=true
+key352=1
+key354=x y z
+key371=65535
+key385=
+key393=a=b
+key394=;semi
+key399=/var/log
+key4=0
+key401=00080
+key415=/var/log
+key427=80
+key434=80
+key435=false
+key45=yes
+key464=80
+key494=x y z
+key495=00080
+key5=x y z
+key56=-1
+key74=yes
+key9=65536
+name=x y z
+path=;semi
+port=true
+user=x y z
+x_port_=;semi
+[db]
+Key=00080
+_port=65535
+db_port=00080
+debug_enabled=true
+enabled=80
+host=padded
+http_port=1
+k_2=yes
+key10=yes
+key100=/var/log
+key121=0
+key126=1
+key13=yes
+key131=true
+key137=00080
+key138=True
+key143=-1
+key147=00080
+key149=;semi
+key157=#notcomment
+key158=a=b
+key159=true
+key162=true
+key169=a=b
+key170=true
+key171=true
+key188=yes
+key2=65536
+key207=#notcomment
+key210=x y z
+key211=false
+key218=
+key236=yes
+key242=True
+key25=8o
+key268=yes
+key269=;semi
+key27=padded
+key277=-1
+key280=80
+key281=65536
+key282=yes
+key284=a=b
+key288=65535
+key292=1
+key299=/var/log
+key30=true
+key306=00080
+key316=/var/log
+key319=00080
+key321=8o
+key323=
+key325=false
+key339=false
+key342=padded
+key356=65535
+key357=True
+key360=65536
+key365=;semi
+key401=80
+key404=80
+key408=
+key41=8o
+key410=65536
+key428=
+key448=x y z
+key458=80
+key46=false
+key47=65535
+key481=x y z
+key486=True
+key496=padded
+key5=1
+key52=True
+key62=#notcomment
+key65=x y z
+key69=65536
+key74=/var/log
+key80=padded
+key84=/var/log
+key85=false
+key92=8o
+key95=80
+name=-1
+path=80
+port=65535
+tls_enabled=false
+user=/var/log
+x_port_=padded
+[log]
+Key=padded
+_port=65535
+db_port=65535
+debug_enabled=true
+enabled=80
+host=1
+http_port=80
+k_2=
+key101=1
+key108=#notcomment
+key120=80
+key132=a=b
+key135=1
+key137=8o
+key140=x y z
+key142=80
+key143=0
+key164=a=b
+key175=80
+key179=True
+key186=65535
+key192=x y z
+key198=80
+key201=#notcomment
+key211=a=b
+key219=00080
+key222=0
+key232=x y z
+key241=;semi
+key244=True
+key246=True
+key247=;semi
+key249=65535
+key261=65535
+key275=65536
+key288=65536
+key312=65535
+key315=00080
+key339=false
+key344=80
+key353=
+key363=65536
+key368=65535
+key382=
+key392=padded
+key4=80
+key417=a=b
+key423=a=b
+key43=;semi
+key446=
+key449=
+key450=a=b
+key451=80
+key454=padded
+key471=false
+key475=00080
+key479=yes
+key493=false
+key495=#notcomment
+key496=/var/log
+key69=true
+key82=true
+key89=1
+name=1
+path=padded
+port=false
+user=0
+x_port_=True
+[server]
+Key=00080
+_port=65535
+db_port=00080
+debug_enabled=false
+enabled=padded
+host=;semi
+http_port=00080
+k_2=yes
+key104=1
+key106=80
+key115=/var/log
+key116=false
+key139=-1
+key147=padded
+key155=padded
+key172=0
+key2=a=b
+key207=8o
+key211=#notcomment
+key215=true
+key22=true
+key229=x y z
+key23=x y z
+key246=True
+key251=True
+key252=true
+key260=1
+key263=#notcomment
+key276=00080
+key278=
+key287=#notcomment
+key293=1
+key305=-1
+key31=yes
+key321=false
+key333=-1
+key342=;semi
+key353=padded
+key360=padded
+key361=x y z
+key368=/var/log
+key374=True
+key4=false
+key40=1
+key404=65535
+key405=80
+key406=false
+key419=x y z
+key422=80
+key423=1
+key438=/var/log
+key441=0
+key453=8o
+key457=
+key46=65535
+key479=1
+key61=-1
+key63=65536
+key81=65535
+key82=8o
+key92=true
+name=padded
+path=true
+port=65535
+tls_enabled=true
+user=true
+x_port_=true

@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "03-gc-window",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.012951999999999998
+  }
+ ],
+ "ok": true,
+ "lines": [
+  27
+ ]
+}

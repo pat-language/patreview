@@ -1,0 +1,42 @@
+C8 empty
+A8 empty
+line 5: bad command
+line 9: bad command
+E4 empty
+C8 empty
+E1 empty
+line 34: bad command
+A8 17
+C2 454253
+B5 58
+D2 #DIV0
+E1 empty
+C4 10
+---
+A1 7
+D1 0
+A2 466
+B2 #PARSE
+C2 #DIV0
+D2 #DIV0
+E2 11
+A3 -25
+B3 11
+C3 #CYCLE
+E3 8
+A4 -11
+B4 0
+C4 #PARSE
+D4 -11
+E4 #DIV0
+B5 58
+E5 #CYCLE
+A6 41
+C6 0
+E6 15
+A7 #PARSE
+C7 61
+D7 26
+A8 17
+B8 -18
+C8 -1

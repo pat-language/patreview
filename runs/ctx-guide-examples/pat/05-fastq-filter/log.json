@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "05-fastq-filter",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.0225647,
+ "pat_context": "guide+examples",
+ "solved_round": 0
+}

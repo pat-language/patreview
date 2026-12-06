@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "08-key-maze",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.027258000000000004
+}

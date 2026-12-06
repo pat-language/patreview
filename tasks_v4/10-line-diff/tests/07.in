@@ -1,0 +1,1129 @@
+24 24 4 exact
+foo(bar);
+}
+foo(bar);
+#
+  pass
+{
+1 2 3
+#
+a b
+0 0 0 exact
+0 0 0 exact
+y
+}
+a  b
+
+ a b
+int i;
+a  b
+{
+}
+    pass
+@@ -1 +1 @@
++
+end
+foo(bar);
+}
+foo(bar);
+#
+  pass
+1 2 3
+#
+a b
+0 0 0 exact
+}
+0 0 0 exact
+y
+}
+a  b
+
+ a b
+int i;
+a  b
+{
+}
+    pass
+@@ -1 +1 @@
++
+end
+2 1 4 squash
+a b
+1 2 3
+a b
+9 11 4 exact
+x
+1 2 3
+1 2 3
+  pass
++
+    pass
+    pass
+return 0;
+-
+x
+1 2 3
+a  b
+1 2 3
+  pass
+}
+    pass
+end
+    pass
+return 0;
+-
+11 10 4 squash
+end
+#
+1 2 3
+foo(bar);
+{
++
+foo(bar);
+y
+return 0;
+
+ a b
+end
+#
+1 2 3
+{
++
+foo(bar);
+y
+return 0;
+
+ a   b
+12 13 4 squash
+@@ -1 +1 @@
+-
+y
+  i++;
+1 2 3
+a  b
+y
+    pass
+
+-
+int i;
+}
+@@ -1 +1 @@
+-
+y
+  i++;
+1 2 3
+{
+a  b
+y
+    pass
+
+-
+int i;
+}
+16 18 2 exact
+y
+  pass
+return 0;
+end
+x
+1 2 3
+
+-
+int i;
+foo(bar);
+int i;
+foo(bar);
+  i++;
+-
+0 0 0 exact
+0 0 0 exact
+y
+  pass
+return 0;
+end
+x
+1 2 3
+
+-
+int i;
+foo(bar);
+x
+int i;
+foo(bar);
+  i++;
+-
+0 0 0 exact
+0 0 0 exact
+x
+16 15 3 squash
+-
+return 0;
+return 0;
+a b
+{
+ a b
+a  b
+  pass
+1 2 3
+a  b
+end
+a b
+return 0;
+  pass
+-
+}
+return 0;
+return 0;
+a b
+{
+ a b
+a    b
+  pass
+1 2 3
+#
+a  b
+a b
+return 0;
+  pass
+-
+}
+9 9 0 squash
++
+return 0;
+foo(bar);
+1 2 3
+foo(bar);
+}
+}
+foo(bar);
+-
+return 0;
+foo(bar);
+1 2 3
+foo(bar);
+     pass
+}
+y
+foo(bar);
+-
+20 22 0 squash
+a  b
+a  b
+return 0;
+int i;
++
+    pass
+@@ -1 +1 @@
+#
+@@ -1 +1 @@
+  i++;
+y
+1 2 3
+end
+  i++;
+
+int i;
+x
+{
+a  b
+foo(bar);
+a  b
+a  b
+return 0;
+int i;
++
+    pass
+@@ -1 +1 @@
+@@ -1 +1 @@
+  i++;
+y
+a  b
+y
+#
+end
+
+
+int i;
+x
+{
+}
+a  b
+foo(bar);
+16 19 0 exact
+
+0 0 0 exact
+int i;
+a  b
+  i++;
+-
+-
+ a b
+y
+{
+  i++;
+}
+a  b
++
+-
+a b
+
+0 0 0 exact
+int i;
+a  b
+return 0;
+-
+#
+-
+ a b
+y
+{
+    pass
+}
+    pass
+a  b
++
+-
+ a b
+a b
+23 26 2 squash
+end
+int i;
+foo(bar);
+0 0 0 exact
+return 0;
+ a b
+end
+0 0 0 exact
+0 0 0 exact
+{
+    pass
+return 0;
+1 2 3
+a  b
+a b
+1 2 3
+}
++
+1 2 3
+@@ -1 +1 @@
+ a b
+  pass
+  pass
+end
+int    i;
+foo(bar);
+0 0 0 exact
+return    0;
+-
+end
+0 0 0   exact
+0 0 0 exact
+{
+    pass
+return 0;
+1 2 3
+a b
+a b
+1 2 3
+#
+}
+y
++
+return 0;
+@@ -1 +1 @@
+   a b
+  pass
+1 2    3
+  pass
+23 21 2 squash
++
+foo(bar);
+@@ -1 +1 @@
+  i++;
+a  b
+a  b
+{
+int i;
+@@ -1 +1 @@
+y
+}
+    pass
++
+  i++;
+return 0;
+1 2 3
+@@ -1 +1 @@
++
+foo(bar);
++
+x
+  pass
+x
++
+foo(bar);
+@@ -1 +1 @@
+a  b
+a  b
+int i;
+@@ -1 +1 @@
+end
+y
+}
+    pass
++
+  i++;
+1  2 3
+@@ -1 +1 @@
++
+foo(bar);
++
+x
+  pass
+x
+1 1 4 exact
+x
+x
+38 38 2 squash
++
+    pass
+-
+x
+#
+
+ a b
+
+ a b
++
+-
+a b
+x
+x
+a  b
+a b
+{
+a  b
+-
+x
+0 0 0 exact
+1 2 3
+int i;
+ a b
+y
+x
+y
+#
+#
+return 0;
+a b
+a  b
+@@ -1 +1 @@
+0 0 0 exact
+#
++
+y
+int i;
++
+    pass
+-
+x
+  pass
+
+ a b
+
+ a b
++
+-
+a b
+x
+x
+a  b
+a b
+{
+a  b
+-
+x
+0 0 0 exact
+1 2 3
+int i;
+    a b
+y
+y
+x
+#
+#
+return 0;
+a  b
+@@ -1 +1 @@
+0 0 0 exact
+#
++
+  i++;
+y
+int i;
+19 18 3 exact
+@@ -1 +1 @@
+0 0 0 exact
+ a b
++
+  i++;
+end
+end
+ a b
+}
+1 2 3
+  pass
+#
+a  b
+{
+a b
+@@ -1 +1 @@
+  i++;
+
+foo(bar);
+@@ -1 +1 @@
+0 0 0 exact
+ a b
++
+  i++;
+end
+end
+ a b
+}
+1 2 3
+  pass
+#
+a  b
+{
+@@ -1 +1 @@
+  i++;
+
+foo(bar);
+22 23 0 squash
+x
+end
++
+a  b
+1 2 3
+@@ -1 +1 @@
+{
+@@ -1 +1 @@
+y
+@@ -1 +1 @@
+  i++;
+x
+#
+foo(bar);
+  i++;
+#
+foo(bar);
+a b
+1 2 3
+int i;
+-
++
+x
+end
++
+1 2 3
+@@ -1 +1    @@
+{
+@@ -1 +1 @@
+y
+@@ -1 +1 @@
+  i++;
+x
+#
+  i++;
+ a b
+#
+foo(bar);
+a b
+#
+1 2 3
+int i;
+-
++
+x
+10 10 0 squash
+a  b
+}
+a b
+}
+    pass
+int i;
+-
+end
++
+0 0 0 exact
+a     b
+}
+a b
+}
+  pass
+int i;
+-
+end
++
+0 0 0 exact
+24 24 3 squash
+foo(bar);
+x
+    pass
+}
+ a b
+y
+0 0 0 exact
+int i;
+1 2 3
+{
+@@ -1 +1 @@
+a  b
+#
+    pass
+end
+0 0 0 exact
++
+end
+return 0;
+return 0;
+-
+{
+1 2 3
+1 2 3
+foo(bar);
+x
+       pass
+ a b
+y
+y
+0 0 0 exact
+int i;
+1 2 3
+{
+@@ -1 +1 @@
+a  b
+#
+0 0 0 exact
+       pass
+end
+0 0 0 exact
++
+end
+return 0;
+1 2 3
+return 0;
+{
+1 2 3
+39 40 0 exact
+y
+x
+{
+  i++;
+  i++;
+
+a  b
+
+int i;
+x
+    pass
+    pass
+0 0 0 exact
+a b
+-
+1 2 3
+
+  i++;
+#
+ a b
+0 0 0 exact
+end
+  pass
+0 0 0 exact
+}
+int i;
+  i++;
+
+@@ -1 +1 @@
+a b
+return 0;
+#
+1 2 3
+#
+0 0 0 exact
+a b
+1 2 3
+  i++;
+}
+ a b
+x
+#
+  i++;
+  i++;
+
+a  b
+
+int i;
+x
+    pass
+#
+0 0 0 exact
+a b
+-
+1 2 3
+
+  i++;
+#
+ a b
+0 0 0 exact
+end
+  pass
+0 0 0 exact
+}
+int i;
+  i++;
+
+0 0 0 exact
+a b
+return 0;
+#
+1 2 3
+x
+0 0 0 exact
+a b
+1 2 3
+  i++;
+  i++;
+}
+23 23 3 squash
+foo(bar);
+x
+a b
+{
+@@ -1 +1 @@
+a b
+return 0;
+-
+1 2 3
+    pass
+#
+return 0;
+end
+-
+{
+end
+#
+y
+1 2 3
+foo(bar);
+a  b
+}
+return 0;
+  pass
+x
+-
+{
+@@ -1 +1 @@
+a b
+return 0;
+-
+1 2 3
+      pass
+#
+return 0;
+end
+-
+{
+end
+    i++;
+y
+1 2 3
+  pass
+#
+}
+return 0;
+7 6 2 exact
+end
+foo(bar);
+  i++;
+  pass
+-
+1 2 3
+int i;
+end
+  i++;
+return 0;
+-
++
+-
+10 12 1 exact
+}
+end
+end
+return 0;
+end
+ a b
+}
+}
+0 0 0 exact
+}
+}
+end
+end
+return 0;
+#
+end
+ a b
+}
+}
+y
+0 0 0 exact
+}
+2 3 0 squash
+a b
+0 0 0 exact
+a    b
+    pass
+0 0 0 exact
+37 40 4 exact
+a  b
+}
+-
+return 0;
+a  b
+return 0;
+a  b
+x
+  pass
+x
+x
+#
+  pass
+
+return 0;
++
+a b
+ a b
+0 0 0 exact
+
+{
+return 0;
+foo(bar);
+a  b
+y
+{
+#
+1 2 3
+int i;
+return 0;
+return 0;
+int i;
+}
+
+  pass
+0 0 0 exact
+return 0;
+a  b
+}
+y
+return 0;
+a  b
+a  b
+x
+
+@@ -1 +1 @@
+x
++
+  pass
+
+return 0;
+  pass
++
+a b
+ a b
+0 0 0 exact
+
+{
+-
+foo(bar);
+int i;
+a  b
+
+y
+@@ -1 +1 @@
+#
+1 2 3
+int i;
+  pass
+return 0;
+return 0;
+int i;
+}
+
+  pass
+0 0 0 exact
+return 0;
+3 3 1 squash
+
++
+0 0 0 exact
+
++
+0 0 0 exact
+38 37 3 squash
+#
+  pass
+1 2 3
++
+0 0 0 exact
++
+}
+x
+return 0;
+int i;
+  i++;
+return 0;
+}
+#
+#
+a  b
+}
+a  b
+}
+x
+foo(bar);
+a b
+    pass
+return 0;
+    pass
+{
+end
+1 2 3
+  i++;
+y
++
+0 0 0 exact
+  pass
+a b
+1 2 3
+a  b
+a b
+-
+int i;
+  pass
+1 2 3
++
+0 0 0 exact
++
+}
+x
+return 0;
+end
+  i++;
+return 0;
+1 2 3
+-
+#
+}
+a  b
+}
+}
+x
+foo(bar);
+a b
++
+return 0;
+    pass
+1 2 3
+    i++;
+y
+}
++
+0    0 0 exact
+  pass
+a b
+1   2 3
+a  b
+a b
+-
+7 7 0 exact
+ a b
+
+0 0 0 exact
+int i;
+end
+a b
+0 0 0 exact
+ a b
+
+0 0 0 exact
+int i;
+end
+a b
+0 0 0 exact
+16 16 1 exact
+    pass
+}
+1 2 3
+#
+{
+
+0 0 0 exact
+ a b
+  pass
++
+a b
+a b
+  pass
+@@ -1 +1 @@
++
+int i;
+    pass
+}
+1 2 3
+#
+{
+
+0 0 0 exact
+ a b
+  pass
++
+a b
+a b
+  pass
+@@ -1 +1 @@
++
+int i;
+25 24 4 squash
+  pass
+foo(bar);
+  i++;
+  i++;
+return 0;
+    pass
+#
+1 2 3
+y
+{
+@@ -1 +1 @@
+}
+  pass
+@@ -1 +1 @@
+-
+  pass
+0 0 0 exact
+    pass
+end
+int i;
+
+}
+}
+foo(bar);
+  pass
+  pass
+foo(bar);
+  i++;
+  i++;
+return 0;
+      pass
+#
+1 2 3
+y
+{
+@@ -1 +1 @@
+}
+@@ -1 +1 @@
+@@    -1 +1 @@
+-
+  pass
+0 0 0   exact
+    pass
+end
+int i;
+
+}
+}
+  pass
+40 42 4 squash
+}
+    pass
+  i++;
+    pass
+int i;
+}
+1 2 3
+foo(bar);
+int i;
+  i++;
++
+#
+-
+a b
+@@ -1 +1 @@
+#
+    pass
+{
+a b
+0 0 0 exact
+
+}
+foo(bar);
+a b
+1 2 3
+end
+foo(bar);
+#
+x
+#
+1 2 3
+1 2 3
+y
+-
+0 0 0 exact
+
+-
+ a b
+ a b
+return 0;
+}
+       pass
+  i++;
+       pass
+int i;
+}
++
+foo(bar);
+int i;
+     i++;
++
+#
+-
+a   b
+a b
+@@ -1 +1 @@
+#
+    pass
+{
+a b
+0 0 0 exact
+
+}
+foo(bar);
+a b
+1 2 3
+end
+foo(bar);
+#
+x
+#
+1 2 3
+1 2 3
+y
+-
+0 0  0 exact
+
+-
+ a b
+ a b
+return 0;
+ a b
+

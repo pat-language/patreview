@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "06-order-book",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 54,
+   "explanation": "`self.idx.remove(&rid)` runs after every trade, including when the resting order is only partially filled and stays in the book. A later CANCEL or MODIFY on that order wrongly reports `unknown order`, and the order can no longer be cancelled or modified. The removal should happen only when `done` is true."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 54, \"explanation\": \"`self.idx.remove(&rid)` runs after every trade, including when the resting order is only partially filled and stays in the book. A later CANCEL or MODIFY on that order wrongly reports `unknown order`, and the order can no longer be cancelled or modified. The removal should happen only when `done` is true.\"}]}\n```",
+ "cost": 0.033072,
+ "found": true
+}

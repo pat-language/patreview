@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "02-asm-vm",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0402499
+}

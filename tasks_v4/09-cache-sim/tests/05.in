@@ -1,0 +1,151 @@
+cache FIFO 20
+GET g
+GET B_2
+  
+GET  B_2
+PUT A 7
+PUT a 1
+PUT a 1x
+RESIZE 15
+GET  e
+GET a.b
+PUT c 3
+DEL  e
+PUT a 5
+GET  e
+GET a.b
+DEL f
+GET c
+PUT b 7
+DEL h
+GET  a
+PUT c 2
+PUT g 8
+PUT  b 5
+GET g
+PUT B_2 2
+PUT d 2
+GET f
+GET h
+GET B_2
+PUT a 0
+GET c
+GET h
+GET  d
+PUT B_2 8
+PUT A 4
+GET h
+GET  a
+GET h
+PUT e 1
+
+RESIZE 20
+GET g
+PUT f 4
+GET c
+GET f
+GET B_2
+DEL g
+DEL  a
+PUT f 6
+PUT a 1x
+GET  h
+DEL  c
+GET  b
+GET d
+
+PUT d 7
+get a
+GET a b
+DEL
+PUT a 1234567890
+GET A
+GET d
+  
+stats
+GET g
+PUT  a  3
+PUT a 6
+GET  g
+PUT d 7
+PUT g 8
+PUT f  1
+PUT  h 8
+PUT d 1
+PUT c 2
+GET c
+RESIZE 22
+PUT a
+PUT g  4
+STATS
+PUT a 4
+PUT e 2
+PUT a -3
+STATS
+DEL d
+PUT  b 32
+stats
+PUT b 5
+PUT  c 37
+GET  h
+PUT h  4
+GET h
+GET f
+RESIZE 5 6
+PUT f 06
+PUT g  6
+RESIZE 24
+GET h
+GET  d
+PUT c  3
+GET B_2
+DEL  a
+PUT h 7
+GET B_2
+PUT a-b 3
+GET  f
+GET c
+DEL b
+DEL  e
+PUT  a  3  4
+GET d
+PUT a 0
+GET B_2
+GET c
+get a
+GET  g
+GET e
+GET a.b
+DEL f
+DEL A
+GET f
+PUT A 2
+  
+PUT B_2 6
+GET g
+GET c
+STATS
+GET c
+GET A
+GET A
+GET  A
+PUT d 7
+PUT b 4
+DEL A
+GET c
+GET g
+PUT e 2
+RESIZE  16
+GET B_2
+PUT d  1
+PUT a 5
+PUT a 1234567890
+
+GET  g
+GET  a
+PUT h 3
+PUT a  7
+PUT e 5
+PUT f  4
+GET a
+GET h

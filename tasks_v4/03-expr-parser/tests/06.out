@@ -1,0 +1,29 @@
+y := ((1 * 1) / 293796) = 0
+error at column 90: unexpected end of input
+(((y ^ 0) * y) + y) = 0
+20571512491815289 = 20571512491815289
+error: division by zero
+z := ((((y ^ 2) / (1 ^ 2)) * 10) + y) = 0
+error: undefined variable _t
+(y - ((z % (2 ^ 0)) / 820819)) = 0
+error at column 24: unexpected token '='
+error at column 4: unexpected end of input
+error: division by zero
+error at column 5: unexpected end of input
+error: undefined variable count_2
+error: negative exponent
+((-y) - ((z ^ 4) ^ 0)) = -1
+error at column 5: unexpected end of input
+error: division by zero
+(-1) = -1
+error: negative exponent
+error: negative exponent
+((-6) * 3) = -18
+error at column 61: unexpected end of input
+3 = 3
+error at column 11: unexpected token ')'
+n := (((-z) / 522252) / 656310) = 0
+(840694 ^ 1) = 840694
+error: division by zero
+z := (10 + z) = 10
+error: division by zero

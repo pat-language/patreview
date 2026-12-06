@@ -1,0 +1,13 @@
+total	8825
+mapped	6790
+mapped_pct	76.94
+primary_mapped	4561
+paired	4134
+proper_pair	3342
+read1	2497
+read2	2477
+secondary	1658
+supplementary	1671
+duplicate	2118
+mapq30	4129
+malformed	86

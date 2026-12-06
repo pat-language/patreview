@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "14-histogram",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.01348
+}

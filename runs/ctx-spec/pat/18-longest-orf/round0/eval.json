@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/ctx-spec/pat/18-longest-orf/round0/sol.pat:65:21: error: expected an expression",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/18-longest-orf"
+}

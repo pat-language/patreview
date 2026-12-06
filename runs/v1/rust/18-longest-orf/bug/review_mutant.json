@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "18-longest-orf",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 35,
+   "explanation": "The loop condition `i + 3 < n` skips the last complete codon when it ends exactly at the end of the sequence. It should be `i + 3 <= n`. A stop codon in the final three bases is therefore never seen, so the ORF is missed or a shorter one is chosen. In Example 2, record x ends with TGA at index 18 of 21, so its ORF is lost."
+  }
+ ],
+ "raw": "{\"bugs\":[{\"line\":35,\"explanation\":\"The loop condition `i + 3 < n` skips the last complete codon when it ends exactly at the end of the sequence. It should be `i + 3 <= n`. A stop codon in the final three bases is therefore never seen, so the ORF is missed or a shorter one is chosen. In Example 2, record x ends with TGA at index 18 of 21, so its ORF is lost.\"}]}",
+ "cost": 0.01574,
+ "found": true
+}

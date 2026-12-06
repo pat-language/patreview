@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "02-asm-vm",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 36,
+   "explanation": "Duplicate-label detection checks only `labels`, but a label defined on a line with no instruction is placed in `pending` and is not added to `labels` until the next instruction is seen. So a repeated name is not reported as a duplicate when its earlier definition is still pending. Examples: `a:` on one line followed by `a: push 1` on a later line, or `a: a: push 1` on one line, both produce no `duplicate label a` error. The check must also consider names in `pending`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 36, \"explanation\": \"Duplicate-label detection checks only `labels`, but a label defined on a line with no instruction is placed in `pending` and is not added to `labels` until the next instruction is seen. So a repeated name is not reported as a duplicate when its earlier definition is still pending. Examples: `a:` on one line followed by `a: push 1` on a later line, or `a: a: push 1` on one line, both produce no `duplicate label a` error. The check must also consider names in `pending`.\"}]}",
+ "cost": 0.0029868,
+ "found": true
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "18-recurring-events",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 290,
+   "explanation": "`index` is declared without `var`, but it is mutated with `index.set(...)` at line 360. pat's checker rejects mutating methods on an immutable binding, so the program does not compile and produces no output for any input. It needs `var index: dict[(str, int), int] = {}`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 290, \"explanation\": \"`index` is declared without `var`, but it is mutated with `index.set(...)` at line 360. pat's checker rejects mutating methods on an immutable binding, so the program does not compile and produces no output for any input. It needs `var index: dict[(str, int), int] = {}`.\"}]}\n```",
+ "cost": 0.01597249
+}

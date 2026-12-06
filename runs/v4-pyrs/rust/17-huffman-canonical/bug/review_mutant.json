@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 26,
+   "explanation": "Canonical ordering must be by code length and then by byte value ascending, but the comparator uses `b.1.cmp(&a.1)`, which sorts byte values descending. This assigns the wrong codes and gives the wrong table order. In Example 1 the table should list 10, 32, 34, ... but this prints them in reverse within each length. It also corrupts the encoded data and DECODE results."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 26, \"explanation\": \"Canonical ordering must be by code length and then by byte value ascending, but the comparator uses `b.1.cmp(&a.1)`, which sorts byte values descending. This assigns the wrong codes and gives the wrong table order. In Example 1 the table should list 10, 32, 34, ... but this prints them in reverse within each length. It also corrupts the encoded data and DECODE results.\"}]}\n```",
+ "cost": 0.035188,
+ "found": true
+}

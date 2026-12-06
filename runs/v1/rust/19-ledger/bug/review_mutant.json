@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "19-ledger",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 110,
+   "explanation": "Transfer subtracts the amount from FROM (names[0]) and then adds it back to FROM instead of crediting TO (names[1]). The destination account never receives the funds and the source balance is unchanged. It should be `*acc.get_mut(names[1]).unwrap() += a;`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 110, \"explanation\": \"Transfer subtracts the amount from FROM (names[0]) and then adds it back to FROM instead of crediting TO (names[1]). The destination account never receives the funds and the source balance is unchanged. It should be `*acc.get_mut(names[1]).unwrap() += a;`.\"}]}",
+ "cost": 0.01585,
+ "found": true
+}

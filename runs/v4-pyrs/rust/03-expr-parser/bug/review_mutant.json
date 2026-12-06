@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "03-expr-parser",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 176,
+   "explanation": "The exponent loop is capped at 63 (`b.min(63)`), but the task allows exponents up to 64. For `(-1)^64` the correct result is 1, yet the loop multiplies only 63 times and returns -1. Bases 0 and 1 are unaffected, and any other base overflows i64 at exponent 64, so those inputs are excluded. The cap should be removed, or the loop should run `b` times."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 176, \"explanation\": \"The exponent loop is capped at 63 (`b.min(63)`), but the task allows exponents up to 64. For `(-1)^64` the correct result is 1, yet the loop multiplies only 63 times and returns -1. Bases 0 and 1 are unaffected, and any other base overflows i64 at exponent 64, so those inputs are excluded. The cap should be removed, or the loop should run `b` times.\"}]}\n```",
+ "cost": 0.032796,
+ "found": true
+}

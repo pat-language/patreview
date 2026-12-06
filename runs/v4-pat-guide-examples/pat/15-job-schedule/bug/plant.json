@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "15-job-schedule",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 8,
+   "total": 10,
+   "cost": 0.03947379999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  263
+ ]
+}

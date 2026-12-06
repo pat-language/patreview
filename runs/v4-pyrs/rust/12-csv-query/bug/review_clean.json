@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "12-csv-query",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.079814
+}

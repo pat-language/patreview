@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 210,
+   "explanation": "The lookback window starts at d-6, but durations go up to 10080 minutes (7 days). An occurrence that starts on d-7 at a time after 00:00 and lasts 10080 minutes ends on day d after 00:00, so it is active on d. The window skips it, so conflicts are missed. The lower bound should be d-7."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 210, \"explanation\": \"The lookback window starts at d-6, but durations go up to 10080 minutes (7 days). An occurrence that starts on d-7 at a time after 00:00 and lasts 10080 minutes ends on day d after 00:00, so it is active on d. The window skips it, so conflicts are missed. The lower bound should be d-7.\"}]}\n```",
+ "cost": 0.038858,
+ "found": true
+}

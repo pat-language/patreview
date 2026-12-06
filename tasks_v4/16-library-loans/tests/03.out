@@ -1,0 +1,61 @@
+added A copies 1
+added B copies 1
+joined ann limit 3
+joined bob limit 3
+joined cat limit 3
+joined dan limit 3
+borrowed ann A due 15
+borrowed bob B due 15
+reserved cat A position 1
+reserved dan A position 2
+reserved bob A position 3
+reserved dan B position 1
+reserved cat B position 2
+returned ann A
+hold A for cat until 8
+returned bob B
+hold B for dan until 8
+report day 8
+member ann owes 0.00 loans 0
+member bob owes 0.00 loans 0
+member cat owes 0.00 loans 0
+member dan owes 0.00 loans 0
+book A total 1 shelf 0 loaned 0 aside 1 queue 2
+book B total 1 shelf 0 loaned 0 aside 1 queue 1
+borrowed cat A due 22
+expired B for dan
+hold B for cat until 12
+report day 9
+member ann owes 0.00 loans 0
+member bob owes 0.00 loans 0
+member cat owes 0.00 loans 1
+loan cat A due 22 renewals 0
+member dan owes 0.00 loans 0
+book A total 1 shelf 0 loaned 1 aside 0 queue 2
+book B total 1 shelf 0 loaned 0 aside 1 queue 0
+added A copies 3
+hold A for dan until 12
+hold A for bob until 12
+expired A for bob
+expired A for dan
+expired B for cat
+borrowed dan A due 27
+borrowed bob A due 27
+borrowed dan B due 27
+reserved ann A position 1
+line 24: not borrowed
+returned cat A
+hold A for ann until 19
+expired A for ann
+borrowed ann A due 54
+report day 40
+member ann owes 0.00 loans 1
+loan ann A due 54 renewals 0
+member bob owes 0.00 loans 1
+loan bob A due 27 renewals 0
+member cat owes 0.00 loans 0
+member dan owes 0.00 loans 2
+loan dan A due 27 renewals 0
+loan dan B due 27 renewals 0
+book A total 3 shelf 0 loaned 3 aside 0 queue 0
+book B total 1 shelf 0 loaned 1 aside 0 queue 0

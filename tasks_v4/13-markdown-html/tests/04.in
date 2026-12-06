@@ -1,0 +1,80 @@
+# h1
+## h2
+###### h6
+####### h7
+#
+# 
+#x
+  # sp
+#   spaced   
+
+---
+----
+--
+- --
+---x
+ ---
+
+para
+---
+para
+
+> q
+>q
+>
+>  two
+
+> # h
+> - a
+>   - b
+> > deep
+> > > deeper
+
+> a
+lazy
+> b
+
+~~~
+> x
+# y
+~~~
+
+~~~js
+code
+~~~ 
+still code
+~~~
+
+> ~~~
+> code
+not code
+
+~~~ a b 
+~~~
+
+~~~
+
+
+  ~~~
+not fence
+
+~~~~
+x
+~~~
+
+line1  
+   line2
+line3
+
+   
+  
+
+
+> 
+>
+
+
+&<>"'
+
+>>x
+> >y

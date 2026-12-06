@@ -1,0 +1,5 @@
+{"01-revcomp": "boundary", "02-kmer-top": "order", "03-gc-window": "boundary", "04-csv-groupby": "error",
+ "05-fastq-filter": "error", "06-matmul": "error", "07-bed-merge": "boundary", "08-edit-align": "order",
+ "09-newick-stats": "edge", "10-toposort": "order", "11-shortest-path": "order", "12-rpn-calc": "arith",
+ "13-ini-config": "state", "14-histogram": "arith", "15-rle": "edge", "16-components": "order",
+ "17-flagstat": "arith", "18-longest-orf": "boundary", "19-ledger": "state", "20-running-stats": "state"}

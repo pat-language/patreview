@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 92,
+   "explanation": "A PUT on an existing key must not change 'inserted', but this line sets e[1] = n. For FIFO this moves the updated entry to the back of the eviction order, so later evictions and the final entry listing come out wrong."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 92, \"explanation\": \"A PUT on an existing key must not change 'inserted', but this line sets e[1] = n. For FIFO this moves the updated entry to the back of the eviction order, so later evictions and the final entry listing come out wrong.\"}]}\n```",
+ "cost": 0.023332,
+ "found": true
+}

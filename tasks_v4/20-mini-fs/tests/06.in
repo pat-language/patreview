@@ -1,0 +1,36 @@
+mkdir -p p/q/r
+mkdir -p p/q/r
+mkdir -p ./p//q/../q2/
+touch p/f
+mkdir -p p/f
+mkdir -p p/f/g
+mkdir -p p/n1/n2/../n3/../../f/x
+mkdir -p p/m1/m2/f
+touch p/m1/m2/f/x
+mkdir -p /
+mkdir -p .
+mkdir -p ..
+mkdir /
+mkdir ..
+mkdir p/q
+write p/f one  two
+cat p/f
+write p/f
+cat p/f
+write p/new a  b   c
+cat p/new
+write p/q x
+write p/q/
+touch p/new
+cat p/new
+touch p/q
+write p/zz/w x
+touch p/f/x
+cat p
+cat /
+write w ''"x" $A
+cat w
+ls p
+ls p/f
+ls p/q/r
+tree

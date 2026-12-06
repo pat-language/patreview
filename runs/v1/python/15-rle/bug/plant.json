@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "15-rle",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 8,
+   "total": 10,
+   "cost": 0.013595999999999999
+  }
+ ],
+ "ok": true,
+ "lines": [
+  6
+ ]
+}

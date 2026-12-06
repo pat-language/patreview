@@ -1,0 +1,18 @@
+{
+ "lang": "python",
+ "task": "16-components",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 3,
+   "total": 10,
+   "cost": 0.010428
+  }
+ ],
+ "ok": true,
+ "lines": [
+  34,
+  38
+ ]
+}

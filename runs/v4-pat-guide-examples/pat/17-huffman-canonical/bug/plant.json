@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "17-huffman-canonical",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.0426364
+  }
+ ],
+ "ok": true,
+ "lines": [
+  68
+ ]
+}

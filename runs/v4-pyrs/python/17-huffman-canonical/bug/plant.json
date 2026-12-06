@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "17-huffman-canonical",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 1,
+   "total": 10,
+   "cost": 0.046718
+  }
+ ],
+ "ok": true,
+ "lines": [
+  8
+ ]
+}

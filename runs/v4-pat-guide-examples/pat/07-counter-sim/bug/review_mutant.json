@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "07-counter-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 102,
+   "explanation": "The check `t <= last` rejects equal arrival times, but the task allows them (only a T smaller than the previous one is `unsorted arrival`). Because `last` starts at 0, even a first customer arriving at time 0 is rejected. It should be `t < last`. Example 1 fails on its second customer line (`0 bob ...`)."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 102, \"explanation\": \"The check `t <= last` rejects equal arrival times, but the task allows them (only a T smaller than the previous one is `unsorted arrival`). Because `last` starts at 0, even a first customer arriving at time 0 is rejected. It should be `t < last`. Example 1 fails on its second customer line (`0 bob ...`).\"}]}\n```",
+ "cost": 0.0279439,
+ "found": true
+}

@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "15-rle",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.023750700000000003,
+ "pat_context": "guide+examples",
+ "solved_round": 0
+}

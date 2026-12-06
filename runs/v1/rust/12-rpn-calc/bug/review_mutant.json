@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "12-rpn-calc",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 47,
+   "explanation": "`%` must be the truncating remainder `a - b*(a/b)`, which has the sign of `a`. `wrapping_rem_euclid` always returns a non-negative result, so `-7 2 %` gives 1 instead of -1, and `7 -2 %` gives 1 only by coincidence. It should use `a.wrapping_rem(b)`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 47, \"explanation\": \"`%` must be the truncating remainder `a - b*(a/b)`, which has the sign of `a`. `wrapping_rem_euclid` always returns a non-negative result, so `-7 2 %` gives 1 instead of -1, and `7 -2 %` gives 1 only by coincidence. It should use `a.wrapping_rem(b)`.\"}]}",
+ "cost": 0.01389,
+ "found": true
+}

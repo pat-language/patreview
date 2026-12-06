@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "11-regex-match",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 322,
+   "explanation": "The match-recording test `best < 0` keeps the first (smallest) end position where a match state is reached, not the largest. The POSIX rule requires the longest end for the leftmost start. For `/(a|ab)(c|bcd)/` on `abcd`, this records end 3 (`abc`) instead of 4, and for `/(|a)+b?/` on `aab` it records 0 instead of 3, so Example 1 and Example 2 both produce wrong output."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 322, \"explanation\": \"The match-recording test `best < 0` keeps the first (smallest) end position where a match state is reached, not the largest. The POSIX rule requires the longest end for the leftmost start. For `/(a|ab)(c|bcd)/` on `abcd`, this records end 3 (`abc`) instead of 4, and for `/(|a)+b?/` on `aab` it records 0 instead of 3, so Example 1 and Example 2 both produce wrong output.\"}]}",
+ "cost": 0.00483479,
+ "found": true
+}

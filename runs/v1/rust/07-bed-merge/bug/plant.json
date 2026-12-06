@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "07-bed-merge",
+ "class": "boundary",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.01885
+  }
+ ],
+ "ok": true,
+ "lines": [
+  46
+ ]
+}

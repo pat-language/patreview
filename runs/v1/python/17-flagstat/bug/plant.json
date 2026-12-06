@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "17-flagstat",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 4,
+   "total": 10,
+   "cost": 0.01802
+  }
+ ],
+ "ok": true,
+ "lines": [
+  27
+ ]
+}

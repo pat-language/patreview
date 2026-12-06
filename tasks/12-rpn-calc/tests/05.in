@@ -1,0 +1,10 @@
+1 0 %
+0 0 /
+5 swap
+dup
+drop
+1 drop drop
+x 1 0 /
+1 0 / x
+1 2 3 + bad
++ x

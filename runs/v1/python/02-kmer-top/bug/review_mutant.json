@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "02-kmer-top",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 24,
+   "explanation": "The second sort uses key=-count with reverse=True, which orders by count ascending and undoes the correct ordering from line 23. The least frequent k-mers are printed first, and the top-N cut keeps the wrong entries. In Example 1 the output would start with AA, CG, TA and put AC last. Removing line 24 fixes it."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 24, \"explanation\": \"The second sort uses key=-count with reverse=True, which orders by count ascending and undoes the correct ordering from line 23. The least frequent k-mers are printed first, and the top-N cut keeps the wrong entries. In Example 1 the output would start with AA, CG, TA and put AC last. Removing line 24 fixes it.\"}]}\n```",
+ "cost": 0.011564,
+ "found": true
+}

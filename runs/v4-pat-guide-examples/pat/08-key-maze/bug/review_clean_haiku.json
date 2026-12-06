@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "08-key-maze",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.00874909
+}

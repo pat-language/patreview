@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "06-order-book",
+ "which": "clean",
+ "model": "haiku",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.015147390000000002
+}

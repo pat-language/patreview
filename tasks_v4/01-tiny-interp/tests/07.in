@@ -1,0 +1,93 @@
+func f0(p1)
+    let leak = v20
+    let i2 = 0
+    while i2 < 5
+        print (7) and (i2)
+        p1 = (677) % 65521
+        i2 = i2 + 1
+    end
+    let v3 = ((8) / 1 - (not p1)) % 65521
+    if (not 8)
+        let v4 = (((-v3 - 7) * -2 >= 24)) % 65521   # x
+    else
+        let v5 = (v3 - p1 + 3) % 65521
+        print 479 + v3
+        print (v5 == 7)
+    end
+    let i6 = 0
+    while i6 < 0   # x
+        print (0) or (p1)
+        let v7 = (v3 - p1 - 811) % 65521
+        print 1 + 9
+        i6 = i6 + 1
+    end
+    print (p1 <= 1) - v3 - v3
+    return (3 >= 6) + (9 < -v3)
+end
+func f1(p8, p9)
+    p9 = (((714) % 3 + f0(-p8) * 477) * 3) % 97
+    return (f0((5) and (p9)) - 0 <= (p8) and (1))
+end
+func f2(p10)
+    p10 = (1) % 97
+    let v11 = (6 * 368 - p10) % 65521
+    v11 = ((p10 <= 3) + p10 * f1(93, (4 <= 824))) % 1000
+    print (v11) / 1 - 4
+end
+let v12 = ((f2((6) and (435))) or (f1(-3 - 325, 657)) - (-f2(9 + -1)) or (8)) % 1000
+let i13 = 0
+while i13 < 1
+    f2(367 - v12)
+    let i14 = 0
+    while i14 < 1
+        let v15 = (833 - 8 - i14 - 1) % 65521   # x
+        let v16 = (i13) % 65521
+        print (1 + v15) * 3   # note
+        let v17 = ((6 * 675) / 8) % 1000
+        i14 = i14 + 1
+    end   # update
+    i13 = i13 + 1
+end
+if f2(v12 - v12)
+    let i18 = 0
+    while i18 < 1
+        let v12 = (980) % 97
+        f1(0 + 9, (not 9))
+        print 9 * f0(-6)
+        print ((v12) % 8) % 8, 9 - v12 + (v12 - v12) * 1
+        i18 = i18 + 1
+    end
+end   # note
+if (f2(v12 - 2) - 4 > 7 * 669)
+    let v12 = (v12) % 97
+    if ((v12 + -v12) * -2 != (997) % 4)
+        v12 = ((380 + v12 == (5) and (f2(-773 + 7)))) % 97
+    else
+        print (91) and (v12)
+    end
+    v12 = (v12) % 65521
+end
+v12 = (4 + 245 + 101 * v12) % 65521
+let v19 = ((362) and ((v12 < 0))) % 1000
+let v20 = ((8 + v19) * -3) % 1000
+v20 = ((v19) / 7) % 65521
+let i21 = 0
+while i21 < 5   # x
+    let v22 = (f2((0) or (0))) % 65521
+    v22 = (2 - v22 * v20) % 65521
+    i21 = i21 + 1
+end
+print (v19 + -v12 > v20 - 1), (0 - f2(1 + 2) - f1((4) / 6, v20)) * 1
+v19 = ((not 1) + (v20 + -2) * -1) % 65521
+if ((-v19 - 2) * -1) % 4
+    if (not (not -v20))
+        print (not v19)
+    end
+    print 7 * f1((-6) or (v19), v12 + 721) - v20 * v20
+    if (638 != (544) or (-v12))
+        let v23 = ((not f2(354 - 8))) % 65521
+    else
+        v12 = (718 + v20 + v19) % 1000
+        v19 = ((f2(6 * 77)) % 3 + 6 + v19) % 97
+    end
+end

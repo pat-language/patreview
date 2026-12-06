@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "06-order-book",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.036786
+}

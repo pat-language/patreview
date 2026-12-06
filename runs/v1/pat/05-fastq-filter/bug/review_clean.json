@@ -1,0 +1,8 @@
+{
+ "lang": "pat",
+ "task": "05-fastq-filter",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0232249
+}

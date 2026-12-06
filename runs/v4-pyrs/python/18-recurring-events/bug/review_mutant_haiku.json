@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "18-recurring-events",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 210,
+   "explanation": "The lower bound for candidate start days in `conflicts` is `d - 6`, but an occurrence starting 7 days before DATE can still be active on DATE. With TIME 23:59 and DURATION 10080, an occurrence starting on DATE-7 ends at 23:59 on DATE. It is wrongly omitted, so the bound should be `d - 7`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 210, \"explanation\": \"The lower bound for candidate start days in `conflicts` is `d - 6`, but an occurrence starting 7 days before DATE can still be active on DATE. With TIME 23:59 and DURATION 10080, an occurrence starting on DATE-7 ends at 23:59 on DATE. It is wrongly omitted, so the bound should be `d - 7`.\"}]}",
+ "cost": 0.0033691,
+ "found": true
+}

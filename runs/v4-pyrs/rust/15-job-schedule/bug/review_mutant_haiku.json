@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 265,
+   "explanation": "The tie-break for equal priorities is inverted. The condition `a > b` makes the scan keep the larger-indexed (lexicographically larger) name, but the task requires the smallest name. On Example 1 at t=0, ready jobs a and b both have priority 9, so this picks b for worker 1 instead of a, which contradicts the expected schedule `a 0 3 1` / `b 0 3 2`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 265, \"explanation\": \"The tie-break for equal priorities is inverted. The condition `a > b` makes the scan keep the larger-indexed (lexicographically larger) name, but the task requires the smallest name. On Example 1 at t=0, ready jobs a and b both have priority 9, so this picks b for worker 1 instead of a, which contradicts the expected schedule `a 0 3 1` / `b 0 3 2`.\"}]}",
+ "cost": 0.0040483,
+ "found": true
+}

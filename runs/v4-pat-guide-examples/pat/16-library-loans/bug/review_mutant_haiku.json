@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 95,
+   "explanation": "COPIES for addbook must be a value >= 1, so `addbook DAY BOOK 0` is malformed and should print `bad command`. The check only verifies 1 to 9 digits, so a zero count is accepted: it prints `added BOOK copies T` and creates the book with zero copies. The join LIMIT check on line 99 does enforce `>= 1`, so this one was missed."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 95, \"explanation\": \"COPIES for addbook must be a value >= 1, so `addbook DAY BOOK 0` is malformed and should print `bad command`. The check only verifies 1 to 9 digits, so a zero count is accepted: it prints `added BOOK copies T` and creates the book with zero copies. The join LIMIT check on line 99 does enforce `>= 1`, so this one was missed.\"}]}",
+ "cost": 0.00720699,
+ "found": true
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "pat",
+ "task": "13-ini-config",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 78,
+   "explanation": "The entry is stored before the `_port` and `_enabled` checks run. A rejected entry therefore stays in `entries`: it is printed in the output, and a later valid entry with the same key is wrongly reported as `duplicate key`. In Example 2, `db_port = 70000` gets stored, so `db_port = 5432` on line 6 fails as a duplicate and the output shows `db_port=70000`. The store should happen only after all checks pass, which is what line 85 already does."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 78, \"explanation\": \"The entry is stored before the `_port` and `_enabled` checks run. A rejected entry therefore stays in `entries`: it is printed in the output, and a later valid entry with the same key is wrongly reported as `duplicate key`. In Example 2, `db_port = 70000` gets stored, so `db_port = 5432` on line 6 fails as a duplicate and the output shows `db_port=70000`. The store should happen only after all checks pass, which is what line 85 already does.\"}]}\n```",
+ "cost": 0.0247269,
+ "found": true
+}

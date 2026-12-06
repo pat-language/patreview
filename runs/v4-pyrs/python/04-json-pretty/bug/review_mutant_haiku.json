@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "04-json-pretty",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 67,
+   "explanation": "The check after a number only tests for '.', 'e' and 'E', not for digits. A leading zero followed by a digit (e.g. `01`, `-01`) therefore returns the number `0` and lets the caller fail on the digit with a different message. The spec requires `invalid number` at that digit, as in the `[01, 2]` example, which this code reports as `expected ',' or ']'`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 67, \"explanation\": \"The check after a number only tests for '.', 'e' and 'E', not for digits. A leading zero followed by a digit (e.g. `01`, `-01`) therefore returns the number `0` and lets the caller fail on the digit with a different message. The spec requires `invalid number` at that digit, as in the `[01, 2]` example, which this code reports as `expected ',' or ']'`.\"}]}",
+ "cost": 0.0026274000000000002,
+ "found": true
+}

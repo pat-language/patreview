@@ -1,0 +1,23 @@
+counters R
+0 c0 1 reg 1
+ 0  c1  2  vip  7 
+2 c2 6 reg 5
+5 c3 6 reg 2
+6 c4 4 reg 4
+ 6 c5 4 reg 3 
+9 c6 2 reg 1
+12 c7 3 reg 4
+14 c8 2 reg 6
+17 c9 1 reg 6
+17 c10 2 reg 2
+20  c11  6  reg  8
+20  c12  6  reg  1
+20 c13 4 reg 6
+20  c14  6  vip  7
+0 late 1 reg 1
+x
+20 c15 6 reg 6
+23 c16 1 reg 7
+25 c17 5 vip 7
+25  c18  2  reg  5
+25 c19 1 vip 5

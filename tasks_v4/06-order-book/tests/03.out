@@ -1,0 +1,20 @@
+line 1: invalid quantity
+line 2: invalid price
+line 4: invalid quantity
+line 5: invalid price
+line 6: invalid quantity
+line 7: duplicate id a
+line 8: invalid quantity
+line 9: invalid price
+line 10: unknown order q
+line 11: unknown order q
+line 13: unknown order a
+line 15: duplicate id A
+TRADE buy=A sell=A1 qty=1 price=999999999
+line 17: duplicate id A1
+UNFILLED id=z qty=999999999
+line 19: unknown order z
+line 20: duplicate id z
+BOOK
+BOOK
+TRADES 1 VOLUME 1 NOTIONAL 999999999

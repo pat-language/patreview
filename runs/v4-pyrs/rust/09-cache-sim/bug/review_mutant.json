@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "09-cache-sim",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 83,
+   "explanation": "A GET hit overwrites `e.ins` with the current line number. The spec says `inserted` never changes after the entry is created. Under FIFO this reorders eviction and the final listing, so a GET'd entry is evicted too late and sorted wrongly."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 83, \"explanation\": \"A GET hit overwrites `e.ins` with the current line number. The spec says `inserted` never changes after the entry is created. Under FIFO this reorders eviction and the final listing, so a GET'd entry is evicted too late and sorted wrongly.\"}]}\n```",
+ "cost": 0.027982,
+ "found": true
+}

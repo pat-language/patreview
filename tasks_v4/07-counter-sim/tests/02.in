@@ -1,0 +1,10 @@
+counters R
+0 a 1 reg 5
+0 b 1 reg 5
+9 c 1 reg 1
+9 d 1 reg 1
+10 e 1 reg 1
+20 f 1 vip 1
+30 g 1 reg 1
+40 h 1 reg 1
+50 i 2 vip 1

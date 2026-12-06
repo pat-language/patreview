@@ -1,0 +1,148 @@
+DECODE
+symbols 5
+120 3
+121 3
+122 3
+10 1
+34 3
+bits 15
+data 4bd8
+DECODE
+symbols 6
+32 3
+10 2
+34 2
+122 3
+121 3
+120 3
+bits 38
+data 47d584d770
+ENCODE 2
+edda
+eeec
+ENCODE 2
+dc
+aabacaadae
+DECODE
+symbols 5
+32 3
+34 2
+120 3
+10 2
+121 2
+bits 23
+data c37630
+DECODE
+symbols 6
+10 3
+120 2
+32 2
+34 4
+121 2
+122 4
+bits 49
+data 9bf482419e3f0
+DECODE
+symbols 6
+122 3
+10 4
+121 3
+32 3
+34 1
+120 4
+bits 85
+data d0bbe34bd430372c9f47f0
+ENCODE 2
+ad
+e
+ENCODE 2
+cebebdddd
+dbd
+ENCODE 2
+ebae
+b
+ENCODE 2
+ab
+abb
+ENCODE 2
+accbb
+cbb
+DECODE
+symbols 6
+34 4
+32 2
+122 2
+120 2
+121 3
+10 4
+bits 59
+data 8157b53c117ecbc
+ENCODE 2
+badddbd
+deeeb
+DECODE
+symbols 6
+34 3
+32 2
+122 3
+120 3
+10 3
+121 2
+bits 50
+data 04d39fb999a30
+DECODE
+symbols 6
+120 4
+121 3
+34 4
+10 2
+122 2
+32 2
+bits 34
+data ddece2850
+DECODE
+symbols 5
+122 3
+34 2
+10 2
+32 3
+121 2
+bits 37
+data 714e855ae0
+DECODE
+symbols 6
+120 3
+10 3
+122 2
+32 2
+121 3
+34 3
+bits 44
+data 5b03c75780c
+DECODE
+symbols 6
+32 2
+34 3
+10 3
+120 3
+122 2
+121 3
+bits 63
+data f8f6ebc23722f348
+DECODE
+symbols 6
+122 3
+34 3
+10 3
+121 2
+32 3
+120 2
+bits 84
+data 17bb53f61be083b35b5ac
+DECODE
+symbols 1
+97 33
+bits 1
+data 0
+ENCODE 1
+never

@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "01-tiny-interp",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 453,
+   "explanation": "The stack overflow check is off by one. `depth` is incremented at line 445 before the check, so `depth >= 50` fires when only 49 calls are active. The spec says overflow happens when 50 calls are already active, so the 50th nested call is wrongly rejected. The early increment also makes calls nested in the arguments see a depth one too high. The check should compare the depth before incrementing, after the arguments are evaluated."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 453, \"explanation\": \"The stack overflow check is off by one. `depth` is incremented at line 445 before the check, so `depth >= 50` fires when only 49 calls are active. The spec says overflow happens when 50 calls are already active, so the 50th nested call is wrongly rejected. The early increment also makes calls nested in the arguments see a depth one too high. The check should compare the depth before incrementing, after the arguments are evaluated.\"}]}\n```",
+ "cost": 0.139438,
+ "found": false
+}

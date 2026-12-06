@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "15-rle",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 6,
+   "explanation": "ENC uses `SYM + \"+\"`, which requires at least one symbol. The task allows an empty line in encode mode and expects an empty output line, but this regex rejects it. The program prints `error` and exits with code 1 instead of printing an empty line and exiting 0, as Example 1 requires. The pattern should use `*`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 6, \"explanation\": \"ENC uses `SYM + \\\"+\\\"`, which requires at least one symbol. The task allows an empty line in encode mode and expects an empty output line, but this regex rejects it. The program prints `error` and exits with code 1 instead of printing an empty line and exiting 0, as Example 1 requires. The pattern should use `*`.\"}]}\n```",
+ "cost": 0.012114,
+ "found": true
+}

@@ -1,0 +1,29 @@
+{
+ "lang": "pat",
+ "task": "18-recurring-events",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 8,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.7751417,
+ "turns": 12,
+ "pat_context": "skill+tools",
+ "solved_round": 2
+}

@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "04-csv-groupby",
+ "class": "error",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.312234
+  }
+ ],
+ "ok": true,
+ "lines": [
+  91
+ ]
+}

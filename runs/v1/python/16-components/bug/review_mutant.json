@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "16-components",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 34,
+   "explanation": "The sort key is (-size, -mn), so ties on size are ordered by min descending. The task requires min ascending. In Example 2 this prints the size-1 components as 5, 3, 1 instead of 1, 3, 5. The key should be (-size[v], mn[v]), and the output formatting on line 38 should then print m instead of -m."
+  }
+ ],
+ "raw": "{\"bugs\":[{\"line\":34,\"explanation\":\"The sort key is (-size, -mn), so ties on size are ordered by min descending. The task requires min ascending. In Example 2 this prints the size-1 components as 5, 3, 1 instead of 1, 3, 5. The key should be (-size[v], mn[v]), and the output formatting on line 38 should then print m instead of -m.\"}]}",
+ "cost": 0.011023999999999999,
+ "found": true
+}

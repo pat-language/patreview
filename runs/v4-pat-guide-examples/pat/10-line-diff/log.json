@@ -1,0 +1,16 @@
+{
+ "lang": "pat",
+ "task": "10-line-diff",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.052234699999999995,
+ "pat_context": "guide+examples",
+ "solved_round": 0
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "12-rpn-calc",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 31,
+   "explanation": "The remainder is computed as `a - a * q`, but the spec says `a - b * q`. For `7 2 %` this gives 7 - 21 = -14 instead of 1, and for `-7 2 %` it gives -28 instead of -1. Every `%` whose result is not trivially right is wrong."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 31, \"explanation\": \"The remainder is computed as `a - a * q`, but the spec says `a - b * q`. For `7 2 %` this gives 7 - 21 = -14 instead of 1, and for `-7 2 %` it gives -28 instead of -1. Every `%` whose result is not trivially right is wrong.\"}]}",
+ "cost": 0.012856,
+ "found": true
+}

@@ -1,0 +1,44 @@
+added X copies 3
+added Y copies 3
+added Z-1 copies 1
+joined amy limit 2
+joined ben limit 3
+borrowed amy X due 14
+borrowed ben X due 14
+borrowed ben Y due 14
+renewed ben Y due 28
+returned amy X
+returned ben X fee 0.25
+borrowed amy Y due 29
+borrowed amy Z-1 due 29
+line 14: limit reached
+renewed ben Y due 42
+line 16: renewal limit
+line 17: overdue loan
+line 18: overdue loan
+returned amy Y fee 4.75
+returned amy Z-1 fee 5.00
+paid amy 6.75 balance 3.00
+line 22: fees owed 3.00
+line 23: fees owed 3.00
+paid amy 0.01 balance 2.99
+borrowed amy X due 64
+line 26: available
+line 27: overdue loan
+returned ben Y fee 2.00
+borrowed ben Z-1 due 64
+reserved amy Z-1 position 1
+line 31: holds pending
+returned ben Z-1
+hold Z-1 for amy until 66
+returned amy X
+borrowed amy Z-1 due 80
+paid ben 2.25 balance 0.00
+line 36: exceeds balance 0.00
+report day 66
+member amy owes 2.99 loans 1
+loan amy Z-1 due 80 renewals 0
+member ben owes 0.00 loans 0
+book X total 3 shelf 3 loaned 0 aside 0 queue 0
+book Y total 3 shelf 3 loaned 0 aside 0 queue 0
+book Z-1 total 1 shelf 0 loaned 1 aside 0 queue 0

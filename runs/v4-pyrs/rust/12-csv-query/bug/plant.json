@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "12-csv-query",
+ "class": "order",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 6,
+   "total": 10,
+   "cost": 0.14326
+  }
+ ],
+ "ok": true,
+ "lines": [
+  616
+ ]
+}

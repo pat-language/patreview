@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-skill/pat/18-recurring-events/round0/sol.pat:1:1: error: the module has no docstring (a string literal as the first statement; `patfmt` inserts a placeholder)",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/18-recurring-events"
+}

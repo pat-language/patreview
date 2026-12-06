@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 26,
+   "explanation": "The tie-break within equal code lengths sorts byte values in descending order (`b.1.cmp(&a.1)`), but the task requires ascending byte value order. This gives wrong canonical codes whenever two symbols share a length, e.g. the length-4 symbols 10 and 99 in the spec example would be assigned in the wrong order."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 26, \"explanation\": \"The tie-break within equal code lengths sorts byte values in descending order (`b.1.cmp(&a.1)`), but the task requires ascending byte value order. This gives wrong canonical codes whenever two symbols share a length, e.g. the length-4 symbols 10 and 99 in the spec example would be assigned in the wrong order.\"}]}",
+ "cost": 0.0031786,
+ "found": true
+}

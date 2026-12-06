@@ -1,0 +1,9 @@
+{
+ "lang": "rust",
+ "task": "20-mini-fs",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.05813600000000001
+}

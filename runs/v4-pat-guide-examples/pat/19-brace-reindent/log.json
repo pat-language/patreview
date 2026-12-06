@@ -1,0 +1,22 @@
+{
+ "lang": "pat",
+ "task": "19-brace-reindent",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 6,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.2204144,
+ "pat_context": "guide+examples",
+ "solved_round": 1
+}

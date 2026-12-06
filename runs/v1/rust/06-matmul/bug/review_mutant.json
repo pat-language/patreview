@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "06-matmul",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 60,
+   "explanation": "The extra-line check is wrong. After parsing B, `idx` can never exceed `lines.len()`, so `idx > lines.len()` is always false. Input with trailing lines after B's last row, including an empty line, is therefore accepted. It should print `malformed input` and exit with 2, but the program computes the product, or reports `dimension mismatch`, instead. The check should be `idx != lines.len()`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 60, \"explanation\": \"The extra-line check is wrong. After parsing B, `idx` can never exceed `lines.len()`, so `idx > lines.len()` is always false. Input with trailing lines after B's last row, including an empty line, is therefore accepted. It should print `malformed input` and exit with 2, but the program computes the product, or reports `dimension mismatch`, instead. The check should be `idx != lines.len()`.\"}]}\n```",
+ "cost": 0.016068,
+ "found": true
+}

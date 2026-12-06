@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "11-shortest-path",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 38,
+   "explanation": "The tie-break picks the largest-numbered next vertex (`v > best`), but the task requires the smallest. On Example 1 it prints `1 3 4 5` instead of `1 2 4 5`. The condition should be `v < best`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 38, \"explanation\": \"The tie-break picks the largest-numbered next vertex (`v > best`), but the task requires the smallest. On Example 1 it prints `1 3 4 5` instead of `1 2 4 5`. The condition should be `v < best`.\"}]}\n```",
+ "cost": 0.010792,
+ "found": true
+}

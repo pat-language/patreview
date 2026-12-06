@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "14-histogram",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 28,
+   "explanation": "Rust's `/` on integers truncates toward zero, but the task requires floor division. For B=10, -1 gives bin 0 instead of -1, -10 gives -1 (correct only by luck), and -11 gives -1 instead of -2. Negative values land in the wrong bins, so the output is wrong. Use `x.div_euclid(b)`, which is correct here because b > 0."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 28, \"explanation\": \"Rust's `/` on integers truncates toward zero, but the task requires floor division. For B=10, -1 gives bin 0 instead of -1, -10 gives -1 (correct only by luck), and -11 gives -1 instead of -2. Negative values land in the wrong bins, so the output is wrong. Use `x.div_euclid(b)`, which is correct here because b > 0.\"}]}",
+ "cost": 0.012752,
+ "found": true
+}

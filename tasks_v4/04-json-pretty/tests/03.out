@@ -1,0 +1,23 @@
+error at line 1, column 1: unexpected end of input
+---
+error at line 2, column 10: duplicate key "a"
+---
+error at line 4, column 10: duplicate key "/"
+---
+error at line 6, column 40: duplicate key "a"
+---
+error at line 8, column 23: duplicate key "a"
+---
+error at line 10, column 10: duplicate key "a"
+---
+error at line 14, column 4: duplicate key "a\n"
+---
+error at line 16, column 13: invalid escape
+---
+error at line 18, column 39: duplicate key "q"
+---
+error at line 20, column 24: invalid escape
+---
+error at line 22, column 12: invalid number
+---
+error at line 24, column 1: unexpected end of input

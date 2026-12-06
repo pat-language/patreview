@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "13-ini-config",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.0327101
+  }
+ ],
+ "ok": true,
+ "lines": [
+  78
+ ]
+}

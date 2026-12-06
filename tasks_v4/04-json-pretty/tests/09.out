@@ -1,0 +1,1334 @@
+error at line 11, column 2: expected value
+---
+error at line 14, column 5: invalid literal
+---
+{
+  "A": ["", 79968],
+  "B": [false, 13489, "$:_~,y]>", "c", "AB+\rc"],
+  "ab": 17061
+}
+---
+[
+  {
+    "\t": "'\fa",
+    "10": 0,
+    "_": "[\"y'/",
+    "a": -545,
+    "a\\": 60151,
+    "~": ";"
+  },
+  "A\r.",
+  63097
+]
+---
+error at line 39, column 8: expected value
+---
+error at line 43, column 4: invalid literal
+---
+error at line 45, column 3: invalid literal
+---
+error at line 50, column 18: duplicate key "b"
+---
+error at line 60, column 9: expected key
+---
+error at line 63, column 1: unexpected end of input
+---
+error at line 65, column 4: invalid literal
+---
+{
+  "Key": false,
+  "ab": 80692,
+  "b": {
+    "9": 91520,
+    "_": "\\& ^\"=9."
+  }
+}
+---
+52960
+---
+false
+---
+80168
+---
+[
+  {
+    "A": "%\r#|[1_9",
+    "B": true,
+    "] b": false,
+    "aa": -166
+  },
+  ""
+]
+---
+{
+  "\t": 40755,
+  "\n": "#/-?0",
+  "10": {
+    "/x": 20380,
+    "A": "",
+    "a b": "a0%"
+  },
+  "a": ["`\f\f", 61306, "[]c&\r", "^", "a"],
+  "a b": {
+    "\n": "\n",
+    "9": "",
+    "A": 71455,
+    "z9": "\b\n*+.#y/"
+  },
+  "ab": "-"
+}
+---
+88746
+---
+error at line 119, column 5: control character in string
+---
+{
+  "B": [true],
+  "Key": false,
+  "b": ["!@?{.\r", "", 34770]
+}
+---
+[]
+---
+error at line 137, column 13: expected key
+---
+error at line 139, column 1: expected value
+---
+error at line 141, column 1: expected value
+---
+42731
+---
+error at line 148, column 8: expected ',' or ']'
+---
+"->^|&)`0"
+---
+""
+---
+[
+  ["1<_[#\f;", true],
+  "\t~/"
+]
+---
+error at line 162, column 16: control character in string
+---
+error at line 166, column 1: unexpected end of input
+---
+error at line 169, column 10: control character in string
+---
+error at line 171, column 3: invalid number
+---
+error at line 175, column 1: unexpected end of input
+---
+[]
+---
+error at line 185, column 7: trailing content
+---
+4369
+---
+true
+---
+error at line 192, column 7: trailing content
+---
+null
+---
+error at line 197, column 5: invalid escape
+---
+""
+---
+[
+  [67095],
+  ["z}<"]
+]
+---
+""
+---
+{
+  "\n": ["", "(0} \"=\r<", "\""],
+  "0": {
+    "a b": -362
+  },
+  "_": [],
+  "aa": "*",
+  "b": 71151,
+  "z9": {
+    "\t": "#*\""
+  }
+}
+---
+88327
+---
+error at line 230, column 12: duplicate key "/x"
+---
+error at line 239, column 3: expected ',' or ']'
+---
+{
+  "\n": {
+    "\t": ";,@",
+    "/": "\fAZ\f\n",
+    "aa": "A",
+    "key": "0"
+  },
+  "\"q": [],
+  "Key": [65720],
+  "Z": true
+}
+---
+error at line 255, column 2: expected value
+---
+error at line 257, column 3: trailing content
+---
+[]
+---
+null
+---
+[73308, "1(z= c#_", 42216]
+---
+error at line 271, column 58: duplicate key "/"
+---
+error at line 281, column 2: trailing content
+---
+error at line 283, column 4: trailing content
+---
+{}
+---
+error at line 289, column 5: invalid escape
+---
+"x%c\n(^-"
+---
+error at line 293, column 1: unexpected end of input
+---
+58930
+---
+error at line 296, column 26: duplicate key "9"
+---
+[]
+---
+error at line 307, column 4: trailing content
+---
+error at line 313, column 49: expected ',' or '}'
+---
+error at line 316, column 37: duplicate key "a b"
+---
+"&"
+---
+error at line 322, column 1: expected value
+---
+"B91`=}>"
+---
+error at line 334, column 5: expected ',' or '}'
+---
+[10066]
+---
+null
+---
+[
+  {
+    "\n": false,
+    "/": 60454,
+    "/x": "(aB1_\";_",
+    "B": 50210,
+    "a": "@xa& ",
+    "a b": "a0!"
+  },
+  44802
+]
+---
+[]
+---
+[
+  {
+    "/": "\b,\\_Z1/#"
+  },
+  28196
+]
+---
+{
+  "\t": {
+    "\t": "$",
+    "0": 19087,
+    "Z": 81765,
+    "a b": "+\f;{\n",
+    "aa": "z~>$\t",
+    "b": "A])"
+  },
+  " sp": "'",
+  "0": true,
+  "A": [":@Z^a", "", "}"],
+  "B": "^",
+  "ab": {
+    "\"q": "'",
+    "A": 0,
+    "z9": "="
+  }
+}
+---
+false
+---
+error at line 383, column 5: trailing content
+---
+false
+---
+error at line 388, column 7: invalid literal
+---
+[":zB"]
+---
+0
+---
+"cA|/\""
+---
+0
+---
+error at line 403, column 3: expected value
+---
+error at line 409, column 21: expected key
+---
+true
+---
+""
+---
+[
+  "",
+  ["B", "#", "=[_B[_;*", "0\f\b!0\\y:", "\t'/,\fZ\r|"],
+  [false, "\b,x/~", "=|x .\"*{", 47678, ""]
+]
+---
+"1.5(:;%1a^"
+---
+null
+---
+[
+  {
+    "\n": "a<}]c",
+    "/x": false,
+    "9": "",
+    "A": 29919,
+    "Key": true,
+    "_": true
+  },
+  40015
+]
+---
+3641
+---
+"0`c"
+---
+"x'9"
+---
+{
+  " sp": {
+    "\"q": 57431,
+    "0": "|]b",
+    "B": null,
+    "Z": "x"
+  },
+  "0": 61984,
+  "a b": true,
+  "b": ""
+}
+---
+"\t=[a+c /"
+---
+error at line 463, column 2: control character in string
+---
+error at line 465, column 2: control character in string
+---
+error at line 468, column 3: expected ',' or ']'
+---
+[
+  true,
+  {
+    "0": 85646,
+    "B": ":.&a=xyZ",
+    "key": " (_{'"
+  }
+]
+---
+error at line 483, column 2: trailing content
+---
+error at line 486, column 2: trailing content
+---
+{
+  "a": ["", "]{(:$\b_`", "bB/?&"]
+}
+---
+5
+---
+77646
+---
+error at line 498, column 1: unexpected end of input
+---
+error at line 499, column 6: trailing content
+---
+error at line 503, column 3: trailing content
+---
+[0]
+---
+[
+  null,
+  [""]
+]
+---
+[41327]
+---
+error at line 516, column 1: unexpected end of input
+---
+[]
+---
+[
+  [",!-}=^;{"],
+  {
+    "/x": false,
+    "~": null
+  }
+]
+---
+{
+  "\n": {
+    "A": "'@>>;"
+  },
+  "A": ["%#[:\n"],
+  "a b": 63705,
+  "b": "$"
+}
+---
+false
+---
+""
+---
+41964
+---
+36354
+---
+error at line 547, column 1: expected ',' or ']'
+---
+[]
+---
+[]
+---
+[
+  {},
+  [null, "az!", ";?z=\\", ",y?'xay/", ""],
+  35450,
+  96297,
+  {
+    " sp": true,
+    "/": " AZ!1",
+    "a b": "",
+    "key": "\"",
+    "z9": "%$[",
+    "~": 64175
+  }
+]
+---
+error at line 571, column 2: control character in string
+---
+{}
+---
+error at line 579, column 1: unexpected end of input
+---
+error at line 580, column 12: duplicate key "10"
+---
+{
+  "A": ")",
+  "ab": ["#\nx\"b"],
+  "b": "((B~;",
+  "key": 58679
+}
+---
+error at line 601, column 1: unexpected end of input
+---
+error at line 613, column 3: control character in string
+---
+{
+  "9": null,
+  "B": {
+    "\n": "'",
+    "A": 43593,
+    "Z": 0,
+    "_": ")}+"
+  },
+  "Key": ["x:~/Z", "`*>"],
+  "Z": {
+    "Key": "1~`aB",
+    "a": "~?B-;z:}",
+    "~": "\b(>^?"
+  }
+}
+---
+",+f\fB#&_^"
+---
+[
+  {
+    "\"q": 79094
+  },
+  "{%Zz9.[0",
+  [","],
+  null,
+  ["]", "c\n{##@}\f|"]
+]
+---
+false
+---
+[
+  78791,
+  352289136090773861887013673634,
+  {
+    "a": "\t",
+    "a\\": "",
+    "b": "//#:{'&&",
+    "~": "a"
+  }
+]
+---
+error at line 645, column 8: trailing content
+---
+[
+  {
+    "Key": "~\ra}(>0c",
+    "a ": "\\]}>c",
+    "ab": "",
+    "~": null
+  },
+  [false],
+  70800
+]
+---
+error at line 659, column 17: expected ',' or ']'
+---
+"}:b"
+---
+[
+  false,
+  [82880, "", 74181],
+  null,
+  [],
+  49841
+]
+---
+true
+---
+0
+---
+"+'Z|_"
+---
+""
+---
+false
+---
+{
+  "/": ["~1a!/", ">"],
+  "/x": ":",
+  "A": " |>`=",
+  "B": -704396485135065093153084837118
+}
+---
+false
+---
+[]
+---
+error at line 705, column 6: duplicate key "9"
+---
+""
+---
+false
+---
+["", "\f?%", "!", null, false]
+---
+-0
+---
+error at line 729, column 2: invalid literal
+---
+83831
+---
+"_~$A_  \n"
+---
+error at line 742, column 2: expected value
+---
+error at line 748, column 1: expected value
+---
+error at line 756, column 4: control character in string
+---
+{
+  "0": {
+    " sp": "",
+    "0": "_"
+  },
+  "A": {
+    " sp": true,
+    "0": 54553,
+    "9": false,
+    "_": "#",
+    "b": 31300,
+    "z9": "$!;"
+  }
+}
+---
+{
+  "z9": null
+}
+---
+"@"
+---
+error at line 779, column 1: expected value
+---
+{
+  " sp": ["={~", "\r\f~{\f", false, ":#}$$", 50581],
+  "10": 91834,
+  "B": 80567,
+  "_": [35163, "b?|", "|", "z\\<b_", true],
+  "a": "-b0_$",
+  "~": "Z"
+}
+---
+error at line 795, column 3: expected ',' or ']'
+---
+error at line 799, column 2: expected value
+---
+31769
+---
+error at line 806, column 19: duplicate key "a\\"
+---
+error at line 808, column 6: trailing content
+---
+{
+  "0": {
+    "10": "'#]",
+    "b": false
+  },
+  "B": [],
+  "a": {
+    "\"q": 64968,
+    "_": "|`x",
+    "a": "B"
+  },
+  "b": {}
+}
+---
+[]
+---
+[
+  [],
+  {
+    "/": 64773,
+    "/x": "/",
+    "10": "0ax/%",
+    "a b": true
+  }
+]
+---
+error at line 832, column 26: duplicate key "\t"
+---
+[
+  "c",
+  [""],
+  "0\\.c\\[\fz"
+]
+---
+error at line 838, column 6: trailing content
+---
+error at line 840, column 7: trailing content
+---
+true
+---
+[
+  true,
+  {
+    "a\\": "@+c"
+  }
+]
+---
+""
+---
+[
+  "^",
+  {
+    "/": "(",
+    "0": "z",
+    "ab": "Ab\"&-A] ",
+    "~": ")B[|'"
+  },
+  [""],
+  {
+    "\t": "- }&\b"
+  },
+  false
+]
+---
+"z"
+---
+{
+  " sp": "/>++=",
+  "/": ["aAc`;"],
+  "10": true,
+  "a": 35369,
+  "aa": "+\"%>@",
+  "b": "++01^"
+}
+---
+[
+  []
+]
+---
+{}
+---
+error at line 879, column 4: invalid literal
+---
+{
+  " b": ["9A,|\r0*c", "}\\{]!'x/"]
+}
+---
+4573
+---
+error at line 889, column 6: expected ',' or '}'
+---
+error at line 892, column 1: expected value
+---
+error at line 894, column 1: expected value
+---
+"&.=$\r|@`/"
+---
+""
+---
+[
+  ["1Z(=", "#+@"],
+  26391,
+  []
+]
+---
+{}
+---
+error at line 916, column 7: expected ':'
+---
+[
+  true,
+  "",
+  {
+    "\t": 52831
+  },
+  null,
+  {
+    "a\\": ",#:\"$"
+  }
+]
+---
+"\r"
+---
+error at line 932, column 5: invalid literal
+---
+2279
+---
+error at line 937, column 14: trailing content
+---
+error at line 945, column 3: invalid number
+---
+{
+  "9": "?1-@#",
+  "ab": false,
+  "~": ["^[.", "/", "", 37773, "\n\b|"]
+}
+---
+error at line 960, column 1: unexpected end of input
+---
+null
+---
+{}
+---
+"c9?"
+---
+false
+---
+[
+  "9",
+  [9639, "#,_"],
+  ""
+]
+---
+[
+  35856,
+  [56473, "y1@,,", "<>#)!#\fZ", "9'-#?B){", ""]
+]
+---
+error at line 991, column 3: expected ',' or '}'
+---
+true
+---
+"z"
+---
+11079
+---
+error at line 1011, column 4: control character in string
+---
+-623136450753272628003106893006
+---
+59616
+---
+""
+---
+error at line 1019, column 4: invalid escape
+---
+error at line 1025, column 2: expected value
+---
+{}
+---
+[
+  ["Z", "", "y"],
+  [104405170024397234677756146421, false]
+]
+---
+{
+  "0": {
+    "0": "\n",
+    "ab": ""
+  },
+  "A": 91829
+}
+---
+{}
+---
+error at line 1050, column 2: expected ',' or '}'
+---
+{
+  "/x": 6523,
+  "9": 86428,
+  "B": [],
+  "a b": "B--"
+}
+---
+error at line 1070, column 8: expected value
+---
+error at line 1075, column 1: unexpected end of input
+---
+error at line 1076, column 8: trailing content
+---
+error at line 1080, column 4: expected value
+---
+error at line 1083, column 1: expected value
+---
+null
+---
+error at line 1090, column 9: invalid escape
+---
+error at line 1095, column 8: expected value
+---
+""
+---
+58566
+---
+error at line 1102, column 1: expected value
+---
+false
+---
+error at line 1111, column 5: invalid escape
+---
+{
+  "B": [">[.^\n", ""],
+  "Z": "x",
+  "~": true
+}
+---
+error at line 1131, column 4: control character in string
+---
+error at line 1134, column 1: unexpected end of input
+---
+error at line 1135, column 4: control character in string
+---
+null
+---
+error at line 1143, column 9: duplicate key "Key"
+---
+error at line 1150, column 5: expected key
+---
+error at line 1152, column 26: duplicate key "Key"
+---
+error at line 1170, column 4: duplicate key "Z"
+---
+"~*,"
+---
+{
+  "\n": ["\f*,", "\\&)-/", "\f?>^;"],
+  "A": {
+    "\n": "",
+    "key": ""
+  },
+  "key": [],
+  "~": []
+}
+---
+{
+  "Z": ["&", null, 64837, "'/['b(b#", 24929]
+}
+---
+error at line 1193, column 1: expected value
+---
+12383
+---
+{
+  "/": " 0."
+}
+---
+[]
+---
+[-124439510489408552273523915296]
+---
+"\"#-.,"
+---
+{
+  "10": 49483,
+  "a\\": 36165,
+  "aa": ["|_?)/", "+x'"],
+  "z9": ""
+}
+---
+error at line 1216, column 13: control character in string
+---
+77139
+---
+error at line 1220, column 6: trailing content
+---
+error at line 1226, column 2: control character in string
+---
+45528
+---
+error at line 1238, column 14: control character in string
+---
+error at line 1240, column 1: expected value
+---
+error at line 1243, column 1: unexpected end of input
+---
+"(<A##009"
+---
+{
+  " sp": false,
+  "\"q": "]yA",
+  "a b": false,
+  "aa": false
+}
+---
+{
+  " sp": [],
+  "/x": 41743,
+  "a": ["Z\f\fy`", "\\", "b"]
+}
+---
+"_b[}-0\n\""
+---
+{
+  "aa": ["!/+c&*z%", "9yz9/1))", "B,+$%\\( "],
+  "ab": 27028
+}
+---
+error at line 1277, column 1: expected value
+---
+error at line 1282, column 4: invalid literal
+---
+error at line 1295, column 28: duplicate key "a b"
+---
+[96942, " {:"]
+---
+"<'a}<(`_"
+---
+97865
+---
+""
+---
+error at line 1312, column 7: trailing content
+---
+9557
+---
+{
+  "0": false,
+  "a b": ["/( ", "\"= A,>%-e", "~b@b=_+y"],
+  "a\\": ""
+}
+---
+error at line 1332, column 1: unexpected end of input
+---
+[]
+---
+97239
+---
+error at line 1341, column 29: duplicate key "~"
+---
+error at line 1354, column 5: invalid literal
+---
+error at line 1356, column 5: trailing content
+---
+null
+---
+{
+  "\t": false,
+  "\n": ["[*<\\\f\n9]", "%", "{[,"],
+  "\"q": null,
+  "Key": [],
+  "_": 0,
+  "a": ["\b", "z\n>|y", 59506]
+}
+---
+"b![1'"
+---
+[75634, "#_`"]
+---
+false
+---
+57205
+---
+"c:+![[#^"
+---
+error at line 1385, column 8: expected ',' or ']'
+---
+error at line 1387, column 7: trailing content
+---
+50335
+---
+"/\b%Z/"
+---
+error at line 1394, column 6: trailing content
+---
+error at line 1396, column 5: trailing content
+---
+["\b"]
+---
+{
+  "0": ">\b>",
+  "10": [63234, "\f_[", "{<\b[x;)?", "</:0)", false],
+  "A": "[",
+  "_": {
+    "9": "\n",
+    "z9": "9;\t"
+  },
+  "b": {
+    " sp": "\n_~\f{:<",
+    "\"q": 20612,
+    "10": "",
+    "9": ""
+  },
+  "~": 13291
+}
+---
+"@x]%?"
+---
+error at line 1429, column 13: duplicate key "Z"
+---
+89393
+---
+error at line 1437, column 1: unexpected end of input
+---
+741060
+---
+error at line 1450, column 6: duplicate key "a"
+---
+{
+  "0": {
+    "\t": true,
+    "10": 61831
+  },
+  "A": "?(9",
+  "Z": ["", "\ry%(A", "\b", "(|#\"b", "/"],
+  "a": 74887,
+  "a\\": {
+    "key": ""
+  },
+  "b": [40199, "`?}cz", "#\f$b>=.\f", "", "\\*["]
+}
+---
+82297
+---
+"` /9 \r;/"
+---
+"#+#/Z"
+---
+[
+  {
+    "\"q": "a*;",
+    "a": "-#_>c",
+    "a b": ",",
+    "aa": "\n?'\t+ {"
+  }
+]
+---
+error at line 1483, column 1: expected value
+---
+error at line 1487, column 11: expected ':'
+---
+error at line 1498, column 1: expected value
+---
+error at line 1500, column 4: invalid literal
+---
+31940
+---
+error at line 1506, column 15: invalid literal
+---
+"=={~`"
+---
+error at line 1513, column 4: expected value
+---
+{
+  "/": [true, 85399],
+  "A": {
+    "\t": ""
+  },
+  "a\\": 32499,
+  "k+ey": ["a\r$"]
+}
+---
+[]
+---
+[
+  false,
+  97713,
+  ["!<.\f}-9(", "#Z>\b|^*@", "\\' %0"]
+]
+---
+{
+  "key": ["%_+", false, 49828]
+}
+---
+"0]u\\-\r"
+---
+{
+  "/x": "~Zy^%\t\"{",
+  "0": {},
+  "A": 35876,
+  "aa": 71378
+}
+---
+"0[> b"
+---
+error at line 1559, column 1: unexpected end of input
+---
+error at line 1560, column 6: invalid literal
+---
+error at line 1568, column 7: invalid literal
+---
+{
+  "\n": ["9 )}\\", "\ba^+/", "=/;+/.x^", 73086, "\\"],
+  " sp": "Z"
+}
+---
+[
+  {
+    "\t": "**?b\\",
+    "A": 4472,
+    "_": null
+  },
+  "/"
+]
+---
+error at line 1591, column 1: expected value
+---
+true
+---
+{
+  "0": 1156,
+  "10": [57937],
+  "b": false,
+  "~": {
+    "a": false
+  }
+}
+---
+""
+---
+error at line 1605, column 2: invalid literal
+---
+error at line 1609, column 8: trailing content
+---
+"}%yz."
+---
+51662
+---
+error at line 1615, column 3: invalid literal
+---
+{
+  "key": 17572
+}
+---
+3080
+---
+{
+  "\n": [97364],
+  "b": {
+    "\"q": 92681,
+    "0": 72503,
+    "10": 30137,
+    "aa": ""
+  }
+}
+---
+[]
+---
+{
+  "9": false,
+  "Z": ["}#)A_}B:", "", ";", "", ".^)/%? %"]
+}
+---
+error at line 1651, column 18: duplicate key "Key"
+---
+[""]
+---
+{}
+---
+291
+---
+[
+  [">%\"?'", 90292, -449, true, "^"],
+  false,
+  "-\b},y"
+]
+---
+{
+  "ab": 58919
+}
+---
+null
+---
+1170
+---
+79947
+---
+error at line 1686, column 1: unexpected end of input
+---
+{
+  "~": ["{$_!$~\b)"]
+}
+---
+error at line 1695, column 18: duplicate key "Key"
+---
+{}
+---
+{}
+---
+error at line 1703, column 6: control character in string
+---
+36803
+---
+error at line 1707, column 14: duplicate key "a b"
+---
+error at line 1717, column 2: trailing content
+---
+error at line 1722, column 20: control character in string
+---
+-556081688909171316898888120449
+---
+error at line 1727, column 1: expected value
+---
+"c"
+---
+error at line 1747, column 3: expected ':'
+---
+error at line 1751, column 3: invalid literal
+---
+25181
+---
+[]
+---
+45578
+---
+{
+  "/x": {
+    "\t": "\\",
+    " sp": false,
+    "0": "!\r/c\n",
+    "9": "%\f<",
+    "_": "{-0^&(/^",
+    "key": "'[+^#"
+  },
+  "9": {},
+  "B": "b",
+  "key": "_91Z\f"
+}
+---
+[]
+---
+error at line 1779, column 2: expected value
+---
+error at line 1782, column 8: expected ',' or ']'
+---
+{
+  "B": [true],
+  "Key": 25092,
+  "_": ")+|-c",
+  "b": {
+    "\t": "$();A(y:",
+    "a": 38377,
+    "b": "(B~a&"
+  }
+}
+---
+error at line 1801, column 1: unexpected end of input
+---
+[
+  {
+    "_": "0",
+    "aa": 22002,
+    "ab": "&Z>`\b",
+    "b": ";",
+    "key": "",
+    "z9": "^#/9@"
+  },
+  ["1", ""],
+  {},
+  false,
+  {
+    "Z": "=B)%[b+A"
+  }
+]
+---
+[
+  "",
+  {
+    "a": " .za\t9^y"
+  },
+  -0,
+  2312,
+  ["_a-", "`b<", "-=>a]"]
+]
+---
+error at line 1836, column 1: expected value
+---
+[74114, "/z\f"]
+---
+error at line 1843, column 4: control character in string
+---
+7259
+---
+error at line 1850, column 47: expected value
+---
+{
+  "aa": ""
+}
+---
+"c=\f%,"
+---
+{
+  "\t": true,
+  "ab": {
+    "10": 52117,
+    "a": ""
+  }
+}
+---
+{
+  "A": [60556, "-", 64641, 814097982723188205837611130602, null],
+  "a b": 58532,
+  "aa": "^"
+}
+---
+8995
+---
+{
+  "\n": false,
+  "B": {}
+}
+---
+"#+:\bc"
+---
+error at line 1893, column 44: duplicate key "Key"
+---
+"\f]x"
+---
+null
+---
+[-0]
+---
+error at line 1907, column 4: invalid literal

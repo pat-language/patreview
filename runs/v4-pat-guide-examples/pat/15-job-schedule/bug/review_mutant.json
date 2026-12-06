@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 263,
+   "explanation": "The tie-break between ready jobs of equal priority is reversed. The spec says the smallest name starts first, but `names[a] > names[b]` picks the larger name. In example 1, e and h both have priority 4 at t=5 and e should start first. The code starts h first, so the schedule is wrong. The comparison should be `<`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 263, \"explanation\": \"The tie-break between ready jobs of equal priority is reversed. The spec says the smallest name starts first, but `names[a] > names[b]` picks the larger name. In example 1, e and h both have priority 4 at t=5 and e should start first. The code starts h first, so the schedule is wrong. The comparison should be `<`.\"}]}\n```",
+ "cost": 0.0383179,
+ "found": true
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "20-mini-fs",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 21,
+   "explanation": "validp accepts tokens that start with '-', because '-' is in VALID, but a path must not start with '-'. A line like `mkdir -x`, `cat -x` or `cd -foo` is treated as a path and fails with a path error or runs, when it should be rejected with `bad command`. The same applies to `write -x text`. validp must also reject tokens whose first character is '-'."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 21, \"explanation\": \"validp accepts tokens that start with '-', because '-' is in VALID, but a path must not start with '-'. A line like `mkdir -x`, `cat -x` or `cd -foo` is treated as a path and fails with a path error or runs, when it should be rejected with `bad command`. The same applies to `write -x text`. validp must also reject tokens whose first character is '-'.\"}]}\n```",
+ "cost": 0.036732,
+ "found": true
+}

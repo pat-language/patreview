@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-guide-examples/pat/01-tiny-interp/round0/sol.pat: error: 286:17: cannot assign to immutable binding `k`\n  help: declare it with `var`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/01-tiny-interp"
+}

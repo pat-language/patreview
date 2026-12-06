@@ -1,0 +1,43 @@
+; labels, memory edges, division signs
+    jmp go
+skip:
+    push 999
+    print
+go: a: b:
+    push -7
+    push 2
+    div
+    print
+    push 7
+    push -2
+    mod
+    print
+    push -0
+    push 007
+    over
+    print
+    print
+    print
+    push 41
+    push 255
+    poke
+    push 255
+    peek
+    push 0
+    peek
+    lt
+    print
+    push 5
+    store r7
+    load r0
+    load r7
+    eq
+    print
+    call sub
+    jz end
+    push 1
+    print
+end:
+  ; no halt: falls into sub
+sub: push 0
+    ret

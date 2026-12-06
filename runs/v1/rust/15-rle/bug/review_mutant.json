@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "15-rle",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 34,
+   "explanation": "Decode never rejects a count of 0 or a count with a leading zero. `0A` decodes to an empty line and `03A` to `AAA`, but both must output `error` and make the exit code 1. A check is needed that the first digit is not '0'."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 34, \"explanation\": \"Decode never rejects a count of 0 or a count with a leading zero. `0A` decodes to an empty line and `03A` to `AAA`, but both must output `error` and make the exit code 1. A check is needed that the first digit is not '0'.\"}]}",
+ "cost": 0.0132,
+ "found": false
+}

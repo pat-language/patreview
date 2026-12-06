@@ -1,0 +1,23 @@
+cache LRU 10
+PUT a 4
+PUT b 4
+GET a
+PUT c 4
+GET b
+PUT a 9
+GET a
+PUT a 3
+PUT b 2
+PUT B 2
+GET b
+PUT a 6
+PUT b 10
+GET b
+PUT b 5
+STATS
+DEL a
+DEL a
+GET B
+PUT b 11
+GET b
+STATS

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "06-order-book",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 110,
+   "explanation": "A line rejected for `invalid price` must have no effect, but this line adds the id to `used`. A later accepted BUY/SELL/MARKET reusing that id is then wrongly rejected as `duplicate id`. For example, `BUY x 1 0` followed by `BUY x 1 5` should accept the second line, but this code rejects it."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 110, \"explanation\": \"A line rejected for `invalid price` must have no effect, but this line adds the id to `used`. A later accepted BUY/SELL/MARKET reusing that id is then wrongly rejected as `duplicate id`. For example, `BUY x 1 0` followed by `BUY x 1 5` should accept the second line, but this code rejects it.\"}]}",
+ "cost": 0.0028577,
+ "found": true
+}

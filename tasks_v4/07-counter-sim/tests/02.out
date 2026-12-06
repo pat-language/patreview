@@ -1,0 +1,32 @@
+0 arrive a
+0 arrive b
+0 start a 1
+1 depart a 1
+1 start b 1
+2 depart b 1
+9 arrive c
+9 arrive d
+9 start c 1
+10 depart c 1
+10 abandon d
+10 arrive e
+10 start e 1
+11 depart e 1
+20 arrive f
+20 start f 1
+21 depart f 1
+30 arrive g
+30 start g 1
+31 depart g 1
+40 arrive h
+40 start h 1
+41 depart h 1
+50 arrive i
+50 start i 1
+52 depart i 1
+served 8
+abandoned 1
+mean wait 0.13
+max queue 1
+end 52
+counter 1 R served 8 busy 9

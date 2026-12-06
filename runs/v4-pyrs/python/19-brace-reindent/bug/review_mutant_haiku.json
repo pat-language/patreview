@@ -1,0 +1,19 @@
+{
+ "lang": "python",
+ "task": "19-brace-reindent",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 153,
+   "explanation": "The spacing before a code token uses `space(prev, k)`, where `prev` is the previous code token, so a comment between them is ignored. The spec says a token after a comment on the same line gets one space, unless it is `)`, `;`, `,`, etc. or the comment is the adjacent token. For example, `f(/*c*/x);` prints `f( /*c*/x);` instead of `f( /*c*/ x);`, and `x = -/*c*/y;` loses the space after the comment."
+  },
+  {
+   "line": 136,
+   "explanation": "The trailing-comment test compares the comment's start line with the end line of `toks[prev]`, where `prev` is the last code token, not the immediately preceding token. If a comment that spans lines or another comment sits in between, the result is wrong. For example, `x; /* a\\n b */ /* c */` or `/* a\\nb */ /* c */` puts `/* c */` on a new line, but the spec says it is trailing because the previous token ends on the same line."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 153, \"explanation\": \"The spacing before a code token uses `space(prev, k)`, where `prev` is the previous code token, so a comment between them is ignored. The spec says a token after a comment on the same line gets one space, unless it is `)`, `;`, `,`, etc. or the comment is the adjacent token. For example, `f(/*c*/x);` prints `f( /*c*/x);` instead of `f( /*c*/ x);`, and `x = -/*c*/y;` loses the space after the comment.\"}, {\"line\": 136, \"explanation\": \"The trailing-comment test compares the comment's start line with the end line of `toks[prev]`, where `prev` is the last code token, not the immediately preceding token. If a comment that spans lines or another comment sits in between, the result is wrong. For example, `x; /* a\\\\n b */ /* c */` or `/* a\\\\nb */ /* c */` puts `/* c */` on a new line, but the spec says it is trailing because the previous token ends on the same line.\"}]}",
+ "cost": 0.007382499999999999,
+ "found": false
+}

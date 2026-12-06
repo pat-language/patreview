@@ -1,0 +1,27 @@
+addbook 0 A 1
+addbook 0 B 1
+join 0 ann
+join 0 bob
+join 0 cat
+join 0 dan
+borrow 1 ann A
+borrow 1 bob B
+reserve 2 cat A
+reserve 2 dan A
+reserve 2 bob A
+reserve 3 dan B
+reserve 3 cat B
+return 5 ann A
+return 5 bob B
+report 8
+borrow 8 cat A
+report 9
+addbook 9 A 2
+borrow 13 dan A
+borrow 13 bob A
+borrow 13 dan B
+reserve 14 ann A
+return 15 cat B
+return 16 cat A
+borrow 40 ann A
+report 40

@@ -1,0 +1,28 @@
+{
+ "lang": "pat",
+ "task": "01-tiny-interp",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 1,
+   "compiled": false,
+   "passed": 0,
+   "total": 10
+  },
+  {
+   "round": 2,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 1.0375963000000001,
+ "pat_context": "guide+examples",
+ "solved_round": 2
+}

@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "10-toposort",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.01296
+}

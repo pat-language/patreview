@@ -1,0 +1,18 @@
+{
+ "lang": "rust",
+ "task": "20-running-stats",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.024188
+  }
+ ],
+ "ok": true,
+ "lines": [
+  50,
+  52
+ ]
+}

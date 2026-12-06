@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "06-matmul",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 39,
+   "explanation": "The check uses `<`, so it only rejects missing lines. Extra trailing lines (including an extra empty line) are never detected. The program then prints a product or `dimension mismatch` instead of `malformed input` with exit code 2. It should be `len(lines) != 2 + r + p`."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 39, \"explanation\": \"The check uses `<`, so it only rejects missing lines. Extra trailing lines (including an extra empty line) are never detected. The program then prints a product or `dimension mismatch` instead of `malformed input` with exit code 2. It should be `len(lines) != 2 + r + p`.\"}]}\n```",
+ "cost": 0.012351999999999998,
+ "found": true
+}

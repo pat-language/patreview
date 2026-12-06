@@ -1,0 +1,15 @@
+{
+ "lang": "pat",
+ "task": "17-huffman-canonical",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 68,
+   "explanation": "In `less`, equal weights are ordered by `o[x] > o[y]`, which makes the node with the larger order count as smaller. The spec compares (weight, order) pairs, so ties must use `o[x] < o[y]`. This can change which nodes are merged and therefore the code lengths."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 68, \"explanation\": \"In `less`, equal weights are ordered by `o[x] > o[y]`, which makes the node with the larger order count as smaller. The spec compares (weight, order) pairs, so ties must use `o[x] < o[y]`. This can change which nodes are merged and therefore the code lengths.\"}]}",
+ "cost": 0.00785489,
+ "found": true
+}

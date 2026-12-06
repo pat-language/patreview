@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "04-json-pretty",
+ "model": "sonnet",
+ "rounds": [
+  {
+   "round": 0,
+   "compiled": true,
+   "passed": 10,
+   "total": 10
+  }
+ ],
+ "cost_usd": 0.048111999999999995,
+ "solved_round": 0
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "15-job-schedule",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 145,
+   "explanation": "The ready-job selection uses key (pr[n], n) with max(), so among equal priorities it picks the largest name. The spec requires the smallest name on ties. Example 1 fails: a and b both have priority 9 at t=0, and the program starts b on worker 1 instead of a."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 145, \"explanation\": \"The ready-job selection uses key (pr[n], n) with max(), so among equal priorities it picks the largest name. The spec requires the smallest name on ties. Example 1 fails: a and b both have priority 9 at t=0, and the program starts b on worker 1 instead of a.\"}]}",
+ "cost": 0.0047913,
+ "found": true
+}

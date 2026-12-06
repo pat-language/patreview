@@ -1,0 +1,14 @@
+{
+ "lang": "python",
+ "task": "08-edit-align",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 33,
+   "explanation": "Traceback priority is wrong: the spec requires diagonal first, then up, then left, but the code tests 'up' before 'diagonal'. When both are valid (e.g. a='ab', b='ba', where D[2][2]=2 matches both moves), the program emits a gap column instead of the diagonal column, so the printed alignment differs from the required one."
+  }
+ ],
+ "raw": "The traceback order is wrong. The task requires diagonal first, then up, then left. The program checks up first (line 33) and diagonal second (line 38). When both moves are valid, the program takes up where the spec takes diagonal, so the alignment can differ from the required one.\n\nExample: a=\"a\", b=\"b\". D[1][1]=1. Up requires D[0][1]+1 = 2, which is not equal, so it isn't taken here. Take a=\"ab\", b=\"b\" instead. D[2][1]=1. Diagonal: D[1][0] + 1 = 2, no. So this case is not affected either. A case with a real tie: a=\"ab\", b=\"a\" gives D[2][1]=1. Diagonal: D[1][0]+1 = 2, not valid. Another tie: a=\"ba\", b=\"a\"? D[2][1]=1, diagonal D[1][0]+0=1 valid, and up D[1][1]+1 = 2, not valid. Ties do occur in larger inputs, for example a=\"ab\", b=\"ba\": D[2][2]=2. Diagonal: D[1][1]+1 = 2, valid. Up: D[1][2]+1 = 2, valid. The spec picks diagonal (b/a mismatch column) while the program picks up, producing a different alignment.\n\nLine 7/8 strip is harmless.\n\n```json\n{\"bugs\": [{\"line\": 33, \"explanation\": \"Traceback priority is wrong: the spec requires diagonal first, then up, then left, but the code tests 'up' before 'diagonal'. When both are valid (e.g. a='ab', b='ba', where D[2][2]=2 matches both moves), the program emits a gap column instead of the diagonal column, so the printed alignment differs from the required one.\"}]}\n```",
+ "cost": 0.015614,
+ "found": true
+}

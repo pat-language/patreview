@@ -1,0 +1,32 @@
+stored a
+stored b
+hit a
+evict b
+stored c
+miss b
+evict c
+updated a
+hit a
+updated a
+stored b
+stored B
+hit b
+updated a
+evict B
+evict a
+updated b
+hit b
+updated b
+stats hits 4 misses 1 evictions 4 items 1 bytes 5
+absent a
+absent a
+miss B
+reject b
+miss b
+stats hits 4 misses 3 evictions 4 items 0 bytes 0
+---
+hits 4
+misses 3
+evictions 4
+bytes 0 of 10
+hit ratio 57.14%

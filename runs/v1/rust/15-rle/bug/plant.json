@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "15-rle",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 9,
+   "total": 10,
+   "cost": 0.020442000000000002
+  }
+ ],
+ "ok": true,
+ "lines": [
+  29
+ ]
+}

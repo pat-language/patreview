@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 18,
+   "explanation": "The move order is D, R, L, U, but the task requires ASCII order D < L < R < U. BFS tie-breaking depends on this order, so among equal-length shortest walks it can return a larger string. For example, a maze where both 'RL...' and 'LR...' reach G in the same number of steps would print the 'R' walk first. The order should be D, L, R, U."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 18, \"explanation\": \"The move order is D, R, L, U, but the task requires ASCII order D < L < R < U. BFS tie-breaking depends on this order, so among equal-length shortest walks it can return a larger string. For example, a maze where both 'RL...' and 'LR...' reach G in the same number of steps would print the 'R' walk first. The order should be D, L, R, U.\"}]}\n```",
+ "cost": 0.020652,
+ "found": true
+}

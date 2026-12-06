@@ -1,0 +1,17 @@
+{
+ "lang": "python",
+ "task": "06-order-book",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 7,
+   "total": 10,
+   "cost": 0.044908000000000003
+  }
+ ],
+ "ok": true,
+ "lines": [
+  110
+ ]
+}

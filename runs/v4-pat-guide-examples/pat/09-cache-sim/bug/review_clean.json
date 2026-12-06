@@ -1,0 +1,9 @@
+{
+ "lang": "pat",
+ "task": "09-cache-sim",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.0363539
+}

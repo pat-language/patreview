@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v1/pat/11-shortest-path/round0/sol.pat: error: 130:28: `char` has no attribute or method `join`",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks/11-shortest-path"
+}

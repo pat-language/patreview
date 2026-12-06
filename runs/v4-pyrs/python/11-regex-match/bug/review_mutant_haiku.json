@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "11-regex-match",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 194,
+   "explanation": "The reported end must be the largest end position for the leftmost start (POSIX longest match), but the code uses min(e). For /(a|ab)(c|bcd)/ on 'xxabcdabcd' at start 2 the possible ends are {5, 6}; this prints '2 5 [abc]' instead of the required '2 6 [abcd]'. It should be max(e)."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 194, \"explanation\": \"The reported end must be the largest end position for the leftmost start (POSIX longest match), but the code uses min(e). For /(a|ab)(c|bcd)/ on 'xxabcdabcd' at start 2 the possible ends are {5, 6}; this prints '2 5 [abc]' instead of the required '2 6 [abcd]'. It should be max(e).\"}]}",
+ "cost": 0.0038792999999999996,
+ "found": true
+}

@@ -1,0 +1,20 @@
+open a
+open
+open a b
+deposit a
+deposit a 1
+deposit a 1.0
+deposit a 1.000
+deposit a -1.00
+deposit a +1.00
+deposit a .50
+deposit a 0.00
+withdraw a 00.00
+transfer a b
+Deposit a 1.00
+balance
+balance a-b 1.00
+open a-b
+close a
+deposit a 1,00
+x

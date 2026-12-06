@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 337,
+   "explanation": "The exit code is always 0. The `rej` flag is set when a line is rejected but is never used. The spec requires exit code 1 when any line is rejected, as Example 2 shows (exit 1). It should be `sys.exit(1 if rej else 0)`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 337, \"explanation\": \"The exit code is always 0. The `rej` flag is set when a line is rejected but is never used. The spec requires exit code 1 when any line is rejected, as Example 2 shows (exit 1). It should be `sys.exit(1 if rej else 0)`.\"}]}",
+ "cost": 0.0067882,
+ "found": true
+}

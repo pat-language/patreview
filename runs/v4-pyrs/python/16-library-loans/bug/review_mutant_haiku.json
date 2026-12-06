@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "16-library-loans",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 45,
+   "explanation": "The AMOUNT must be greater than zero, so `pay DAY MEMBER 0.00` is malformed and should print `bad command`. The check `>= 0` accepts zero, so such a line is processed as a valid payment instead of being rejected."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 45, \"explanation\": \"The AMOUNT must be greater than zero, so `pay DAY MEMBER 0.00` is malformed and should print `bad command`. The check `>= 0` accepts zero, so such a line is processed as a valid payment instead of being rejected.\"}]}",
+ "cost": 0.0028967999999999997,
+ "found": true
+}

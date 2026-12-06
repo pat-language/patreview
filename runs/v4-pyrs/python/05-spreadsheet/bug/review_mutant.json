@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "05-spreadsheet",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 337,
+   "explanation": "The program always exits with code 0. The task requires exit code 1 when any line was rejected with `bad command`. The `rej` flag is set on line 329 but never used, so the exit code is wrong for inputs like Example 2."
+  }
+ ],
+ "raw": "```json\n{\"bugs\": [{\"line\": 337, \"explanation\": \"The program always exits with code 0. The task requires exit code 1 when any line was rejected with `bad command`. The `rej` flag is set on line 329 but never used, so the exit code is wrong for inputs like Example 2.\"}]}\n```",
+ "cost": 0.03528,
+ "found": true
+}

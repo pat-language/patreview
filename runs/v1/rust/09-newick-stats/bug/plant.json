@@ -1,0 +1,17 @@
+{
+ "lang": "rust",
+ "task": "09-newick-stats",
+ "class": "edge",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 3,
+   "total": 10,
+   "cost": 0.027514
+  }
+ ],
+ "ok": true,
+ "lines": [
+  48
+ ]
+}

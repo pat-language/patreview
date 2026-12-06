@@ -1,0 +1,550 @@
+{
+  " sp": "",
+  "10": ["b@x0A^@", true]
+}
+---
+51
+---
+error at line 13, column 5: trailing content
+---
+"[`^\t'|99"
+---
+error at line 19, column 3: invalid literal
+---
+error at line 26, column 8: expected ',' or '}'
+---
+"-)b)"
+---
+"%9-}`"
+---
+error at line 53, column 1: expected ',' or '}'
+---
+{
+  "Z": [
+    ["a(y}A", "}>=y|"],
+    ["!$"]
+  ],
+  "b": "Za*!;"
+}
+---
+error at line 66, column 4: expected key
+---
+{
+  "\t": {
+    "10": ["", "%~:\n-", "z!\"1\"|1#", "", null],
+    "b": {
+      "\n": "/",
+      " sp": "",
+      "B": "",
+      "a": "a/](|"
+    }
+  },
+  "/": 10561,
+  "0": "&x0",
+  "_": null,
+  "a b": [],
+  "z9": {}
+}
+---
+error at line 93, column 4: expected key
+---
+{
+  "\t": [
+    "",
+    "%a[c\\x",
+    {}
+  ],
+  "/": "",
+  "a": 1071
+}
+---
+30293
+---
+"\r{?'}0''"
+---
+error at line 112, column 3: control character in string
+---
+{
+  "\"q": {
+    "0": {
+      "\t": "x%.",
+      "A": "[\"+</",
+      "_": "'",
+      "key": "\b"
+    }
+  }
+}
+---
+{}
+---
+error at line 127, column 3: invalid number
+---
+[
+  84144,
+  true,
+  95671,
+  "0~\n<}",
+  {
+    "0": {
+      "/x": 33610,
+      "b": "*},"
+    },
+    "Key": [true],
+    "_": ["B\\$\\~", "19.^`)B'"],
+    "ab": "",
+    "key": "1",
+    "z9": -0
+  }
+]
+---
+error at line 149, column 2: expected value
+---
+error at line 154, column 3: invalid escape
+---
+error at line 166, column 30: duplicate key "ab"
+---
+",0;\\x"
+---
+false
+---
+error at line 177, column 4: trailing content
+---
+""
+---
+error at line 187, column 3: trailing content
+---
+"cc+0\"[\\z"
+---
+["!\r){{"]
+---
+error at line 195, column 38: invalid literal
+---
+error at line 200, column 7: invalid number
+---
+error at line 204, column 3: trailing content
+---
+{
+  "0": "a",
+  "B": "="
+}
+---
+2
+---
+error at line 211, column 1: expected value
+---
+{
+  "/x": true,
+  "0": 95667,
+  "B": [false],
+  "a": {},
+  "ab": "x.a~(xa ",
+  "key": []
+}
+---
+error at line 229, column 4: invalid literal
+---
+{
+  "a b": ".BBZ@b.%."
+}
+---
+{
+  "a\\": ""
+}
+---
+{
+  "key": true
+}
+---
+error at line 240, column 17: duplicate key "_"
+---
+{
+  "\"q": true,
+  "/x": "\r.;\r\f|0\n",
+  "10": {
+    "Key": {
+      "\"q": "",
+      "a": 31637,
+      "aa": ",",
+      "ab": 58907
+    },
+    "_": {
+      "0": "\t<>]^",
+      "A": true,
+      "Key": "x",
+      "a": false,
+      "a\\": "'",
+      "~": "}^x"
+    },
+    "z9": -140311289446883967383263390381
+  },
+  "9": 60518,
+  "a\\": {},
+  "~": 90109
+}
+---
+{
+  "/": "~+=",
+  "a": {
+    "\"q": true,
+    "9": true,
+    "key": {}
+  },
+  "a\\": [
+    [".]x", 76118],
+    "{..",
+    ["\tbB!%", "", "`\nB", 50566, true]
+  ],
+  "z9": null
+}
+---
+-0
+---
+error at line 302, column 4: expected ',' or '}'
+---
+error at line 312, column 1: expected value
+---
+["Ax/`<(Z~"]
+---
+[]
+---
+error at line 324, column 5: expected value
+---
+[
+  {
+    "\t": 93140282901601078666002886466,
+    "9": {},
+    "_": {
+      "\"q": "^]|\b^",
+      "0": "a+\n,\"",
+      "A": ",:x",
+      "Key": ""
+    },
+    "aa": {
+      "\n": "\t%!% ",
+      "/x": "1y\nZ\f",
+      "Z": false,
+      "a": "\n{;y)y(@",
+      "key": "%\t~",
+      "~": "=\\[~|>`*"
+    }
+  }
+]
+---
+44423
+---
+true
+---
+error at line 359, column 4: trailing content
+---
+false
+---
+error at line 377, column 24: expected ':'
+---
+{
+  "/x": [],
+  "0": "z!*@",
+  "a": "",
+  "z9": [
+    {
+      "Key": false,
+      "_": 96736,
+      "ab": null
+    },
+    "B[  *(&x",
+    false,
+    "",
+    {
+      "\"q": "\f,/]<",
+      "/x": "$\\=`(z\b+",
+      "Key": "",
+      "Z": ""
+    }
+  ]
+}
+---
+63133
+---
+error at line 419, column 2: expected key
+---
+"$$?&-"
+---
+error at line 433, column 2: expected key
+---
+{
+  " sp": [],
+  "b": {
+    " sp": ["Z", ")"]
+  }
+}
+---
+[
+  {
+    "\n": 98050,
+    "\"q": [8490, -44749863017992959090850955128, 56699],
+    "/": 15718,
+    "_": ["", null],
+    "a\\": 22911,
+    "z9": ""
+  },
+  49426
+]
+---
+error at line 456, column 1: expected value
+---
+error at line 477, column 2: expected ',' or ']'
+---
+error at line 482, column 4: invalid number
+---
+error at line 496, column 34: duplicate key "A"
+---
+error at line 505, column 11: trailing content
+---
+[
+  {
+    "\n": 96591,
+    "B": ["bbxB 9!-", "", null],
+    "Key": {
+      "Key": "<Z;/& }\f",
+      "a b": null
+    },
+    "Z": ["", ".1&*@1#&"],
+    "aa": {
+      "\n": -14822449058341961494264066886,
+      "9": 24063,
+      "a\\": "_"
+    },
+    "~": null
+  },
+  {
+    "\n": ["_"],
+    "/": {
+      "/": "+\r~x*",
+      "b": "[$\n\b9"
+    },
+    "Key": ["\":)"],
+    "_": [null]
+  },
+  {
+    "0": {
+      "\n": false,
+      " sp": "9|a",
+      "Z": "z;a\\b]0~",
+      "a": "z1;^>!1*"
+    }
+  },
+  [
+    [],
+    88144,
+    "a",
+    "*",
+    "\b\fz01]-+"
+  ],
+  {
+    "Z": {}
+  }
+]
+---
+error at line 550, column 2: trailing content
+---
+error at line 553, column 3: trailing content
+---
+[91229, false, 33404]
+---
+error at line 560, column 4: expected value
+---
+true
+---
+error at line 567, column 4: control character in string
+---
+{}
+---
+{
+  "Z": {
+    "B": true,
+    "a b": {
+      "10": "#]^^#\\^|",
+      "9": "",
+      "a b": "\t%c(~"
+    }
+  },
+  "ab": {},
+  "b": null
+}
+---
+error at line 591, column 8: control character in string
+---
+[
+  {
+    "\t": [null],
+    "/": {}
+  },
+  -453339577684171343333493049847
+]
+---
+error at line 600, column 1: expected value
+---
+error at line 609, column 7: invalid literal
+---
+error at line 628, column 21: duplicate key "0"
+---
+"`]~["
+---
+10824
+---
+error at line 640, column 16: expected ',' or ']'
+---
+error at line 646, column 3: invalid literal
+---
+error at line 648, column 50: duplicate key "a b"
+---
+{
+  "a": {
+    "a": ["/~B=:", 9109, "}[|>&\f<-", "Z", "=|\nB+"]
+  }
+}
+---
+error at line 655, column 7: control character in string
+---
+{
+  "\t": [],
+  "\n": 14701,
+  "A": [
+    "0z(:0",
+    {},
+    {
+      "\t": "/",
+      "\"q": "_~~\r$.%c",
+      "Key": false,
+      "a b": "[y._Z"
+    },
+    "^Z=",
+    true
+  ],
+  "Key": 21680,
+  "ab": [],
+  "z9": -0
+}
+---
+{
+  "B": [true],
+  "Key": {
+    "\n": {},
+    " sp": ["%c:)1"],
+    "_": ["`>|:Z+<,", "#]\r\t'", 46197, "b>'", "[,&_\b"],
+    "a\\": ["@/{1a"],
+    "b": [""],
+    "z9": {
+      "/": false,
+      "key": true
+    }
+  },
+  "key": ""
+}
+---
+"@(^:/"
+---
+{
+  "0": [
+    "",
+    0,
+    ["z|?9@", "(\t#/!A'A", "yA'>)"]
+  ],
+  "B": [
+    32402,
+    {
+      " sp": "A!%BZ",
+      "\"q": "%BB\r\b[ z",
+      "0": "",
+      "10": 22536,
+      "a\\": null,
+      "ab": "!\fB>#+\\Z"
+    },
+    [59049]
+  ],
+  "Key": "",
+  "a0": "/"
+}
+---
+7057
+---
+{
+  "/": [],
+  "10": "Z]_\t?#_#",
+  "b": [
+    [".", "", true, "xxb0)\b&\t", "~"]
+  ],
+  "~": -0
+}
+---
+error at line 736, column 1: unexpected end of input
+---
+{
+  "\n": {
+    "_": "",
+    "aa": false
+  },
+  "0": ["y}$", "%"],
+  "9": "\n<`y)=x^",
+  "a b": ">=&x@\b1\n"
+}
+---
+{
+  "~": {
+    "~": {
+      "0": ".Ay\\&"
+    }
+  }
+}
+---
+error at line 754, column 40: duplicate key "~"
+---
+error at line 764, column 10: control character in string
+---
+63646
+---
+error at line 781, column 1: unexpected end of input
+---
+error at line 787, column 2: expected ',' or '}'
+---
+["'"]
+---
+error at line 808, column 4: control character in string
+---
+9
+---
+{
+  "9": null,
+  "A": [null],
+  "Key": ""
+}
+---
+error at line 830, column 2: invalid literal
+---
+error at line 832, column 4: expected key
+---
+[]
+---
+error at line 837, column 2: trailing content
+---
+{
+  "\"q": "c/\t"
+}
+---
+{
+  "/x": " \f*",
+  "0": "",
+  "B": 36261,
+  "a": 99733
+}
+---
+error at line 858, column 1: unexpected end of input
+---
+error at line 863, column 35: control character in string
+---
+error at line 866, column 1: expected value
+---
+error at line 869, column 6: trailing content
+---
+error at line 871, column 6: expected ',' or ']'
+---
+error at line 880, column 10: expected ':'

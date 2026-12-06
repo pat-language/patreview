@@ -1,0 +1,330 @@
+line 2: mkdir: /a: File exists
+line 3: rm: /a/f.txt: No such file or directory
+line 4: cd: a/e: No such file or directory
+line 5: rmdir: /a/d/d: No such file or directory
+line 6: mv: /a//d/g: No such file or directory
+line 7: mv: /a/d/c: No such file or directory
+line 8: mkdir: a: File exists
+line 9: cat: /: Is a directory
+/
+line 12: mv: /a/d: Invalid argument
+line 16: mv: .: Device or resource busy
+/
+a/
+line 19: rm: a/d: Is a directory
+line 20: cat: /a/d/e: No such file or directory
+line 21: mv: a: Invalid argument
+a-b
+line 24: write: /a/d: Is a directory
+a-b
+line 27: mkdir: a: File exists
+line 28: cp: ../..: Invalid argument
+line 29: cp: a/e: No such file or directory
+a-b
+line 31: ls: a/a: No such file or directory
+a-b
+line 33: rmdir: .: Device or resource busy
+line 35: mkdir: a/d/a/d/c: Not a directory
+line 36: cp: a/b: No such file or directory
+line 37: cp: a/d/g: No such file or directory
+line 38: cat: a/d/./a/f.txt/g: Not a directory
+line 40: mkdir: a/d/a: File exists
+line 41: cp: /a/d/e: No such file or directory
+line 42: rm: a: Is a directory
+line 45: rm: ./d/g: No such file or directory
+line 46: mv: a/d: Invalid argument
+line 47: cat: /a//./d/a/a/g: Not a directory
+line 48: rmdir: a/c: No such file or directory
+line 50: cp: ../: Is a directory
+
+line 57: rm: ../d/g: No such file or directory
+line 58: cp: ..: Invalid argument
+line 60: cp: /a/g/d/a: Not a directory
+/a/c
+line 65: write: ../c: Is a directory
+line 67: cp: ..//d/g/f.txt/a: Not a directory
+/a/c
+line 69: rmdir: ../..: Device or resource busy
+line 70: mv: ..: Device or resource busy
+line 71: mkdir: /a/g: File exists
+line 72: mv: /a/d/g: Not a directory
+line 73: cp: ../d/b: Invalid argument
+/a/c
+line 75: cp: ../../e/d/b: No such file or directory
+line 76: mkdir: ../d/g: File exists
+line 78: mv: /a: Device or resource busy
+line 80: mv: ../..: Device or resource busy
+line 81: mkdir: /b: File exists
+line 82: mkdir: .: File exists
+line 83: cp: ../../b/e: No such file or directory
+g
+line 85: bad command
+line 86: rmdir: /: Device or resource busy
+line 87: mv: ..: Is a directory
+line 90: mv: /..: Device or resource busy
+line 92: mkdir: /a/c: File exists
+line 93: cp: ../../a/f.txt/c: No such file or directory
+line 94: mv: ./..: Device or resource busy
+line 95: mkdir: ../../b/g: File exists
+line 96: bad command
+line 97: touch: ../../b/c/e/e: Not a directory
+line 98: rm: ../../a/d/g/g/a: Not a directory
+line 99: cp: ../../b: Is a directory
+line 102: mv: /b: Device or resource busy
+line 103: touch: ../a/d/g/a/e: Not a directory
+line 105: cp: ..//./a/c: Is a directory
+line 106: mkdir: /e: File exists
+
+line 110: mv: /a/d/f.txt: No such file or directory
+line 111: write: ../a: Is a directory
+/b
+c
+g
+line 114: cp: ../a/c/g/g/e/b: Not a directory
+line 116: mv: /b/g: Not a directory
+line 117: cp: /a/c/g/g: Invalid argument
+x x Hi q
+line 122: mv: .: Device or resource busy
+line 124: cp: /b//g: Invalid argument
+line 125: mkdir: /b: File exists
+line 128: bad command
+/a
+line 133: write: /e: Is a directory
+line 135: bad command
+/b/f.txt/d
+/b/f.txt/d
+line 138: cp: ../../..: Is a directory
+line 139: rmdir: ../../../a/c/g/: Directory not empty
+line 140: mv: /b/f.txt: Device or resource busy
+line 141: write: ../../../a/d: Is a directory
+line 142: cp: ../../../a: Is a directory
+line 143: rmdir: d: No such file or directory
+a-b !? !? x
+line 145: mkdir: ../../../a/./d/a: File exists
+line 146: cat: /./b/c/d/e: Not a directory
+line 147: cat: /a/c/g/a: No such file or directory
+line 148: mv: ../../a: No such file or directory
+line 149: cp: ../../../a: Invalid argument
+a/
+b/
+e/
+line 153: mv: ../../.././b/g: Not a directory
+line 154: write: ../../../a/g: Is a directory
+line 155: mv: ../../../a/d/b: No such file or directory
+line 156: rmdir: ../..: Device or resource busy
+line 157: bad command
+line 159: write: ../../c/g/d: Not a directory
+line 164: mv: /b/f.txt/a/g: No such file or directory
+line 165: mv: ../../..: Device or resource busy
+a-b !? !? x
+line 169: cp: ./../..: Is a directory
+line 170: cat: /b/f.txt/d/g: No such file or directory
+c
+line 172: rmdir: ../../../c/b: No such file or directory
+line 173: mv: .: Invalid argument
+line 175: mkdir: /: File exists
+/b/f.txt/d
+line 177: cd: /b/a: No such file or directory
+line 179: rm: /./b/f.txt/d/: Device or resource busy
+line 180: mv: ../f.txt: No such file or directory
+
+line 182: rmdir: .: Device or resource busy
+/b/f.txt/d
+line 187: mv: /b/./f.txt/d/e: Not a directory
+line 188: bad command
+line 189: cp: /b/f.txt/d/f.txt/f.txt: Is a directory
+line 190: cp: f.txt//f.txt/f.txt: No such file or directory
+line 191: mv: /b: Device or resource busy
+line 192: bad command
+line 193: cp: e: Invalid argument
+/b/f.txt/d
+line 196: mkdir: f.txt/f.txt/c/c: No such file or directory
+line 197: cp: /b/f.txt/d/./f.txt/f.txt/a: Invalid argument
+line 198: mv: /b/f.txt/e/e: No such file or directory
+line 200: mkdir: e: File exists
+line 201: mv: ..//../f.txt: Device or resource busy
+line 202: cp: /b/f.txt/./d/f.txt/f.txt/g: Invalid argument
+line 204: rm: ../../: Device or resource busy
+
+line 206: cd: ..//c: No such file or directory
+line 207: cp: e: Invalid argument
+/b/f.txt/d
+a-b !? !? x
+line 211: cp: ../../../f.txt: Is a directory
+line 212: cp: /b/f.txt/d: Invalid argument
+line 215: cp: /b/f.txt/e: Invalid argument
+
+line 218: cp: ..//../a: Invalid argument
+line 220: mkdir: ..//./..: File exists
+line 221: rm: b/a: No such file or directory
+
+b/
+f.txt/
+b/
+d
+e
+f.txt/
+line 227: cp: ../f.txt/d/g: No such file or directory
+line 228: mkdir: ../../e: File exists
+line 229: rm: ../../..: Device or resource busy
+line 232: write: /: Is a directory
+/b/f.txt/d/b
+line 234: mkdir: ..//../../../f.txt: File exists
+line 235: rmdir: ..//../../..: Device or resource busy
+line 236: cp: ../../../../c: No such file or directory
+/b/f.txt/d/b
+line 240: mv: /: Device or resource busy
+
+line 243: mv: /b/./f.txt/d/f.txt/e/d: No such file or directory
+line 244: mkdir: /..: File exists
+line 245: write: ..: Is a directory
+line 246: mkdir: .: File exists
+line 247: cp: ../f.txt/f.txt: Invalid argument
+a/
+/f.txt
+line 255: mv: /b/d/f.txt/g: No such file or directory
+line 256: cd: ../b/d/f.txt/f.txt: No such file or directory
+line 257: cp: ../b/e: Invalid argument
+/f.txt
+a-b !? !? x
+line 260: cp: /b/c: Not a directory
+/
+  b/
+    c
+    d/
+      b/
+        a/
+          b
+      e
+      f.txt/
+    e/
+      e/
+        a/
+    f.txt/
+      a/
+      e/
+  f.txt/
+line 266: cp: f.txt: Is a directory
+line 268: mkdir: /./b/d/b/a: File exists
+line 271: rmdir: ../../../../../f.txt/a: No such file or directory
+line 272: cp: /b/e/e/a/d/b/a: Not a directory
+
+line 277: cp: ../../../../d: Is a directory
+line 278: cat: /b/d/b/d/b/a/c: No such file or directory
+line 279: mkdir: ../../../../d/b/d/b: File exists
+line 280: mv: b/a/b: Not a directory
+line 281: rm: .././../../..: Device or resource busy
+line 283: mkdir: /b/d/b/d/f.txt: File exists
+line 285: cp: ./../../../../../b/f.txt/a/f.txt: No such file or directory
+line 287: ls: ./g/e: No such file or directory
+line 290: ls: ..//../a/a: No such file or directory
+
+line 293: mv: ../../../../f.txt/a/d/f.txt: Not a directory
+line 294: mkdir: ../..: File exists
+line 295: mkdir: /b/./d/e: File exists
+/b/d/d
+/b/d/d
+line 300: mv: /: Device or resource busy
+line 304: mkdir: /a/e: File exists
+line 305: write: ../../../b/f.txt/a: Is a directory
+
+line 309: write: ../f.txt/a/f.txt: Not a directory
+line 311: cp: g: No such file or directory
+/b/d/d
+line 314: mv: /a/c: No such file or directory
+line 315: bad command
+line 316: write: /b/e/e/a/d/b: Is a directory
+line 317: cd: /b/e/e/a/c/a: No such file or directory
+line 319: cp: /./b/d/b/d: Invalid argument
+line 321: mv: /b/e/e/a/c/d: No such file or directory
+line 322: cp: .: Invalid argument
+line 323: cd: /a/d: No such file or directory
+/b/d/d
+line 327: touch: /b//d/g/g: No such file or directory
+line 330: rm: /b/e: Device or resource busy
+line 331: mkdir: ../../../../../d/d/d: File exists
+line 334: write: /b/e/e/e/g/a: No such file or directory
+line 337: write: ../../../../b/./d/b/d/b/a/a: Is a directory
+line 340: mv: /b/e/e/e/g: No such file or directory
+/b/e/e/f.txt
+d
+line 345: rmdir: /../.: Device or resource busy
+line 346: cp: /f.txt/e: No such file or directory
+
+line 350: mkdir: ../b/e: File exists
+line 351: cat: /b/d/f.txt/a/g/b: Not a directory
+line 352: rm: /b/e/e/a/g/c: No such file or directory
+line 353: bad command
+line 356: cd: /b/d/b/d/b/a/a/f.txt: No such file or directory
+line 357: mv: /b/e/e/./a/c/c/d: No such file or directory
+line 359: mv: /b/e/e/d/d: No such file or directory
+line 360: mv: ..//b/d/e: Not a directory
+
+
+line 366: write: /../.: Is a directory
+line 367: cp: ../../e/e/./a/c/d: No such file or directory
+line 370: bad command
+
+line 372: mv: ../../e/e/a/b: No such file or directory
+line 373: rm: ../..: Device or resource busy
+a/
+line 375: cd: ../b/d/b/a/a/a/a: No such file or directory
+line 376: mv: /b/./e/e/a/d: Is a directory
+line 378: write: /./b/d/b: Is a directory
+line 379: mv: ../..: Device or resource busy
+line 380: rmdir: /b//d/d: Directory not empty
+line 381: cd: /b/e/e/a/c/c/f.txt: No such file or directory
+line 382: rmdir: ../..: Device or resource busy
+line 383: mv: /b/f.txt/a/b: Not a directory
+line 388: mkdir: /b/f.txt/./a: File exists
+/b/e/e/a/d/f.txt
+line 390: mv: ./e/f.txt: No such file or directory
+line 391: rm: /b/d/d/g: No such file or directory
+
+line 395: mv: ../../../../../../b/f.txt: File exists
+42 a-b hello
+
+/b/e/e/a/d/f.txt
+/
+  a/
+    b
+    e
+  b/
+    a/
+    d/
+      b/
+        a/
+          b/
+        d/
+          b/
+            a/
+              b
+          c
+          f.txt/
+      d/
+        d/
+      e
+      f.txt/
+        a
+    e/
+      e/
+        a/
+          c/
+            c/
+          d/
+            b/
+            f.txt/
+          e
+          g/
+        e/
+          d
+        f.txt/
+    f.txt/
+      a/
+        b
+        f.txt
+  c
+  e/
+  f.txt/
+    d/
+  g/

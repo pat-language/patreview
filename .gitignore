@@ -1,0 +1,8 @@
+runs/**/sol
+runs/**/sol.dSYM/
+__pycache__/
+*.pyc
+bin/*
+!bin/README
+*.ll
+*.o

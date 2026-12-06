@@ -1,0 +1,18 @@
+{
+ "lang": "rust",
+ "task": "13-ini-config",
+ "class": "state",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.028802
+  }
+ ],
+ "ok": true,
+ "lines": [
+  73,
+  93
+ ]
+}

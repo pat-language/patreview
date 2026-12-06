@@ -1,0 +1,215 @@
+symbols 3
+97 1 0
+10 2 10
+98 2 11
+bits 20
+data 00062
+text "rrdeldlw lwhewwod\nwhlrelohr oo\nh\n lllddwrwd leorllrhrlololddho\n"
+error: oversubscribed code
+text " &\"!# (\" * \n !* \")&\"()$!,\"0$   2!!\" '\n\n#\"$$\n"
+symbols 9
+104 2 00
+108 2 01
+101 3 100
+111 3 101
+10 4 1100
+32 4 1101
+119 4 1110
+100 5 11110
+114 5 11111
+bits 246
+data bb9d62546b231feaad1946e18a5869de764bb7738961fa46703c5025b937b0
+text "bbaabaabaabaaaaba\naaaabbababbaa\na\n"
+symbols 4
+101 1 0
+104 2 10
+10 3 110
+108 3 111
+bits 20
+data 887be
+error: oversubscribed code
+error: truncated code
+text "!\niG`= *s9w^/xto[,UwDy;\n"
+symbols 0
+bits 0
+data -
+symbols 3
+98 1 0
+10 2 10
+97 2 11
+bits 136
+data 18f33ff8fdedb6dfe83999b0f583fcde6e
+symbols 0
+bits 0
+data -
+text ""
+text "\" cc\"\\ba\\caa\\bcbb\nac ba\\ \\b bc\"\"ab\" \nc \"abbbbbabbcb\\c\n"
+text ""
+symbols 9
+108 2 00
+32 3 010
+101 3 011
+104 3 100
+111 3 101
+10 4 1100
+100 4 1101
+114 4 1110
+119 4 1111
+bits 255
+data 1e1225412647ce378e475c61e0f3cbb1055f1d6b285b0f28f7aecd2d825d5c78
+symbols 8
+104 2 00
+108 2 01
+101 3 100
+111 3 101
+119 3 110
+10 4 1110
+32 5 11110
+114 5 11111
+bits 239
+data 6dab00b23cef1a1968dfa47762e48d7ad17a5f8cc29dbd692f98afabe09c
+symbols 3
+97 1 0
+10 2 10
+98 2 11
+bits 84
+data de27b66c000ce1830f06e
+error: bit count mismatch
+symbols 0
+bits 0
+data -
+error: nonzero padding
+symbols 3
+97 1 0
+10 2 10
+98 2 11
+bits 124
+data 3cc799847343d8cfc1e08f633cfc662
+symbols 7
+97 1 0
+10 3 100
+98 3 101
+99 3 110
+92 4 1110
+32 5 11110
+34 5 11111
+bits 133
+data b82ef454330771943dee058c599418fd20
+text ""
+symbols 7
+32 2 00
+98 2 01
+34 3 100
+92 3 101
+97 3 110
+10 4 1110
+99 4 1111
+bits 169
+data 593ef1a8bd29f976b38e833ff7101d04d865fac1770
+text "olleee\nhlhl he  dlehhwhhlll\nehllodll ll lol\nll eh eoeeohwdheho\nleo  \n"
+text ""
+symbols 3
+97 1 0
+10 2 10
+98 2 11
+bits 102
+data 7feee0cc5991e0f6786b7fbf08
+symbols 9
+32 1 0
+33 2 10
+10 4 1100
+34 4 1101
+35 4 1110
+36 5 11110
+37 6 111110
+41 7 1111110
+47 7 1111111
+bits 237
+data fba84ebf5efbf960f029baf1a3516782b5a9f22eba61d236742267283260
+error: invalid code at bit 3
+symbols 0
+bits 0
+data -
+symbols 0
+bits 0
+data -
+error: truncated code
+text "eoh\nl\nl  hhwlhlolll\nhdl  elloldeeedlhhh who\nhhhoh\n"
+text " #!! !    !! !  #!\n\"        !!  ! \"!  ! $!  \n"
+symbols 9
+111 2 00
+32 3 010
+101 3 011
+104 3 100
+108 3 101
+10 4 1100
+100 4 1101
+114 4 1110
+119 4 1111
+bits 140
+data aa16ce8b2218dc16333877583bd54bffe4c
+text "bbaabbbbbabababaaaabaaabab\naaaa\naabaab\n"
+text "bbabaaaacacabacb\nc\"  aaaaaaac\nbcaaaba\naa aa  abaaaaababababa\n"
+error: bit count mismatch
+error: oversubscribed code
+text "\\ba\"b ccb\"a\\\"bbbaba\naac a\"\\ a\\b\"ba a\"ac\"  a c\\c\nba\\ \\  aaab\\ caaa\na b\" a\"c c\n \"aaac babaa\"b\\\naabb cbb\"bab\"aabba\n"
+text "\\a\\\\\"a \\b bc\n\\\"\"\"cb\"b\\ ab\"\\b\"c \"\\ \"\nb \\\\c  ca \\\n aacccccc\n\"ac\\ c\n"
+text "lldoehwhdlhroroloooel\nor wlerwl\noddr holwedrheooreodlddodle\nreloo\n  odrlo\n"
+text ""
+symbols 0
+bits 0
+data -
+error: duplicate symbol 108
+text "aoVdJt~78<3.xca@kQ\n=f2,|2%y1|,$);\n]W\\m>%^@CS=J(dx{3PE:S)=X-\n"
+symbols 0
+bits 0
+data -
+error: nonzero padding
+text "abaaaaaaaaaa\n"
+text " odh  lh\nllr llololohlewlelleor \nhlllleldledwwl\nhlhlwolelloelh rhwrrhlhleo\n"
+symbols 0
+bits 0
+data -
+symbols 0
+bits 0
+data -
+error: duplicate symbol 111
+symbols 7
+98 2 00
+99 2 01
+32 3 100
+92 3 101
+97 3 110
+10 4 1110
+34 4 1111
+bits 139
+data fb6c79c22ffc42bd071f93433369d1134bc
+symbols 10
+33 2 00
+32 3 010
+34 3 011
+41 3 100
+10 4 1010
+35 4 1011
+36 4 1100
+37 4 1101
+39 4 1110
+40 4 1111
+bits 50
+data 7f8376b4270a8
+error: duplicate symbol 97
+symbols 9
+108 2 00
+32 3 010
+111 3 011
+114 3 100
+119 3 101
+10 4 1100
+100 4 1101
+101 4 1110
+104 4 1111
+bits 120
+data a6c207d7d524fdb5d06cce0b6e5ddc
+symbols 0
+bits 0
+data -

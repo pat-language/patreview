@@ -1,0 +1,15 @@
+{
+ "lang": "python",
+ "task": "12-csv-query",
+ "which": "mutant",
+ "model": "haiku",
+ "bugs": [
+  {
+   "line": 288,
+   "explanation": "Multi-key ORDER BY is wrong. The loop sorts by key 0, then re-sorts the whole list by key 1, which discards key 0's ordering. Keys must be applied from last to first (or combined into one sort key) so that the first key is primary. For example, `ORDER BY qty DESC, name` ends up sorted by name alone."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 288, \"explanation\": \"Multi-key ORDER BY is wrong. The loop sorts by key 0, then re-sorts the whole list by key 1, which discards key 0's ordering. Keys must be applied from last to first (or combined into one sort key) so that the first key is primary. For example, `ORDER BY qty DESC, name` ends up sorted by name alone.\"}]}",
+ "cost": 0.008611299999999999,
+ "found": true
+}

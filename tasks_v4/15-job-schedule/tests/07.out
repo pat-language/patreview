@@ -1,0 +1,7 @@
+critical 7
+path solo
+job solo es 0 ef 7 slack 0
+schedule
+solo 0 7 1
+makespan 7
+worker 1 busy 7

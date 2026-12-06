@@ -1,0 +1,8 @@
+{
+ "lang": "pat",
+ "task": "14-histogram",
+ "which": "clean",
+ "bugs": [],
+ "raw": "```json\n{\"bugs\": []}\n```",
+ "cost": 0.0230049
+}

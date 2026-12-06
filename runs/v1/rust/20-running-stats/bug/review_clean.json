@@ -1,0 +1,8 @@
+{
+ "lang": "rust",
+ "task": "20-running-stats",
+ "which": "clean",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.017112
+}

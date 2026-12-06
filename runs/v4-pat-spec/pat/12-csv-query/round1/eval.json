@@ -1,0 +1,7 @@
+{
+ "compiled": false,
+ "error": "runs/v4-pat-spec/pat/12-csv-query/round1/sol.pat: error: 429:21: cannot mutably borrow `self`: it is already borrowed by a call",
+ "passed": 0,
+ "total": 10,
+ "_task": "tasks_v4/12-csv-query"
+}

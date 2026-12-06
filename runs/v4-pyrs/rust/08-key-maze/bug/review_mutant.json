@@ -1,0 +1,15 @@
+{
+ "lang": "rust",
+ "task": "08-key-maze",
+ "which": "mutant",
+ "model": "sonnet",
+ "bugs": [
+  {
+   "line": 101,
+   "explanation": "The BFS expands directions in the order D, R, L, U, but the task's tie-break order is D < L < R < U. Among equally short walks, the BFS discovers R-first paths before L-first paths, so it can return a move string that is not the smallest. For example, when both an L-first and an R-first walk have the same length, it returns the R-first one. The order should be D, L, R, U."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 101, \"explanation\": \"The BFS expands directions in the order D, R, L, U, but the task's tie-break order is D < L < R < U. Among equally short walks, the BFS discovers R-first paths before L-first paths, so it can return a move string that is not the smallest. For example, when both an L-first and an R-first walk have the same length, it returns the R-first one. The order should be D, L, R, U.\"}]}",
+ "cost": 0.024378,
+ "found": true
+}

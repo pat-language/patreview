@@ -1,0 +1,9 @@
+{
+ "lang": "python",
+ "task": "10-line-diff",
+ "which": "clean",
+ "model": "sonnet",
+ "bugs": [],
+ "raw": "{\"bugs\": []}",
+ "cost": 0.025212000000000002
+}

@@ -1,0 +1,39 @@
+//
+0 0 []
+0 0 []
+/^/
+0 0 []
+/$/
+3 3 []
+0 0 []
+/^$/
+0 0 []
+no match
+/a$/
+2 3 [a]
+no match
+/^a/
+0 1 [a]
+no match
+/a^b/
+no match
+no match
+/a\^b/
+1 4 [a^b]
+/(^a|b)+/
+0 2 [ab]
+0 1 [b]
+/(a|$)(b|^)/
+no match
+0 2 [ab]
+no match
+/x|^/
+0 0 []
+/$|b/
+1 2 [b]
+/.*/
+0 15 [anything at all]
+0 0 []
+/a*$/
+1 4 [aaa]
+3 3 []

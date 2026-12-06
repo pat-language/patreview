@@ -1,0 +1,17 @@
+{
+ "lang": "pat",
+ "task": "12-rpn-calc",
+ "class": "arith",
+ "tries": [
+  {
+   "compiled": true,
+   "passed": 5,
+   "total": 10,
+   "cost": 0.033320100000000005
+  }
+ ],
+ "ok": true,
+ "lines": [
+  89
+ ]
+}

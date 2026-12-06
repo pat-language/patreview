@@ -1,0 +1,14 @@
+{
+ "lang": "rust",
+ "task": "01-revcomp",
+ "which": "mutant",
+ "bugs": [
+  {
+   "line": 22,
+   "explanation": "Output lines must be exactly 60 characters, but `rc.chunks(59)` wraps at 59. Any record with a sequence longer than 59 bases is split at the wrong positions, as in Example 2. It should be `chunks(60)`."
+  }
+ ],
+ "raw": "{\"bugs\": [{\"line\": 22, \"explanation\": \"Output lines must be exactly 60 characters, but `rc.chunks(59)` wraps at 59. Any record with a sequence longer than 59 bases is split at the wrong positions, as in Example 2. It should be `chunks(60)`.\"}]}",
+ "cost": 0.009428,
+ "found": true
+}
